@@ -1,0 +1,4 @@
+question_id,vendor,collect_date,attempt,status,answer_len_zh,ref_count,ref_urls,login_state,network_error,in_denominator,operator,notes
+N-001,aliyun,2026-12-XX,1,成功,1234,5,https://...,登录,无,是,张三,首答
+N-001,tencent,2026-12-XX,1,空答案,0,0,,登录,无,待定,张三,静默空答需复查
+N-002,huawei,2026-12-XX,1,错误,,0,,登录,超时,否,张三,网络失败不计入分母

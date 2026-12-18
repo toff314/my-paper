@@ -5,15 +5,16 @@
 > 目标：ACL 长文（单篇，正文 8 页 + 附录）
 > 整理日期：2026-12-18
 > 来源：`/home/yuanwu/cspm/.project/research/vecd/` + `/home/yuanwu/papers/` + `.agents/runs/{91caf45a,0e98d21f,d4338914}` + 会话记录
+> GitHub 仓库：https://github.com/toff314/my-paper（全部资料已上传，`main` 分支）
 > 说明：本目录是**阅读整理副本**（分类重排 + 内容索引），**原目录未改动**；本次新增的只有各目录的 `README.md` 与整理文档。
 
 ## 目录地图
 
 | 目录 | 文件数 | 内容 | 先看 |
 |---|---|---|---|
-| `01-paper/` | 27 | **论文稿与评估**：v3 投稿稿（ACL 正文/全量/附录 + pdf/html）、v2 历史稿、改稿记录、评估与重排方案、figures | [01-paper/README.md](01-paper/README.md) |
+| `01-paper/` | 36 | **论文稿与评估**：v3 投稿稿（ACL 正文/全量/附录 + pdf/html）、v2 历史稿、改稿记录、评估与重排方案、figures | [01-paper/README.md](01-paper/README.md) |
 | `02-evidence/` | 13 | **证据与截图**：证据清单、截图操作指南、要截图的问题、8 张命名截图 | [02-evidence/README.md](02-evidence/README.md) |
-| `03-experiments/` | 169 | **实验**：13 份报告、35 份数据、26 个脚本、7 个子目录（alpha-scan / annotation-batch / independent / manual-collection / ega-independent / docs / verify） | [03-experiments/00-实验总览.md](03-experiments/00-实验总览.md) |
+| `03-experiments/` | 178 | **实验**：13 份报告、35 份数据、26 个脚本、7 个子目录（alpha-scan / annotation-batch / independent / manual-collection / ega-independent / docs / verify） | [03-experiments/00-实验总览.md](03-experiments/00-实验总览.md) |
 | `04-novelty/` | 12 | **查重**：novelty-report + 10 批检索式 | [04-novelty/README.md](04-novelty/README.md) |
 | `05-verify-engineering/` | 5 | **验证计划与工程**：4 周数据重建时间表、配额方案、可答性路由 | [05-verify-engineering/README.md](05-verify-engineering/README.md) |
 | `06-references-paper-search/` | 298 | **论文检索**：75 个检索式原始结果 + 合并索引（1529 命中→1407 篇）+ 日报 + 工具配置 | [06-references-paper-search/papers-index.md](06-references-paper-search/papers-index.md) |
