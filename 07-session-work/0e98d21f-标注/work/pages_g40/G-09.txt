@@ -1,0 +1,1767 @@
+URL: https://support.huaweicloud.com/usermanual-ecs/ecs_03_0603.html
+
+默认安全组和规则_安全组_安全管理_用户指南_弹性云服务器 ECS-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+弹性云服务器 ECS
+弹性云服务器 ECS
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+服务公告
+漏洞公告
+一键式重置密码插件漏洞公告
+产品介绍
+图解弹性云服务器
+什么是弹性云服务器？
+产品优势
+应用场景
+产品功能
+实例类型和规格
+实例概述
+实例生命周期
+实例类型
+CPU积分计算方法
+实例规格（x86）
+规格清单（x86）
+通用计算型
+通用计算增强型
+通用入门型
+内存优化型
+超大内存型
+磁盘增强型
+超高I/O型
+高性能计算型
+超高性能计算型
+GPU加速型
+FPGA加速型
+AI加速型
+实例规格（鲲鹏）
+规格清单（鲲鹏）
+鲲鹏通用计算增强型
+鲲鹏内存优化型
+鲲鹏超高I/O型
+鲲鹏AI推理加速型
+实例规格（CloudPond）
+规格清单（CloudPond）
+已停售的实例规格
+镜像
+镜像类型
+Cloud-init/Cloudbase-init
+云硬盘
+网络
+安全
+责任共担
+服务的访问控制
+数据保护技术
+Hypervisor安全
+用户加密
+主机安全
+审计与日志
+监控安全风险
+故障恢复
+认证证书
+许可证类型
+QingTian Enclave
+计费说明
+约束与限制
+与其他服务的关系
+权限管理
+区域和可用区
+计费说明
+计费概述
+计费模式
+计费模式概述
+包年/包月
+按需计费
+竞价计费（竞价模式）
+竞价计费（竞享模式）
+计费项
+计费样例
+变更计费模式
+变更计费模式概述
+按需转包年/包月
+包年/包月转按需
+续费
+续费概述
+手动续费
+自动续费
+费用账单
+欠费说明
+停止计费
+成本管理
+计费FAQ
+收费标准类
+包年/包月和按需计费模式有什么区别？
+弹性云服务器关机后还会计费吗？
+“故障”状态的弹性云服务器还会计费吗？
+包年/包月和按需计费模式是否支持互相切换？
+云服务器资源冻结/释放/删除/退订常见问题
+弹性云服务器怎样停止计费？
+竞价计费型实例常见计费问题
+续费与退订
+云服务器快过期了，我还想继续用，该怎么办？
+如何设置“包年/包月”资源的续订操作？
+如何退订我的弹性云服务器？
+是否支持余额不足提醒？
+是否支持账户余额变动提醒？
+支持哪几种开具发票模式？
+快速入门
+快速购买和使用Windows ECS
+自定义购买和使用Linux ECS
+入门实践
+用户指南
+通过IAM授予使用ECS的权限
+通过IAM角色或策略授予使用ECS的权限
+通过IAM身份策略授予使用ECS的权限
+实例
+ECS实例概述
+购买ECS
+ECS购买方式导航
+配置购买偏好设置
+快速购买ECS
+自定义购买ECS
+购买竞价计费型ECS
+购买竞享计费型ECS
+通过私有镜像购买ECS
+通过智能购买助手购买ECS
+通过共享VPC购买ECS
+购买相同配置ECS
+登录Windows ECS
+Windows ECS登录方式概述
+通过RDP文件登录Windows ECS
+通过控制台VNC登录Windows ECS
+通过本地Windows主机登录Windows ECS
+通过本地Linux主机登录Windows ECS
+通过本地macOS主机登录Windows ECS
+通过移动设备登录Windows ECS
+登录Linux ECS
+Linux ECS登录方式概述
+通过CloudShell登录Linux ECS
+通过VNC登录Linux ECS
+通过SSH密钥方式登录Linux ECS
+通过SSH密码方式登录Linux ECS
+通过macOS主机登录Linux ECS
+通过移动设备登录Linux ECS
+通过华为云APP登录Linux ECS
+管理GPU加速型ECS的GPU驱动
+GPU驱动概述
+（推荐）自动安装GPU加速型ECS的GPU驱动（Linux）
+（推荐）自动安装GPU加速型ECS的GPU驱动（Windows）
+手动安装GPU加速型ECS的GRID驱动
+手动安装GPU加速型ECS的Tesla驱动
+卸载GPU加速型ECS的GPU驱动
+管理我的ECS
+初始化配置ECS
+更改时区
+开启/关闭ECS超线程
+开启/关闭ECS灵动核
+使用实例自定义数据和元数据
+通过元数据获取ECS基本信息
+通过实例自定义数据配置ECS实例
+验证实例身份文档签名
+修改ECS主机名（Hostname）
+修改ECS名称
+将ECS迁移至专属主机
+跨可用区迁移ECS
+管理云服务器组
+获取控制台日志
+配置同一VPC内ECS通过主机名进行通信
+管理ECS状态
+变更ECS规格（vCPU和内存）
+变更ECS规格概述
+变更单台ECS规格
+批量变更多台ECS规格
+通过性能助手变更ECS规格
+变更ECS至Flexus X实例
+XEN实例变更为KVM实例（Windows）
+XEN实例变更为KVM实例（Linux-自动配置）
+XEN实例变更为KVM实例（Linux-手动配置）
+XEN实例变更为KVM实例（Linux-批量自动配置）
+KVM实例变更为QingTian实例（Windows）
+KVM实例变更为QingTian实例（Linux）
+QingTian实例变更为KVM实例（Windows）
+变更ECS操作系统
+重装操作系统
+切换操作系统
+查看ECS信息
+查看ECS创建状态
+查看ECS失败任务
+查看ECS详细信息（列表视图）
+查看ECS详细信息（精简视图）
+查看ECS详细信息（极简版）
+导出ECS列表信息
+搜索ECS（旧版）
+搜索ECS
+回收站管理
+回收站概述
+开启回收站
+关闭回收站
+配置回收站策略
+恢复回收站中的云服务器
+销毁回收站中的云服务器
+导出回收站列表信息
+镜像管理
+镜像概述
+创建镜像
+磁盘管理
+ECS磁盘概述
+为ECS新增磁盘
+为ECS新增极速单副本云盘
+为ECS挂载磁盘
+初始化数据盘
+添加“包年/包月”磁盘
+在线卸载磁盘
+扩容云硬盘
+扩容本地盘
+弹性网卡管理
+弹性网卡概述
+绑定弹性网卡
+解绑弹性网卡
+切换虚拟私有云
+修改私有IP地址
+管理虚拟IP地址
+开启网卡多队列功能
+开启网卡IPv6功能
+动态获取IPv6地址
+委托授权云运维中心访问ECS
+弹性Fabric网卡管理
+弹性Fabric网卡概述
+基于vRoCE协议实现EFI
+vRoCE协议概述
+安装驱动
+测试vRoCE网卡
+安装MPI用户软件
+MPI用户软件概述
+配置MPI软件运行环境
+安装STAR-CCM+软件
+弹性公网IP管理
+弹性公网IP概述
+绑定弹性公网IP
+解绑弹性公网IP
+更换弹性公网IP
+绑定全域弹性公网IP
+解绑全域弹性公网IP
+修改弹性公网IP的带宽
+无公网IP的弹性云服务器访问Internet
+安全管理
+提升云服务器安全性方法概述
+安全组
+安全组概述
+默认安全组和规则
+安全组配置示例
+创建安全组
+配置安全组规则
+更改安全组
+加入安全组
+移出安全组
+主机安全
+云堡垒机
+管理项目和企业项目
+敏感操作保护
+备份管理
+云备份概述
+备份弹性云服务器
+密码和密钥对管理
+重置ECS密码
+重置密码使用场景介绍
+在ECS控制台重置密码
+在ECS操作系统内部重置密码
+获取和清除Windows ECS密码
+获取Windows ECS密码
+清除Windows ECS密码
+管理ECS一键式重置密码插件
+获取ECS一键式重置密码插件
+安装单台ECS的一键式重置密码插件（单台操作）
+更新单台ECS的一键式重置密码插件（单台操作）
+通过AOM批量更新ECS一键式重置密码插件
+通过脚本批量更新ECS一键式重置密码插件（Linux）
+通过脚本批量更新ECS一键式重置密码插件（Windows）
+管理ECS密钥对
+密钥对使用场景介绍
+（推荐）通过管理控制台创建密钥对
+通过PuTTY Key Generator工具创建密钥对
+导入密钥对
+启动模板管理
+启动模板概述
+创建启动模板
+管理启动模板
+智能购买组管理
+智能购买组概述
+创建智能购买组
+管理智能购买组
+事件管理
+事件概述
+查询事件
+响应事件
+响应实例重部署事件
+响应本地盘换盘事件
+响应系统维护事件
+响应实例关机事件
+响应实例重启事件
+换盘预处理
+本地盘换盘预处理（磁盘增强型实例）
+本地盘换盘预处理（裸金属类型实例）
+实例重部署预处理
+操作系统dump管理
+配置操作系统dump
+查看操作系统dump
+自助运维管理
+配置ECS自助运维自定义策略
+为ECS安装UniAgent
+为ECS创建定时任务
+免登录ECS发送远程命令
+为ECS一键设置DNS服务器
+智能诊断ECS
+深度诊断ECS
+资源与标签
+标签管理
+标签概述
+为ECS添加标签
+使用标签检索资源
+删除ECS标签
+配额调整
+使用CES监控ECS
+监控弹性云服务器
+弹性云服务器支持的基础监控指标
+弹性云服务器支持的操作系统监控指标（安装Agent）
+弹性云服务器支持的进程监控指标（安装Agent）
+弹性云服务器支持事件监控的事件说明
+异构类实例安装支持对应监控的CES Agent（Linux）
+异构类实例安装支持对应监控的CES Agent（Windows）
+创建告警规则
+查看监控指标
+使用CTS审计ECS操作事件
+ECS支持云审计的关键操作
+查询ECS审计事件
+QingTian Enclave管理
+QingTian Enclave简介
+什么是QingTian Enclave
+QingTian Enclave概念
+快速入门
+典型使用案例
+工作流程
+构建QingTian Enclave镜像
+启动QingTian Enclave
+密码学证明
+PCR简介
+证明文档
+文档签名验证
+结合KMS服务
+QingTian Enclave应用开发
+Linux系统上QingTian Enclave应用的开发
+QingTian Enclave网络代理工具
+QingTian Enclave日志转发工具
+QingTian Enclave系统时间校准最佳实践
+QingTian CLI（qt CLI）
+安装qt CLI
+qt-enclave-env工具介绍
+qt enclave子命令介绍
+错误码
+常见问题
+通用类
+开发部署类
+最佳实践
+ECS最佳实践汇总
+ECS搭建网站入门
+ECS自助建站汇总
+选型与配置
+ECS规格选型
+弹性云服务器配置最佳实践
+为ECS实例开通公网
+性能配置最佳实践
+创建弹性云服务器并指定非root用户登录
+本地盘使用最佳实践
+实例登录凭证管理（登录名/密码/密钥对）
+ECS多语言应用手动部署实践
+搭建环境
+搭建LNMP环境
+镜像部署LNMP环境
+手工搭建LNMP环境（CentOS 7.2）
+手工搭建LNMP环境（CentOS 8.0）
+手工搭建LNMP环境（Ubuntu 20.04）
+手工搭建LNMP环境（Huawei Cloud EulerOS 2.0）
+搭建LAMP环境
+手工搭建LAMP环境（CentOS 7.8）
+手工搭建LAMP环境（Ubuntu）
+手工搭建LAMP环境（CentOS 8）
+搭建Java Web环境
+镜像部署Java Web环境
+基于Tomcat构建Java web环境（CentOS 7.4）
+基于Tomcat构建Java web环境（Huawei Cloud EulerOS 2.0）
+基于Tomcat构建Java web环境（Windows）
+搭建Python环境
+镜像部署Windows环境
+搭建Hadoop环境
+手工搭建Hadoop环境（Linux）
+手工搭建Hadoop环境（多台Linux ECS）
+手工部署Node.js
+手工部署Node.js（CentOS 7.2）
+手工部署Node.js（Windows）
+搭建网站
+搭建WordPress网站
+镜像部署WordPress（Linux）
+基于WordPress搭建个人网站（Linux）
+基于WordPress搭建个人网站（Windows）
+搭建Discuz! 论坛网站
+方案概述
+资源和成本规划
+搭建Discuz! 论坛网站操作流程
+实施步骤
+购买服务
+搭建网站
+配置特性
+访问网站
+搭建Magento电子商务网站
+镜像部署Magento电子商务网站（Linux）
+搭建Drupal网站
+手工搭建Drupal网站（Linux）
+配置多站点
+IIS服务配置多站点
+Nginx服务配置多站点
+快速使用AMH建站
+镜像部署AMH
+手工部署AMH
+使用AMH建站
+手工搭建Ghost博客（Ubuntu 22.04）
+镜像部署Joomla内容管理系统（Linux）
+搭建应用
+构建FTP站点
+快速构建FTP站点（Windows 2012）
+快速构建FTP站点（Windows 2019）
+快速构建FTP站点（CentOS 7.2）
+快速构建FTP站点（Ubuntu/Debian）
+搭建FTP站点（Huawei Cloud EulerOS 2.0）
+构建FTP站点常见问题
+搭建Microsoft SharePoint Server 2016
+部署数据库
+数据库部署概述
+Linux系统中部署MySQL数据库
+CentOS安装部署MySQL数据库
+Ubuntu安装部署MySQL数据库
+Windows系统部署MySQL数据库
+在Windows实例手动部署MySQL数据库
+部署宝塔面板
+手工部署宝塔面板（CentOS 7.2）
+手工部署宝塔面板（Windows 2022）
+手工部署Docker
+搭建微信公众号后台——收发文本消息
+手工部署GitLab（CentOS7.2）
+手工部署RabbitMQ
+部署和使用SVN
+搭建PostgreSQL主从架构
+基于弹性云服务器安装及部署Jenkins
+如何使用auditd记录Linux系统文件改动
+通过Extundelete恢复弹性云服务器误删除数据（Linux）
+搭建ThinkPHP框架
+使用Windows实例搭建AD域
+使用Nginx+uWSGI部署Django项目
+使用Packer创建私有镜像
+云服务器安全
+Linux云服务器SSH登录的安全加固
+Windows云服务器RDP登录的安全加固
+使用虚拟IP和Keepalived搭建高可用Web集群
+ECS安全组实践（安全组设置）
+为WordPress部署安全防护
+AlmaLinux和RockyLinux 9.0系列开启SELinux
+云服务器迁移
+最佳实践-主机迁移
+跨账号跨区域迁移云服务器
+XEN实例迁移最佳实践
+云服务器数据与恢复
+ECS灾备解决方案
+概述
+Linux实例数据恢复
+Windows实例数据恢复
+Windows实例中数据盘分盘及恢复
+云服务器运维与监控
+了解并使用Windows实例的日志
+使用云监控对网站业务进行监控与告警
+使用Prometheus和Grafana实现实时服务器监控
+使用Grafana Loki可视化查询应用数据日志
+使用抓包工具抓取网络数据包
+Linux系统中TCP/UDP端口测试方法
+在ECS上通过内网访问OBS
+概述
+在Windows ECS上使用OBS Browser+通过内网访问OBS
+在Linux ECS上使用obsutil通过内网访问OBS
+GPU实例最佳实践
+部署NGC容器环境以构建深度学习开发环境
+使用ollama单机部署DeepSeek量化模型（Linux）
+使用ray+docker+vllm多机多卡手动部署DeepSeek-R1/V3模型（Linux）
+使用sglang+docker多机多卡手动部署DeepSeek-R1/V3模型（Linux）
+使用vllm单机部署DeepSeek蒸馏模型（Linux）
+使用GPU实例部署AI生图Stable Diffusion WebUI服务
+使用GPU实例基于ChatGLM-6B语言模型搭建AI对话机器人
+稳定性最佳实践
+弹性云服务器稳定性最佳实践
+常用稳定性组件
+云服务器性能测试最佳实践
+本地盘性能测试指导
+云服务器计算性能测试指导
+云服务器网络性能测试指导
+MySQL InnoDB Cluster高可用实践
+使用VNC Viewer连接Linux云服务器
+技术白皮书
+QingTian系统安全技术白皮书
+引言
+QingTian系统简介
+QingTian威胁假设与安全方法
+QingTian系统组件
+QingTian系统组件概述
+QingTian Cards
+QingTian Hypervisor
+QingTian机密计算
+QingTian机密计算概述
+隔离维度1
+隔离维度2
+密码学证明
+物理隔离到逻辑隔离
+零特权运维
+案例：金融级客户数据安全上云
+结论
+声明
+API参考
+使用前必读
+API概览
+API版本选择建议
+如何调用API
+构造请求
+认证鉴权
+返回结果
+API
+生命周期管理
+创建云服务器 - CreateServers
+创建云服务器（按需） - CreatePostPaidServers
+删除云服务器 - DeleteServers
+查询云服务器详情 - ShowServer
+查询云服务器详情列表 - ListServersDetails
+修改云服务器 - UpdateServer
+查询云服务器列表 - ListCloudServers
+状态管理
+重装弹性云服务器操作系统（安装Cloud-init） - ReinstallServerWithCloudInit
+切换弹性云服务器操作系统（安装Cloud-init） - ChangeServerOsWithCloudInit
+重装弹性云服务器操作系统（未安装Cloud-init） - ReinstallServerWithoutCloudInit
+切换弹性云服务器操作系统（未安装Cloud-init） - ChangeServerOsWithoutCloudInit
+冷迁移云服务器 - MigrateServer
+获取VNC远程登录地址 - ShowServerRemoteConsole
+变更云服务器规格 - ResizeServer
+变更云服务器规格（按需） - ResizePostPaidServer
+修改云服务器定时删除时间 - UpdateServerAutoTerminateTime
+更换云服务器计费模式 - ChangeServerChargeMode
+触发云服务器内核dump - ExecuteServerDump
+重部署云服务器 - ExecuteServerRedeploy
+设置云服务器串口登录 - UpdateSerialConsoleOptions
+获取串口登录地址 - ShowSerialConsoleActions
+批量操作
+批量启动云服务器 - BatchStartServers
+批量重启云服务器 - BatchRebootServers
+批量关闭云服务器 - BatchStopServers
+批量修改弹性云服务器 - BatchUpdateServersName
+批量重置弹性云服务器密码 - BatchResetServersPassword
+批量挂载指定共享盘 - BatchAttachSharableVolumes
+批量变更弹性云服务器规格 - BatchResizeServers
+批量卸载指定共享盘 - BatchDetachVolumes
+规格管理
+查询规格详情和规格扩展信息列表 - ListFlavors
+查询规格销售策略 - ListFlavorSellPolicies
+查询云服务器规格变更支持列表 - ListResizeFlavors
+查询规格推荐可用区 - PreferAvailableZone
+网卡管理
+批量添加云服务器网卡 - BatchAddServerNics
+批量删除云服务器网卡 - BatchDeleteServerNics
+查询云服务器网卡信息 - ListServerInterfaces
+云服务器切换虚拟私有云 - ChangeVpc
+查询云服务器可挂载网卡 - ShowServerAttachableNicNum
+更新云服务器网卡挂载信息 - UpdateServerInterface
+更新云服务器指定网卡属性 - ChangeServerNetworkInterface
+磁盘管理
+查询弹性云服务器单个磁盘信息 - ShowServerBlockDevice
+查询弹性云服务器挂载磁盘列表信息 - ListServerVolumeAttachments
+查询弹性云服务器挂载磁盘列表详情信息 - ListServerBlockDevices
+弹性云服务器挂载磁盘 - AttachServerVolume
+弹性云服务器卸载磁盘 - DetachServerVolume
+修改弹性云服务器挂载的单个磁盘信息 - UpdateServerBlockDevice
+查询包年/包月弹性云服务器可以追加卷数量 - ShowAppendableVolumeQuota
+元数据管理
+更新云服务器元数据 - UpdateServerMetadata
+删除云服务器指定元数据 - DeleteServerMetadata
+元数据配置管理
+更新云服务器元数据配置 - UpdateMetadataOptions
+查询云服务器元数据配置 - ShowMetadataOptions
+租户配额管理
+查询租户配额 - ShowServerLimits
+查询Job状态
+查询任务的执行状态 - ShowJob
+标签管理
+标签类型介绍
+批量添加云服务器标签 - BatchCreateServerTags
+批量删除云服务器标签 - BatchDeleteServerTags
+查询项目标签 - ListServerTags
+查询云服务器标签 - ShowServerTags
+密码管理
+查询是否支持一键重置密码 - ShowResetPasswordFlag
+一键重置弹性云服务器密码 - ResetServerPassword
+获取云服务器密码 - ShowServerPassword
+清除云服务器密码 - DeleteServerPassword
+云服务器组管理
+创建云服务器组 - CreateServerGroup
+删除云服务器组 - DeleteServerGroup
+添加云服务器组成员 - AddServerGroupMember
+删除云服务器组成员 - DeleteServerGroupMember
+查询云服务器组列表 - ListServerGroups
+查询云服务器组详情 - ShowServerGroup
+智能购买组管理
+创建智能购买组 - CreateAutoLaunchGroup
+修改智能购买组 - UpdateAutoLaunchGroup
+删除智能购买组 - DeleteAutoLaunchGroup
+查询智能购买组列表 - ListAutoLaunchGroups
+查询智能购买组实例列表 - ListInstances
+查询智能购买组详情 - ShowAutoLaunchGroup
+规格推荐管理
+地域推荐 - ListSupplyRecommendation
+可用区管理
+查询可用区列表 - ListServerAzInfo
+计划事件
+接受并授权执行计划事件操作 - AcceptScheduledEvent
+查询计划事件列表 - ListScheduledEvents
+更新计划事件 - UpdateScheduledEvent
+回收站管理
+查询回收站配置 - ShowRecycleBin
+删除回收站中虚拟机 - DeleteRecycleBinServer
+更新回收站配置 - UpdateRecycleBin
+查询回收站中虚拟机列表 - ListRecycleBinServers
+更新回收站策略 - UpdateRecycleBinPolicy
+恢复回收站中虚拟机 - RevertRecycleBinServer
+模板管理
+创建模板 - CreateLaunchTemplate
+删除模板 - DeleteLaunchTemplates
+查询模板版本列表 - ListLaunchTemplateVersions
+查询模板列表 - ListTemplates
+历史版本
+应用示例
+获取Token并检验Token的有效期
+创建ECS高频场景示例
+创建弹性云服务器
+查询弹性云服务器详情列表
+弹性云服务器挂载磁盘
+弹性云服务器挂载网卡
+查询弹性云服务器关联的弹性公网IP
+数据结构
+数据结构(创建云服务器)
+数据结构(查询云服务器详情)
+数据结构(查询规格详情)
+权限和授权项
+权限及授权项说明
+策略授权参考
+生命周期管理
+状态管理
+批量操作
+网络管理
+镜像管理
+安全组管理
+规格查询
+网卡管理
+磁盘管理
+元数据管理
+租户配额管理
+SSH密钥管理
+密码管理
+浮动IP管理
+云服务器组管理
+云服务器控制台管理
+可用区管理
+标签管理
+FPGA逻辑文件管理
+资源粒度授权
+身份策略授权参考
+公共参数
+通用请求返回值
+获取项目ID
+提交任务类请求结果
+响应（任务类）
+返回值
+提交批量操作请求结果
+响应（批量操作类）
+历史API
+状态管理
+查询云服务器是否配置了自动恢复动作（废弃）
+管理云服务器自动恢复动作（废弃）
+规格管理
+查询云服务器规格变更支持列表（废弃）
+网卡管理
+云服务器网卡配置虚拟IP地址（废弃） - AssociateServerVirtualIp
+云服务器网卡解绑虚拟IP地址（废弃） - DisassociateServerVirtualIp
+磁盘管理
+查询弹性云服务器磁盘信息（废弃）
+查询弹性云服务器单个磁盘信息（废弃）
+标签管理
+批量添加云服务器标签（废弃）
+批量删除云服务器标签（废弃）
+查询项目标签（废弃）
+查询云服务器标签（废弃）
+按标签查询云服务器列表（废弃）
+密码管理
+一键重置云服务器密码（废弃）
+云服务器管理
+云服务器组批量添加成员 - BatchAddServerGroupMember
+云服务器组批量删除成员 - BatchDeleteServerGroupMember
+专属计算集群管理
+获取专属云flavor容量信息（废弃）
+FPGA逻辑文件管理
+注册FPGA镜像
+删除FPGA镜像
+查询FPGA镜像详情列表
+关联FPGA镜像与弹性云服务器镜像
+解关联FPGA镜像与弹性云服务器镜像
+查询关联列表
+创建FPGA镜像
+查询API版本信息（OpenStack Nova API）
+查询API版本信息列表（废弃） - NovaListVersions
+查询指定API版本信息（废弃） - NovaShowVersion
+生命周期管理（OpenStack Nova API）
+创建云服务器（废弃） - NovaCreateServers
+修改云服务器（废弃） - NovaUpdateServer
+删除云服务器（废弃） - NovaDeleteServer
+查询云服务器列表（废弃） - NovaListServers
+查询云服务器详情列表（废弃） - NovaListServersDetails
+查询云服务器详情（废弃） - NovaShowServer
+状态管理（OpenStack Nova API）
+启动云服务器（废弃） - NovaStartServer
+重启云服务器（废弃） - NovaRebootServer
+关闭云服务器（废弃） - NovaStopServer
+锁定云服务器（废弃） - NovaLockServer
+解锁云服务器（废弃） - NovaUnlockServer
+云服务器创建镜像（废弃）
+变更云服务器规格（废弃）
+确认变更云服务器规格（废弃）
+回退变更云服务器规格（废弃）
+注册云服务器监控（废弃） - RegisterServerMonitor
+网络管理（OpenStack Nova API）
+查询网络列表（废弃）
+查询指定弹性云服务器的网络列表（废弃）
+查询弹性云服务器的指定网络（废弃）
+镜像管理（OpenStack Nova API）
+查询镜像列表（废弃）
+查询镜像列表详情（废弃）
+查询指定镜像详情（废弃）
+查询指定镜像的元数据（废弃）
+删除镜像（废弃）
+安全组管理（OpenStack Nova API）
+查询安全组列表（废弃）
+创建安全组（废弃）
+查询安全组详细信息（废弃）
+更新安全组信息（废弃）
+删除安全组（废弃）
+创建安全组规则（废弃）
+删除安全组规则（废弃）
+添加安全组（废弃） - NovaAssociateSecurityGroup
+移除安全组（废弃） - NovaDisassociateSecurityGroup
+查询指定云服务器安全组列表（废弃） - NovaListServerSecurityGroups
+规格管理（OpenStack Nova API）
+查询云服务器规格列表（废弃） - NovaListFlavors
+查询云服务器规格详情列表（废弃） - NovaListFlavorsDetails
+查询云服务器规格详情（废弃） - NovaShowFlavor
+查询云服务器规格extra_specs的详情（废弃） - NovaShowFlavorExtraSpecs
+网卡管理（OpenStack Nova API）
+查询云服务器网卡信息（废弃） - NovaListServerInterfaces
+查询指定云服务器网卡信息（废弃） - NovaShowServerInterface
+添加云服务器网卡（废弃） - NovaAttachInterface
+删除云服务器网卡（废弃） - NovaDetachInterface
+磁盘管理（OpenStack Nova API）
+查询磁盘列表（废弃）
+查询磁盘列表详情（废弃）
+查询磁盘（废弃）
+创建磁盘（废弃）
+删除磁盘（废弃）
+查询弹性云服务器挂载磁盘信息（废弃） - NovaListServerVolumes
+查询弹性云服务器挂载的单个磁盘信息（废弃） - NovaShowServerVolume
+挂载弹性云服务器磁盘（废弃） - NovaAttachVolume
+卸载云服务器磁盘（废弃） - NovaDetachVolume
+元数据管理（OpenStack Nova API）
+更新云服务器元数据（废弃） - NovaUpdateServerMetadata
+设置云服务器元数据（废弃） - NovaCreateServerMetadata
+删除云服务器指定元数据（废弃） - NovaDeleteServerMetadataItem
+查询云服务器元数据列表（废弃） - NovaShowServerMetadata
+获取云服务器指定Key的元数据（废弃） - NovaShowServerMetadataItem
+修改云服务器指定Key的元数据（废弃） - NovaUpdateServerMetadataItem
+租户配额管理（OpenStack Nova API）
+查询租户配额限制（废弃）
+查询租户配额（废弃）
+查询默认配额（废弃）
+密钥、密码管理（OpenStack Nova API）
+查询SSH密钥列表（废弃） - NovaListKeypairs
+查询SSH密钥详情（废弃） - NovaShowKeypair
+创建和导入SSH密钥（废弃） - NovaCreateKeypair
+删除SSH密钥（废弃） - NovaDeleteKeypair
+获取云服务器密码（废弃）
+清除云服务器密码（废弃）
+云服务器组管理（OpenStack Nova API）
+创建云服务器组（废弃） - NovaCreateServerGroup
+查询云服务器组列表（废弃） - NovaListServerGroups
+查询云服务器组详情（废弃） - NovaShowServerGroup
+删除云服务器组（废弃） - NovaDeleteServerGroup
+云服务器操作管理（OpenStack Nova API）
+查询云服务器操作行为列表（废弃） - NovaListServerActions
+通过请求ID查询云服务器行为（废弃） - NovaShowServerAction
+云服务器控制台管理（OpenStack Nova API）
+获取弹性云服务器的控制台日志（废弃）
+获取VNC远程登录地址（微版本2.6及以上）（废弃）
+可用区（OpenStack Nova API）
+查询可用区列表（废弃） - NovaListAvailabilityZones
+标签管理（OpenStack Nova API）
+查询云服务器标签（废弃）
+创建云服务器标签（废弃）
+删除云服务器标签（废弃）
+给指定弹性云服务器添加标签（废弃）
+查询云服务器是否存在指定标签（废弃）
+删除指定云服务器的标签（废弃）
+浮动IP管理（OpenStack Nova API）
+分配浮动IP（废弃）
+移除浮动IP（废弃）
+创建浮动IP（废弃）
+查询浮动IP列表（废弃）
+查询浮动IP（废弃）
+删除浮动IP（废弃）
+查询浮动IP资源池列表（废弃）
+快照管理（OpenStack Nova API）
+创建快照（废弃）
+查询快照（废弃）
+删除快照（废弃）
+附录
+状态码
+错误码
+云服务器状态
+请求幂等性说明
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考（ECS）
+CLI命令参考（CMS）
+场景代码示例
+常见问题
+高频常见问题
+产品咨询
+弹性云服务器使用时有什么限制？
+弹性云服务器可以做什么？
+什么是鲲鹏CPU架构与x86 CPU架构
+XEN实例停止服务说明及常见问题
+ECS上使用的第三方软件技术支持说明
+ECS创建
+找不到我的弹性云服务器资源怎么办？
+购买云服务器资源提示售罄怎么办？
+批量购买弹性云服务器时报错：请排查子网是否绑定了企业路由
+创建多台云服务器时怎样设置有序的云服务器名称？
+什么是云服务器的创建时间和启动时间？
+为什么创建弹性云服务器的任务失败，但是在列表中显示创建成功？
+弹性云服务器在什么时候进入开通状态？
+支付成功后为什么不能马上看到创建中的弹性云服务器？
+如何处理支付订单后云服务器开通失败？
+使用整机镜像创建云服务器速度很慢，怎么办？
+购买弹性云服务器选错镜像怎么办？
+Windows或Linux操作系统镜像怎么选？
+申请开通弹性云服务器需要多久？
+如何实现对弹性云服务器的分组管理？
+购买云服务器时配置“反亲和性”云服务器组，提示失败怎么办？
+弹性云服务器本地盘读IOPS性能调优方法
+ECS删除与退订
+“删除”按钮是什么意思？
+已删除的弹性云服务器可以再开通吗？
+已删除的弹性云服务器还可以恢复数据吗？
+如何删除、重启弹性云服务器？
+重启/关机弹性云服务器时，长时间处于“正在重启”/“正在关机”状态，怎么办？
+如何退订我的弹性云服务器？
+远程登录
+登录前准备类
+云服务器登录前的准备工作有哪些？
+远程登录时需要输入的账号和密码是多少？
+远程登录忘记密码，怎么办？
+使用创建时的用户名和密码无法SSH方式登录GPU加速云服务器
+启动弹性云服务器时卡在“Waiting for cloudResetPwdAgent”
+远程连接类
+如何进行弹性云服务器的一键诊断？
+如何登录弹性云服务器？
+无法登录到Windows云服务器怎么办？
+无法登录到Linux云服务器怎么办？
+MSTSC方式登录Windows 2012的弹性云服务器，登录失败怎么办？
+CloudShell方式远程登录Linux弹性云服务器失败怎么办？
+怎样修改远程登录的端口？
+修改Linux弹性云服务器的默认SSH端口后，使用新端口无法登录？
+密钥对鉴权方式的Windows云服务器无法获取密码怎么办？
+远程登录弹性云服务器时，对浏览器版本的要求？
+Windows 2012系统卸载某些软件后无法进入系统桌面怎么办？
+操作系统类型相同的弹性云服务器互换系统盘后，如何登录？
+为什么单击“获取密码”后，系统提示查询不到密码？
+如何修改Windows弹性云服务器的分辨率？
+弹性云服务器关闭远程登录桌面后，是否会自动锁屏？
+计费相关
+包年/包月和按需计费模式有什么区别？
+弹性云服务器关机后还会计费吗？
+“故障”状态的弹性云服务器还会计费吗？
+包年/包月和按需计费模式是否支持互相切换？
+云服务器资源冻结/释放/删除/退订常见问题
+弹性云服务器怎样停止计费？
+为什么云服务器删除后还会继续扣费？
+竞价计费型实例常见计费问题
+云服务器快过期了，我还想继续用，该怎么办？
+如何设置“包年/包月”资源的续订操作？
+是否支持余额不足提醒？
+是否支持账户余额变动提醒？
+支持哪几种开具发票模式？
+区域与可用区
+什么是可用区，怎样选择和查看可用区？
+如何选择区域？
+区域之间是否存在产品差异？
+如何获取弹性云服务器的物理机房位置？
+可用区之间的数据传输是否需要收费？
+云服务器购买成功后，是否可以更换区域和可用区？
+弹性云服务器可以迁移到其他区域/可用区/账号吗？
+不同区域之间的云服务器可以使用负载均衡吗？
+是否可以在不同的区域之间实施应用灾备？
+是否提供支持应用灾备的相关服务？
+一个应用软件是否可以将应用软件中不同的部件分散部署到不同的区域？
+操作系统相关问题
+云服务器是否有图形界面？
+CentOS 6系列弹性云服务器如何安装图形化界面？
+CentOS 7系列弹性云服务器如何安装图形化界面？
+Ubuntu系列弹性云服务器如何安装图形化界面？
+Debian系列弹性云服务器如何安装图形化界面？
+Linux弹性云服务器发生kdump时，操作系统无响应
+Linux弹性云服务器怎样升级内核？
+弹性云服务器的操作系统无法正常启动是什么原因？
+针对Intel处理器芯片存在的Meltdown和Spectre安全漏洞，应该如何规避？
+如何开启CentOS操作系统的SELinux功能？
+鲲鹏CentOS 7和中标麒麟NKASV 7云服务器使用GNOME图形化后鼠标不可用怎么办？
+怎样查看GPU加速型云服务器的GPU使用率？
+GPU加速云服务器出现NVIDIA内核崩溃，如何解决？
+为什么在ECS系统内部使用dpdk时，出现了网络中断？
+Linux云服务器如何进入单用户模式？
+Linux云服务器如何进入Debug Shell模式？
+Linux云服务器如何进行挂载系统盘操作？
+Linux云服务器如何配置串口日志？
+弹性云服务器的网络连接数和Socket连接有什么关系？
+磁盘分区/挂载/扩容
+Windows操作系统云服务器看不到挂载的数据盘怎么办？
+怎样调整系统盘分区？
+控制台与弹性云服务器内部之间磁盘挂载点的对应关系
+怎样查询Windows弹性云服务器磁盘分区与磁盘设备的对应关系？
+怎样查询Linux弹性云服务器磁盘分区与磁盘设备的对应关系？
+怎样配置Windows弹性云服务器的虚拟内存？
+如何将扩容系统盘的空白分区在线扩容到末尾的root分区？
+如何将扩容系统盘的空白分区在线扩容到非末尾的root分区？
+一台弹性云服务器可以挂载多块磁盘吗？
+弹性云服务器挂载磁盘时有什么限制？
+哪些弹性云服务器支持挂载SCSI类型的云硬盘？
+弹性云服务器详情页显示还有挂载点，但是挂载磁盘失败
+挂载SCSI盘的Linux弹性云服务器，重启失败怎么办？
+怎样查询挂载了同一个SCSI共享盘的云服务器是否在同一个云服务器组中？
+哪些用户有权限使用加密特性？
+本地盘实例怎么添加到云服务器组？
+包年/包月的云硬盘怎么删除或者退订
+退订或删除弹性云服务器时，云硬盘会一起被退订或删除吗
+磁盘脱机怎么办？
+重启后盘符发生变化怎么办？
+用户误删除Tools后，如何获取数据盘信息？
+Linux弹性云服务器挂载NVMe SSD盘异常，如何修复？
+为什么C6服务器盘符格式是sd*？
+弹性云服务器磁盘格式化为ext4分区后，为什么会打印磁盘报错日志？
+如何转换磁盘MBR分区为GPT分区？
+系统盘磁盘空间不足，导致弹性云服务器自动关机怎么办？
+/etc/fstab文件配置错误导致Linux ECS系统启动异常怎么办？
+如何解决同一镜像生成的磁盘挂载至同一云服务器后，磁盘分区UUID重复的问题？
+数据备份与恢复
+物理机故障时，弹性云服务器是否会自动恢复？
+如何备份本地盘数据？
+网络配置
+怎样配置弹性云服务器的DNS和NTP信息？
+华为云有没有提供NTP服务器，怎样配置？
+如何为ECS配置DNS？
+同一个VPC内的ECS内网无法互通或者出现丢包等现象时，如何排查？
+不同账号下跨VPC的弹性云服务器内网是否可以互通？
+如何实现同一账号跨VPC的网络互通？
+我购买的云服务器是否在同一子网？
+怎样修改云服务器子网的网段？
+如何查看ECS实例是否支持IPv6？
+如何在Linux实例中配置静态IP地址？
+如何配置端口映射？
+如何查看云服务器的mac地址？
+如何查看和修改Linux弹性云服务器的内核参数？
+云服务器网络优化方案
+网卡无法正常工作，怎么办？
+DHCP无法正常获取内网IP？
+Linux云服务器网络性能测试方法
+弹性云服务器变更规格后网卡漂移怎么办？
+如何解决多网卡的Linux弹性云服务器变更规格后网卡漂移？
+弹性云服务器添加网卡后是否会自动启动？
+怎样检查IB云服务器的网络是否正常？
+怎样给IB网卡手动配置IP地址？
+如何解决SR-IOV场景下win7弹性云服务器安装82599网卡驱动报错？
+CentOS 6.5系统如何添加静态路由？
+如何修改网络接口的MTU？
+弹性公网IP类
+一台弹性云服务器是否可以绑定多个弹性公网IP？
+未绑定弹性公网IP的弹性云服务器能否访问公网？
+弹性公网IP Ping不通？
+为什么弹性云服务器可以远程连接，但是无法Ping通？
+TCP 25端口出方向无法访问时怎么办？
+如何查询云平台上服务器的出口公网IP地址？
+EIP资源在什么情况下会被冻结，如何解除被冻结的EIP资源？
+密码与密钥对
+Linux操作系统默认密码是多少？
+怎样设置镜像密码的有效期？
+通过临时云服务器挂载系统盘方式重置Windows ECS密码
+通过临时云服务器挂载系统盘方式重置Linux ECS密码
+用户创建弹性云服务器成功后远程登录提示密码错误
+用户未修改密码，正常使用弹性云服务器一段时间后无法登录
+离线重置密码后无法使用新密码登录弹性云服务器
+业务端口被一键式重置密码插件占用
+一键式重置密码插件占用虚拟内存VIRT和常驻内存SHR过高怎么办？
+关闭Selinux
+Linux镜像安装一键式重置密码插件启动失败怎么办？
+怎样查询弹性云服务器使用的密钥对是哪个？
+如何使用密钥对？
+手机是否可以下载密钥对？
+无法导入密钥对，怎么办？
+为什么使用密钥文件无法正常登录Linux弹性云服务器？
+密钥对无法下载
+通过puttygen.exe工具创建的密钥对，导入管理控制台失败怎么办？
+Windows弹性云服务器中的cloudbase-init账户是什么？
+python升级导致Cloud-init不工作
+应用搭建及软件安装咨询
+弹性云服务器上是否可以搭建数据库？
+弹性云服务器是否支持Oracle数据库？
+执行磁盘初始化脚本后，Oracle、MySQL和SQL Server等数据库系统日志出现Msg 823错误怎么办？
+文件上传/数据传输
+上传文件到云服务器方式概览
+本地Windows主机通过MSTSC上传文件到Windows云服务器
+本地Windows主机使用OBS上传文件到Windows云服务器
+本地Windows主机使用WinSCP上传文件到Linux云服务器
+本地macOS系统主机上传文件到Windows云服务器
+本地Linux主机使用SCP上传文件到Linux云服务器
+本地Linux主机使用SFTP上传文件到Linux云服务器
+本地Windows主机使用FTP上传文件到Windows/Linux云服务器
+本地Linux主机使用FTP上传文件到Linux云服务器
+怎样在本地主机和Windows云服务器之间互传数据？
+使用FTP上传文件时客户端连接服务端超时怎么办？
+使用FTP上传文件时写入失败，文件传输失败怎么办？
+搭建了FTP，通过公网无法访问怎么办？
+打开FTP服务器上的文件夹时发生错误，请检查是否有权限访问该文件夹
+WinSCP无法连接到Linux云服务器怎么办？
+上传文件到云服务器缓慢怎么办？
+ECS故障
+如何修复虚拟化驱动异常的Windows弹性云服务器？
+弹性云服务器配置的邮件无法正常发送
+Windows弹性云服务器没有声音？
+如何修改弹性云服务器的SID？
+为什么按需计费的弹性云服务器开机失败？
+为什么我的云服务器出现了性能下降现象？
+使用free命令查看弹性云服务器的内存，为什么与实际不符？
+弹性云服务器重启后，主机名被还原为安装时的主机名？
+弹性云服务器的主机名带后缀novalocal，这正常吗？
+强制关机导致文件系统损坏，Linux弹性云服务器启动失败
+怎样使修改的静态主机名永久生效？
+Linux操作系统云服务器无法获取元数据怎么办？
+Windows操作系统云服务器无法获取元数据怎么办？
+ECS卡顿（Windows）
+Windows云服务器卡顿怎么办？
+Windows云服务器CPU使用率高怎么办？
+Windows云服务器内存使用率高怎么办？
+Windows云服务器网络QoS超限怎么办？
+Windows云服务器网卡丢包怎么办？
+Windows云服务器磁盘使用率过高怎么办？
+Windows云服务器磁盘IO负载过高怎么办？
+ECS卡顿（Linux）
+Linux云服务器卡顿怎么办？
+Linux云服务器CPU使用率高怎么办？
+Linux云服务器内存使用率高怎么办？
+Linux云服务器网络QoS超限怎么办？
+Linux云服务器网卡丢包怎么办？
+Linux云服务器磁盘inode高怎么办？
+Linux云服务器磁盘使用率过高怎么办？
+Linux云服务器磁盘I/O负载高怎么办？
+规格变更
+云服务器如何升配和降配，是否需要关机？
+变更弹性云服务规格时，提示系统繁忙，无法成功提交？
+CentOS 5操作系统云服务器执行驱动安装脚本失败怎么办？
+Linux云服务器变更规格时执行驱动安装脚本失败怎么办？
+Windows弹性云服务器变更规格后数据盘脱机怎么办？
+Linux弹性云服务器变更规格后磁盘脱机怎么办？
+为什么Windows 2016操作系统的云服务器规格变更后出现蓝屏？
+KVM实例变更至QingTian实例后出现蓝屏或业务异常，如何回滚至初始规格？
+Windows弹性云服务器从QingTian实例变更至KVM实例后出现蓝屏或业务异常怎么办？
+操作系统变更
+切换操作系统是否需要收费？
+我能否自己安装或者升级操作系统？
+弹性云服务器能否更换操作系统？
+切换操作系统需要多长时间？
+重装/切换操作系统/变更规格对磁盘数据有影响吗？
+重装操作系统是否需要收费？
+重装操作系统时是否可以选择其他操作系统？
+重装操作系统需要多长时间？
+ECS安全排查
+弹性云服务器怎么防DDoS攻击的？
+弹性云服务器密码设置简单会不会被入侵？
+如何保护弹性云服务器安全？
+怎样关闭操作保护？
+资源管理与标签
+如何创建、删除标签，以及按标签查询云服务器？
+镜像源管理
+如何使用华为云开源镜像配置yum源(x86_64和鲲鹏)？
+如何使用华为云提供的EPEL镜像源(x86_64和鲲鹏)？
+如何使用华为云提供的PyPI镜像源(x86_64和鲲鹏)？
+执行yum makecache后，下载速度变慢怎么办？
+无法访问公网
+Windows云服务器无法访问公网怎么办？
+Linux云服务器无法访问公网怎么办？
+部署的网站/应用无法访问
+网站无法访问怎么办？
+Linux云服务器子网访问异常时出现Invalid argument或者neighbour table overflow异常信息怎么办？
+网站/应用访问运行缓慢
+弹性云服务器访问中国大陆外网站时加载缓慢怎么办？
+故障排除
+高频故障案例
+弹性云服务器访问中国大陆外网站时加载缓慢怎么办？
+Ping不通或丢包时如何进行链路测试？
+访问ECS实例上运行的网站卡顿，如何定位问题？
+网站无法访问怎么办？
+云服务器端口不通怎样排查？
+云服务器带宽占用高怎么办？
+Windows云服务器卡顿怎么办？
+Linux云服务器卡顿怎么办？
+弹性云服务器启动缓慢
+配置云服务器实现多网卡多IP访问
+操作系统类（Windows）
+Windows云服务器如何保持会话连接长时间不断开？
+云服务器时间与标准时间不一致
+Windows云服务器配置双网卡公网访问
+Windows云服务器不能复制粘贴内容？
+Windows云服务器配置文件共享和网络磁盘映射方法
+启动Tomcat时报错，提示80端口被占用怎么办？
+输入法无法使用怎么办？
+怎样设置Windows云服务器输入法？
+怎样实现Windows云服务器文件共享？
+Windows无法正常启动时怎样恢复数据？
+如何查看Windows云服务器的登录日志？
+Windows云服务器可以Ping通网站，但是无法访问怎么办？
+Windows无法打开开始菜单及搜索框
+Windows Server 2016 ISO实例UEFI无法启动
+Windows无法修改DNS，提示为配置TCP/IP
+如何处理Windows云服务器出现时间跳变问题
+Windows Server 2016 数据中心版/标准版，ECS实例挂载scsi磁盘后再进行扩容，登录虚拟机实例内部查看磁盘状态，磁盘容量仍是扩容前的容量大小
+Windows虚拟机网卡驱动升级方案
+操作系统类（Linux）
+emergency mode（紧急模式）问题处理方法
+无法编辑fstab文件怎么办？
+CentOS/EulerOS设置系统时区
+Web访问超时系统日志打印：nf_conntrack:table full, dropping packet
+Ubuntu操作系统如何设置默认启动内核
+怎样配置Linux分析工具：atop和kdump
+为什么操作系统实际版本与购买时镜像版本不一致？
+云服务器新内核启动失败如何设置使用第二内核启动
+CentOS 7中/etc/rc.local开机启动脚本不生效怎么办？
+修改/etc/security/limits.conf文件，重启后不生效怎么办？
+使用taskset命令让进程运行在指定CPU上
+pip安装软件时出现错误：command ´gcc´ failed with exit status 1
+非root用户切root用户时，连接超时怎么办？
+CentOS云服务器根目录设置成777权限怎么办？
+Linux实例IP地址丢失怎么办？
+内核参数kernel.unknown_nmi_panic配置错误导致Linux ECS实例异常重启
+Linux实例执行命令或启动服务时出现错误：Cannot allocate memory
+fork失败，无法创建新的线程怎么办？
+错误的系统配置导致启动或远程登录失败
+为什么Linux云服务器df和du统计磁盘空间的大小不一致？
+NetworkManager服务无法启动，报错：Failed to restart NetworkManager.service: Unit NetworkManager.service is masked
+修改弹性云服务器的时间后，为什么IP地址丢失了？
+如何解决ECS日志中出现Too many open files的错误？
+以非root用户执行程序，控制台报错：打开日志文件失败
+如何解决Linux ECS整机带宽性能下降的问题？
+如何处理Linux实例中的OOM问题？
+如何处理Linux实例中的page allocation failure问题？
+Linux内核5.4版本之后客户端的NFSv3文件系统顺序读业务场景性能不符合预期，如何处理？
+如何解决Linux ECS更新内核后出现的性能下降问题？
+启动失败
+ECS因缺少关键系统文件而无法正常启动
+系统启动后GRUB引导失败
+ECS启动后Starting switch root阶段卡住
+ECS进入救援模式（/etc/fstab配置异常）
+ECS启动后根目录只读
+ECS启动完成却无法Ping通
+远程登录
+VNC登录类
+VNC方式登录弹性云服务器时，登录界面显示乱码怎么办？
+VNC方式登录弹性云服务器后，较长时间不操作，界面无响应？
+VNC方式登录弹性云服务器后，查看数据失败，VNC无法正常使用？
+VNC方式登录弹性云服务器时，系统黑屏输入无反应？
+通过控制台登录弹性云服务器时提示1006或1000怎么办？
+VNC方式登录后，播放音频文件没有声音
+SSH登录类
+怎样长时间保持SSH会话连接不断开？
+怎样设置允许或禁止用户/IP通过SSH方式连接云服务器
+CentOS 7修改SSH默认端口后无法连接怎么办？
+/etc/passwd文件损坏导致云服务器登录失败怎么办？
+开启UseDNS导致SSH连接缓慢怎么办？
+Linux启动sshd服务出现/var/empty/sshd无法访问的解决方案
+怎样禁用SSH密码方式连接云服务器？
+SSH连接或者服务偶发性断开问题处理
+如何解决Ubuntu 16.04云服务器可以通过SSH成功​​登录，但VNC界面无法到达登录界面的问题
+Windows远程登录报错类
+远程连接Windows云服务器报错：出现身份验证错误，要求的函数不受支持
+远程连接Windows云服务器报错：此计算机无法连接到远程计算机
+远程连接Windows云服务器报错：没有远程登录的权限
+远程连接Windows云服务器报错：没有远程桌面授权服务器可以提供许可证
+登录Windows云服务器时报错：0x112f
+远程连接Windows云服务器报错：0x1104
+远程连接Windows云服务器报错：122.112...
+使用Mac远程连接Windows云服务器报错：证书或相关链无效
+使用Mac远程连接Windows云服务器出现报错0x207
+远程连接Windows云服务器报错：您的凭据无法工作
+登录Windows云服务器提示“内部错误”怎么办？
+远程连接Windows云服务器报错：由于协议错误会话中断
+远程连接Windows云服务器报错：无法验证此远程计算机的身份
+远程连接Windows云服务器报错：两台计算机无法在分配的时间内连接
+远程连接Windows云服务器报错：连接被拒绝未授权此用户
+远程连接Windows云服务器报错：您的连接已丢失
+远程连接云服务器出现蓝屏
+RDP连接已断开，出现内部错误，错误代码4
+远程连接Windows云服务器报错：为安全考虑，已锁定该用户账户，原因是登录尝试或密码更改尝试过多
+Linux远程登录报错类
+远程连接Linux云服务器报错：Module is unknown
+远程连接Linux云服务器报错：Permission denied
+远程连接Linux云服务器报错：read: Connection reset by peer
+远程连接Linux云服务器报错：Access denied
+远程连接Linux云服务器报错：Disconnected: No supported authentication methods available
+远程连接Linux云服务器报错：Authentication failed
+远程连接Linux云服务器报错：The account is locked due to 3 failed logins
+Linux云服务器启动时提示报错：Failed to load SELinux policy, freezing.
+使用SSH登录Linux云服务器时报错：pam_unix(sshdsession) session closed for user
+使用SSH登录Linux云服务器时报错：requirement "uid >= 1000" not met by user "root"
+使用SSH登录Linux云服务器时报错：Too many authentication failures for root
+使用SSH登录Linux云服务器时报错：Permission denied, please try again.
+使用SSH登录Linux云服务器时报错：/usr/bin/xauth: timeout in locking authority file /home/user/.Xauthority
+使用SSH登录Linux云服务器时报错：WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
+SSH服务启动时报错：main process exited, code=exited
+使用SSH密钥无法登录，报错：Authentication refused: bad ownership or modes for directory /root
+使用Xshell连接不上云服务器，报错：WARNING! The remote SSH server rejected X11 forwarding request.
+网络配置
+CentOS 7重启后dhclient未运行，导致无法获取IP
+Linux私有镜像网卡漂移问题处理
+Linux系统重启后/etc/hosts自动添加主机名解析
+多网卡配置文件导致network启动失败处理
+Linux系统ping域名失败，提示Name or service not known
+同一子网的两块网卡均绑定弹性公网IP
+NetworkManager在运行docker容器时占用大量内存怎么办？
+系统时间跳变导致IP丢失怎么办？
+resolv文件被重置怎么办？
+为什么弹性云服务器可以ping通，但是无法远程连接？
+Ubuntu系统ECS重启后“/etc/resolv.conf”被还原怎么办？
+磁盘空间管理
+CentOS 7中修改fstab无法挂载怎么办？
+Linux如何创建swap分区/swap文件
+文件已经删除，但空间未释放怎么办？
+Linux文件系统提示：Read-only file system
+Inode节点耗尽导致无法创建新文件问题处理
+Linux操作系统云服务器磁盘分区提示空间不足怎么办？
+Linux操作系统云服务器中buffer和cache占用内存怎么办？
+扩容云硬盘后使用growpart扩容分区失败怎么办？
+SCSI磁盘IO压力大时，在线并发扩容失败怎么办？
+Linux系统执行find命令时出现EXT4-fs error错误
+处理Windows云服务器磁盘空间不足的方法
+处理Linux云服务器磁盘空间不足的方法
+GPU实例故障自诊断
+GPU实例故障处理流程
+GPU实例故障分类列表
+故障信息收集
+故障信息收集方法
+如何获取显卡ID
+如何查询显卡详细信息
+如何查询显卡在位信息
+如何查询NVIDIA的错误信息
+如何查询XID报错信息
+如何收集NVIDIA日志
+如何查询内核信息
+如何收集驱动安装信息
+非硬件故障自恢复处理方法
+如何处理Nouveau驱动未禁用导致的问题
+如何处理ECC ERROR：存在待隔离页问题
+如何处理升级内核后，驱动不可用问题
+如何处理GPU掉卡问题
+如何处理显卡ERR！问题
+如何处理用户自行安装NVIDIA驱动、CUDA软件，安装过程出错问题
+如何处理驱动兼容性问题
+如何处理可恢复的Xid故障问题
+如何处理用户的虚拟机报错：“由于该设备有问题，Windows已将其停止”问题
+如何处理用户使用场景与其选择的驱动、镜像不配套问题
+如何处理用户安装了GRID驱动，但未购买、配置License问题
+显卡故障诊断及处理方法
+如何处理infoROM错误
+如何处理ECC ERROR：执行nvidia-smi -q存在double bit ecc error错误，并无待隔离页
+如何处理ECC ERROR：执行nvidia-smi存在SRAM的ECC错误（V100显卡）
+如何处理GPU掉卡，执行lspci | grep -i nvidia命令找不到显卡或显卡显示rev ff
+如何处理GPU散热异常，执行nvidia-smi命令发现温度过高
+如何处理驱动安装报错“Unable to load the kernel module 'nvidia.ko'”
+如何处理GPU虚拟机故障，在message日志中发现存在Xid报错
+GPU驱动故障
+G系列弹性云服务器GPU驱动故障
+GPU驱动异常怎么办？
+GPU驱动不可用
+GPU设备显示异常
+T4 GPU设备显示异常
+GPU实例启动异常，查看系统日志发现NVIDIA驱动空指针访问怎么办？
+多用户登录
+Windows云服务器如何配置多用户登录？（Windows 2008）
+Windows云服务器如何配置多用户登录？（Windows 2012）
+多用户登录Windows主机时无法打开浏览器
+申请多用户会话授权的license并激活云服务器
+配置多用户登录后，普通用户登录闪屏怎么办？
+密码与密钥对
+Linux操作系统执行passwd命令失败，提示：Authentication token manipulation error
+如何更换我的密钥对？
+Linux云服务器怎样切换密钥登录为密码登录？
+防火墙设置
+Windows云服务器怎样开启或关闭防火墙、添加例外端口？
+Linux云服务器怎样开启或关闭防火墙、添加例外端口？
+Linux云服务器防火墙开放80端口后无法访问公网
+云服务器蓝屏
+Windows云服务器蓝屏如何处理？
+云服务器开机后蓝屏或黑屏不显示桌面怎么办？
+远程连接云服务器出现蓝屏
+安装IIS服务
+Windows云服务器上安装IIS服务
+IIS服务修改已绑定的网站域名
+怎样做网页定向？
+Windows云服务器访问使用IIS创建的Web站点时，提示“Bad Request - Invalid Hostname”错误
+FACS用户指南
+简介
+购买FPGA加速云服务器
+使用前准备
+FPGA开发和应用运行
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+默认安全组规则说明
+Sys-FullAccess和Sys-WebServer安全组规则说明
+默认安全组应用示例
+展开导读
+0/0
+文档首页 / 弹性云服务器 ECS / 用户指南 / 安全管理 / 安全组 / 默认安全组和规则
+链接复制成功！
+默认安全组和规则
+更新时间： 2026-09-17 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+如果您未创建任何安全组，那么您在首次使用安全组时，系统会自动为您创建一个默认安全组。
+默认安全组名称为default，为了区分默认安全组和您自己创建的安全组，不支持修改默认安全组名称。
+您无法删除默认安全组，可以在默认安全组内修改已有规则或者添加新的规则。
+默认安全组仅确保安全组内实例互通，默认拒绝所有外部请求进入实例，如果您需要登录默认安全组关联的实例，请参见 通过本地服务器远程登录云服务器 添加安全组规则放通指定端口。
+如果实际业务对不同用途实例的安全要求存在差异，那么建议您创建自定义安全组，并将实例按照用途加入到不同的安全组内。
+说明：
+您可以免费使用安全组资源，当前不收取任何费用。
+首次创建弹性云服务器时，系统会自动新增Sys-FullAccess安全组和Sys-WebServer安全组。
+默认安全组规则说明
+默认安全组规则说明如下：
+入方向规则： 入方向流量受限，只允许安全组内实例互通，拒绝来自安全组外部的所有请求进入实例。
+出方向规则： 出方向流量放行，允许所有请求从安全组内实例流出。
+如 图1 所示。
+图1 默认安全组
+默认安全组规则如 表1 所示：
+表1 默认安全组规则
+方向
+策略
+类型
+协议端口
+源地址/目的地址
+描述
+入方向
+允许
+IPv4
+全部
+源地址：默认安全组（default）
+针对全部IPv4协议，允许安全组内的实例可使用任何协议和端口互相通信，确保安全组内实例网络互通。
+入方向
+允许
+IPv6
+全部
+源地址：默认安全组（default）
+针对全部IPv6协议，允许安全组内的实例可使用任何协议和端口互相通信，确保安全组内实例网络互通。
+出方向
+允许
+IPv4
+全部
+目的地址：0.0.0.0/0
+针对全部IPv4协议，允许所有流量从安全组内实例流出，即实例可访问外部任意IP和端口。
+出方向
+允许
+IPv6
+全部
+目的地址：::/0
+针对全部IPv6协议，允许所有流量从安全组内实例流出，即实例可访问外部任意IP和端口。
+Sys-FullAccess和Sys-WebServer安全组规则说明
+首次创建弹性云服务器时，系统会自动新建虚拟私有云vpc-default，同时对安全组进行如下操作：
+新增Sys-WebServer安全组
+新增Sys-FullAccess安全组
+表2 Sys-WebServer安全组规则
+规则方向
+策略
+类型
+协议端口
+目的地址/源地址
+描述
+入方向规则
+允许
+IPv4
+ICMP: 全部
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许在云服务器上使用 ping 命令验证网络的连通性。
+入方向规则
+允许
+IPv4
+全部
+源地址：当前安全组(Sys-WebServer)
+针对全部IPv4协议，允许本安全组内实例的请求进入，即该条规则确保安全组内的实例网络互通。
+入方向规则
+允许
+IPv4
+TCP: 443
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许所有IP地址通过HTTPS协议访问云服务器上搭建的网站。
+入方向规则
+允许
+IPv4
+TCP: 80
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许所有IP地址通过HTTP协议访问云服务器上搭建的网站。
+入方向规则
+允许
+IPv4
+TCP: 22
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许所有IP地址通过SSH远程连接到Linux云服务器。
+入方向规则
+允许
+IPv4
+TCP: 3389
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许所有IP地址通过默认Windows远程桌面连接到Windows云服务器。
+入方向规则
+允许
+IPv6
+全部
+源地址：当前安全组(Sys-WebServer)
+针对全部IPv6协议，允许本安全组内实例的请求进入，即该条规则确保安全组内的实例网络互通。
+出方向规则
+允许
+IPv4
+全部
+目的地址：0.0.0.0/0
+针对全部IPv4协议，允许安全组内的实例可访问外部IP的所有端口。
+出方向规则
+允许
+IPv6
+全部
+目的地址：::/0
+针对全部IPv6协议，允许安全组内的实例可访问外部IP的所有端口。
+表3 Sys-FullAccess安全组规则
+规则方向
+策略
+类型
+协议端口
+目的地址/源地址
+说明
+入方向规则
+允许
+IPv4
+全部
+源地址：当前安全组(Sys-FullAccess)
+针对全部IPv4协议，允许本安全组内实例的请求进入，即该条规则确保安全组内的实例网络互通。
+入方向规则
+允许
+IPv6
+全部
+源地址：当前安全组(Sys-FullAccess)
+针对全部IPv6协议，允许本安全组内实例的请求进入，即该条规则确保安全组内的实例网络互通。
+入方向规则
+允许
+IPv4
+全部
+源地址：0.0.0.0/0
+针对全部IPv4协议，允许所有入站流量的数据报文通过。
+入方向规则
+允许
+IPv6
+全部
+源地址：::/0
+针对全部IPv6协议，允许所有入站流量的数据报文通过。
+出方向规则
+允许
+IPv4
+全部
+目的地址：0.0.0.0/0
+针对全部IPv4协议，允许安全组内的实例可访问外部IP的所有端口。
+出方向规则
+允许
+IPv6
+全部
+目的地址：::/0
+针对全部IPv6协议，允许安全组内的实例可访问外部IP的所有端口。
+默认安全组应用示例
+如 图2 所示，VPC-X内有三个子网，其中子网Subnet-A和Subnet-B中的ECS均关联默认安全组，默认安全组仅确保安全组内实例互通，默认拒绝所有外部请求进入实例。ECS-A01、ECS-A02、ECS-B01和ECS-B02之间内网网络互通，但是无法接受来自NAT网关的流量。
+如果您需要放通NAT网关的流量，您可以在默认安全组中添加对应的规则，或者创建新的安全组，并关联给实例使用。
+图2 默认安全组应用示例
+父主题： 安全组
+上一篇：安全组概述
+下一篇：安全组配置示例
+相关文档
+最新动态
+一键式重置密码插件漏洞公告
+图解弹性云服务器
+什么是弹性云服务器？
+产品优势
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+云宝助手
+用云指引、问题咨询、运维闭环，云宝助您轻松用云！
+秒懂你的诉求，文档查找更高效~
+文档看不懂？云宝帮你解答~
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+* 您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+* 您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+* 请针对您所遇到的问题给出具体的反馈
+0 /200
+提交 取消
+联系销售
+950808 转1
+950808 转1
+云宝助手
+产品问题咨询，做懂您的AI助手
+智能客服（已升级为云宝助手）
+点击右侧
+，直达AI助手
+建议反馈
+您的每一条建议声音，我们都认真对待
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

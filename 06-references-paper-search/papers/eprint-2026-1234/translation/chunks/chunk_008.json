@@ -1,0 +1,134 @@
+{
+  "chunk_id": 8,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p5_t38",
+      "type": "paragraph",
+      "text": "The intuition for this is simple—if the leader receives arbitrarily large unknown MEV from proposing late, there is no finite penalty",
+      "zh": "其中的直觉很简单——如果领导者通过晚提议获得任意大的未知 MEV，那么不存在有限的惩罚"
+    },
+    {
+      "id": "p5_t39",
+      "type": "paragraph",
+      "text": "that the mechanism can apply to prevent the leader from doing so.",
+      "zh": "能够施加给领导者以阻止其晚提议。"
+    },
+    {
+      "id": "p5_t40",
+      "type": "paragraph",
+      "text": "Concretely, given a setting Γ, define 𝑚+ Γ to be the supremum of M(late) −M(early) over all (T, M) consistent with Γ and all M in the support of M. Given a finite 𝑚+ Γ, the idea to achieving an always responsive R is to set a heavy penalty for late proposal that",
+      "zh": "具体而言，给定一个设定 Γ，定义 𝑚+ Γ 为在所有与 Γ 一致的 (T, M) 以及 M 支撑集中的所有 M 上，M(late) − M(early) 的上确界。给定有限的 𝑚+ Γ，实现始终响应式的 R 的思路是对晚提议施加沉重的惩罚，该惩罚"
+    },
+    {
+      "id": "p5_t41",
+      "type": "paragraph",
+      "text": "is larger than any additional MEV received. Concretely, we can set Rearly(𝑡) = −𝑡+ 𝜖and Rlate(𝑡) = −𝑡−𝑚+ Γ for any small 𝜖> 0. It is not hard to see that for such an R, due to the high penalty in Rlate, a leader will always be worse off choosing late. Note that there is no restriction needed on T since its realization is observable.",
+      "zh": "大于所收到的任何额外 MEV。具体而言，对任意小的 𝜖 > 0，我们可以设置 Rearly(𝑡) = −𝑡+ 𝜖 和 Rlate(𝑡) = −𝑡−𝑚+ Γ。不难看出，对于这样的 R，由于 Rlate 中的高额惩罚，领导者选择晚提议总是处境更糟。注意，对 T 不需要任何限制，因为它的实现是可观测的。"
+    },
+    {
+      "id": "p5_t42",
+      "type": "paragraph",
+      "text": "Theorem 3.4 below characterizes all reward functions that are",
+      "zh": "下面的定理 3.4 刻画了所有"
+    },
+    {
+      "id": "p5_t43",
+      "type": "paragraph",
+      "text": "always responsive in the detectable setting. Further, it shows that the minimal budget of such an R is 𝑚+ Γ. Theorem 3.4. Consider a detectable setting Γ with finite𝑚+ Γ. Then, R = (Rearly, Rlate) is always responsive iff. the following hold:",
+      "zh": "在可检测设定中始终响应式的奖励函数。此外，它表明这样的 R 的最小预算为 𝑚+ Γ。定理 3.4。考虑一个具有有限 𝑚+ Γ 的可检测设定 Γ。那么，R = (Rearly, Rlate) 始终响应式当且仅当以下条件成立："
+    },
+    {
+      "id": "p5_t44",
+      "type": "list",
+      "items": [
+        "Rearly(𝑡) > −𝑡 for all 𝑡;",
+        "Rlate(𝑡) < inf𝑥≤𝑡(Rearly(𝑥) + 𝑥) −𝑡−𝑚+ for all 𝑡."
+      ],
+      "zh_items": [
+        "对所有 𝑡，Rearly(𝑡) > −𝑡；",
+        "对所有 𝑡，Rlate(𝑡) < inf𝑥≤𝑡(Rearly(𝑥) + 𝑥) −𝑡−𝑚+。"
+      ]
+    },
+    {
+      "id": "p5_t45",
+      "type": "note",
+      "text": "Γ",
+      "zh": "Γ（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t46",
+      "type": "paragraph",
+      "text": "Over all such responsive R, the infimum of the required budget is𝑚+ Γ. As a corollary, if 𝑚+ Γ is infinite (i.e., MEV from proposing late is unbounded), no R can be always responsive.",
+      "zh": "在所有这样的响应式 R 上，所需预算的下确界为 𝑚+ Γ。作为推论，如果 𝑚+ Γ 是无穷的（即晚提议带来的 MEV 无界），那么没有任何 R 能够始终响应式。"
+    },
+    {
+      "id": "p5_t47",
+      "type": "paragraph",
+      "text": "The full proof is deferred to Appendix A.1. An analogous result",
+      "zh": "（budget(R) 的）完整证明推迟到附录 A.1。一个类似的结果"
+    },
+    {
+      "id": "p5_t48",
+      "type": "paragraph",
+      "text": "on the budget also holds for standard responsiveness (over expected utility). In particular, the minimum budget required here is e 𝑚+ Γ, i.e., the supremum over Γ of the expected difference eM(late)−eM(early).",
+      "zh": "关于预算的类似结果对标准响应性（基于期望效用）同样成立。特别地，这里所需的最小预算为 e 𝑚+ Γ，即 eM(late)−eM(early) 的期望差在 Γ 上的上确界。"
+    },
+    {
+      "id": "p5_t49",
+      "type": "paragraph",
+      "text": "Undetectable settings. Unsurprisingly, incentivizing early proposal is a lot more challenging in settings where the leader’s action",
+      "zh": "不可检测的设定。毫不意外，在领导者的行为"
+    },
+    {
+      "id": "p5_t50",
+      "type": "paragraph",
+      "text": "cannot be detected at all. Still, in a world without any unknown utility (i.e., M(a) = 0), we construct responsive R (Theorem A.1",
+      "zh": "完全无法被检测的设定中，激励早提议要困难得多。尽管如此，在不存在任何未知效用的世界（即 M(a) = 0）中，我们构造了响应式 R（定理 A.1"
+    },
+    {
+      "id": "p5_t51",
+      "type": "paragraph",
+      "text": "in Appendix A.1). The intuition here is that the known utility itself can be used as a proxy for early/late detection—a larger 𝑡= T(a) signals a higher likelihood that late was chosen. In turn, we will be able to incentivize early proposal by ensuring that R decreases in 𝑡.",
+      "zh": "见附录 A.1）。这里的直觉是，已知效用本身可以作为早/晚检测的代理——更大的 𝑡 = T(a) 表示选择晚提议的可能性更高。反过来，通过确保 R 随 𝑡 递减，我们就能激励早提议。"
+    },
+    {
+      "id": "p5_t52",
+      "type": "paragraph",
+      "text": "When there is no MEV, the budget requirement on R can be arbitrarily small—concretely, for any 𝜖> 0, there exists a feasible R with budget(R) = 𝜖. On the other hand, in the presence of any MEV (i.e., M ≠0),",
+      "zh": "当不存在 MEV 时，对 R 的预算要求可以任意小——具体而言，对任意 𝜖 > 0，存在可行的 R 使 budget(R) = 𝜖。另一方面，在存在任何 MEV（即 M ≠ 0）时，"
+    },
+    {
+      "id": "p5_t53",
+      "type": "paragraph",
+      "text": "we show in Theorem 3.5 below that it is impossible to incentivize proposing early. Notably, this holds even given upper-bounds on all for any (𝑚0,𝑚1) in its support. T < 𝜖is defined similarly.",
+      "zh": "我们在下面的定理 3.5 中表明，不可能激励早提议。值得注意的是，即使给定上界，这一结论依然成立。对于其支撑集中的任意 (𝑚0, 𝑚1)，T < 𝜖 的定义类似。"
+    },
+    {
+      "id": "p6_t1",
+      "type": "paragraph",
+      "text": "Theorem 3.5. Given any𝜖> 0, there exists an undetectable settingΓ where every (T, M) consistent with it satisfies T < 𝜖and M < 𝜖and there is no responsive reward (even in expectation) w.r.t. Γ.",
+      "zh": "定理 3.5。给定任意 𝜖 > 0，存在一个不可检测设定 Γ，其中所有与之一致的 (T, M) 都满足 T < 𝜖 且 M < 𝜖，并且关于 Γ 不存在响应式奖励（即使在期望意义上）。"
+    },
+    {
+      "id": "p6_t2",
+      "type": "paragraph",
+      "text": "Proof. We define the undetectable setting Γ that intuitively",
+      "zh": "证明。我们定义不可检测设定 Γ，其直观上"
+    },
+    {
+      "id": "p6_t3",
+      "type": "paragraph",
+      "text": "contains all worlds with point-mass distributions less than 𝜖as",
+      "zh": "包含所有点质量分布小于 𝜖 的世界，如下"
+    },
+    {
+      "id": "p6_t4",
+      "type": "paragraph",
+      "text": "follows: First, consider any T = (𝑡0,𝑡1) and M = (𝑚0,𝑚1) with",
+      "zh": "所述：首先，考虑任意 T = (𝑡0, 𝑡1) 和 M = (𝑚0, 𝑚1)，满足"
+    }
+  ]
+}

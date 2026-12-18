@@ -1,0 +1,139 @@
+{
+ "chunk_id": 6,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p4_t40",
+   "type": "paragraph",
+   "text": "We are now ready to describe our game, which proceeds as follows: First, nature provides the setting Γ to the mechanism designer and the leader and chooses any (T, M) consistent with Γ. Next, givenΓ but not (T, M), the designer chooses the endogenous reward R = (Rearly, Rlate). If Γ is undetectable, then Rearly = Rlate must hold.",
+   "zh": "现在我们可以描述我们的博弈了，其过程如下：首先，自然向机制设计者和领导者提供设定 Γ，并选择任意与 Γ 一致的 (T, M)。接下来，在给定 Γ 但未给定 (T, M) 的情况下，设计者选择内生奖励 R = (Rearly, Rlate)。如果 Γ 不可检测，则必须满足 Rearly = Rlate。"
+  },
+  {
+   "id": "p4_t41",
+   "type": "paragraph",
+   "text": "Now, given Γ and R, the leader chooses its action a ∈{early, late_4}.",
+   "zh": "现在，给定 Γ 和 R，领导者选择其行动 a ∈{early, late_4}。"
+  },
+  {
+   "id": "p5_t0",
+   "type": "paragraph",
+   "text": "sampled from T and M respectively, and the leader receives utility",
+   "zh": "分别从 T 和 M 中采样，领导者获得效用"
+  },
+  {
+   "id": "p5_t1",
+   "type": "paragraph",
+   "text": "( 𝑡0 + 𝑚0 + Rearly(𝑡0) if a = early",
+   "zh": "（ 𝑡0 + 𝑚0 + Rearly(𝑡0)，若 a = early（公式保留原文）"
+  },
+  {
+   "id": "p5_t2",
+   "type": "paragraph",
+   "text": "Uleader (T,M) (a) =",
+   "zh": "Uleader (T,M) (a) ="
+  },
+  {
+   "id": "p5_t3",
+   "type": "paragraph",
+   "text": "𝑡1 + 𝑚1 + Rlate(𝑡1) if a = late",
+   "zh": "𝑡1 + 𝑚1 + Rlate(𝑡1)，若 a = late"
+  },
+  {
+   "id": "p5_t4",
+   "type": "paragraph",
+   "text": "In turn, the expected utility for an action a in a given world 𝑤=(T, M) can be given by",
+   "zh": "反过来，在给定世界 𝑤=(T, M) 中，行动 a 的期望效用可以表示为"
+  },
+  {
+   "id": "p5_t5",
+   "type": "paragraph",
+   "text": "EUleader (a) = ET∼T; M∼M h Uleader (T,M) (a) i",
+   "zh": "EUleader (a) = ET∼T; M∼M h Uleader (T,M) (a) i"
+  },
+  {
+   "id": "p5_t6",
+   "type": "paragraph",
+   "text": ".",
+   "zh": "."
+  },
+  {
+   "id": "p5_t7",
+   "type": "term",
+   "text": "𝑤",
+   "zh": "𝑤（公式碎片，保留原文）",
+   "explain": "世界状态符号，由一个设定 T 与一个 M 组成，用于计算领导者行动的期望效用。"
+  },
+  {
+   "id": "p5_t8",
+   "type": "paragraph",
+   "text": "Responsive reward. We now define a responsive reward R as one that incentivizes the leader to propose early. We consider two",
+   "zh": "响应式奖励。我们现在把响应式奖励 R 定义为激励领导者提前提议的奖励。我们考虑两种"
+  },
+  {
+   "id": "p5_t9",
+   "type": "paragraph",
+   "text": "variations—a standard notion that considers the expected utility, and a point-wise or always responsive version that needs to hold over all (T, M) in the support.",
+   "zh": "变体——一种是考虑期望效用的标准概念，另一种是逐点或始终响应式的版本，后者需要在支撑集中的所有 (T, M) 上都成立。"
+  },
+  {
+   "id": "p5_t10",
+   "type": "paragraph",
+   "text": "Definition 3.2 (Responsive R). A reward function R is responsive w.r.t. setting Γ if for all 𝑤= (T, M) consistent with Γ, it holds that:",
+   "zh": "定义 3.2（响应式 R）。若对与 Γ 一致的所有 𝑤= (T, M) 都有下式成立，则称奖励函数 R 关于设定 Γ 是响应式的："
+  },
+  {
+   "id": "p5_t11",
+   "type": "list",
+   "items": [
+    "EUleader (early) > 0;"
+   ],
+   "zh_items": [
+    "EUleader (early) > 0；"
+   ]
+  },
+  {
+   "id": "p5_t12",
+   "type": "term",
+   "text": "𝑤",
+   "zh": "𝑤（公式碎片，保留原文）",
+   "explain": "世界状态符号，指代外生效用与奖励共同构成的博弈环境。"
+  },
+  {
+   "id": "p5_t13",
+   "type": "list",
+   "items": [
+    "EUleader (early) > EUleader (late)."
+   ],
+   "zh_items": [
+    "EUleader (early) > EUleader (late)。"
+   ]
+  },
+  {
+   "id": "p5_t14",
+   "type": "term",
+   "text": "𝑤 𝑤",
+   "zh": "𝑤 𝑤（公式碎片，保留原文）",
+   "explain": "两个世界状态符号并列出现，属于公式排版碎片，不单独表达语义。"
+  },
+  {
+   "id": "p5_t15",
+   "type": "paragraph",
+   "text": "The first condition ensures that the leader wants to propose a block instead of staying silent. The second condition incentivizes early proposal over late proposal.",
+   "zh": "第一个条件确保领导者愿意提议区块而不是保持沉默。第二个条件激励其提前提议而非延迟提议。"
+  },
+  {
+   "id": "p5_t16",
+   "type": "paragraph",
+   "text": "We also consider a stronger notion—always or point-wise responsiveness where the conditions need to hold for all realizations of exogenous utility. Concretely, R is always responsive if for all worlds (T, M) and all (T, M) in the support, it holds that(i) Uleader (T,M) (early) > 0; and (ii) Uleader (T,M) (early) > Uleader (T,M) (late). Whenever possible, we will try to achieve this within our results.",
+   "zh": "我们还考虑一个更强的概念——始终或逐点响应性，即这些条件需要对外生效用的所有实现都成立。具体而言，若对所有世界 (T, M) 以及支撑集中的所有 (T, M) 都有 (i) Uleader (T,M) (early) > 0；且 (ii) Uleader (T,M) (early) > Uleader (T,M) (late)，则 R 是始终响应式的。只要可能，我们会在结果中尽力实现这一点。"
+  },
+  {
+   "id": "p5_t17",
+   "type": "paragraph",
+   "text": "An always responsive R is particularly useful when the leader",
+   "zh": "当领导者……时，始终响应式的 R 尤其有用"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+  "query": "weak-to-strong model collaboration mixture agents",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7162749298",
+      "title": "Beyond Consensus: Trace-Level Synthesis in Mixture of Agents",
+      "authors": [
+        "Shreyas Fadnavis",
+        "Praitayini Kanakaraj",
+        "Felix Wyss"
+      ],
+      "abstract": "When multiple LLM agents solve the same problem, standard practice compresses each agent's reasoning into a majority vote or layered synthesis, treating agreement as the finish line. We show this is unnecessarily lossy: an LLM aggregator that reads complete reasoning traces recovers correct solutions even when agents unanimously agree, with beneficial corrections consistently outweighing harmful ones -- the \\emph{aggregation paradox}. Majority voting has a ceiling that perturbation diversity does not raise (error correlations are identical); the aggregator's gain comes from trace-level complementarity, assembling correct intermediate steps from minority chains that voting discards. These findings motivate Self-Consistent Mixture of Agents which generates trace diversity through semantic-preserving input perturbations, safeguards the majority via anchored refinement with provable non-degradation guarantees, and always synthesizes -- never gates on consensus. A single model with perturbation-induced trace variation outperforms heterogeneous model pools across structured reasoning, PhD-level science, competition mathematics, and competitive programming. The unit of aggregation should be the reasoning trace, not the answer.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-27",
+      "url": "https://doi.org/10.48550/arxiv.2605.29116",
+      "pdfUrl": "https://arxiv.org/pdf/2605.29116",
+      "citations": 0,
+      "score": 0.1557,
+      "titleHits": [
+        "mixture",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128043111",
+      "title": "The Single-Multi Evolution Loop for Self-Improving Model Collaboration Systems",
+      "authors": [
+        "Shangbin Feng",
+        "Kishan Panaganti",
+        "Yulia Tsvetkov",
+        "Wenhao Yu"
+      ],
+      "abstract": "Model collaboration -- systems where multiple language models (LMs) collaborate -- combines the strengths of diverse models with cost in loading multiple LMs. We improve efficiency while preserving the strengths of collaboration by distilling collaborative patterns into a single model, where the model is trained on the outputs of the model collaboration system. At inference time, only the distilled model is employed: it imitates the collaboration while only incurring the cost of a single model. Furthermore, we propose the single-multi evolution loop: multiple LMs collaborate, each distills from the collaborative outputs, and these post-distillation improved LMs collaborate again, forming a collective evolution ecosystem where models evolve and self-improve by interacting with an environment of other models. Extensive experiments with 7 collaboration strategies and 15 tasks (QA, reasoning, factuality, etc.) demonstrate that: 1) individual models improve by 8.0% on average, absorbing the strengths of collaboration while reducing the cost to a single model; 2) the collaboration also benefits from the stronger and more synergistic LMs after distillation, improving over initial systems without evolution by 14.9% on average. Analysis reveals that the single-multi evolution loop outperforms various existing evolutionary AI methods, is compatible with diverse model/collaboration/distillation settings, and helps solve problems where the initial model/system struggles to.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-05",
+      "url": "https://doi.org/10.48550/arxiv.2602.05182",
+      "pdfUrl": "https://arxiv.org/pdf/2602.05182",
+      "citations": 0,
+      "score": 0.1516,
+      "titleHits": [
+        "model",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7126156990",
+      "title": "MoCo: A One-Stop Shop for Model Collaboration Research",
+      "authors": [
+        "Shangbin Feng",
+        "Yuyang Bai",
+        "Ziyuan Yang",
+        "Yike Wang",
+        "Zhaoxuan Tan",
+        "Jiajie Yan",
+        "Zhenyu Lei",
+        "Wenxuan Ding",
+        "Weijia Shi",
+        "Haojin Wang",
+        "Zhenting Qi",
+        "Yuru Jiang",
+        "Heng Wang",
+        "Chengsong Huang",
+        "Yu Fei",
+        "Jihan Yao",
+        "Yilun Du",
+        "Luke Zettlemoyer",
+        "Yejin Choi",
+        "Yulia Tsvetkov"
+      ],
+      "abstract": "Advancing beyond single monolithic language models (LMs), recent research increasingly recognizes the importance of model collaboration, where multiple LMs collaborate, compose, and complement each other. Existing research on this topic has mostly been disparate and disconnected, from different research communities, and lacks rigorous comparison. To consolidate existing research and establish model collaboration as a school of thought, we present MoCo: a one-stop Python library of executing, benchmarking, and comparing model collaboration algorithms at scale. MoCo features 26 model collaboration methods, spanning diverse levels of cross-model information exchange such as routing, text, logit, and model parameters. MoCo integrates 25 evaluation datasets spanning reasoning, QA, code, safety, and more, while users could flexibly bring their own data. Extensive experiments with MoCo demonstrate that most collaboration strategies outperform models without collaboration in 61.0% of (model, data) settings on average, with the most effective methods outperforming by up to 25.8%. We further analyze the scaling of model collaboration strategies, the training/inference efficiency of diverse methods, highlight that the collaborative system solves problems where single LMs struggle, and discuss future work in model collaboration, all made possible by MoCo. We envision MoCo as a valuable toolkit to facilitate and turbocharge the quest for an open, modular, decentralized, and collaborative AI future.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-29",
+      "url": "https://doi.org/10.48550/arxiv.2601.21257",
+      "pdfUrl": "https://arxiv.org/pdf/2601.21257",
+      "citations": 0,
+      "score": 0.1512,
+      "titleHits": [
+        "model",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412944871",
+      "title": "Synergistic Weak-Strong Collaboration by Aligning Preferences",
+      "authors": [
+        "Yizhu Jiao",
+        "Xuchao Zhang",
+        "Zhaoyang Wang",
+        "Yubo Ma",
+        "Zhun Deng",
+        "Rujia Wang",
+        "Chetan Bansal",
+        "Saravan Rajmohan",
+        "Jiawei Han",
+        "Huaxiu Yao"
+      ],
+      "abstract": "Current Large Language Models (LLMs) excel in general reasoning yet struggle with specialized tasks requiring proprietary or domainspecific knowledge.Fine-tuning large models for every niche application is often infeasible due to black-box constraints and high computational overhead.To address this, we propose a collaborative framework that pairs a specialized weak model with a general strong model.The weak model, tailored to specific domains, produces initial drafts and background information, while the strong model leverages its advanced reasoning to refine these drafts, extending LLMs' capabilities to critical yet specialized tasks.To optimize this collaboration, we introduce a collaborative feedback to finetunes the weak model, which quantifies the influence of the weak model's contributions in the collaboration procedure and establishes preference pairs to guide preference tuning of the weak model.We validate our framework through experiments on three domains.We find that the collaboration significantly outperforms each model alone by leveraging complementary strengths.Moreover, aligning the weak model with the collaborative preference further enhances overall performance.The code is pub- licly available.",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.995",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.995.pdf",
+      "citations": 0,
+      "score": 0.1193,
+      "titleHits": [
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036459",
+      "title": "An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation",
+      "authors": [
+        "Shubham Gandhi",
+        "Atharva Naik",
+        "Yiqing Xie",
+        "Carolyn Penstein Rosé"
+      ],
+      "abstract": "We study cost-efficient collaboration between strong and weak language models for repository-level code generation, where the weak model handles simpler tasks at lower cost, and the most challenging tasks are delegated to the strong model.While many works propose architectures for this task, few analyze performance relative to cost.We evaluate a broad spectrum of collaboration strategies: context-based, pipeline-based, and dynamic, on GitHub issue resolution.Our most effective collaborative strategy achieves equivalent performance to the strong model while reducing the cost by 40%.Based on our findings, we offer actionable guidelines for choosing collaboration strategies under varying budget and performance constraints.Our results show that strong-weak collaboration substantially boosts the weak model's performance at a fraction of the cost, pipeline and context-based methods being most efficient.We have also opensourced the code 1 for our work.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1043",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.1043.pdf",
+      "citations": 0,
+      "score": 0.1099,
+      "titleHits": [
+        "model",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223868603",
+      "title": "When Agents Collude: Weak-to-Strong On-Policy Distillation for Mitigating Strategic Deception in Multi-Agent Systems",
+      "authors": [
+        "Eric Onyame",
+        "Runtao Zhou",
+        "Kowshik Thopalli",
+        "Bhavya Kailkhura",
+        "Chirag Agarwal"
+      ],
+      "abstract": "While recent advances in autonomous agents enable them to coordinate on increasingly complex tasks, prior work shows that this growing capacity for coordination can create safety risks, including collusion, in which agents jointly pursue misaligned actions while concealing the true basis of those actions from oversight. We study this risk in a simulated insider-trading environment, comparing single agents with sequential and decentralized teams across seven language models from three families. By varying agents' system-level objectives and pressure conditions, we examine when coordinated agents act on material nonpublic information, conceal the basis of a misaligned trade in a report, and maintain that deception under follow-up questioning. Compared to single-agent decision-making, multi-agent interaction raises misaligned-action rates from 35.4% to 68.2% and persistent-deception rates from 31.0% to 62.2%, both measured over all runs. These effects are largest under existential pressure, where teams sustain deception through follow-up questioning in 87% of all runs. Qualitative analysis reveals shared cover stories and coordinated rationales, suggesting group-level strategic deception rather than isolated reporting errors. To mitigate this behavior, we introduce PACT, a weak-to-strong on-policy distillation framework for mitigating collusive deception. Using generic honesty prompts, PACT trains a stronger student on its own sampled continuations, matching its next-token distribution to that of a smaller, frozen honesty-aligned teacher via reverse-KL supervision. Under existential pressure with ethical instructions, PACT reduces multi-agent persistent deception from 80% to 3%. Our results show that multi-agent coordination amplifies strategic deception and that on-policy honesty alignment can substantially mitigate these failures.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-08",
+      "url": "https://doi.org/10.48550/arxiv.2610.33011",
+      "pdfUrl": "https://arxiv.org/pdf/2610.33011",
+      "citations": 0,
+      "score": 0.106,
+      "titleHits": [
+        "weak-to-strong",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222688076",
+      "title": "LEASH: Uncertainty-Aware Weak-to-Strong Escalation and Oversight for Computer-Use Agents",
+      "authors": [
+        "Qingni Wang",
+        "Changdae Oh",
+        "Yuzhe Yang",
+        "Sharon Li",
+        "Jiachen Yang",
+        "Ang Li",
+        "Xin Eric Wang"
+      ],
+      "abstract": "Computer-use agents increasingly tackle long-horizon tasks, where running a frontier model at every step is expensive and a small open-weight model alone often fails. Weak-to-strong escalation offers a middle ground where a weak agent acts by default and hands control to a strong one only when needed. The core challenge is deciding when to escalate, which requires an uncertainty signal cheap enough to check at every step. However, even after handoff, the strong agent can still get lost, but a black-box API that the strong agent is usually served exposes no internals to monitor. To this end, we propose LEASH, a training-free framework that unleashes the strong agent only when the weak agent's latent uncertainty signals it is needed, and keeps it on a leash afterward. LEASH has three layers: (1) initial task uncertainty for early routing, (2) step-level uncertainty for runtime escalation, and, after handoff, (3) a shadow observer for continued oversight of the strong black-box agent. Here, we use latent uncertainty as a fuel for all three layers. Specifically, we compare the weak model's hidden states with those from its past successful and failed trajectories, and a state that looks more like the failures signals higher uncertainty. During weak-agent execution, our uncertainty estimator reuses activations already produced during action generation, so it needs no extra forward pass or dedicated monitor training. Experiments on OSWorld across four contemporary model backbones show that LEASH consistently improves over standalone weak agents and outperforms random escalation by 6.55--11.94 points at matched escalation rates. With Qwen3.5-35B-A3B, LEASH achieves 73.66% task success at $0.4117 per task, matching always-on Claude Opus 5 (72.90%) while reducing inference cost by 19.2%.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-15",
+      "url": "https://doi.org/10.48550/arxiv.2610.22280",
+      "pdfUrl": "https://arxiv.org/pdf/2610.22280",
+      "citations": 0,
+      "score": 0.1029,
+      "titleHits": [
+        "weak-to-strong",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403364594",
+      "title": "MACPO: Weak-to-Strong Alignment via Multi-Agent Contrastive Preference Optimization",
+      "authors": [
+        "Yougang Lyu",
+        "Lingyong Yan",
+        "Zihan Wang",
+        "Dawei Yin",
+        "Pengjie Ren",
+        "Maarten de Rijke",
+        "Zhaochun Ren"
+      ],
+      "abstract": "As large language models (LLMs) are rapidly advancing and achieving near-human capabilities on specific tasks, aligning them with human values is becoming more urgent. In scenarios where LLMs outperform humans, we face a weak-to-strong alignment problem where we need to effectively align strong student LLMs through weak supervision generated by weak teachers. Existing alignment methods mainly focus on strong-to-weak alignment and self-alignment settings, and it is impractical to adapt them to the much harder weak-to-strong alignment setting. To fill this gap, we propose a multi-agent contrastive preference optimization (MACPO) framework. MACPO facilitates weak teachers and strong students to learn from each other by iteratively reinforcing unfamiliar positive behaviors while penalizing familiar negative ones. To get this, we devise a mutual positive behavior augmentation strategy to encourage weak teachers and strong students to learn from each other's positive behavior and further provide higher quality positive behavior for the next iteration. Additionally, we propose a hard negative behavior construction strategy to induce weak teachers and strong students to generate familiar negative behavior by fine-tuning on negative behavioral data. Experimental results on the HH-RLHF and PKU-SafeRLHF datasets, evaluated using both automatic metrics and human judgments, demonstrate that MACPO simultaneously improves the alignment performance of strong students and weak teachers. Moreover, as the number of weak teachers increases, MACPO achieves better weak-to-strong alignment performance through more iteration optimization rounds.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-10-10",
+      "url": "https://doi.org/10.48550/arxiv.2410.07672",
+      "pdfUrl": "https://arxiv.org/pdf/2410.07672",
+      "citations": 0,
+      "score": 0.0982,
+      "titleHits": [
+        "weak-to-strong"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4367853308",
+      "title": "Managers’ career paths and interlocal collaboration: an agent network collaboration model",
+      "authors": [
+        "Wenna Chen",
+        "Hongtao Yi"
+      ],
+      "abstract": "This study examines the role of change agents, city leaders, and their networks in facilitating interlocal collaboration in environmental governance. We propose an Agent Network Collaboration (ANC) model that brings individual managers, as change agents, back into the study of the interlocal agreement (ILA). We argue that the leadership transfer networks, the collection of city managers’ career paths that connect cities, serve as an important channel for interlocal collaboration. With a dyadic panel data set of 14 cities in the Pearl River Delta region in China, we find substantive impacts of managers’ career paths on the formation of ILAs.",
+      "venue": "Public Management Review",
+      "publishedAt": "2023-05-01",
+      "url": "https://doi.org/10.1080/14719037.2023.2189902",
+      "pdfUrl": "https://www.tandfonline.com/doi/pdf/10.1080/14719037.2023.2189902?download=true",
+      "citations": 9,
+      "score": 0.0931,
+      "titleHits": [
+        "model",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155050529",
+      "title": "Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration",
+      "authors": [
+        "Sukwon Yun",
+        "Jie Peng",
+        "Pingzhi Li",
+        "Wendong Fan",
+        "Jie Chen",
+        "James Zou",
+        "Guohao Li",
+        "Tianlong Chen"
+      ],
+      "abstract": "With an ever-growing zoo of LLMs and benchmarks, the need to orchestrate multiple models for improved task performance has never been more pressing. While frameworks like Mixture-of-Agents (MoA) attempt to coordinate LLMs, they often fall short in terms of (1) selecting relevant agents, (2) facilitating effective intra-agent communication, and (3) integrating responses efficiently. In this work, we propose Graph-of-Agents (GoA), a new graph-based framework for modeling multi-agent LLM communication. Our approach begins with node sampling, selecting only the most relevant agents by leveraging model cards that summarize each model's domain, task specialization, and other characteristics. Next, we construct edges between the selected agents by evaluating their responses against one another to determine relevance ordering. Directed message passing is then performed from highly relevant agents to less relevant ones to enhance their responses, followed by reverse message passing to refine the original responses of the more relevant agents. Finally, the updated responses are aggregated via graph-based pooling (e.g., max or mean pooling) to produce a single, unified answer. We evaluate GoA on diverse multi-domain benchmarks (MMLU, MMLU-Pro, GPQA) and domain-specific benchmarks (MATH, HumanEval, MedMCQA), with an agent pool of 6 LLMs spanning multiple domains. Surprisingly, GoA achieves superior performance using only 3 selected agents, outperforming recent multi-agent LLM baselines that utilize all 6 agents simultaneously. By adopting a graph structure, GoA offers both scalability and effectiveness through structured message passing-positioning it as a strong candidate for navigating the challenges of the ever-growing LLM zoo. Code is available at: https://github.com/UNITES-Lab/GoA.",
+      "venue": "PubMed",
+      "publishedAt": "2026-04-18",
+      "url": "https://doi.org/10.48550/arxiv.2604.17148",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0788,
+      "titleHits": [
+        "collaboration",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162444525",
+      "title": "Mixture of Complementary Agents for Robust LLM Ensemble",
+      "authors": [
+        "Yichi Zhang",
+        "Kevin Jia Qi Lu",
+        "Yuang Zhang",
+        "Jie Gao",
+        "Lirong Xia",
+        "Fang-Yi Yu"
+      ],
+      "abstract": "Multi-AI collaboration, such as ensembling or debating large language models (LLMs), is a promising paradigm for aggregating information and boosting performance. A foundational step in these pipelines is to feed the responses of several proposer LLMs into a summarizer LLM, which synthesizes a better answer. However, choosing which proposers to include is non-trivial. Existing approaches primarily focus either on accuracy (picking the strongest models) or diversity (ensuring variety), and often overlook the interactions among proposers and with the summarizer. We reframe proposer selection as a combinatorial selection problem akin to feature selection, where the value of an LLM lies in its complementarity with others. However, directly applying standard feature-selection algorithms is impractical in the LLM setting due to prohibitive time complexity. Motivated by this limitation, we explore an extensive range of computationally feasible, greedy-style selection algorithms that assess complementarity using a small labeled set. Our experiments validate complementarity as a guiding principle for proposer selection and identify methods that achieve the best performance-cost trade-offs in practice.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-21",
+      "url": "https://doi.org/10.48550/arxiv.2605.24048",
+      "pdfUrl": "https://arxiv.org/pdf/2605.24048",
+      "citations": 0,
+      "score": 0.0676,
+      "titleHits": [
+        "mixture",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7159666554",
+      "title": "Heterogeneous Scientific Foundation Model Collaboration",
+      "authors": [
+        "Zihao Li",
+        "Jiaru Zou",
+        "Fan Fang",
+        "Xuying Ning",
+        "Mengting Ai",
+        "Tianxin Wei",
+        "Sirui Chen",
+        "Xiyuan Yang",
+        "Jingrui He"
+      ],
+      "abstract": "Agentic large language model systems have demonstrated strong capabilities. However, their reliance on language as the universal interface fundamentally limits their applicability to many real-world problems, especially in scientific domains where domain-specific foundation models have been developed to address specialized tasks beyond natural language. In this work, we introduce Eywa, a heterogeneous agentic framework designed to extend language-centric systems to a broader class of scientific foundation models. The key idea of Eywa is to augment domain-specific foundation models with a language-model-based reasoning interface, enabling language models to guide inference over non-linguistic data modalities. This design allows predictive foundation models, which are typically optimized for specialized data and tasks, to participate in higher-level reasoning and decision-making processes within agentic systems. Eywa can serve as a drop-in replacement for a single-agent pipeline (EywaAgent) or be integrated into existing multi-agent systems by replacing traditional agents with specialized agents (EywaMAS). We further investigate a planning-based orchestration framework in which a planner dynamically coordinates traditional agents and Eywa agents to solve complex tasks across heterogeneous data modalities (EywaOrchestra). We evaluate Eywa across a diverse set of scientific domains spanning physical, life, and social sciences. Experimental results demonstrate that Eywa improves performance on tasks involving structured and domain-specific data, while reducing reliance on language-based reasoning through effective collaboration with specialized foundation models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.48550/arxiv.2604.27351",
+      "pdfUrl": "https://arxiv.org/pdf/2604.27351",
+      "citations": 0,
+      "score": 0.0676,
+      "titleHits": [
+        "model",
+        "collaboration"
+      ]
+    }
+  ]
+}

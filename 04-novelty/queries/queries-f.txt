@@ -1,0 +1,8 @@
+# 经典评测范式检索（第六批，OpenAlex 主）
+# 目的：为「原子事实评测 / 多维评测 / 行为测试 / 时间漂移测量」找经典范本
+TruthfulQA benchmark truthfulness language models
+FActScore atomic facts factual precision
+holistic evaluation language models HELM
+behavioral testing NLP models CheckList
+how is ChatGPT behavior changing over time measurement
+attribution provenance evaluation generated claims

@@ -1,0 +1,128 @@
+{
+ "chunk_id": 33,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p16_t4",
+   "type": "paragraph",
+   "text": "eM(Δ) ≤𝑒(𝐾−1)𝑐ΨΔ (4)",
+   "zh": "𝑒𝑀(Δ) ≤ 𝑒(𝐾−1)𝑐ΨΔ (4)"
+  },
+  {
+   "id": "p16_t5",
+   "type": "paragraph",
+   "text": "eM(0)",
+   "zh": "eM(0)"
+  },
+  {
+   "id": "p16_t6",
+   "type": "paragraph",
+   "text": "which we use for existence of the Nash equilibrium and",
+   "zh": "我们用它来证明纳什均衡的存在性，以及"
+  },
+  {
+   "id": "p16_t7",
+   "type": "paragraph",
+   "text": "eM(Δ) ≤𝐾−(𝐾−1)𝑒−𝑐ΨΔ (5)",
+   "zh": "𝑒𝑀(Δ) ≤ 𝐾−(𝐾−1)𝑒−𝑐ΨΔ (5)"
+  },
+  {
+   "id": "p16_t8",
+   "type": "paragraph",
+   "text": "eM(0)",
+   "zh": "eM(0)"
+  },
+  {
+   "id": "p16_t9",
+   "type": "paragraph",
+   "text": "which we use for uniqueness.",
+   "zh": "我们用它来证明唯一性。"
+  },
+  {
+   "id": "p16_t10",
+   "type": "paragraph",
+   "text": "Claim proof: We will prove the first inequality follows from the",
+   "zh": "命题证明：我们将证明第一个不等式由第二个推出，为此展示"
+  },
+  {
+   "id": "p16_t11",
+   "type": "paragraph",
+   "text": "second by showing",
+   "zh": "第二个不等式由第一个推出，为此展示"
+  },
+  {
+   "id": "p16_t12",
+   "type": "paragraph",
+   "text": "𝐾−(𝐾−1)𝑒−𝑐ΨΔ ≤𝑒(𝐾−1)𝑐ΨΔ",
+   "zh": "𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ} ≤ 𝑒^{(𝐾−1)𝑐ΨΔ}（公式保留原文）"
+  },
+  {
+   "id": "p16_t13",
+   "type": "paragraph",
+   "text": "for all Δ ≥0, 𝐾≥2. Start by letting 𝑢= 𝑐ΨΔ ≥0 and rearranging",
+   "zh": "对所有 Δ ≥ 0、𝐾 ≥ 2 成立。令 𝑢 = 𝑐ΨΔ ≥ 0 并整理，"
+  },
+  {
+   "id": "p16_t14",
+   "type": "paragraph",
+   "text": "to get",
+   "zh": "得到"
+  },
+  {
+   "id": "p16_t15",
+   "type": "paragraph",
+   "text": "𝜙(𝑢) = 𝑒(𝐾−1)𝑢−𝐾+ (𝐾−1)𝑒−𝑢",
+   "zh": "𝜙(𝑢) = 𝑒(𝐾−1)𝑢−𝐾+ (𝐾−1)𝑒−𝑢"
+  },
+  {
+   "id": "p16_t16",
+   "type": "paragraph",
+   "text": "We need to show 𝜙(𝑢) ≥0. Note the boundary condition 𝜙(0) = 0.",
+   "zh": "我们需要证明 𝜙(𝑢) ≥ 0。注意边界条件 𝜙(0) = 0。"
+  },
+  {
+   "id": "p16_t17",
+   "type": "paragraph",
+   "text": "Next, we can compute the derivative as",
+   "zh": "接下来，我们计算导数，"
+  },
+  {
+   "id": "p16_t18",
+   "type": "paragraph",
+   "text": "𝜙′(𝑢) = (𝐾−1)𝑒(𝐾−1)𝑢−(𝐾−1)𝑒−𝑢= (𝐾−1)[𝑒(𝐾−1)𝑢−𝑒−𝑢].",
+   "zh": "𝜙′(𝑢) = (𝐾−1)𝑒(𝐾−1)𝑢−(𝐾−1)𝑒−𝑢= (𝐾−1)[𝑒(𝐾−1)𝑢−𝑒−𝑢]。"
+  },
+  {
+   "id": "p16_t19",
+   "type": "paragraph",
+   "text": "Now, since (𝐾−1)𝑢is positive and −𝑢is negative, 𝑒(𝐾−1)𝑢−𝑒−𝑢≥0 and therefore 𝜙′(𝑢) ≥0. In turn, since 𝜙is non-decreasing with boundary 𝜙(0) = 0, we get 𝜙(𝑢) ≥0 for all 𝑢.",
+   "zh": "现在，由于 (𝐾−1)𝑢 为正而 −𝑢 为负，故 𝑒(𝐾−1)𝑢−𝑒−𝑢≥ 0，因此 𝜙′(𝑢) ≥ 0。进而，由于 𝜙 单调不减且边界 𝜙(0) = 0，我们得到对所有 𝑢 都有 𝜙(𝑢) ≥ 0。"
+  },
+  {
+   "id": "p16_t20",
+   "type": "paragraph",
+   "text": "Now, we show that the second inequality is just a simple rearranging of the given MEV condition. Observe that we can rewrite",
+   "zh": "现在，我们说明第二个不等式只是对给定 MEV 条件的简单整理。注意我们可以改写"
+  },
+  {
+   "id": "p16_t21",
+   "type": "paragraph",
+   "text": "the given condition as",
+   "zh": "给定的条件为"
+  },
+  {
+   "id": "p16_t22",
+   "type": "paragraph",
+   "text": "eM(Δ) −eM(0) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ −1",
+   "zh": "𝑒𝑀(Δ) − 𝑒𝑀(0) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ −1"
+  },
+  {
+   "id": "p16_t23",
+   "type": "paragraph",
+   "text": "eM(0)",
+   "zh": "eM(0)"
+  }
+ ]
+}

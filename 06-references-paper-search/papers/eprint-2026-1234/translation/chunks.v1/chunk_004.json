@@ -1,0 +1,99 @@
+{
+  "chunk_id": 4,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p2_t46",
+      "type": "paragraph",
+      "text": "incentivize responsiveness. This already elucidates a significant barrier in the context of asynchronous consensus protocols that Multi-leader designs (Section 5). We design a responsive multicannot rely on network-based detection of late proposals. leader mechanism as follows: first, each leader 𝑖proposes its block",
+      "zh": "激励响应性。这已经揭示了一个重大障碍，它出现在异步共识协议的语境中，这类协议无法依赖基于网络的晚到提议检测。多领导者设计（第 5 节）。我们设计如下的响应式多领导者机制：首先，每位领导者 𝑖 提议其区块"
+    },
+    {
+      "id": "p2_t47",
+      "type": "paragraph",
+      "text": "with a chosen delay Δ𝑖≥0. Only the leader whose proposal is",
+      "zh": "并带有其选择的延迟 Δ𝑖 ≥ 0。只有提议"
+    },
+    {
+      "id": "p2_t48",
+      "type": "paragraph",
+      "text": "Even when the leader’s action can be fully detected, Theorem 3.4",
+      "zh": "即使领导者的行动可以被完全检测，定理 3.4"
+    },
+    {
+      "id": "p2_t49",
+      "type": "paragraph",
+      "text": "shows that a responsive reward mechanism needs a budget of at confirmed by consensus the earliest (e.g., after some network laleast M(late) −M(early), i.e., the increase in MEV for late proposal. tency 𝜓𝑖∼Ψ) obtains any utility. We find that, under appropriate MEV bounds similar to the two-choice model, this simple approach Our core design of using multiple competing leaders is funincentivizes all leaders to play the honest strategy of Δ𝑖= 0. While damentally different and offers substantial advantages over the there is no strictly dominant strategy in this game, we show that single-leader design in [2]. By making leaders compete with each all leaders choosing Δ𝑖= 0 is the unique pure Nash equilibrium.",
+      "zh": "被共识最早确认（例如在网络延迟 𝜓𝑖∼Ψ 之后）的领导者的提议才能获得任何效用。我们发现，在与二选一模型类似的适当 MEV 上界下，这一简单方法会激励所有领导者采取诚实策略 Δ𝑖 = 0。虽然该博弈中不存在严格占优策略，但我们证明了所有领导者都选择 Δ𝑖 = 0 是唯一的纯纳什均衡。表明响应式奖励机制需要至少 M(late) − M(early) 的预算，即晚提议所带来的 MEV 增量。我们这种使用多个相互竞争领导者的核心设计与单领导者设计有着根本不同，并较 [2] 中的单领导者设计带来显著优势：通过让领导者相互竞争，我们放弃了任何基于时效性的检测要求，"
+    },
+    {
+      "id": "p3_t3",
+      "type": "paragraph",
+      "text": "other, we forgo any requirement for detection through timeliness,",
+      "zh": "同时也放弃了动态设定区块奖励的需要。这不仅"
+    },
+    {
+      "id": "p3_t4",
+      "type": "paragraph",
+      "text": "Further, unlike with single-leader designs, our mechanism requires as well as the need to dynamically set block rewards. This not only",
+      "zh": "此外，与单领导者设计不同，我们的机制不需要"
+    },
+    {
+      "id": "p3_t5",
+      "type": "paragraph",
+      "text": "no sophisticated detection techniques, and works with zero budget. makes our mechanism simpler but also means that we require no",
+      "zh": "任何复杂的检测技术，并以零预算运作。使我们的机制更简单，也意味着我们不需要"
+    },
+    {
+      "id": "p3_t6",
+      "type": "paragraph",
+      "text": "additional budget to reward or penalize leaders. In contrast, we show that for any single-leader design such as [2], it is necessary",
+      "zh": "额外的预算来奖励或惩罚领导者。相反，我们证明了：对于 [2] 这样的任何单领导者设计，其机制的预算必须大于 MEV，这是必要的。"
+    },
+    {
+      "id": "p3_t7",
+      "type": "heading",
+      "level": 2,
+      "text": "1.2 Related Work",
+      "zh": "1.2 相关工作"
+    },
+    {
+      "id": "p3_t8",
+      "type": "paragraph",
+      "text": "for the mechanism’s budget to be larger than the MEV.",
+      "zh": "（承接上句）其机制预算必须大于 MEV。"
+    },
+    {
+      "id": "p3_t9",
+      "type": "paragraph",
+      "text": "Responsive consensus. Responsiveness has been explored since",
+      "zh": "响应式共识。响应性自共识设计的早期 [5] 起就被探索，并催生了大量"
+    },
+    {
+      "id": "p3_t10",
+      "type": "paragraph",
+      "text": "Further, even within a single-leader setting, we provide new",
+      "zh": "此外，即使在单领导者场景中，我们也给出了新的、更具一般性的结果。这方面的例子包括：(i)"
+    },
+    {
+      "id": "p3_t11",
+      "type": "paragraph",
+      "text": "the early days of consensus design [5], leading to a plethora of BFT analysis with more general results. Some examples of this are: (i)",
+      "zh": "BFT 分析，相关成果非常丰富。这方面的例子包括：(i)（原文此处截断）"
+    },
+    {
+      "id": "p3_t12",
+      "type": "paragraph",
+      "text": "protocols that target it as a first-order property [30, 31, 41]. Most we model MEV as coming from an unknown distribution (within a",
+      "zh": "以响应性为一阶性质来设计的协议 [30, 31, 41]。大多数（例子）包括：我们将 MEV 建模为来自某个未知分布（在给定的分布族内），"
+    },
+    {
+      "id": "p3_t13",
+      "type": "paragraph",
+      "text": "modern consensus protocols are responsive, including those under- given class) instead of a fixed known function; (ii) we do not restrict lying popular blockchains—like Solana’s Alpenglow [25] and Sui’s the leader’s delay to a known Δmax, allowing us to cleanly capture Mysticeti [6]. Despite this, minimal work exists on understanding partially synchronous and asynchronous consensus; (iii) we provide",
+      "zh": "现代共识协议都是响应式的，包括支撑热门区块链的那些协议——如 Solana 的 Alpenglow [25] 和 Sui 的 Mysticeti [6]。尽管如此，关于理解响应性背后激励的工作仍然很少：(ii) 我们不把领导者的延迟限制在已知的 Δmax 之内，从而可以干净地刻画部分同步与异步共识；(iii) 我们提供了（原文此处截断）（原文两栏交错，按版面顺序照译）"
+    }
+  ]
+}

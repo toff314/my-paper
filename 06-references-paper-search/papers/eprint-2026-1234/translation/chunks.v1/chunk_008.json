@@ -1,0 +1,103 @@
+{
+  "chunk_id": 8,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p4_t2",
+      "type": "paragraph",
+      "text": "intuition for our general results. Looking ahead, we find realistic cases in the general model that effectively reduce to the two-choice Detectability of the leader’s action. We model the possibility model. Further, we emphasize that even this simple model serves that the mechanism can detect whether the leader played early or as a useful proxy for guiding practical protocol incentive design. late and execute R accordingly. We call these detectable settings, This section investigates the conditions under which it is possible where the leader’s action a can be fully detected—here, R is allowed to incentivize the leader to propose early. Further, even in this to depend on a. On the other hand, for undetectable settings, R will simple model, we demonstrate our powerful observation of the get no information about a. benefit of having multiple competing leaders—we show feasibility For simplicity, we only consider these two types here and leave",
+      "zh": "为一般结果提供直觉。展望未来，我们会在一般模型中找到可实际化归到二选一模型的现实情形。领导者行动的可检测性。我们对机制可以检测领导者是早行动还是晚行动、并据此执行 R 的可能性建模。我们将这些称为可检测场景，其中领导者的行动 a 可以被完全检测——此时允许 R 依赖于 a。另一方面，在不可检测场景中，R 得不到关于 a 的任何信息。本节研究在什么条件下可以激励领导者尽早提议。此外，即使在这个简单模型中，我们也展示了拥有多个相互竞争领导者的有力观察——我们证明了可行性。为简单起见，此处只考虑这两种类型，并将（原文此处截断）"
+    },
+    {
+      "id": "p4_t3",
+      "type": "paragraph",
+      "text": "even under conditions where it is impossible with a single leader. open exactly how detection takes place within the protocol. Later,",
+      "zh": "即使在单领导者情形下不可能成立的条件之下（也能成立）。协议内部检测究竟如何发生的细节留待后文，"
+    },
+    {
+      "id": "p4_t4",
+      "type": "paragraph",
+      "text": "As alluded to earlier, the intuition here is that we can make multiple in Section 4, for our general model, we will consider a variety of",
+      "zh": "如前所述，这里的直觉是：我们可以让多个在第 4 节中，对我们的的一般模型，我们将考虑多种"
+    },
+    {
+      "id": "p4_t5",
+      "type": "paragraph",
+      "text": "leaders compete with each other instead of needing to design a partial notions of detectability and further discuss how detection",
+      "zh": "领导者相互竞争，而不必设计一个部分可检测性概念，并进一步讨论在实践中如何基于"
+    },
+    {
+      "id": "p4_t6",
+      "type": "paragraph",
+      "text": "mechanism that itself has to compete with a single leader. can be done in practice based on factors such as network delays.",
+      "zh": "需要与单个领导者竞争的机制本身。网络延迟等因素进行检测。"
+    },
+    {
+      "id": "p4_t7",
+      "type": "paragraph",
+      "text": "Setting. Formally, we define a setting Γ as (D, d) where D is a set",
+      "zh": "场景设定。形式化地，我们将场景 Γ 定义为 (D, d)，其中 D 是一个集合，"
+    },
+    {
+      "id": "p4_t8",
+      "type": "heading",
+      "level": 2,
+      "text": "3.1 Model Preliminaries",
+      "zh": "3.1 模型预备知识"
+    },
+    {
+      "id": "p4_t9",
+      "type": "paragraph",
+      "text": "of tuples of distributions (T, M) and d ∈{detectable, undetectable}.",
+      "zh": "由分布元组 (T, M) 组成，且 d ∈ {detectable, undetectable}。"
+    },
+    {
+      "id": "p4_t10",
+      "type": "paragraph",
+      "text": "Sources of utility. We find it useful to separate the different In essence, Γ defines what distributions the utility could come from, sources of utility received by the leader as a result of its action a.",
+      "zh": "效用来源。我们发现将领导者因其行动 a 而获得的不同效用来源分开考虑是有用的。本质上，Γ 定义了效用可以来自哪些分布，"
+    },
+    {
+      "id": "p4_t11",
+      "type": "paragraph",
+      "text": "Informally, we model the total utility Uleader as the sum as well as whether the leader’s action can be detected. Intuitively,",
+      "zh": "非正式地，我们将总效用 Uleader 建模为如下之和，以及领导者的行动是否可以被检测。直观上，"
+    },
+    {
+      "id": "p4_t12",
+      "type": "paragraph",
+      "text": "each 𝑤= (T, M, d) denotes a “possible world.” We often drop d",
+      "zh": "每个 𝑤 = (T, M, d) 表示一个「可能世界」。我们经常省略 d，"
+    },
+    {
+      "id": "p4_t13",
+      "type": "paragraph",
+      "text": "Uleader(a) = T(a) + M(a) + R from the tuple since it is the same for all worlds in Γ.",
+      "zh": "Uleader(a) = T(a) + M(a) + R（公式保留原文），因为它对 Γ 中所有世界都相同。"
+    },
+    {
+      "id": "p4_t14",
+      "type": "paragraph",
+      "text": "The setting Γ will be provided to the mechanism designer and",
+      "zh": "场景 Γ 将提供给机制设计者，"
+    },
+    {
+      "id": "p4_t15",
+      "type": "paragraph",
+      "text": "where the components are as follows:",
+      "zh": "各分量如下："
+    },
+    {
+      "id": "p4_t16",
+      "type": "list",
+      "items": [
+        "Observable exogenous utility T(a). The canonical example of the leader, and nature will choose one possible world that is consistent with Γ. Since the designer does not know the exact utility"
+      ],
+      "zh_items": [
+        "可观察的外生效用 T(a)。其典型例子是领导者（收到的交易费），自然将选择一个与 Γ 一致的可能世界。由于设计者不知道确切的效用分布，"
+      ]
+    }
+  ]
+}

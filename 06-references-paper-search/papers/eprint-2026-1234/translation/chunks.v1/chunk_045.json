@@ -1,0 +1,106 @@
+{
+  "chunk_id": 45,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p15_t7",
+      "type": "paragraph",
+      "text": "we provide some helpful setup. Next, we establish existence of the",
+      "zh": "我们给出一些辅助的准备。接下来，我们证明在 ⃗0 处"
+    },
+    {
+      "id": "p15_t8",
+      "type": "paragraph",
+      "text": "Taking the union bound gives us the probability of the complement Nash equilibrium at ®0. Finally, we prove uniqueness.",
+      "zh": "取并集界给出补事件的概率。纳什均衡的存在性。最后，我们证明唯一性。"
+    },
+    {
+      "id": "p15_t9",
+      "type": "paragraph",
+      "text": "E◦to be at most 5/16. In other words, Pr[E] ≥1 −(5/16) > 1/2.",
+      "zh": "E◦ 至多为 5/16。换言之，Pr[E] ≥ 1 − (5/16) > 1/2。"
+    },
+    {
+      "id": "p15_t10",
+      "type": "paragraph",
+      "text": "Now, (1) Setup",
+      "zh": "现在，(1) 准备"
+    },
+    {
+      "id": "p15_t11",
+      "type": "paragraph",
+      "text": "E[𝑃(Δ + 𝜀) −𝑃(𝜀)] > 𝛼Δ · Pr[E] + 0 · Pr[E◦] ≥𝛾Δ We start by defining two useful functions, 𝑃(Δ) and 𝑄(Δ) as",
+      "zh": "E[𝑃(Δ + 𝜀) − 𝑃(𝜀)] > 𝛼Δ · Pr[E] + 0 · Pr[E◦] ≥ 𝛾Δ。我们首先定义两个有用的函数 𝑃(Δ) 与 𝑄(Δ)，如下："
+    },
+    {
+      "id": "p15_t12",
+      "type": "paragraph",
+      "text": "Note that 𝛾Δ ≥𝑚∗ 𝑤(Δ) −𝑚∗ follows:",
+      "zh": "注意由 𝛾 的定义有 𝛾Δ ≥ 𝑚∗_𝑤(Δ) − 𝑚∗"
+    },
+    {
+      "id": "p15_t13",
+      "type": "paragraph",
+      "text": "𝑤(0) from the definition of 𝛾. Moreover,",
+      "zh": "𝑤(0)。而且，"
+    },
+    {
+      "id": "p15_t14",
+      "type": "list",
+      "items": [
+        "Let 𝑃(Δ) denote the probability that a player (WLG, player 1)"
+      ],
+      "zh_items": [
+        "令 𝑃(Δ) 表示（不失一般性，玩家 1）以延迟 Δ 行动时，战胜其他 𝐾 − 1 个都以 0 行动的玩家（的概率）。换言之，"
+      ]
+    },
+    {
+      "id": "p15_t15",
+      "type": "paragraph",
+      "text": "𝛾is finite since we are given that the derivative of 𝑚∗ 𝑤(·) at Δ = 0",
+      "zh": "𝛾 是有限的，因为我们已知 𝑚∗_𝑤(·) 在 Δ = 0 处的导数"
+    },
+    {
+      "id": "p15_t16",
+      "type": "paragraph",
+      "text": "with delay Δ beats 𝐾−1 others who each play 0. In other words,",
+      "zh": "这就是事件 𝜓𝑖 > Δ + 𝜓1 对所有 𝑖 ≠ 1 成立。容易看出，"
+    },
+    {
+      "id": "p15_t17",
+      "type": "paragraph",
+      "text": "is finite. As a consequence, this is the event that 𝜓𝑖> Δ +𝜓1 for all 𝑖≠1. It is easy to see that",
+      "zh": "是有限的。EUleader(0) = 𝑚∗_𝑤(0) − E𝜀[𝑃(𝜖)] + 𝜈（公式保留原文）"
+    },
+    {
+      "id": "p15_t18",
+      "type": "paragraph",
+      "text": "EUleader(0) = 𝑚∗ 𝑤(0) −E𝜀[𝑃(𝜖)] + 𝜈 ∫∞",
+      "zh": "∫∞（积分碎片，保留原文）"
+    },
+    {
+      "id": "p15_t20",
+      "type": "paragraph",
+      "text": "> 𝑚∗ 𝑤(Δ) −E𝜀[𝑃(Δ + 𝜀)] + 𝜈",
+      "zh": "> 𝑚∗_𝑤(Δ) − E𝜀[𝑃(Δ + 𝜀)] + 𝜈（公式保留原文）"
+    },
+    {
+      "id": "p15_t21",
+      "type": "paragraph",
+      "text": "= EUleader(Δ) and 𝑃(0) = 1/𝐾.",
+      "zh": "= EUleader(Δ) 且 𝑃(0) = 1/𝐾。（公式保留原文）"
+    },
+    {
+      "id": "p15_t22",
+      "type": "list",
+      "items": [
+        "Let 𝑄(Δ) denote the probability that player 1 with delay 0"
+      ],
+      "zh_items": [
+        "令 𝑄(Δ) 表示玩家 1 以延迟 0 行动时，战胜其他 𝐾 − 1 个都以 Δ 行动的玩家（的概率）。换言之，"
+      ]
+    }
+  ]
+}

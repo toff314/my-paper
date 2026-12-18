@@ -1,0 +1,3 @@
+R50 https://docs.aws.amazon.com/accounts/latest/reference/root-user.html
+R51 https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+R52 https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html

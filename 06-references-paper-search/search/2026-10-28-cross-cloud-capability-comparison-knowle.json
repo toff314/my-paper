@@ -1,0 +1,590 @@
+{
+  "query": "cross cloud capability comparison knowledge graph alignment",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4414182539",
+      "title": "Cross language entity alignment based on knowledge augmentation of large language model",
+      "authors": [
+        "Fushan Zhang",
+        "Shaojun Liu",
+        "Junhua Sun",
+        "Lingjie Liu",
+        "Yanfeng Fang",
+        "Zuoyong Li"
+      ],
+      "abstract": "Cross-lingual entity alignment is crucial for the construction and maintenance of knowledge graphs. However, most of existing methods rely on ample labeled data, and the process of collecting this data is labor-intensive. To address this issue, we propose Cross Language Entity Alignment based on knowledge augmentation of Large Language Model (CLEA-LLM), which combines large language model with semi-supervised learning. Specifically, CLEA-LLM first utilizes the ChatGLM4-9B model to generate knowledge descriptions for entities and relations, which are processed by Sentence-BERT to produce coherent and deep semantic embedding vectors. Then, a joint alignment model is designed to integrate structural information and semantic information, enabling entity alignment through a bidirectional soft voting mechanism. Comparative experiments on three sub-datasets of DBP-15k showed that CLEA-LLM achieved Hits@1, Hits@10, and MRR scores of 79.8%, 95.4%, and 85.3%, respectively. The proposed method significantly improves the effectiveness of cross linguistic knowledge graph alignment tasks, especially in small-scale datasets.",
+      "venue": "International Conference on Computer and Multimedia Technology (ICCMT)",
+      "publishedAt": "2025-06-06",
+      "url": "https://doi.org/10.1145/3757749.3757763",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3757749.3757763",
+      "citations": 0,
+      "score": 0.2154,
+      "titleHits": [
+        "cross",
+        "knowledge",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393969937",
+      "title": "Manufacturing service capability prediction with Graph Neural Networks",
+      "authors": [
+        "Yunqing Li",
+        "Xiaorui Liu",
+        "Binil Starly"
+      ],
+      "abstract": "",
+      "venue": "Journal of Manufacturing Systems",
+      "publishedAt": "2024-04-05",
+      "url": "https://doi.org/10.1016/j.jmsy.2024.03.010",
+      "pdfUrl": "",
+      "citations": 27,
+      "score": 0.1989,
+      "titleHits": [
+        "capability",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164510734",
+      "title": "Cloud Service Recommendation System Using Knowledge Graph and PageRank Algorithm",
+      "authors": [
+        "Vaibhav Arun Walke",
+        "S. S. Shinde"
+      ],
+      "abstract": "The rapid growth of cloud computing technologies has resulted in a large number of cloud services and platforms across domains such as storage, networking, analytics, machine learning, and virtualization. Selecting suitable cloud services from a vast pool of available options has become a significant challenge for users and organizations. Traditional recommendation systems often fail to capture semantic relationships among cloud services and suffer from data sparsity, cold-start issues, and poor explainability. This paper proposes a lightweight and explainable Cloud Service Recommendation System using Knowledge Graph and PageRank Algorithm. The proposed system models cloud services and their semantic relationships using a Knowledge Graph and ranks related services using the PageRank algorithm. A real-world cloud services dataset containing 1,000 records, 467 unique products, 6 service categories, and 30 unique functionalities is used for evaluation. Unlike computationally intensive deep learning-based recommendation systems, the proposed approach provides efficient semantic ranking with lower computational complexity while maintaining recommendation quality and explainability. The system is implemented as an interactive web application using Streamlit and achieves a top PageRank score of 0.0038 for the highest-ranked cloud service. Experimental results demonstrate that the proposed system provides effective semantic recommendation with significantly lower computational overhead compared to Graph Neural Network-based approaches.",
+      "venue": "International Journal of Drug Delivery Technology",
+      "publishedAt": "2026-06-11",
+      "url": "https://doi.org/10.25258/ijddt.16.52s.155",
+      "pdfUrl": "https://doi.org/10.25258/ijddt.16.52s.155",
+      "citations": 0,
+      "score": 0.1592,
+      "titleHits": [
+        "cloud",
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386443326",
+      "title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+      "authors": [
+        "Lingfeng Zhong",
+        "Jia Xin Wu",
+        "Qian Li",
+        "Hao Peng",
+        "Xindong Wu"
+      ],
+      "abstract": "Automatic knowledge graph construction aims at manufacturing structured human knowledge. To this end, much effort has historically been spent extracting informative fact patterns from different data sources. However, more recently, research interest has shifted to acquiring conceptualized structured knowledge beyond informative data. In addition, researchers have also been exploring new ways of handling sophisticated construction tasks in diversified scenarios. Thus, there is a demand for a systematic review of paradigms to organize knowledge structures beyond data-level mentions. To meet this demand, we comprehensively survey more than 300 methods to summarize the latest developments in knowledge graph construction. A knowledge graph is built in three steps: knowledge acquisition, knowledge refinement, and knowledge evolution. The processes of knowledge acquisition are reviewed in detail, including obtaining entities with fine-grained types and their conceptual linkages to knowledge graphs; resolving coreferences; and extracting entity relationships in complex scenarios. The survey covers models for knowledge refinement, including knowledge graph completion, and knowledge fusion. Methods to handle knowledge evolution are also systematically presented, including condition knowledge acquisition, condition knowledge graph completion, and knowledge dynamic. We present the paradigms to compare the distinction among these methods along the axis of the data environment, motivation, and architecture. Additionally, we also provide briefs on accessible resources that can help readers to develop practical knowledge graph systems. The survey concludes with discussions on the challenges and possible directions for future exploration.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2023-09-05",
+      "url": "https://doi.org/10.1145/3618295",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3618295",
+      "citations": 392,
+      "score": 0.117,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4387968068",
+      "title": "Cross-Modal Graph Attention Network for Entity Alignment",
+      "authors": [
+        "Baogui Xu",
+        "Chengjin Xu",
+        "Bing Su"
+      ],
+      "abstract": "The increasing popularity of multi-modal knowledge graphs (MMKGs) has led to a need for efficient entity alignment techniques that can exploit multi-modal information to integrate knowledge from different sources. GNN-based multi-modal entity alignment (MMEA) methods have achieved significant progress in entity alignment(EA) areas. However, these methods only rely on Graph Neural Networks (GNNs) to encode structural information, while ignoring visual and semantic modalities, which may lead to incomplete representation, thus how to integrate the visual and semantic information into GNN-based EA methods remains unexplored. In light of our insight that incorporating the message-passing mechanism of Graph Neural Networks to integrate multi-modal information is essential for fully exploiting the graph representation capability of GNN, we propose a novel Cross-modal Graph attention network for Entity Alignment (XGEA) that enables visual knowledge to interact with other views of the entity, including structural and literal information. We leverage the information from one modality as complementary relation information to compute the attention of another modality in the graph attention layers, enabling the learning of entity embedding by integrating multiple modalities. Moreover, the quantity of labeled data plays a crucial role in model performance, yet obtaining sufficient training data is expensive. To mitigate this issue, we use visual and semantic information to generate pseudo-pairs and propose a soft pseudo-labeling method for entity alignment to assign weights to the augmented training data to balance its quantity and quality. Extensive experiments show that our XGEA achieves superior performance consistently over the state-of-the-art MMEA baselines.",
+      "venue": "ACM International Conference on Multimedia (ACM MM)",
+      "publishedAt": "2023-10-26",
+      "url": "https://doi.org/10.1145/3581783.3612151",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3581783.3612151",
+      "citations": 21,
+      "score": 0.1081,
+      "titleHits": [
+        "cross",
+        "graph",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2769008494",
+      "title": "A Manifesto for Future Generation Cloud Computing",
+      "authors": [
+        "Rajkumar Buyya",
+        "Satish Narayana Srirama",
+        "Giuliano Casale",
+        "Rodrigo Neves Calheiros",
+        "Yogesh L. Simmhan",
+        "Blesson Varghese",
+        "Erol Gelenbe A",
+        "Bahman Javadi",
+        "Luis M. Vaquero",
+        "Marco A. S. Netto",
+        "Adel N. Toosi",
+        "Maria Alejandra Rodriguez",
+        "Ignacio Martin Llorente",
+        "Sabrina De Capitani di Vimercati",
+        "Pierangela Samarati",
+        "Dejan S. Milojicic",
+        "Carlos A. Varela",
+        "Rami Bahsoon A",
+        "Marcos Dias de Assunção",
+        "OMER F. RANA",
+        "Wanlei Zhou",
+        "Hai Jin",
+        "Wolfgang Gentzsch",
+        "Albert Y. Zomaya",
+        "Haiying Shen"
+      ],
+      "abstract": "The Cloud computing paradigm has revolutionised the computer science horizon during the past decade and has enabled the emergence of computing as the fifth utility. It has captured significant attention of academia, industries, and government bodies. Now, it has emerged as the backbone of modern economy by offering subscription-based services anytime, anywhere following a pay-as-you-go model. This has instigated (1) shorter establishment times for start-ups, (2) creation of scalable global enterprise applications, (3) better cost-to-value associativity for scientific and high-performance computing applications, and (4) different invocation/execution models for pervasive and ubiquitous applications. The recent technological developments and paradigms such as serverless computing, software-defined networking, Internet of Things, and processing at network edge are creating new opportunities for Cloud computing. However, they are also posing several new challenges and creating the need for new approaches and research strategies, as well as the re-evaluation of the models that were developed to address issues such as scalability, elasticity, reliability, security, sustainability, and application models. The proposed manifesto addresses them by identifying the major open challenges in Cloud computing, emerging trends, and impact areas. It then offers research directions for the next decade, thus helping in the realisation of Future Generation Cloud Computing.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2018-11-19",
+      "url": "https://doi.org/10.1145/3241737",
+      "pdfUrl": "",
+      "citations": 374,
+      "score": 0.0851,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3155355417",
+      "title": "Knowledge Embedding Based Graph Convolutional Network",
+      "authors": [
+        "Donghan Yu",
+        "Yiming Yang",
+        "Ruohong Zhang",
+        "Yuexin Wu"
+      ],
+      "abstract": "Recently, a considerable literature has grown up around the theme of Graph Convolutional Network (GCN). How to effectively leverage the rich structural information in complex graphs, such as knowledge graphs with heterogeneous types of entities and relations, is a primary open challenge in the field. Most GCN methods are either restricted to graphs with a homogeneous type of edges (e.g., citation links only), or focusing on representation learning for nodes only instead of jointly propagating and updating the embeddings of both nodes and edges for target-driven objectives. This paper addresses these limitations by proposing a novel framework, namely the Knowledge Embedding based Graph Convolutional Network (KE-GCN), which combines the power of GCNs in graph-based belief propagation and the strengths of advanced knowledge embedding (a.k.a. knowledge graph embedding) methods, and goes beyond. Our theoretical analysis shows that KE-GCN offers an elegant unification of several well-known GCN methods as specific cases, with a new perspective of graph convolution. Experimental results on benchmark datasets show the advantageous performance of KE-GCN over strong baseline methods in the tasks of knowledge graph alignment and entity classification1.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2021-04-19",
+      "url": "https://doi.org/10.1145/3442381.3449925",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3442381.3449925",
+      "citations": 128,
+      "score": 0.0783,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389599574",
+      "title": "Cross-BERT for Point Cloud Pretraining",
+      "authors": [
+        "Xin Shane Li",
+        "Peng Li",
+        "Zeyong Wei",
+        "Zhe Zhu",
+        "Mingqiang Wei",
+        "Junhui Hou",
+        "Liangliang Nan",
+        "Jing Qin",
+        "Haoran Xie",
+        "Fu Lee Wang"
+      ],
+      "abstract": "Introducing BERT into cross-modal settings raises difficulties in its optimization for handling multiple modalities. Both the BERT architecture and training objective need to be adapted to incorporate and model information from different modalities. In this paper, we address these challenges by exploring the implicit semantic and geometric correlations between 2D and 3D data of the same objects/scenes. We propose a new cross-modal BERT-style self-supervised learning paradigm, called Cross-BERT. To facilitate pretraining for irregular and sparse point clouds, we design two self-supervised tasks to boost cross-modal interaction. The first task, referred to as Point-Image Alignment, aims to align features between unimodal and cross-modal representations to capture the correspondences between the 2D and 3D modalities. The second task, termed Masked Cross-modal Modeling, further improves mask modeling of BERT by incorporating high-dimensional semantic information obtained by cross-modal interaction. By performing cross-modal interaction, Cross-BERT can smoothly reconstruct the masked tokens during pretraining, leading to notable performance enhancements for downstream tasks. Through empirical evaluation, we demonstrate that Cross-BERT outperforms existing state-of-the-art methods in 3D downstream applications. Our work highlights the effectiveness of leveraging cross-modal 2D knowledge to strengthen 3D point cloud representation and the transferable capability of BERT across modalities.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-12-08",
+      "url": "https://doi.org/10.48550/arxiv.2312.04891",
+      "pdfUrl": "https://arxiv.org/pdf/2312.04891",
+      "citations": 0,
+      "score": 0.0681,
+      "titleHits": [
+        "cross",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3003007226",
+      "title": "Comprehensive comparison of cloud-based NGS data analysis and alignment tools",
+      "authors": [
+        "Qanita Bani Baker",
+        "Mahmoud Hammad",
+        "Wesam Al-Rashdan",
+        "Yaser Jararweh",
+        "Mohammad AL-Smadi",
+        "Mohammad Al-Zinati"
+      ],
+      "abstract": "Next-Generation Sequencing (NGS) is very helpful for conducting DeoxyriboNucleic Acid (DNA) Sequencing. DNA sequencing is the process for determining the order (sequence) of the main chemical bases in the DNA. Analyzing human DNA sequencing is important for determining the possibility that a person will develop certain diseases, and/or the ability to respond to medication. However, the NGS process is a complicated and resource-hungry technical process. To solve this dilemma, the majority of NGS software systems are deployed as cloud-based services distributed over cloud-based platforms. Cloud-based platforms provide promising solutions for the computationally intensive tasks required by the NGS data analysis. This work provides a comprehensive investigation of cloud-based NGS data analysis and alignment tools, both the commercial and the open-source tools. We also discuss in detail the main features and setup requirements for each tool, and then compare and contrast between them. Moreover, we extensively analyze and classify the studied NGS data analysis and alignment tools to help NGS biomedical researchers and clinicians in finding appropriate tools for their work, while understanding the similarities and the differences between them.",
+      "venue": "Informatics in Medicine Unlocked",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.1016/j.imu.2020.100296",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S2352914819303673/pdf",
+      "citations": 27,
+      "score": 0.0529,
+      "titleHits": [
+        "cloud",
+        "comparison",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412875532",
+      "title": "Explicit-Implicit Entity Alignment Method in Multi-modal Knowledge Graphs",
+      "authors": [
+        "Luyao Wang",
+        "Chunlai Zhou",
+        "Biao Qin"
+      ],
+      "abstract": "Multi-modal entity alignment (MMEA) aims to find the equivalent entities between multi-modal knowledge graphs (MMKGs). Current MMEA methods follow the ''embed-fuse-compare'' paradigm and show decent performance improvements on several public datasets. However, this paradigm may fail to fully address inconsistencies across different modalities, resulting in instability and sub-optimal performance. In this paper, we propose a novel paradigm called ''embed-fuse-assign'', which transforms MMEA into a multi-modal assignment problem. First, we prove that multi-modal entity alignment can be turned into assignment problems and identify that obtaining correspondence scores is the crucial step. Then, we devise a novel Explicit and Implicit multi-modal Entity Alignment (EIEA) algorithm, which classifies modalities into explicit and implicit categories based on the need for joint neighborhood information, designs modality-specific embedding and correlation scoring mechanisms, and derives alignment results by integrating correspondences across all modalities. Finally, we introduce a conflict-aware soft pseudo-labeling method to further optimize semi-supervised learning for implicit modality. Extensive experiments have demonstrated that our proposed paradigm and algorithm achieve the state-of-the-art performance on five real-world MMEA datasets. The source code and datasets are released at https://github.com/Bubble-bubble77/EIEA.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2025-08-03",
+      "url": "https://doi.org/10.1145/3711896.3736948",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3711896.3736948",
+      "citations": 1,
+      "score": 0.0514,
+      "titleHits": [
+        "knowledge",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220377166",
+      "title": "Multimodal knowledge graph for Chinese architectural heritage based on semantic-geometric alignment",
+      "authors": [
+        "Yongkang Cao",
+        "Zongcheng Zuo",
+        "Gengchen Xu",
+        "Qianqian Zhang"
+      ],
+      "abstract": "Traditional Chinese architectural heritage is documented through historical texts, field photographs and HBIM geometry, yet these sources are usually disconnected. This study proposes a multimodal knowledge graph framework that aligns textual semantics, visual evidence and 3D components for Chinese architectural heritage. We construct YingzaoOnto by combining Yingzao Fashi, Gongcheng Zuofa Zeli, field surveys and interoperable heritage and spatial ontologies. The proposed Semantic-Geometric Alignment module maps text, image and voxelized HBIM features into a shared space through contrastive learning, positive-negative sampling and ontology-guided geometric constraints. Experiments on a curated text-image-HBIM dataset show improved cross-modal retrieval, HBIM semantic enrichment and period-matched modular rule validation. The resulting ChAHMKG provides a traceable knowledge infrastructure for conservation documentation, geometric checking and evidence-based restoration.",
+      "venue": "npj Heritage Science",
+      "publishedAt": "2026-10-05",
+      "url": "https://doi.org/10.1038/s40494-026-03038-w",
+      "pdfUrl": "https://www.nature.com/articles/s40494-026-03038-w_reference.pdf",
+      "citations": 0,
+      "score": 0.0503,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413401670",
+      "title": "Image Captioning Model Based on Multi-Step Cross-Attention Cross-Modal Alignment and External Commonsense Knowledge Augmentation",
+      "authors": [
+        "Liang Wang",
+        "Meiqing Jiao",
+        "Zhihai Li",
+        "Mengxue Zhang",
+        "Haiyan Wei",
+        "Yuru Ma",
+        "Hongyu An",
+        "Jiaqi Lin",
+        "Jun Wang"
+      ],
+      "abstract": "To address the semantic mismatch between limited textual descriptions in image captioning training datasets and the multi-semantic nature of images, as well as the underutilized external commonsense knowledge, this article proposes a novel image captioning model based on multi-step cross-attention cross-modal alignment and external commonsense knowledge enhancement. The model employs a backbone architecture comprising CLIP’s ViT visual encoder, Faster R-CNN, BERT text encoder, and GPT-2 text decoder. It incorporates two core mechanisms: a multi-step cross-attention mechanism that iteratively aligns image and text features across multiple rounds, progressively enhancing inter-modal semantic consistency for more accurate cross-modal representation fusion. Moreover, the model employs Faster R-CNN to extract region-based object features. These features are mapped to corresponding entities within the dataset through entity probability calculation and entity linking. External commonsense knowledge associated with these entities is then retrieved from the ConceptNet knowledge graph, followed by knowledge embedding via TransE and multi-hop reasoning. Finally, the fused multimodal features are fed into the GPT-2 decoder to steer caption generation, enhancing the lexical richness, factual accuracy, and cognitive plausibility of the generated descriptions. In the experiments, the model achieves CIDEr scores of 142.6 on MSCOCO and 78.4 on Flickr30k. Ablations confirm both modules enhance caption quality.",
+      "venue": "Electronics",
+      "publishedAt": "2025-08-21",
+      "url": "https://doi.org/10.3390/electronics14163325",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/14/16/3325/pdf?version=1755763502",
+      "citations": 5,
+      "score": 0.0466,
+      "titleHits": [
+        "cross",
+        "knowledge",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4293140814",
+      "title": "A Review of Knowledge Graph Completion",
+      "authors": [
+        "Mohamad Zamini",
+        "Hassan Reza",
+        "Minou Rabiei"
+      ],
+      "abstract": "Information extraction methods proved to be effective at triple extraction from structured or unstructured data. The organization of such triples in the form of (head entity, relation, tail entity) is called the construction of Knowledge Graphs (KGs). Most of the current knowledge graphs are incomplete. In order to use KGs in downstream tasks, it is desirable to predict missing links in KGs. Different approaches have been recently proposed for representation learning of KGs by embedding both entities and relations into a low-dimensional vector space aiming to predict unknown triples based on previously visited triples. According to how the triples will be treated independently or dependently, we divided the task of knowledge graph completion into conventional and graph neural network representation learning and we discuss them in more detail. In conventional approaches, each triple will be processed independently and in GNN-based approaches, triples also consider their local neighborhood.",
+      "venue": "Information",
+      "publishedAt": "2022-08-21",
+      "url": "https://doi.org/10.3390/info13080396",
+      "pdfUrl": "https://www.mdpi.com/2078-2489/13/8/396/pdf?version=1661395650",
+      "citations": 95,
+      "score": 0.0457,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214925718",
+      "title": "TSG Suggester: Tree-Structured Knowledge-Graph Retrieval for Troubleshooting Guide Recommendation in Cloud Incident Management",
+      "authors": [
+        "Shawn Pan",
+        "PavanUttej Ravva",
+        "Walt Williams",
+        "CJ Barberan",
+        "Nutan Sahoo",
+        "Ziran Min",
+        "David Gross",
+        "Irene Shaffer"
+      ],
+      "abstract": "On call engineers in large scale cloud services work under intense time pressure, yet locating the correct Troubleshooting Guide (TSG) for an incident remains a largely manual, keyword driven process, and prior empirical work finds that guide search consumes a substantial fraction of total mitigation time. We present TSG Suggester, a retrieval system that recommends relevant TSGs directly from an incident description. We evaluate five retrieval strategies: Text Only RAG, Image Augmented RAG, RAPTOR, Tree Structured Retrieval, and our proposed Tree + Knowledge Graph (Tree+KG), on 314 real world incidents spanning 112 unique TSGs drawn from 18 service teams on a production incident management system. Tree+KG converts each guide into a tree that preserves its native section hierarchy, attaches LLM generated problem abstractions to internal nodes to bridge the solution oriented language of guides and the problem oriented language of incidents, extracts a per guide entity knowledge graph, and fuses embedding similarity with entity level matching at query time. Tree+KG attains 54.78% Top 1 and 82.48% Top 5 accuracy, leading every baseline at every cutoff, with an 8.58 point Top 1 gain over text only RAG. Two findings are of independent interest. First, structural alignment dominates: methods that preserve or rebuild document structure outperform flat chunking where precise discrimination matters. Second, and contrary to our initial hypothesis, multimodal enrichment actively hurts. Captioning guide screenshots and injecting the captions costs 22.64 Top 5 points relative to the text only baseline because generic captions dilute embeddings rather than sharpen them. We report error analyses for both results and provide concrete deployment guidance.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-04",
+      "url": "https://doi.org/10.48550/arxiv.2609.35780",
+      "pdfUrl": "https://arxiv.org/pdf/2609.35780",
+      "citations": 0,
+      "score": 0.0456,
+      "titleHits": [
+        "cloud",
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386072236",
+      "title": "ProxyFormer: Proxy Alignment Assisted Point Cloud Completion with Missing Part Sensitive Transformer",
+      "authors": [
+        "Shanshan Li",
+        "Pan Gao",
+        "Xiaoyang Tan",
+        "Mingqiang Wei"
+      ],
+      "abstract": "Problems such as equipment defects or limited view-points will lead the captured point clouds to be incomplete. Therefore, recovering the complete point clouds from the partial ones plays an vital role in many practical tasks, and one of the keys lies in the prediction of the missing part. In this paper, we propose a novel point cloud completion approach namely ProxyFormer that divides point clouds into existing (input) and missing (to be predicted) parts and each part communicates information through its proxies. Specifically, we fuse information into point proxy via feature and position extractor, and generate features for missing point proxies from the features of existing point proxies. Then, in order to better perceive the position of missing points, we design a missing part sensitive transformer, which converts random normal distribution into reasonable position information, and uses proxy alignment to refine the missing proxies. It makes the predicted point proxies more sensitive to the features and positions of the missing part, and thus makes these proxies more suitable for subsequent coarse-to-fine processes. Experimental results show that our method outperforms state-of-the-art completion networks on several benchmark datasets and has the fastest inference speed.",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "publishedAt": "2023-06-01",
+      "url": "https://doi.org/10.1109/cvpr52729.2023.00913",
+      "pdfUrl": "",
+      "citations": 104,
+      "score": 0.0422,
+      "titleHits": [
+        "cloud",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2902559899",
+      "title": "Automatic Alignment of 3D Multi-Sensor Point Clouds",
+      "authors": [
+        "Ravi Ancil Persad"
+      ],
+      "abstract": "Automatic 3D point cloud alignment is a major research topic in photogrammetry, computer vision and computer graphics. In this research, two keypoint feature matching approaches have been developed and proposed for the automatic alignment of 3D point clouds, which have been acquired from different sensor platforms and are in different 3D conformal coordinate systems. \\nThe first proposed approach is based on 3D keypoint feature matching. First, surface curvature information is utilized for scale-invariant 3D keypoint extraction. Adaptive non-maxima suppression (ANMS) is then applied to retain the most distinct and well-distributed set of keypoints. Afterwards, every keypoint is characterized by a scale, rotation and translation invariant 3D surface descriptor, called the radial geodesic distance-slope histogram. Similar keypoints descriptors on the source and target datasets are then matched using bipartite graph matching, followed by a modified-RANSAC for outlier removal. \\nThe second proposed method is based on 2D keypoint matching performed on height map images of the 3D point clouds. Height map images are generated by projecting the 3D point clouds onto a planimetric plane. Afterwards, a multi-scale wavelet 2D keypoint detector with ANMS is proposed to extract keypoints on the height maps. Then, a scale, rotation and translation-invariant 2D descriptor referred to as the Gabor, Log-Polar-Rapid Transform descriptor is computed for all keypoints. Finally, source and target height map keypoint correspondences are determined using a bi-directional nearest neighbour matching, together with the modified-RANSAC for outlier removal. \\nEach method is assessed on multi-sensor, urban and non-urban 3D point cloud datasets. Results show that unlike the 3D-based method, the height map-based approach is able to align source and target datasets with differences in point density, point distribution and missing point data. Findings also show that the 3D-based method obtained lower transformation errors and a greater number of correspondences when the source and target have similar point characteristics. The 3D-based approach attained absolute mean alignment differences in the range of 0.23m to 2.81m, whereas the height map approach had a range from 0.17m to 1.21m. These differences meet the proximity requirements of the data characteristics and the further application of fine co-registration approaches.",
+      "venue": "YorkSpace (York University)",
+      "publishedAt": "2017-08-18",
+      "url": "http://hdl.handle.net/10315/34376",
+      "pdfUrl": "http://hdl.handle.net/10315/34376",
+      "citations": 0,
+      "score": 0.0417,
+      "titleHits": [
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4387596323",
+      "title": "What can knowledge graph alignment gain with Neuro-Symbolic learning approaches?",
+      "authors": [
+        "Pedro Giesteira Cotovio",
+        "Ernesto Jiménez-Ruiz",
+        "Cátia Pesquita"
+      ],
+      "abstract": "Knowledge Graphs (KG) are the backbone of many data-intensive applications since they can represent data coupled with its meaning and context. Aligning KGs across different domains and providers is necessary to afford a fuller and integrated representation. A severe limitation of current KG alignment (KGA) algorithms is that they fail to articulate logical thinking and reasoning with lexical, structural, and semantic data learning. Deep learning models are increasingly popular for KGA inspired by their good performance in other tasks, but they suffer from limitations in explainability, reasoning, and data efficiency. Hybrid neurosymbolic learning models hold the promise of integrating logical and data perspectives to produce high-quality alignments that are explainable and support validation through human-centric approaches. This paper examines the current state of the art in KGA and explores the potential for neurosymbolic integration, highlighting promising research directions for combining these fields.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-10-11",
+      "url": "https://doi.org/10.48550/arxiv.2310.07417",
+      "pdfUrl": "https://arxiv.org/pdf/2310.07417",
+      "citations": 0,
+      "score": 0.041,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215417302",
+      "title": "Multilingual Semantic Alignment in Labor Markets with Generative Language Models: From Taxonomic Classification to Knowledge Graph-Based Job-Candidate Alignment",
+      "authors": [
+        "Hamit Kavas"
+      ],
+      "abstract": "This thesis has been carried out in the context of the Industrial Doctorate Program in collaboration with Adevinta AS. It addresses the challenge of multilingual alignment between job postings and candidate CVs by integrating the multidimensional European Skills, Competences, Qualifications, and Occupations (ESCO) taxonomy with contextual languagemodel semantics in a production-oriented setting. Current approaches are hindered by the structural rigidity of static taxonomies, which struggle to capture emerging multidisciplinary roles, and the tendency of standard Language Models (LMs) to lack domain grounding. To address these challenges, this thesis develops a production-oriented framework that harmonizes the organizational rigor of the European Skills, Competences, Qualifications, and Occupations (ESCO) taxonomy with the contextual adaptability of Generative Language Models. The technical methodology is underpinned by a supervised classification architecture, using BERT and XLM-RoBERTa to map unstructured recruitment text to standardized ESCO occupations. This foundation is subsequently enhanced by a Retrieval-Augmented Generation (RAG) pipeline that injects specific ESCO definitions to ground the model and mitigate hallucinations. Augmenting this automated grounding, the system integrates a human-in-the-loop protocol that utilizes recruiter expertise to iteratively refine skill relevance. These components culminate in a Knowledge Graph framework, fine-tuned with multilingual embeddings to enable precise semantic alignment across Spanish, Italian, and English. Empirical evaluation utilizes unfiltered proprietary datasets to benchmark performance against the sparse, unstructured, and linguistically diverse nature of raw recruitment data, deliberately excluding surface-level metadata (e.g., location, education metrics) to isolate semantic competence. The research in the context of the thesis resulted in four high-profile publications. However, despite its advances, this research faces some limitations regarding the temporal evolution of skill requirements, the lack of native explainability features, and the absence of specific adaptations for cultural variations in skill interpretation.",
+      "venue": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
+      "publishedAt": "2026-01-30",
+      "url": "https://hdl.handle.net/10803/698412",
+      "pdfUrl": "https://www.tdx.cat/bitstream/10803/698412/1/TeZ%20%28HK%29.pdf",
+      "citations": 0,
+      "score": 0.0395,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4318148743",
+      "title": "Heterogeneous Domain Adaptation for IoT Intrusion Detection: A Geometric Graph Alignment Approach",
+      "authors": [
+        "Jiashu Wu",
+        "Hao Dai",
+        "Yang Wang",
+        "Kejiang Ye",
+        "Chengzhong Xu"
+      ],
+      "abstract": "Data scarcity hinders the usability of data-dependent algorithms when tackling IoT intrusion detection (IID). To address this, we utilize the data-rich network intrusion detection (NID) domain to facilitate more accurate intrusion detection for IID domains. In this article, a geometric graph alignment (GGA) approach is leveraged to mask the geometric heterogeneities between domains for better intrusion knowledge transfer. Specifically, each intrusion domain is formulated as a graph where vertices and edges represent intrusion categories and category-wise inter-relationships, respectively. The overall shape is preserved via a confused discriminator incapable to identify adjacency matrices between different intrusion domain graphs. A rotation avoidance mechanism and a center point matching mechanism are used to avoid graph misalignment due to rotation and symmetry, respectively. Besides, category-wise semantic knowledge is transferred to act as vertex-level alignment. To exploit the target data, a pseudo-label (PL) election mechanism that jointly considers network prediction, geometric property, and neighborhood information is used to produce fine-grained PL assignment. Upon aligning the intrusion graphs geometrically from different granularities, the transferred intrusion knowledge can boost IID performance. Comprehensive experiments on several intrusion data sets demonstrate state-of-the-art performance of the GGA approach and validate the usefulness of GGA-constituting components.",
+      "venue": "IEEE Internet of Things Journal",
+      "publishedAt": "2023-01-26",
+      "url": "https://doi.org/10.1109/jiot.2023.3239872",
+      "pdfUrl": "",
+      "citations": 40,
+      "score": 0.0393,
+      "titleHits": [
+        "graph",
+        "alignment"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391426565",
+      "title": "A systematic literature review of knowledge graph construction and application in education",
+      "authors": [
+        "Bilal Abu-Salih",
+        "Salihah Alotaibi"
+      ],
+      "abstract": "In the dynamic landscape of modern education, the search for improved pedagogical methods, enriched learning experiences, and empowered educators remains a perpetual pursuit. In recent years, a remarkable technological innovation has asserted its dominance in education: Knowledge Graphs (KGs). These structured representations of knowledge are increasingly proving to be indispensable tools, fostering advancements driven by the growing recognition of their essential role in enriching personalised learning, curriculum design, concept mapping, and educational content recommendation systems. In this paper, a systematic literature review (SLR) has been conducted to comprehensively examine KG construction methodologies and their applications across five key domains in education. In each examined study, we highlight the specific KG functionalities, knowledge extraction techniques, knowledge base characteristics, resource requirements, evaluation criteria, and limitations. This paper distinguishes itself by offering a broad overview of KGs in education, analyzing state-of-the-art methodologies, and identifying research gaps and limitations, paving the way for future advancements.",
+      "venue": "Heliyon",
+      "publishedAt": "2024-02-01",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e25383",
+      "pdfUrl": "",
+      "citations": 183,
+      "score": 0.0379,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401840653",
+      "title": "Federating cross-domain BIM-based knowledge graph",
+      "authors": [
+        "Wojciech Teclaw",
+        "James O’Donnel",
+        "Ville Kukkonen",
+        "Pieter Pauwels",
+        "Nathalie Labonnote",
+        "Eilif Hjelseth"
+      ],
+      "abstract": "Despite decades of the digitization of the construction industry, interoperability challenges prevail. One of which is the lack of sufficient integration between domain-specific BIM models. Therefore, the paper proposes a novel methodology for federating cross-domain BIM-based knowledge graphs. The approach leverages the integration of multiple models into a single knowledge graph, aiming to bridge the existing gaps in data exchange and enhance the semantic richness of building information models. Through a detailed exploration of existing data exchange mechanisms, popular ontologies, and schema limitations, this research addresses the interoperability dilemma. A practical demonstration, encapsulated in the “LBD-Online-Merge” demo application, validates the methodology's efficacy in real-world scenarios, illustrating its potential to revolutionize building operations management and data preparation for the operational phase of a building's lifecycle. This study significantly contributes to the academic and practical discourse by providing a robust framework for achieving a more integrated, intelligent building information management ecosystem, setting a new benchmark for future research and applications in constructing semantically rich digital twins of the built environment.",
+      "venue": "Advanced Engineering Informatics",
+      "publishedAt": "2024-08-24",
+      "url": "https://doi.org/10.1016/j.aei.2024.102770",
+      "pdfUrl": "",
+      "citations": 36,
+      "score": 0.0296,
+      "titleHits": [
+        "cross",
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3167537240",
+      "title": "Semantic Web and Knowledge Graphs for Industry 4.0",
+      "authors": [
+        "Muhammad Yahya",
+        "John G. Breslin",
+        "Muhammad Intizar Ali"
+      ],
+      "abstract": "In recent years, due to technological advancements, the concept of Industry 4.0 (I4.0) is gaining popularity, while presenting several technical challenges being tackled by both the industrial and academic research communities. Semantic Web including Knowledge Graphs is a promising technology that can play a significant role in realizing I4.0 implementations. This paper surveys the use of the Semantic Web and Knowledge Graphs for I4.0 from different perspectives such as managing information related to equipment maintenance, resource optimization, and the provision of on-time and on-demand production and services. Moreover, to solve the challenges of limited depth and expressiveness in the current ontologies, we have proposed an enhanced reference generalized ontological model (RGOM) based on Reference Architecture Model for I4.0 (RAMI 4.0). RGOM can facilitate a range of I4.0 concepts including improved asset monitoring, production enhancement, reconfiguration of resources, process optimizations, product orders and deliveries, and the life cycle of products. Our proposed RGOM can be used to generate a knowledge graph capable of providing answers in response to any real-time query.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2021-05-31",
+      "url": "https://doi.org/10.3390/app11115110",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/11/11/5110/pdf?version=1622538421",
+      "citations": 135,
+      "score": 0.0276,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3159316741",
+      "title": "Knowledge graph construction and application in geosciences: A review",
+      "authors": [
+        "Xiaogang Ma"
+      ],
+      "abstract": "Knowledge graph (KG) is a topic of great interests to geoscientists as it can be deployed throughout the data life cycle in data-intensive geoscience studies. Nevertheless, comparing with the large amounts of publications on machine learning applications in geosciences, summaries and reviews of geoscience KGs are still limited. The aim of this paper is to present a comprehensive review of KG construction and implementation in geosciences. It consists of four major parts: 1) concepts rele-vant to KG and approaches for KG construction, 2) KG application in data collection, curation, and service, 3) KG application in data analysis, and 4) challenges and trends of geoscience KG creation and application in the near future. For each of the first three parts, a list of concepts, exemplar stud-ies, and best practices are summarized. Those summaries are synthesized together in the challenge and trend analyses. As artificial intelligence and data science are thriving in geosciences, we hope this review of geoscience KGs can be of value to practitioners in data-intensive geoscience studies.",
+      "venue": "Computers & Geosciences",
+      "publishedAt": "2022-02-28",
+      "url": "https://doi.org/10.1016/j.cageo.2022.105082",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0098300422000450/pdf",
+      "citations": 164,
+      "score": 0.0212,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411467096",
+      "title": "LLM-augmented Knowledge Graphs for Cross-system Patient Record Reconciliation",
+      "authors": [
+        "Amala Arul Malar Umakanth"
+      ],
+      "abstract": "This article presents a novel approach to addressing patient record fragmentation across healthcare systems by integrating large language models (LLMs) with knowledge graphs. The fragmentation of health information presents significant challenges for care coordination, clinical decision-making, and data-driven healthcare initiatives. The hybrid architecture leverages the contextual reasoning capabilities of LLMs to interpret and reconcile semantically similar but structurally diverse clinical data elements across disparate electronic health record systems. The knowledge graph component provides a structured, queryable representation of patient information that preserves complex clinical relationships while supporting sophisticated entity resolution. This article moves beyond traditional demographic matching methods by incorporating clinical content awareness into the reconciliation process, enabling more accurate identification of patient records across institutional boundaries. Evaluation across multiple healthcare environments demonstrates substantial improvements in matching accuracy compared to conventional approaches, particularly for patients with complex medical histories. The article shows promise in reducing duplicate records, enhancing interoperability, and supporting unified care delivery through comprehensive longitudinal patient views. While implementation challenges remain, including privacy considerations and computational requirements, this article establishes a foundation for more intelligent and effective health information exchange that could significantly improve continuity of care and clinical workflow efficiency.",
+      "venue": "Technix International Journal for Engineering Research",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.56975/tijer.v12i6.158579",
+      "pdfUrl": "https://tijer.org/tijer/papers/TIJER2506204.pdf",
+      "citations": 1,
+      "score": 0.0177,
+      "titleHits": [
+        "cross",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401807469",
+      "title": "Construction of Knowledge Graphs: Current State and Challenges",
+      "authors": [
+        "Marvin Hofer",
+        "Daniel Obraczka",
+        "Alieh Saeedi",
+        "Hanna Köpcke",
+        "Erhard Rahm"
+      ],
+      "abstract": "With Knowledge Graphs (KGs) at the center of numerous applications such as recommender systems and question-answering, the need for generalized pipelines to construct and continuously update such KGs is increasing. While the individual steps that are necessary to create KGs from unstructured sources (e.g., text) and structured data sources (e.g., databases) are mostly well researched for their one-shot execution, their adoption for incremental KG updates and the interplay of the individual steps have hardly been investigated in a systematic manner so far. In this work, we first discuss the main graph models for KGs and introduce the major requirements for future KG construction pipelines. Next, we provide an overview of the necessary steps to build high-quality KGs, including cross-cutting topics such as metadata management, ontology development, and quality assurance. We then evaluate the state of the art of KG construction with respect to the introduced requirements for specific popular KGs, as well as some recent tools and strategies for KG construction. Finally, we identify areas in need of further research and improvement.",
+      "venue": "Information",
+      "publishedAt": "2024-08-22",
+      "url": "https://doi.org/10.3390/info15080509",
+      "pdfUrl": "https://www.mdpi.com/2078-2489/15/8/509/pdf?version=1724391830",
+      "citations": 121,
+      "score": 0.0177,
+      "titleHits": [
+        "knowledge"
+      ]
+    }
+  ]
+}

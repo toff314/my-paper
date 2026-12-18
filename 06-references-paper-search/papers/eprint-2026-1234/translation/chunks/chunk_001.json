@@ -1,0 +1,63 @@
+{
+ "chunk_id": 1,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p1_t12",
+   "type": "paragraph",
+   "text": "Proposed mitigations. Several techniques, many ad-hoc in nasystems, increasingly aim to provide the property of (optimistic) responsiveness [6, 21, 31, 41]. Roughly speaking, a protocol is respon- ture, have been proposed to deter timing games. As a general theme, sive if it can confirm transactions in time proportional to the actual these involve some mechanism to penalize the leader when a denetwork delay instead of a worst-case bound. Typically, these proto- layed proposal is detected by the protocol—a detailed comparison is cols are responsive under optimistic or “happy path” conditions (e.g., given in Section 1.2. The most concrete design among these penaltywhen the leader does not equivocate). In real network settings, the based approaches was put forth and analyzed in very recent work actual delay is typically much smaller on average than the worst- by Alpturer et al. [2]. However, we find that implementing their case bound—this means that by being able to adapt to network design requires strong assumptions and significant knowledge on conditions, responsive protocols can yield practical improvements part of the mechanism designer. This includes knowing how the in both protocol latency and throughput. It is not surprising that MEV increases with time, the exact distribution of peer-to-peer responsive designs underpin layer-1 blockchains like Aptos, Monad, network latency among consensus nodes, and assuming limited and Sui, and an upcoming upgrade on Solana. malicious behavior among parties tasked with detecting delayed While responsiveness has received significant attention in the proposals. As a result, major hurdles exist for practical deployment. consensus literature, minimal work has been done to understand Our approach: multiple competing leaders. We employ a difthe incentives behind it. This is despite common acknowledgment ferent approach to deter timing games—multiple competing leaders. that for blockchain systems in particular, significant monetary in- The intuition is simple: instead of designing a mechanism to detect centives can lead to timing games [11, 35] where block proposals are and penalize a single leader’s delayed proposal, we make multiple delayed on purpose, resulting in a potential loss of responsiveness. leaders compete with each other for rewards. Then, if one leader other who does not delay and therefore has its proposal confirmed.",
+   "zh": "已有的缓解方案。为遏制时序博弈，人们提出了多种技术，其中许多在现有系统中只是临时性做法。作为一个总体主题，这些方案都涉及某种机制：当协议检测到被延迟的提案时惩罚领导者——详细比较见第 1.2 节。这些基于惩罚的方法中最具体的设计，由 Alpturer 等人 [2] 在非常近期的研究中提出并分析。然而，我们发现实现他们的设计需要很强的假设，并且机制设计者必须掌握大量知识，包括知道 MEV 如何随时间增长、共识节点之间点对点网络时延的精确分布，以及假设负责检测延迟提案的各方只有有限的恶意行为。因此，实际部署存在重大障碍。与此同时，多项技术越来越旨在提供（乐观）响应性这一性质 [6, 21, 31, 41]。粗略地说，如果一个协议确认交易所需的时间与真实网络延迟成正比，而不是取决于最坏情况上界，那么它就是响应式的。通常，这些协议在乐观或“顺利路径”条件下（例如领导者不作 equivocate 时）是响应式的。在真实网络环境中，实际延迟平均而言通常远小于最坏情况上界——这意味着，通过适应网络条件，响应式协议可以在协议时延和吞吐量两方面带来实际改进。响应式设计支撑着 Aptos、Monad、Sui 等一层区块链以及 Solana 即将到来的升级，这并不令人意外。尽管响应性在共识文献中受到了大量关注，但理解其背后激励机制的工作却很少。尽管人们普遍承认，对区块链系统而言尤其如此：显著的货币激励可能导致时序博弈 [11, 35]——区块提案被故意延迟，从而造成响应性的潜在损失。我们的方法：多个相互竞争的领导者。我们采用一种不同的方法来遏制时序博弈——多个相互竞争的领导者。直觉很简单：与其设计一种机制来检测并惩罚单个领导者的延迟提案，不如让多个领导者为奖励而相互竞争。那么，如果某个领导者延迟，另一个不延迟的领导者便会胜出，其提案因此得到确认。"
+  },
+  {
+   "id": "p2_t1",
+   "type": "paragraph",
+   "text": "The incentives faced by leaders in this design resemble those faced by players in the Prisoner’s Dilemma, but with the game-theoretic forces pushing toward the optimal outcome (“propose early”) rather than the worse outcome (“delay”) from the system’s perspective.",
+   "zh": "该设计中领导者面临的激励，类似于囚徒困境中参与者面临的激励，只不过博弈论的力量将结果推向从系统角度看的最优结果（“尽早提案”），而不是更差的结果（“延迟”）。"
+  },
+  {
+   "id": "p2_t2",
+   "type": "paragraph",
+   "text": "While multi-leader designs have been considered previously for other goals like performance, censorship-resistance, and privacy, our work shows that they also have significant advantages in this new context of responsiveness. In particular, we design mechanisms to deter timing games even when MEV is unbounded and with minimal to no knowledge of the network latency. Our mechanism is also simpler—it requires no sophisticated detection of delays, no payments, and no stake held from leaders. We emphasize that this is in stark contrast with single-leader designs, for which we show that these components are necessary.",
+   "zh": "虽然此前已针对性能、抗审查和隐私等其他目标考虑过多领导者设计，但我们的工作表明，在响应性这一新背景下，它们也具有显著优势。特别地，我们设计的机制即使在 MEV 无界、且对网络时延几乎乃至完全未知的情况下，也能遏制时序博弈。我们的机制也更简单——它不需要复杂的延迟检测、不需要支付，也不需要领导者持有抵押。我们强调，这与单领导者设计形成鲜明对比；我们证明，对单领导者设计而言，这些组件是必要的。"
+  },
+  {
+   "id": "p2_t3",
+   "type": "heading",
+   "level": 2,
+   "text": "1.1 Our Results",
+   "zh": "1.1 我们的结果"
+  },
+  {
+   "id": "p2_t4",
+   "type": "paragraph",
+   "text": "In this work, we develop a framework for analyzing the incentives underlying responsiveness in consensus protocols. Broadly, we design responsive mechanisms, whose goal is to incentivize leaders to take the honest action of not delaying their proposals. While we focus on responsive consensus for exposition, we note that our results apply more broadly to deter delays, allowing us to capture even traditionally non-responsive protocols such as Ethereum. 1.1.1 Two-Choice Model (Section 3). We begin with a simplified model that still captures the qualitative nature of our general results.",
+   "zh": "在这项工作中，我们构建了一个用于分析共识协议中响应性背后激励的框架。总体而言，我们设计响应式机制，其目标是激励领导者采取不延迟其提案的诚实行动。虽然我们在阐述时聚焦于响应式共识，但我们指出，我们的结果更广泛地适用于遏制延迟，使我们甚至能够涵盖以太坊这类传统上非响应式的协议。1.1.1 二选一模型（第 3 节）。我们从一个简化模型开始，它仍能捕捉我们一般结果的定性本质。"
+  },
+  {
+   "id": "p2_t5",
+   "type": "paragraph",
+   "text": "As a starting point, consider a single leader for a given protocol round and suppose that it only has two choices for its action—it can either propose “early” (i.e., with no delay) or “late” (i.e., delay to capture more MEV). Our goal as the mechanism designer is to incentivize early proposal despite exogenous incentives (like MEV) to delay. Later, we also motivate our two-choice model by showing that it captures common practical scenarios (Section 4.2).",
+   "zh": "作为起点，考虑给定协议轮次中的单个领导者，并假设其行动只有两种选择——它可以“尽早”提案（即不延迟），也可以“较晚”提案（即延迟以获取更多 MEV）。作为机制设计者，我们的目标是在存在延迟的外生激励（如 MEV）的情况下激励尽早提案。随后，我们还通过展示该模型能够捕捉常见实际场景，来论证二选一模型的合理性（第 4.2 节）。"
+  },
+  {
+   "id": "p2_t6",
+   "type": "paragraph",
+   "text": "Formally, a leader’s utility U is the sum of three components—observable transaction fees (T), unobservable MEV (M), and reward/penalty (R) from the mechanism. R is the only lever available to the mechanism designer to incentivize responsiveness (i.e., early proposal) by ensuring that U(early) > U(late). We give our main results in this model below: Fee revenue does not affect responsiveness. We find that transaction fees do not affect responsiveness. Intuitively, since fees are observable, they can always be burned. As a consequence, early proposal can be incentivized even when the leader makes arbitrarily larger fee revenue from proposing late. Responsiveness in the presence of MEV requires detection.",
+   "zh": "形式上，领导者的效用 U 是三个组成部分之和——可观测的交易费用（T）、不可观测的 MEV（M），以及来自机制的奖励/惩罚（R）。R 是机制设计者唯一可用的杠杆，通过确保 U(early) > U(late) 来激励响应性（即尽早提案）。我们在该模型下的主要结果如下：费用收入不影响响应性。我们发现交易费用不影响响应性。直觉上，由于费用是可观测的，它们总可以被销毁。因此，即使领导者通过较晚提案获得任意更多的费用收入，也仍可激励尽早提案。存在 MEV 时的响应性需要检测。"
+  },
+  {
+   "id": "p2_t7",
+   "type": "paragraph",
+   "text": "On the other hand, even a slight presence of MEV, since it is unobservable, creates problems for responsiveness. In a setting where the protocol cannot detect the leader’s chosen action, Theorem 3.5 shows that even with arbitrarily small MEV, no mechanism can incentivize responsiveness. This already elucidates a significant barrier in the context of asynchronous consensus protocols that cannot rely on network-based detection of late proposals.",
+   "zh": "另一方面，即使只有少量 MEV，由于其不可观测，也会给响应性带来问题。在协议无法检测领导者所选行动的场景中，定理 3.5 表明，即使 MEV 任意小，也没有任何机制能够激励响应性。这已经揭示了异步共识协议背景下的一个重大障碍：这类协议无法依赖基于网络的延迟提案检测。"
+  },
+  {
+   "id": "p2_t8",
+   "type": "paragraph",
+   "text": "Even when the leader’s action can be fully detected, Theorem 3.4 shows that a responsive reward mechanism needs a budget of at least M(late) −M(early), i.e., the increase in MEV for late proposal.",
+   "zh": "即使可以完全检测领导者的行动，定理 3.4 表明，响应式奖励机制至少需要 M(late) − M(early) 的预算，即较晚提案所带来的 MEV 增量。"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+  "query": "LLM aggregator model combining outputs multiple models",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "arxiv",
+      "externalId": "2603.20975",
+      "title": "DiscoUQ: Structured Disagreement Analysis for Uncertainty Quantification in LLM Agent Ensembles",
+      "authors": [
+        "Bo Jiang"
+      ],
+      "abstract": "Multi-agent LLM systems, where multiple prompted instances of a language model independently answer questions, are increasingly used for complex reasoning tasks. However, existing methods for quantifying the uncertainty of their collective outputs rely on shallow voting statistics that discard the rich semantic information in agents' reasoning. We introduce DiscoUQ, a framework that extracts and leverages the structure of inter-agent disagreement -- both linguistic properties (evidence overlap, argument strength, divergence depth) and embedding geometry (cluster distances, dispersion, cohesion) -- to produce well-calibrated confidence estimates. We propose three methods of increasing complexity: DiscoUQ-LLM (logistic regression on LLM-extracted structure features), DiscoUQ-Embed (logistic regression on embedding geometry), and DiscoUQ-Learn (a neural network combining all features). Evaluated on four diverse benchmarks (StrategyQA, MMLU, TruthfulQA, ARC-Challenge) with a 5-agent system using Qwen3.5-27B, DiscoUQ-LLM achieves an average AUROC of 0.802, outperforming the best baseline (LLM Aggregator, 0.791) while being substantially better calibrated (ECE 0.036 vs. 0.098). The learned features generalize across benchmarks with near-zero performance degradation and provide the largest improvements where they are most needed: in the ambiguous \"weak disagreement\" tier where simple vote counting fails.",
+      "venue": "cs.CL cs.LG",
+      "publishedAt": "2026-03-21",
+      "url": "http://arxiv.org/abs/2603.20975v1",
+      "pdfUrl": "https://arxiv.org/pdf/2603.20975",
+      "citations": 0,
+      "score": 0.1239,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2610.39464",
+      "title": "Integrating Heterogeneous Echocardiography AI Outputs in Language Space: Learnable Late Fusion with a Supervised LLM",
+      "authors": [
+        "Ryo Takizawa",
+        "Tempei Kabayama",
+        "Chiemi Yamazaki",
+        "Shun Kitamura",
+        "Ryo Matsuoka",
+        "Yuta Ando",
+        "Satoshi Kodera",
+        "Norihiko Takeda"
+      ],
+      "abstract": "View- and target-specific echocardiography AI models capture useful but complementary information and may not achieve sufficient predictive performance in isolation. A learned ensemble is a natural way to combine these outputs, but heterogeneous models typically require each output to be converted into a binary decision, probability, confidence score, or fixed-length feature vector. We developed a supervised large language model (LLM)-based late-fusion module that directly aggregates view-specific predicted finding statements and predicted measurements in language space and learns a case-level fusion function. In patient-level three-fold cross-validation of 859 examinations from 646 patients, the proposed method integrated heterogeneous outputs within a single framework, performed comparably to the best-performing reference strategy evaluated, and outperformed a general-purpose LLM without task-specific training. These results suggest that a supervised LLM can combine multiple upstream models without model-specific output conversion or feature engineering that requires medical knowledge.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2026-10-29",
+      "url": "http://arxiv.org/abs/2610.39464v1",
+      "pdfUrl": "https://arxiv.org/pdf/2610.39464",
+      "citations": 0,
+      "score": 0.1067,
+      "titleHits": [
+        "llm",
+        "outputs"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.03014",
+      "title": "MOSAIC: Efficient Mixture-of-Agent Scheduling via Adaptive Aggregation and Inference Concurrency",
+      "authors": [
+        "Saptarshi Mitra",
+        "Yifan Zhang",
+        "Rachid Karami",
+        "Phyo Pyae Moe Aung",
+        "Nazmul Takbir",
+        "Sreetama Sarkar",
+        "Souvik Kundu",
+        "Sitao Huang"
+      ],
+      "abstract": "Mixture-of-Agents (MoA) systems improve reasoning accuracy by routing each query to multiple expert LLMs and aggregating their outputs. Efficiently executing this workload on limited GPU resources has bottlenecks. Skill-based routing creates skewed expert demand, and combining instruction-tuned LLMs with long-reasoning models results in extreme variability in generation lengths. Consequently, traditional scheduling strategies suffer from significant GPU idling and throughput collapse due to load imbalances. We present MOSAIC, a scheduling framework to accelerate MoA workloads. First, we formulate an Integer Linear Program (ILP) based scheduler that jointly optimizes expert placement and per-worker prompt assignment from offline-profiled costs, replicating reasoning experts across workers while pinning lightweight ones. Second, MOSAIC uses confidence-aware adaptive aggregation, leveraging inter-expert agreement to bypass the heavy final aggregator LLM for consensus queries. In our 4-GPU system, MOSAIC achieves up to 2.5x expert-stage, 4.23x aggregator-stage and 1.7~2.3x end-to-end speedups over the baseline scheduler, while matching accuracy within 0.1pp.",
+      "venue": "cs.LG cs.AR",
+      "publishedAt": "2026-06-02",
+      "url": "http://arxiv.org/abs/2606.03014v1",
+      "pdfUrl": "https://arxiv.org/pdf/2606.03014",
+      "citations": 0,
+      "score": 0.0976,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2210.02441",
+      "title": "Ask Me Anything: A simple strategy for prompting language models",
+      "authors": [
+        "Simran Arora",
+        "Avanika Narayan",
+        "Mayee F. Chen",
+        "Laurel Orr",
+        "Neel Guha",
+        "Kush Bhatia",
+        "Ines Chami",
+        "Frederic Sala",
+        "Christopher Ré"
+      ],
+      "abstract": "Large language models (LLMs) transfer well to new tasks out-of-the-box simply given a natural language prompt that demonstrates how to perform the task and no additional training. Prompting is a brittle process wherein small modifications to the prompt can cause large variations in the model predictions, and therefore significant effort is dedicated towards designing a painstakingly \"perfect prompt\" for a task. To mitigate the high degree of effort involved in prompt-design, we instead ask whether producing multiple effective, yet imperfect, prompts and aggregating them can lead to a high quality prompting strategy. Our observations motivate our proposed prompting method, ASK ME ANYTHING (AMA). We first develop an understanding of the effective prompt formats, finding that question-answering (QA) prompts, which encourage open-ended generation (\"Who went to the park?\") tend to outperform those that restrict the model outputs (\"John went to the park. Output True or False.\"). Our approach recursively uses the LLM itself to transform task inputs to the effective QA format. We apply the collected prompts to obtain several noisy votes for the input's true label. We find that the prompts can have very different accuracies and complex dependencies and thus propose to use weak supervision, a procedure for combining the noisy predictions, to produce the final predictions for the inputs. We evaluate AMA across open-source model families (e.g., EleutherAI, BLOOM, OPT, and T0) and model sizes (125M-175B parameters), demonstrating an average performance lift of 10.2% over the few-shot baseline. This simple strategy enables the open-source GPT-J-6B model to match and exceed the performance of few-shot GPT3-175B on 15 of 20 popular benchmarks. Averaged across these tasks, the GPT-J-6B model outperforms few-shot GPT3-175B. We release our code here: https://github.com/HazyResearch/ama_prompting",
+      "venue": "cs.CL",
+      "publishedAt": "2022-10-05",
+      "url": "http://arxiv.org/abs/2210.02441v3",
+      "pdfUrl": "https://arxiv.org/pdf/2210.02441",
+      "citations": 0,
+      "score": 0.0904,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415201218",
+      "title": "Harnessing Multiple Large Language Models: A Survey on LLM Ensemble",
+      "authors": [
+        "Zhijun Chen",
+        "J. Jenny Li",
+        "J. Jenny Li",
+        "Pengpeng Chen",
+        "Zhuoran Li",
+        "Kai Sun",
+        "Yuankai Luo",
+        "Qianren Mao",
+        "Ming Li",
+        "Likang Xiao",
+        "Dingqi Yang",
+        "Yikun Ban",
+        "Hailong Sun"
+      ],
+      "abstract": "LLM Ensemble---which involves the comprehensive use of multiple large language models (LLMs), each aimed at handling user queries during downstream inference, to benefit from their individual strengths---has gained substantial attention recently. The widespread availability of LLMs, coupled with their varying strengths and out-of-the-box usability, has profoundly advanced the field of LLM Ensemble. This paper presents the first systematic review of recent developments in LLM Ensemble. First, we introduce our taxonomy of LLM Ensemble and discuss several related research problems. Then, we provide a more in-depth classification of the methods under the broad categories of ``ensemble-before-inference, ensemble-during-inference, ensemble-after-inference'', and review relevant methods. Finally, we introduce related benchmarks and applications, summarize existing studies, and suggest future research directions. GitHub project link is: https://github.com/junchenzhi/Awesome-LLM-Ensemble.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.24963/ijcai.2026/867",
+      "pdfUrl": "https://www.ijcai.org/proceedings/2026/0867.pdf",
+      "citations": 7,
+      "score": 0.0745,
+      "titleHits": [
+        "llm",
+        "multiple",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409537475",
+      "title": "Offline Energy-Optimal LLM Serving: Workload-Based Energy Models for LLM Inference on Heterogeneous Systems",
+      "authors": [
+        "Grant Wilkins",
+        "Srinivasan Keshav",
+        "Richard Mortier"
+      ],
+      "abstract": "The rapid adoption of large language models (LLMs) has led to significant advances in natural language processing and text generation. However, the energy consumed through LLM model inference remains a major challenge for sustainable AI deployment. To address this problem, we model the workload-dependent energy consumption and runtime of LLM inference tasks on heterogeneous GPU-CPU systems. By conducting an extensive characterization study of several state-of-the-art LLMs and analyzing their energy and runtime behavior across different magnitudes of input prompts and output text, we develop accurate ( R 2 > 0.96) energy and runtime models for each LLM. We employ these models to explore an offline, energy-optimal LLM workload scheduling framework. Through a case study, we demonstrate the advantages of energy and accuracy aware scheduling compared to existing best practices.",
+      "venue": "ACM SIGEnergy Energy Informatics Review",
+      "publishedAt": "2024-12-01",
+      "url": "https://doi.org/10.1145/3727200.3727217",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3727200.3727217",
+      "citations": 33,
+      "score": 0.0699,
+      "titleHits": [
+        "llm",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214718130",
+      "title": "Is there a future for models in the LLM era?",
+      "authors": [
+        "Marco Calamo",
+        "Massimo Mecella",
+        "Monique Snoeck"
+      ],
+      "abstract": "In an era where software development is deeply tied with Large Language Models, does Model Driven Engineering (MDE) still make sense? This raises the question of the extent to which MDE can be successfully combined with an LLM approach to address the downsides of each approach separately. In this paper, we try to answer that question by investigating a central Research Question: Can Agents powered by Large Language Models improve code generated from UML diagrams and text specifications by Model Driven Engineering (MDE) tools? To investigate this problem, we developed a novel LLM-powered Multi-Agentic approach called ARTHUR (Architecture Refactoring Through Hybrid UML Reasoning), a framework that aims at combining the reliability of MDE and the ease of use of LLMs. ARTHUR is designed to refactor legacy Java code produced by traditional, rule-based, MDE code generators from UML diagrams. To asses the answer to our question, we have refactored the legacy code of several projects from our custom dataset crafted for this purpose. \\name{} which made it possible to add support for modern frameworks like Spring Boot, while ensuring compliance with Model-Based Testing techniques to verify that the code still corresponds to the initial model's specifications. We then measured the results obtained in terms of time and cost, passing test rate, and \\texttt{compile@k}, \\texttt{pass@k} and \\texttt{pass$^k$} metrics. We also observed the effect of generating code directly from the conceptual model without the refactoring. Our preliminary test results show that MDE could not be more far from retirement, after all.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2609.35281",
+      "pdfUrl": "https://arxiv.org/pdf/2609.35281",
+      "citations": 0,
+      "score": 0.0698,
+      "titleHits": [
+        "llm",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2504.10681",
+      "title": "EMAFusion: A Self-Optimizing System for Seamless LLM Selection and Integration",
+      "authors": [
+        "Soham Shah",
+        "Kumar Shridhar",
+        "Surojit Chatterjee",
+        "Souvik Sen"
+      ],
+      "abstract": "While recent advances in large language models (LLMs) have significantly enhanced performance across diverse natural language tasks, the high computational and financial costs associated with their deployment remain substantial barriers. Existing routing strategies partially alleviate this challenge by assigning queries to cheaper or specialized models, but they frequently rely on extensive labeled data or fragile task-specific heuristics. Conversely, fusion techniques aggregate multiple LLM outputs to boost accuracy and robustness, yet they often exacerbate cost and may reinforce shared biases. We introduce EMAFusion, a new framework that self-optimizes for seamless LLM selection and reliable execution for a given query. Specifically, EMAFusion integrates a taxonomy-based router for familiar query types, a learned router for ambiguous inputs, and a cascading approach that progressively escalates from cheaper to more expensive models based on multi-judge confidence evaluations. Through extensive evaluations, we find EMAFusion outperforms the best individual models by over 2.6 percentage points (94.3% vs. 91.7%), while being 4X cheaper than the average cost. EMAFusion further achieves a remarkable 17.1 percentage point improvement over models like GPT-4 at less than 1/20th the cost. Our combined routing approach delivers 94.3% accuracy compared to taxonomy-based (88.1%) and learned model predictor-based (91.7%) methods alone, demonstrating the effectiveness of our unified strategy. Finally, EMAFusion supports flexible cost-accuracy trade-offs, allowing users to balance their budgetary constraints and performance needs.",
+      "venue": "cs.CL",
+      "publishedAt": "2025-04-14",
+      "url": "http://arxiv.org/abs/2504.10681v1",
+      "pdfUrl": "https://arxiv.org/pdf/2504.10681",
+      "citations": 0,
+      "score": 0.0615,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390962670",
+      "title": "A Survey of Resource-efficient LLM and Multimodal Foundation Models",
+      "authors": [
+        "Mengwei Xu",
+        "Wangsong Yin",
+        "Dongqi Cai",
+        "Yi, Rongjie",
+        "Daliang Xu",
+        "Qipeng Wang",
+        "Bingyang Wu",
+        "Yihao Zhao",
+        "Chen Yang",
+        "Shihe Wang",
+        "Qiyang Zhang",
+        "Zhen-Yan Lu",
+        "Li Zhang",
+        "Shangguang Wang",
+        "Yuanchun Li",
+        "Yunxin Liu",
+        "Xin Jin",
+        "Xuanzhe Liu"
+      ],
+      "abstract": "Large foundation models, including large language models (LLMs), vision transformers (ViTs), diffusion, and LLM-based multimodal models, are revolutionizing the entire machine learning lifecycle, from training to deployment. However, the substantial advancements in versatility and performance these models offer come at a significant cost in terms of hardware resources. To support the growth of these large models in a scalable and environmentally sustainable way, there has been a considerable focus on developing resource-efficient strategies. This survey delves into the critical importance of such research, examining both algorithmic and systemic aspects. It offers a comprehensive analysis and valuable insights gleaned from existing literature, encompassing a broad array of topics from cutting-edge model architectures and training/serving algorithms to practical system designs and implementations. The goal of this survey is to provide an overarching understanding of how current approaches are tackling the resource challenges posed by large foundation models and to potentially inspire future breakthroughs in this field.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-01-16",
+      "url": "https://doi.org/10.48550/arxiv.2401.08092",
+      "pdfUrl": "https://arxiv.org/pdf/2401.08092",
+      "citations": 44,
+      "score": 0.0587,
+      "titleHits": [
+        "llm",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2608.03535",
+      "title": "CodeAssay: A Multi-Metric Benchmark with Audited Ground Truth for LLM Code Generation",
+      "authors": [
+        "Shahbaz Siddeeq",
+        "Muhammad Waseem",
+        "Umar Subhan Malhi",
+        "Pekka Abrahamsson"
+      ],
+      "abstract": "Large Language Models are increasingly evaluated for code generation using test-based benchmarks. The validity of such evaluations depends on the reliability of their references and tests, while test-based correctness captures only part of the observable properties of generated code. We present CodeAssay, a taxonomy-first benchmark of 185 Python tasks across ten software-engineering categories. It combines audited ground truth, public tests for generation and repair, hidden tests for grading, mutation-based test-suite validation, and selected code-property measures. Regrading fixed model outputs after the audit changed 170 of 1,890 correctness labels (9.0%) and increased the measured best-to-worst model spread from 11.9 to 23.7 percentage points, although aggregate correctness remained nearly unchanged. The complete and hidden test suites achieved mutation scores of 82.6% and 74.8%, respectively. Across seven proprietary LLMs, standard-prompt correctness ranged from 77.3% to 98.9%, with significant differences in 12 of 21 model pairs. On the 120 tasks solved by all 14 model-prompt configurations, no model performed best across all selected code properties. A security-focused prompt produced no significant change in correctness or consistent reduction in the selected static-analysis findings, while increasing program length and cyclomatic complexity across all models. These findings show that reliable evaluation of LLM-generated code requires validated ground truth, protected tests, and multiple explicitly interpreted measures. CodeAssay provides a reproducible basis for evidence-based model evaluation in AI-augmented software development.",
+      "venue": "cs.SE",
+      "publishedAt": "2026-08-04",
+      "url": "http://arxiv.org/abs/2608.03535v2",
+      "pdfUrl": "https://arxiv.org/pdf/2608.03535",
+      "citations": 0,
+      "score": 0.0571,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133245307",
+      "title": "LLM-Pruner: On the Structural Pruning of Large Language Models",
+      "authors": [
+        "Xinyin Ma",
+        "Gongfan Fang",
+        "Xinchao Wang"
+      ],
+      "abstract": "Large language models (LLMs) have shown remarkable capabilities in language understanding and generation. However, such impressive capability typically comes with a substantial model size, which presents significant challenges in both the deployment, inference, and training stages. With LLM being a general-purpose task solver, we explore its compression in a task-agnostic manner, which aims to preserve the multi-task solving and language generation ability of the original LLM. One challenge to achieving this is the enormous size of the training corpus of LLM, which makes both data transfer and model post-training over-burdensome. Thus, we tackle the compression of LLMs within the bound of two constraints: being task-agnostic and minimizing the reliance on the original training dataset. Our method, named LLM-Pruner, adopts structural pruning that selectively removes non-critical coupled structures based on gradient information, maximally preserving the majority of the LLM's functionality. To this end, the performance of pruned models can be efficiently recovered through tuning techniques, LoRA, in merely 3 hours, requiring only 50K data. We validate the LLM-Pruner on three LLMs, including LLaMA, Vicuna, and ChatGLM, and demonstrate that the compressed models still exhibit satisfactory capabilities in zero-shot classification and generation. The code is available at: https://github.com/horseee/LLM-Pruner",
+      "venue": "neural information processing systems",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.52202/075280-0950",
+      "pdfUrl": "",
+      "citations": 224,
+      "score": 0.0537,
+      "titleHits": [
+        "llm",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2603.25176",
+      "title": "Prompt Attack Detection with LLM-as-a-Judge and Mixture-of-Models",
+      "authors": [
+        "Hieu Xuan Le",
+        "Benjamin Goh",
+        "Quy Anh Tang"
+      ],
+      "abstract": "Prompt attacks, including jailbreaks and prompt injections, pose a critical security risk to Large Language Model (LLM) systems. In production, guardrails must mitigate these attacks under strict low-latency constraints, resulting in a deployment gap in which lightweight classifiers and rule-based systems struggle to generalize under distribution shift, while high-capacity LLM-based judges remain too slow or costly for live enforcement. In this work, we examine whether lightweight, general-purpose LLMs can reliably serve as security judges under real-world production constraints. Through careful prompt and output design, lightweight LLMs are guided through a structured reasoning process involving explicit intent decomposition, safety-signal verification, harm assessment, and self-reflection. We evaluate our method on a curated dataset combining benign queries from real-world chatbots with adversarial prompts generated via automated red teaming (ART), covering diverse and evolving patterns. Our results show that general-purpose LLMs, such as gemini-2.0-flash-lite-001, can serve as effective low-latency judges for live guardrails. This configuration is currently deployed in production as a centralized guardrail service for public service chatbots in Singapore. We additionally evaluate a Mixture-of-Models (MoM) setting to assess whether aggregating multiple LLM judges improves prompt-attack detection performance relative to single-model judges, with only modest gains observed.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-03-26",
+      "url": "http://arxiv.org/abs/2603.25176v1",
+      "pdfUrl": "https://arxiv.org/pdf/2603.25176",
+      "citations": 0,
+      "score": 0.0528,
+      "titleHits": [
+        "llm",
+        "models"
+      ]
+    }
+  ]
+}

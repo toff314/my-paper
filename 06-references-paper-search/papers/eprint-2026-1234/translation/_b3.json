@@ -1,0 +1,58 @@
+[
+ {
+  "id": "p15_t32",
+  "text": "we provide some helpful setup. Next, we establish existence of the Nash equilibrium at ®0. Finally, we prove uniqueness."
+ },
+ {
+  "id": "p15_t33",
+  "text": "Setup We start by defining two useful functions, 𝑃(Δ) and 𝑄(Δ) as"
+ },
+ {
+  "id": "p15_t35",
+  "text": "Let 𝑃(Δ) denote the probability that a player (WLG, player 1) with delay Δ beats 𝐾−1 others who each play 0. In other words, this is the event that 𝜓𝑖> Δ +𝜓1 for all 𝑖≠1. It is easy to see that"
+ },
+ {
+  "id": "p15_t38",
+  "text": "Let 𝑄(Δ) denote the probability that player 1 with delay 0 beats 𝐾−1 others who play Δ. In other words, this is the event that𝜓1 < Δ +𝜓𝑖for all 𝑖≠1. It is easy to see that"
+ },
+ {
+  "id": "p15_t41",
+  "text": "Next, our goal is to bound 𝑃(Δ) and 𝑄(Δ) using the hazard rate."
+ },
+ {
+  "id": "p15_t42",
+  "text": "First, observe that for all 𝑥, Δ ≥0:"
+ },
+ {
+  "id": "p15_t46",
+  "text": "since ℎ(𝑦) ≥𝑐Ψ for all 𝑦. Now, we can bound 𝑃(Δ) using this as"
+ },
+ {
+  "id": "p15_t50",
+  "text": "For 𝑄(Δ), we proceed as follows: let 𝑍be the minimum of 𝜓𝑗≠1."
+ },
+ {
+  "id": "p15_t51",
+  "text": "Then, using the bound on 𝐹, we get"
+ },
+ {
+  "id": "p15_t54",
+  "text": "therefore uniform on [0, 1]. Further, since 𝐹is non-increasing, we have 𝐹(𝑍) = 𝐹(min𝑗≠1𝜓𝑗) = max𝑗≠1 𝐹(𝜓𝑗) (i.e., the maximum of𝐾−1 i.i.d uniform random variables). In other words, we have E[𝐹(𝑍)] = (𝐾−1)/𝐾allowing us to bound"
+ },
+ {
+  "id": "p15_t57",
+  "text": "With this setup, we are now ready to proceed with showing responsiveness under specific constraints on 𝑃(Δ) and 𝑄(Δ). We will use the reward function R(𝑡) such that it gives −𝑡+ 𝜀to the"
+ },
+ {
+  "id": "p15_t58",
+  "text": "winning (i.e., earliest arriving) leader, and 0 to everyone else."
+ },
+ {
+  "id": "p16_t2",
+  "text": "Rewriting given MEV condition"
+ },
+ {
+  "id": "p16_t35",
+  "text": "Uniqueness Our next goal is to show that this honest strategy ®0 is a unique pure Nash equilibrium. For this, consider any symmetric profile®a = ®Δ∗= (Δ∗, · · · , Δ∗) with Δ∗≠0. By symmetry, each player wins with probability 1/𝐾, so the equilibrium utility is eM(Δ∗)/𝐾. While this will be larger than eM(0)/𝐾(i.e., the utility in ®0), we show that players will want to deviate from ®Δ∗, making it not an equilibrium."
+ }
+]

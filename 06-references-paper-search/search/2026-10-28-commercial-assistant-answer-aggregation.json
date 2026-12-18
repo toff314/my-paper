@@ -1,0 +1,505 @@
+{
+  "query": "commercial assistant answer aggregation reliability",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W1903911011",
+      "title": "Scoping study on trends in the economic value of electricity reliability to the U.S. economy",
+      "authors": [
+        "CA (United States) Lawrence Berkeley Lab.",
+        "Joseph H. Eto",
+        "USDOE Assistant Secretary for Energy Efficiency and Renewable Energy (US)",
+        "Jonathan Koomey",
+        "Bryan Lehman",
+        "Nathan Martin",
+        "Mills, Evan, Chen, Allan",
+        "Carrie A. Webber",
+        "Ernst Worrell"
+      ],
+      "abstract": "During the past three years, working with more than 150 organizations representing public and private stakeholders, EPRI has developed the Electricity Technology Roadmap. The Roadmap identifies several major strategic challenges that must be successfully addressed to ensure a sustainable future in which electricity continues to play an important role in economic growth. Articulation of these anticipated trends and challenges requires a detailed understanding of the role and importance of reliable electricity in different sectors of the economy. This report is intended to contribute to that understanding by analyzing key aspects of trends in the economic value of electricity reliability in the U.S. economy. We first present a review of recent literature on electricity reliability costs. Next, we describe three distinct end-use approaches for tracking trends in reliability needs: (1) an analysis of the electricity-use requirements of office equipment in different commercial sectors; (2) an examination of the use of aggregate statistical indicators of industrial electricity use and economic activity to identify high reliability-requirement customer market segments; and (3) a case study of cleanrooms, which is a cross-cutting market segment known to have high reliability requirements. Finally, we present insurance industry perspectives on electricity reliability as an example of a financial tool for addressing customers' reliability needs.",
+      "venue": "Electricity Electricity market",
+      "publishedAt": "2001-06-01",
+      "url": "https://doi.org/10.2172/787133",
+      "pdfUrl": "https://www.osti.gov/servlets/purl/787133",
+      "citations": 47,
+      "score": 0.1499,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2785018844",
+      "title": "A framework for generating informative answers for Question Answering systems",
+      "authors": [
+        "Arangalage Rivindu Prasanga Perera"
+      ],
+      "abstract": "Recent trends in Question Answering (QA) systems have led to a proliferation of studies which have focused on building advanced QA systems which are able to compete with the QA ability of humans. To this effect, a large number of these systems have shifted to Question Answering over Linked Data (QALD). The use of Linked Data as the basis of knowledge representation by the QA systems has led to noticeable improvements in both recall and precision compared to the conventional, unstructured text based systems. However, answers from these systems are still not able to mimic human generated answers, which has been an ambition for Artificial Intelligence (AI) researchers for more than a decade. One of the two main reasons for the \"machine feel\" of the answers has been the inability of QA systems to present the answer as a fully constructed, natural language sentence. The second reason is that humans generally answer a question with elaboration containing additional contextual information, apart from the specific answer to the question. This aspect has been especially challenging for QA systems as it is difficult to source the contextual information, rank them and then formulate the information as multiple sentences in a form that emanates human generated text. Previous research has investigated answer presentation by summarizing unstructured text, selecting contextual information from a closed domain ontology, and using cooperative and user tailored answers, however, these studies have not dealt with the generation of an answer in natural language with additional contextual information. This thesis describes a framework, RealText, which presents an answer from a QA system in a natural language form, together with extraneous contextual information. This answer, referred hereafter as informative answer, comprises a sentence which presents the answer as a natural language sentence, and in addition, contains an elaboration of the entities contained in both the question and the answer. The information required to generate the elaborations was retrieved from DBpedia, which is an open domain Linked Data resource and is considered to be the nucleus for the ever-growing Linked Data cloud. Linked Data is represented in a structured form as a triple, and this enables the required information to be selected for the identified entities with no ambiguity compared to the use of unstructured text summarization which is prone to a high level of ambiguity. With the current rate of growth, Linked Data is set to become much more prevalent which will mean development of a lot more of Linked Data resources getting linked to DBpedia, thus making it a central hub for the Linked Data cloud. This would put architectures that use DBpedia as the knowledge source at an advantage. The generation of an elaboration paragraph based on structured information contained in the triples requires several steps. The triples firstly need to be lexicalized, which involves transformation of the individual triples into basic stand-alone sentences. These sentences then need to be further enhanced and meshed into a paragraph using linguistic tasks such as aggregation and referral expression generation. The RealText framework integrates these linguistic processes as used by humans to generate a paragraph consisting of multiple sentences. Additionally, the framework implements realization functions and inferences on gender, ontology class of an entity, inter alia, to further enhance the text to make it more akin to human generated text. We used the QALD evaluation campaign dataset which contains the question, the query, and the answer as the source data. Since we were working in the final answer presentation stage, extraction of the answer was out of the scope for this project. Additionally, the framework uses all of the triples associated with a given entity, hence does not focus on ranking triples. The list of triples used in the contextual information generation is provided by DBpedia which is the structured version of Wikipedia. The evaluation of research of this nature is challenging for two reasons; firstly there is no benchmark data available and secondly evaluation of natural text can only be done accurately by human evaluators which is expensive, both in terms of money and time. We evaluated the RealText framework based on three criteria; readability, accuracy, and informativeness. Measurement of these criteria is highly subjective and difficult to measure as definite scientific variables. It is far more challenging to implement automated systems to measure these criteria. To validate this research, we principally used human participants to evaluate the \"naturalness\" of the generated text under a condition in which the inter-annotator agreement was computed to make sure that there was a minimum threshold of agreement between the participants. In addition, we also investigated several automated metrics to see if anyone of them could correlate with the human evaluations. The results showed that more than 95% of the generated answers achieved an average rating above three out of five for all of the criteria. Furthermore, 39.02% of the generated answers achieved an average rating above four for the readability criteria, while the value for accuracy and informativeness were in the vicinity of 66%. Further, the investigation into the automated metrics showed that none of the metrics correlated with the human evaluations. In summary, this thesis presents a framework that would be able to generate multi sentence \"natural text\" based on a given set of entities by extracting the information from a linked data knowledge base such as DBpedia. The framework being presented is robust enough to be able to generate text for any given set of entities, hence would be extendable to any natural language generation task, such as description text generation for kiosks, dialogue systems for Intelligent Personal Assistants (IPA), patient summary generation in eHealth, and narrative generation in eLearning applications.",
+      "venue": "Tuwhera (Auckland University of Technology)",
+      "publishedAt": "2018-01-01",
+      "url": "https://hdl.handle.net/10292/11128",
+      "pdfUrl": "https://openrepository.aut.ac.nz/bitstreams/aac14ce0-13e3-4b08-b6a9-6d1802f49a6d/download",
+      "citations": 1,
+      "score": 0.1265,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128510489",
+      "title": "GISA: A Benchmark for General Information-Seeking Assistant",
+      "authors": [
+        "Yutao Zhu",
+        "Xingshuo Zhang",
+        "Maosen Zhang",
+        "Jiajie Jin",
+        "Liancheng Zhang",
+        "Xiaoshuai Song",
+        "Kangzhi Zhao",
+        "Wencong Zeng",
+        "Ruiming Tang",
+        "Han Li",
+        "Ji-Rong Wen",
+        "Zhicheng Dou"
+      ],
+      "abstract": "The advancement of large language models (LLMs) has significantly accelerated the development of search agents capable of autonomously gathering information through multi-turn web interactions. Various benchmarks have been proposed to evaluate such agents. However, existing benchmarks often construct queries backward from answers, producing unnatural tasks misaligned with real-world needs. Moreover, these benchmarks tend to focus on either locating specific information or aggregating information from multiple sources, while relying on static answer sets prone to data contamination. To bridge these gaps, we introduce GISA, a benchmark for General Information-Seeking Assistants comprising 373 human-crafted queries that reflect authentic information-seeking scenarios. GISA features four structured answer formats (item, set, list, and table), enabling deterministic evaluation. It integrates both deep reasoning and broad information aggregation within unified tasks, and includes a live subset with periodically updated answers to resist memorization. Notably, GISA provides complete human search trajectories for every query, offering gold-standard references for process-level supervision and imitation learning. Experiments on mainstream LLMs and commercial search products reveal that even the best-performing model achieves only 19.30\\% exact match score, with performance notably degrading on tasks requiring complex planning and comprehensive information gathering. These findings highlight substantial room for future improvement.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-09",
+      "url": "https://doi.org/10.48550/arxiv.2602.08543",
+      "pdfUrl": "https://arxiv.org/pdf/2602.08543",
+      "citations": 0,
+      "score": 0.1194,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W140731186",
+      "title": "Managing the uncertainty aspect of reliability in an iterative product development process",
+      "authors": [
+        "N. Ganesh"
+      ],
+      "abstract": "Ph.D",
+      "venue": "TU/e Research Portal",
+      "publishedAt": "2009-01-01",
+      "url": "https://doi.org/10.6100/ir653953",
+      "pdfUrl": "https://research.tue.nl/nl/publications/18381b0a-455d-49b1-8323-f68d3d81fb35",
+      "citations": 1,
+      "score": 0.105,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2404477748",
+      "title": "Telling secondhand stories : news aggregation and the production of journalistic knowledge",
+      "authors": [
+        "Mark Coddington"
+      ],
+      "abstract": "",
+      "venue": "Texas ScholarWorks (Texas Digital Library)",
+      "publishedAt": "2015-01-01",
+      "url": "https://doi.org/10.15781/t27k7r",
+      "pdfUrl": "http://hdl.handle.net/2152/32174",
+      "citations": 33,
+      "score": 0.0854,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7110551304",
+      "title": "Enhancing data exploration through a pragmatic voice assistant",
+      "authors": [
+        "Tabalba, Roderick"
+      ],
+      "abstract": "Ph.D.",
+      "venue": "ScholarSpace (University of Hawaii at Manoa)",
+      "publishedAt": "2024-01-01",
+      "url": "https://hdl.handle.net/10125/110974",
+      "pdfUrl": "https://scholarspace.manoa.hawaii.edu/bitstreams/14df528d-8048-4291-b08f-c6bd80217a59/download",
+      "citations": 0,
+      "score": 0.0695,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220820580",
+      "title": "Towards new notions of reliability for smart homes",
+      "authors": [
+        "Rui Yang"
+      ],
+      "abstract": "Submission published under a 24 month embargo labeled 'U of I Access', the embargo will last until 2024-05-01",
+      "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+      "publishedAt": "2022-04-19",
+      "url": "https://hdl.handle.net/2142/115561",
+      "pdfUrl": "https://www.ideals.illinois.edu/items/124745/bitstreams/409952/data.pdf",
+      "citations": 0,
+      "score": 0.0582,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3122810640",
+      "title": "Practical Challenges of Virtual Assistants and Voice Interfaces in Industrial Applications",
+      "authors": [
+        "Marco Gärtler",
+        "Benedikt Schmidt"
+      ],
+      "abstract": "Virtual assistant systems promise ubiquitous and simple access to information, applications and physical appliances. Their foundation on intent-oriented queries and support of natural language makes them an ideal tool for human-centric application. The general approach to build such systems as well as the main building blocks are well-understood and offered as off-the-shelf components. While there are prominent examples in the service sector, other sectors such as the manufacturing and process industries have nothing comparable. We investigate the practical challenges to build a virtual assistant using a representative and simplified case from the domain of knowledge retrieval. A qualitative study reveals two major obstacles: Firstly, a high level of expectations from users and, secondly, a disproportional amount of effort to get all details and having a robust system. Overall, implementing a virtual assistant for an industrial application is technical feasible, yet requires significant effort and understanding of the target audience.",
+      "venue": "Hawaii International Conference on System Sciences (HICSS)",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.24251/hicss.2021.494",
+      "pdfUrl": "http://scholarspace.manoa.hawaii.edu/bitstream/10125/71111/1/0400.pdf",
+      "citations": 16,
+      "score": 0.0487,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7208607235",
+      "title": "Designing Privacy-Preserving Smart Home Assistants with Small Language Models",
+      "authors": [
+        "Ziqi Yin"
+      ],
+      "abstract": "Large Language Models (LLMs) offer powerful capabilities for natural language understanding, enabling more intelligent smart home assistants.However, existing systems often rely on cloudbased LLMs, raising concerns around user privacy and system dependency on external connectivity.In this work, we present Harmony, a privacy-preserving and robust smart home assistant powered by the locally deployable Llama3-8B model.Beyond protecting user data, Harmony also addresses reliability challenges of smaller models, such as hallucination and instruction misinterpretation, through structured prompting and modular agent design.Experimental results in both virtual environments and user studies demonstrate that Harmony achieves performance comparable to that of GPT-4-based systems, while enabling offline, proactive, and personalized smart home interactions.",
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "publishedAt": "2026-03-15",
+      "url": "https://waseda.repo.nii.ac.jp/records/2007513",
+      "pdfUrl": "https://waseda.repo.nii.ac.jp/record/2007513/files/t5124F011.pdf",
+      "citations": 0,
+      "score": 0.0409,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213464846",
+      "title": "RASS - An AI-Powered Research Assistant for Knowledge Synthesis",
+      "authors": [
+        "Ceresa Mario",
+        "Meersmans Karen",
+        "SPADARO Nicholas",
+        "Zani Alessandro"
+      ],
+      "abstract": "In today's era of information overload, the sheer volume of available data poses a significant challenge to effective knowledge management. The ability to synthesise knowledge from diverse sources in a timely manner, including academic, news, and web content, is crucial for informed decision-making. However, the complexity and scale of modern information ecosystems render manual synthesis increasingly impractical. Artificial intelligence (AI) offers a promising solution to this problem, enabling the automated synthesis of knowledge and facilitating more efficient information gathering. Many agentic tools are available today, but most focus on full automation, while in most cases scientist prefer a setup where they can intervene and steer the system instead of being passive users. We believe that this human-in-the-loop approach can contribute to user trust, accuracy and factuality. Furthermore, reliability and accuracy of AI-powered knowledge synthesis tools depend on rigorous validation and evaluation which are not publicly available so far. To address these challenges, we present the Research ASSistant (RASS), an AI-powered prototype designed to support fast literature reviews currently in experimental use in the Joint Research Centre. We detail its development and capabilities and describe a tailored validation that may be of use for assessing AI-based knowledge synthesis systems in general. The framework operates across three levels, process, retrospective, and usability, and evaluates six dimensions: technical performance, content quality, domain relevance, methodological rigor, usability, and integration. Our findings underscore the transformative potential of AI in supporting knowledge synthesis while highlighting the critical importance of rigorous, multidimensional validation to ensure the quality, relevance, and trustworthiness of AI-generated outputs.",
+      "venue": "Joint Research Centre (European Commission)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2760/0363450",
+      "pdfUrl": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146034/JRC146034_01.pdf",
+      "citations": 0,
+      "score": 0.0384,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412595718",
+      "title": "NOVA: A Retrieval-Augmented Generation Assistant in Spanish for Parallel Computing Education with Large Language Models",
+      "authors": [
+        "Gabriel A. León-Paredes",
+        "Luis A. Alba-Narváez",
+        "Kelly D. Paltin-Guzmán"
+      ],
+      "abstract": "This work presents the development of NOVA, an educational virtual assistant designed for the Parallel Computing course, built using a Retrieval-Augmented Generation (RAG) architecture combined with Large Language Models (LLMs). The assistant operates entirely in Spanish, supporting native-language learning and increasing accessibility for students in Latin American academic settings. It integrates vector and relational databases to provide an interactive, personalized learning experience that supports the understanding of complex technical concepts. Its core functionalities include the automatic generation of questions and answers, quizzes, and practical guides, all tailored to promote autonomous learning. NOVA was deployed in an academic setting at Universidad Politécnica Salesiana. Its modular architecture includes five components: a relational database for logging, a vector database for semantic retrieval, a FastAPI backend for managing logic, a Next.js frontend for user interaction, and an integration server for workflow automation. The system uses the GPT-4o mini model to generate context-aware, pedagogically aligned responses. To evaluate its effectiveness, a test suite of 100 academic tasks was executed—55 question-and-answer prompts, 25 practical guides, and 20 quizzes. NOVA achieved a 92% excellence rating, a 21-second average response time, and 72% retrieval coverage, confirming its potential as a reliable AI-driven tool for enhancing technical education.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2025-07-23",
+      "url": "https://doi.org/10.3390/app15158175",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/15/15/8175/pdf?version=1753263499",
+      "citations": 4,
+      "score": 0.036,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2260560161",
+      "title": "The Damage Index: An aggregation tool for usability problem prioritisation.",
+      "authors": [
+        "Gavin Sim",
+        "Janet C. Read"
+      ],
+      "abstract": "The aggregation of usability problems is an integral part of a usability evaluation. Numerous problems can be revealed and given that there are usually limited resources for fixing or redesigning the system then prioritisation of the problem set is essential. This paper examines the prioritisation of usability problems from a single heuristic evaluation and multiple heuristic evaluations of Questionmark Perception, a computer assisted assessment application widely used within educational institutions. Two different methods for prioritisation are critiqued; one based on the severity ratings alone and the other on a Damage Index formula proposed by the authors. The results highlight the difference in ranking of problems dependent upon the approach taken. The Damage Index offers a method of systematically prioritising the usability problems in a repeatable way, removing subjectivity from this process, therefore offering improvements over just the reliance upon the severity ratings alone.",
+      "venue": "Electronic workshops in computing",
+      "publishedAt": "2010-01-01",
+      "url": "https://doi.org/10.14236/ewic/hci2010.9",
+      "pdfUrl": "https://www.scienceopen.com/document_file/38fd8583-4720-40e2-a3cc-af9ed3075bbb/ScienceOpen/054_Sim.pdf",
+      "citations": 2,
+      "score": 0.0351,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2983196005",
+      "title": "Daphne: A Virtual Assistant for Designing Earth Observation Distributed Spacecraft Missions",
+      "authors": [
+        "Antoni Virós Martin",
+        "Daniel Selva"
+      ],
+      "abstract": "This article describes Daphne, a virtual assistant for designing Earth observation distributed spacecraft missions. It is, to the best of our knowledge, the first virtual assistant for such application. The article provides a thorough description of Daphne, including its question answering system and the main features we have implemented to help system engineers design distributed spacecraft missions. In addition, the article describes a study performed at NASA's Jet Propulsion Laboratory (JPL) to assess the usefulness of Daphne in this use case. The study was conducted with N = 9 subjects from JPL, who were asked to work on a mission design task with two versions of Daphne, one that was fully featured implementing the cognitive assistance functions, and one that only had the features one would find in a traditional design space exploration tool. After the task, they filled out a standard user experience survey, completed a test to assess how much they learned about the task, and were asked a number of questions in a semi-structured exit interview. Results of the study suggest that Daphne can help improve performance during system design tasks compared to traditional tools, while keeping the system usable. However, the study also raises some concerns with respect to a potential reduction in human learning due to the use of the cognitive assistant. The article ends with a list of suggestions for future development of virtual assistants for space mission design.",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "publishedAt": "2019-11-14",
+      "url": "https://doi.org/10.1109/jstars.2019.2948921",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/4609443/8994817/08901436.pdf",
+      "citations": 27,
+      "score": 0.0303,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1583448423",
+      "title": "Influence of hydrocortisone on platelet receptor expression and aggregation in vitro",
+      "authors": [
+        "Tobias Schuerholz",
+        "O Keil",
+        "M Vonnemann",
+        "Lars Friedrich",
+        "Gernot Marx",
+        "Dirk Scheinichen"
+      ],
+      "abstract": "Hydrocortisone differentially modulates inflammatory mediators and expression of adhesion molecules. Previously, a randomised controlled trial showed that hydrocortisone attenuates cell interactions in septic shock [ 1 ]. However, the effect of 'low'-dose hydrocortisone treatment on platelet activation has not yet been evaluated systematically.",
+      "venue": "Critical Care",
+      "publishedAt": "2005-01-01",
+      "url": "https://doi.org/10.1186/cc3456",
+      "pdfUrl": "https://ccforum.biomedcentral.com/track/pdf/10.1186/cc3456",
+      "citations": 1,
+      "score": 0.0294,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405372230",
+      "title": "AI-Augmented Predictions: LLM Assistants Improve Human Forecasting Accuracy",
+      "authors": [
+        "Philipp Schoenegger",
+        "Peter Seho Park",
+        "Ezra Karger",
+        "Sean Trott",
+        "Philip E. Tetlock"
+      ],
+      "abstract": "Large language models (LLMs) match and sometimes exceed human performance in many domains. This study explores the potential of LLMs to augment human judgment in a forecasting task. We evaluate the effect on human forecasters of two LLM assistants: one designed to provide high-quality (“superforecasting”) advice, and the other designed to be overconfident and base-rate neglecting, thus providing noisy forecasting advice. We compare participants using these assistants to a control group that received a less advanced model that did not provide numerical predictions or engage in explicit discussion of predictions. Participants ( N \\(=\\) 991) answered a set of six forecasting questions and had the option to consult their assigned LLM assistant throughout. Our preregistered analyses show that interacting with each of our frontier LLM assistants significantly enhances prediction accuracy by between 24% and 28% compared to the control group. Exploratory analyses showed a pronounced outlier effect in one forecasting item, without which we find that the superforecasting assistant increased accuracy by 41%, compared with 29% for the noisy assistant. We further examine whether LLM forecasting augmentation disproportionately benefits less skilled forecasters, degrades the wisdom-of-the-crowd by reducing prediction diversity, or varies in effectiveness with question difficulty. Our data do not consistently support these hypotheses. Our results suggest that access to a frontier LLM assistant, even a noisy one, can be a helpful decision aid in cognitively demanding tasks compared to a less powerful model that does not provide specific forecasting advice. However, the effects of outliers suggest that further research into the robustness of this pattern is needed.",
+      "venue": "ACM Transactions on Interactive Intelligent Systems",
+      "publishedAt": "2024-12-13",
+      "url": "https://doi.org/10.1145/3707649",
+      "pdfUrl": "",
+      "citations": 25,
+      "score": 0.0288,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212169056",
+      "title": "LLM and MCP driven e-commerce assistant over graph databases",
+      "authors": [
+        "Andrii Baran",
+        "Iryna Spivak",
+        "Svitlana Krepych"
+      ],
+      "abstract": "Traditional e-commerce search-and-filter interfaces often lead to high cart abandonment rates due to rigid keyword matching and complex navigation. This paper presents an architecture for conversational e-commerce that integrates large language models (LLMs), Model Context Protocol (MCP) servers, and a Neo4j graph database to enable natural language product discovery. The system employs an LLM-powered assistant that securely executes Cypher queries over a graph-structured product catalog, with MCP servers enforcing validation to prevent direct database exposure. A near-real-time synchronization pipeline maintains consistency between the Neo4j knowledge graph and the transactional PostgreSQL database. The architecture supports multi-turn conversations with persistent context, enabling personalized recommendations grounded in explicit product relationships. By combining secure orchestration, graph-based reasoning, and conversational context, the proposed system reduces search effort while maintaining transparency and explainability.",
+      "venue": "Workshop for Young Scientists in Computer Science & Software Engineering (CS&SE@SW)",
+      "publishedAt": "2026-09-10",
+      "url": "https://doi.org/10.55056/cssesw2025/paper27",
+      "pdfUrl": "https://doi.org/10.55056/cssesw2025/paper27",
+      "citations": 0,
+      "score": 0.0284,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2335307953",
+      "title": "CHAYANI: A Shopper's Assistant",
+      "authors": [
+        "S. Sen",
+        "P. Sarathi Dutta,",
+        "S. Debnath,"
+      ],
+      "abstract": "Shopping on the Internet has become a convenient way of purchasing commodities of choice.A key contribution of agent technology will be to develop personal agents that can assist users by generating, filtering, collecting, or transforming information that is available on the Internet.We believe that knowledgeable agents can increase the productivity and satisfaction for online shoppers by suggesting query reformulations to obtain products and services of particular interest to the user.A consumer interested in a particular product class, e.g., a consumer electronic item, can use such an agent to locate a desired product fitting a specified budget from one of several online stores.Apart from finding good deals on a product, such a ''buyer's agent\" can also suggest a higher quality alternatives for even a slightly higher price.We identify the types of query reformulation that will be particularly useful for online shoppers.We characterize the information requirements of a domain ontology that enable flexible and effective query reformulations.We also demonstrate the feasibility of this approach by example interactions with a shopper's assistant agent, CHAYANI, which we have developed for the consumer electronics domain.",
+      "venue": "Journal of Intelligent Systems",
+      "publishedAt": "2005-03-01",
+      "url": "https://doi.org/10.1515/jisys.2005.14.1.3",
+      "pdfUrl": "https://www.degruyter.com/document/doi/10.1515/JISYS.2005.14.1.3/pdf",
+      "citations": 1,
+      "score": 0.0263,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405341872",
+      "title": "ANALYSIS OF THE ACCIDENT RATE AND RELIABILITY OF THE CITY POWER SUPPLY SYSTEM NETWORKS",
+      "authors": [
+        "A.V. Kukushkin",
+        "V.V. Vorobyov",
+        "В. П. Максимов"
+      ],
+      "abstract": "关键词： 区域经济， 风险导向， 风险管理， 区域工业部门 Annotation.The need to minimize risks in the functioning of the industrial sector of the region is realized through the use of means and tools of state supervision and control in the production areas of the region; the intensity of the control measures implemented in certain cases depends on whether the activity of the enterprise (IE) or industrial facilities used by the owners of the enterprise to ensure their activities belongs to one or another category of risks.The application of a risk-based approach is primarily aimed at reducing the number of industrial accidents, as well as reducing the level of occupational injuries and accidents at work.This applies to all areas of use of this approach, and the intensity of control (both the frequency of inspections and their coverage) is inversely proportional to the level of safety of a particular production site.Thus, the relevant resources are allocated rationally, and measures are taken exactly where it is necessary.",
+      "venue": "Scientific Research of the SCO Countries: Synergy and Integration",
+      "publishedAt": "2024-12-12",
+      "url": "https://doi.org/10.34660/inf.2021.46.91.022",
+      "pdfUrl": "https://doi.org/10.34660/inf.2021.46.91.022",
+      "citations": 0,
+      "score": 0.0255,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4312634749",
+      "title": "Complex Knowledge Base Question Answering: A Survey",
+      "authors": [
+        "Yunshi Lan",
+        "Gaole He",
+        "Jinhao Jiang",
+        "Jing Jiang",
+        "Wayne Xin Zhao",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Knowledge base question answering (KBQA) aims to answer a question over a knowledge base (KB). Early studies mainly focused on answering simple questions over KBs and achieved great success. However, their performances on complex questions are still far from satisfactory. Therefore, in recent years, researchers propose a large number of novel methods, which looked into the challenges of answering complex questions. In this survey, we review recent advances in KBQA with the focus on solving complex questions, which usually contain multiple subjects, express compound relations, or involve numerical operations. In detail, we begin with introducing the complex KBQA task and relevant background. Then, we present two mainstream categories of methods for complex KBQA, namely semantic parsing-based (SP-based) methods and information retrieval-based (IR-based) methods. Specifically, we illustrate their procedures with flow designs and discuss their difference and similarity. Next, we summarize the challenges that these two categories of methods encounter when answering complex questions, and explicate advanced solutions as well as techniques used in existing work. After that, we discuss the potential impact of pre-trained language models (PLMs) on complex KBQA. To help readers catch up with SOTA methods, we also provide a comprehensive evaluation and resource about complex KBQA task. Finally, we conclude and discuss several promising directions related to complex KBQA for future research.",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "publishedAt": "2022-11-24",
+      "url": "https://doi.org/10.1109/tkde.2022.3223858",
+      "pdfUrl": "",
+      "citations": 121,
+      "score": 0.0235,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4379768223",
+      "title": "CORE: A Global Aggregation Service for Open Access Papers",
+      "authors": [
+        "Petr Knoth",
+        "Drahomíra Herrmannová",
+        "Matteo Cancellieri",
+        "Lucas Anastasiou",
+        "Nancy Pontika",
+        "Samuel Pearce",
+        "Bikash Gyawali",
+        "David Pride"
+      ],
+      "abstract": "This paper introduces CORE, a widely used scholarly service, which provides access to the world's largest collection of open access research publications, acquired from a global network of repositories and journals. CORE was created with the goal of enabling text and data mining of scientific literature and thus supporting scientific discovery, but it is now used in a wide range of use cases within higher education, industry, not-for-profit organisations, as well as by the general public. Through the provided services, CORE powers innovative use cases, such as plagiarism detection, in market-leading third-party organisations. CORE has played a pivotal role in the global move towards universal open access by making scientific knowledge more easily and freely discoverable. In this paper, we describe CORE's continuously growing dataset and the motivation behind its creation, present the challenges associated with systematically gathering research papers from thousands of data providers worldwide at scale, and introduce the novel solutions that were developed to overcome these challenges. The paper then provides an in-depth discussion of the services and tools built on top of the aggregated data and finally examines several use cases that have leveraged the CORE dataset and services.",
+      "venue": "Scientific Data",
+      "publishedAt": "2023-06-07",
+      "url": "https://doi.org/10.1038/s41597-023-02208-w",
+      "pdfUrl": "https://www.nature.com/articles/s41597-023-02208-w.pdf",
+      "citations": 32,
+      "score": 0.0156,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223108932",
+      "title": "An NLP-Assisted Approach to MCDM Criterion Derivation, with Application to Generative AI Assistants",
+      "authors": [
+        "Damla Aydin"
+      ],
+      "abstract": "Work on multi-criteria decision making (MCDM) has gone mostly into aggregation and weighting. The upstream stage, where the criterion set is actually formed, has had less attention, and what attention it has had stays close to expert driven procedures such as Delphi, valuefocused thinking, and BWM or SWARA style validation. We propose a reusable NLP-assisted pipeline for that criterion derivation stage, aimed at decision objects that change quickly. Sentence-BERT embeddings are projected with UMAP, clustered with HDBSCAN, and represented under BERTopic; a documented thematic abstraction step then raises the topics to higher order criteria. Run over 4,099 cleaned Google Play reviews from five generative AI assistants, the pipeline returns six robust candidate criteria (access and cost policy, service continuity, multimodal capability, conversational modality robustness, multilingual fidelity, conversation management) and one provisional criterion, task domain breadth, that is flagged across all four fragility diagnostics. The abstraction step replicates at Krippendorff’s alpha = 0.947, and a brand masked replication recovers six of the seven. An illustrative FUCOM-RAFSI operationalization shows how the criteria feed a downstream workflow without our claiming any platform ranking. We offer the framework as a source of candidate criteria for MCDM workflows, not as a decision support instrument.",
+      "venue": "Afyon Kocatepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
+      "publishedAt": "2026-10-21",
+      "url": "https://doi.org/10.33707/akuiibfd.1957354",
+      "pdfUrl": "https://dergipark.org.tr/en/download/article-file/6043450",
+      "citations": 0,
+      "score": 0.0155,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405719445",
+      "title": "Your Virtual Cold Chain Assistant: Operators Manual",
+      "authors": [
+        "Celina Schelle",
+        "Celine Verreydt",
+        "Daniel Iroemeha Onwude",
+        "Roberta Evangelista",
+        "Simran Singh",
+        "Thijs Defraeye",
+        "Thomas Motmans"
+      ],
+      "abstract": "The global food supply faces challenges in meeting demand, primarily due to deficiencies in distribution systems and significant post-harvest losses, particularly in developing countries. According to the FAO, despite producing 1.5 times the amount of food needed worldwide, approximately one-third of global production is lost throughout the value chain. In low- and middle-income countries, food loss predominantly happens on farms and during distribution. Insufficient cold storage capacity, the absence of standards, and inadequate technology tailored to smallholder farmers exacerbate the issue. Addressing these challenges not only improves food security but also reduces poverty. One potential solution is the promotion of decentralised and multi-commodity cold rooms strategically located near farms and markets. Operating under the Cooling-as-a-Service business model, these rooms would be more accessible to farmers and accommodate multi-cropping farming patterns. This manual provides a comprehensive guide filled with insights into the fresh produce value chain and practical tips to assist cold room operators in managing solar-powered cold rooms that store multiple crops together. By following the guidance in this manual, operators can ensure that smallholder farmers derive maximum value from utilising the cold rooms. Chapter 1: introduces the post-harvest loss problem and presents decentralised cold rooms as a solution. It explores how these innovative facilities can help mitigate the issue and contribute to sustainable development goals.Chapter 2: examines the different phases of the fresh produce value chain. It discusses factors influencing crop quality during the post-harvest stage and provides best practices to optimise storage life based on temperature requirements and ethylene sensitivity.Chapter 3: elaborates on applying the Cooling-as-a-Service business model in the agricultural sector. It describes the operational responsibilities of cooling companies, operators, and community groups such as farmer producer organisations and self-help groups. The chapter introduces Your Virtual Cold Chain Assistant (Your VCCA), a joint project by the Basel Agency for Sustainable Energy and Empa. Your VCCA combines servitisation and digitalisation to build smallholders’ trust and benefit from post-harvest cooling. The flagship app, Coldtivate, helps manage cold rooms and monitor the remaining storage life of stored crops, enabling profitable sales decisions. The chapter explains how the app’s operational responsibilities are divided among the three user types.Chapter 4: provides troubleshooting measures for technical issues in solar-powered cold rooms.Chapter 5: outlines the main steps for cooling companies, operators, and farmers to begin their Coldtivate journey.",
+      "venue": "Cold chain Chain (unit)",
+      "publishedAt": "2024-12-23",
+      "url": "https://doi.org/10.31224/4253",
+      "pdfUrl": "https://engrxiv.org/preprint/download/4253/7403/6089",
+      "citations": 0,
+      "score": 0.0139,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4384825055",
+      "title": "Knowledge aggregation in people recommender systems : matching skills to tasks",
+      "authors": [
+        "Jennifer Nguyen"
+      ],
+      "abstract": "People recommender systems (PRS) are a special type of RS. They are often adopted to identify people capable of performing a task. Recommending people poses several challenges not exhibited in traditional RS. Elements such as availability, overload, unresponsiveness, and bad recommendations can have adverse effects. This thesis explores how people’s preferences can be elicited for single-event matchmaking under uncertainty and how to align them with appropriate tasks. Different methodologies are introduced to profile people, each based on the nature of the information from which it was obtained. These methodologies are developed into three use cases to illustrate the challenges of PRS and the steps taken to address them. Each one emphasizes the priorities of the matching process and the constraints under which these recommendations are made. First, multi-criteria profiles are derived completely from heterogeneous sources in an implicit manner characterizing users from multiple perspectives and multi-dimensional points-of-view without influence from the user. The profiles are introduced to the conference reviewer assignment problem. Attention is given to distribute people across items in order reduce potential overloading of a person, and neglect or rejection of a task. Second, people’s areas of interest are inferred from their resumes and expressed in terms of their uncertainty avoiding explicit elicitation from an individual or outsider. The profile is applied to a personnel selection problem where emphasis is placed on the preferences of the candidate leading to an asymmetric matching process. Third, profiles are created by integrating implicit information and explicitly stated attributes. A model is developed to classify citizens according to their lifestyles which maintains the original information in the data set throughout the cluster formation. These use cases serve as pilot tests for generalization to real-life implementations. Areas for future application are discussed from new perspectives. Els sistemes de recomanació de persones (PRS) són un tipus especial de sistemes recomanadors (RS). Sovint s’utilitzen per identificar persones per a realitzar una tasca. La recomanació de persones comporta diversos reptes no exposats en la RS tradicional. Elements com la disponibilitat, la sobrecàrrega, la falta de resposta i les recomanacions incorrectes poden tenir efectes adversos. En aquesta tesi s'explora com es poden obtenir les preferències dels usuaris per a la definició d'assignacions sota incertesa i com aquestes assignacions es poden alinear amb tasques definides. S'introdueixen diferents metodologies per definir el perfil d’usuaris, cadascun en funció de la naturalesa de la informació necessària. Aquestes metodologies es desenvolupen i s’apliquen en tres casos d’ús per il·lustrar els reptes dels PRS i els passos realitzats per abordar-los. Cadascun destaca les prioritats del procés, l’encaix de les recomanacions i les seves limitacions. En el primer cas, els perfils es deriven de variables heterogènies de manera implícita per tal de caracteritzar als usuaris des de múltiples perspectives i punts de vista multidimensionals sense la influència explícita de l’usuari. Això s’aplica al problema d'assignació d’avaluadors per a articles de conferències. Es presta especial atenció al fet de distribuir els avaluadors entre articles per tal de reduir la sobrecàrrega potencial d'una persona i el neguit o el rebuig a la tasca. En el segon cas, les àrees d’interès per a caracteritzar les persones es dedueixen dels seus currículums i s’expressen en termes d’incertesa evitant que els interessos es demanin explícitament a les persones. El sistema s'aplica a un problema de selecció de personal on es posa èmfasi en les preferències del candidat que condueixen a un procés d’encaix asimètric. En el tercer cas, els perfils dels usuaris es defineixen integrant informació implícita i atributs indicats explícitament. Es desenvolupa un model per classificar els ciutadans segons els seus estils de vida que manté la informació original del conjunt de dades del clúster al que ell pertany. Finalment, s’analitzen aquests casos com a proves pilot per generalitzar implementacions en futurs casos reals. Es discuteixen les àrees d'aplicació futures i noves perspectives.",
+      "venue": "Recommender system Matching (statistics)",
+      "publishedAt": "2019-11-08",
+      "url": "https://doi.org/10.5821/dissertation-2117-173361",
+      "pdfUrl": "https://upcommons.upc.edu/bitstream/2117/173361/1/TJN1de1.pdf",
+      "citations": 2,
+      "score": 0.0045,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166271855",
+      "title": "Improvements of AI-Based Code Assistants and Automation Tools",
+      "authors": [
+        "Rastislav Budinský"
+      ],
+      "abstract": "Táto práca predstavuje návrh, implementáciu a vyhodnotenie multiagentového systému na automatizovanú revíziu kódu nasadeného v podnikovom prostredí. Systém rozdeľuje zodpovednosť za revíziu medzi osem špecializovaných agentov, z ktorých každý pracuje v kontexte tematicky súvisiacich pravidiel organizácie. Návrh sa sústreďuje na to, aby or- ganizácia mala plnú kontrolu nad tým, ktoré pravidlá sa uplatňujú, ako sú kategorizované a ako sa vyvíjajú v čase. Middleware vrstva štandardizuje definície pravidiel a integrá- ciu s Azure DevOps, zatiaľ čo služba znalostnej bázy poskytuje štrukturálny a sémantický kontext kódu prostredníctvom grafových dotazov a retrieval-augmented generation. Dedu- plikačný mechanizmus zabezpečuje, že vývojári dostávajú len neredundantnú spätnú väzbu. Hlavným evaluačným kritériom je miera zmien kódu, definovaná ako podiel komentárov, ktoré viedli k úprave cieľového kódu, z celkového počtu komentárov vyprodukovaných systé- mom. Vyhodnotenie na 436 pull requestoch za päť mesiacov ukazuje, že miera zmien kódu systému stúpla z 32 % v novembri 2025 na 50 % v marci 2026 a v priemere dosiahla 41,8 % na 1 104 revíznych vláknach. V poslednom mesiaci sa miera priblížila k hodnote komerčného nástroja CodeRabbit (51,2 % na 295 akčných vláknach), zatiaľ čo ľudskí recenzenti zostali najsilnejším signálom na úrovni 80,1 %. Celkové pokrytie revízie sa strojnásobilo oproti obdobiu pred nasadením, pričom úsilie ľudskej revízie zostalo stabilné, čo potvrdzuje, že AI revízia ľudský úsudok skôr dopĺňa než nahrádza. Vyhodnotenie tiež identifikuje deficit dôvery vývojárov spôsobený predčasným nasadením systému s nedokončenou dedupliká- ciou. Výsledky ukazujú, že vlastný multiagentový systém na revíziu kódu je v podnikovom prostredí životaschopný a môže dosiahnuť kvalitu porovnateľnú s komerčnými nástrojmi, avšak skúsenosť zdôrazňuje, že udržanie vysokej kvality komentárov od prvého nasadenia je nevyhnutné–predčasné nasadenie podkopáva dôveru vývojárov spôsobom, ktorý je ťažké zvrátiť.",
+      "venue": "Brno University of Technology Digital Library (Brno University of Technology)",
+      "publishedAt": "2026-01-01",
+      "url": "https://hdl.handle.net/11012/260323",
+      "pdfUrl": "https://dspace.vut.cz/bitstreams/0fd3e27d-f8d8-40be-b095-382948036521/download",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414016293",
+      "title": "Runtime Personalization of In-Vehicle Assistants using Vehicle Context and Driver Profiles",
+      "authors": [
+        "Ronak Indrasinh Kosamia"
+      ],
+      "abstract": "In-vehicle assistants (IVAs) are increasingly central to enhancing driver experience, yet most existing systems rely heavily on cloud-based personalization, which poses latency, connectivity, and privacy concerns. This project addresses the challenge of delivering runtime personalization in IVAs through a lightweight, onboard adaptive intelligence layer. The proposed system modifies speech, visual overlays, and prompts dynamically, using real-time inputs such as vehicle context (e.g., speed, driving mode) and driver profiles (e.g., user role, behavior patterns). A modular rule-based engine combined with embedded machine learning allows adaptation without external server dependency, enabling consistent performance even in low-connectivity scenarios. The architecture supports three personalization tiers—trip-type, vehicle-state, and user-role—and demonstrates a latency reduction of up to 42% compared to conventional cloud-reliant methods. Early prototype testing in a simulated vehicle environment indicates a 23% improvement in driver engagement scores and smoother human-machine interaction. This approach bridges infotainment usability with local intelligence, paving the way for future personalization strategies that prioritize responsiveness, contextual relevance, and data sovereignty.",
+      "venue": "Journal of Advances in Developmental Research",
+      "publishedAt": "2021-12-03",
+      "url": "https://doi.org/10.71097/ijaidr.v12.i2.1555",
+      "pdfUrl": "https://www.ijaidr.com/papers/2021/2/1555.pdf",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

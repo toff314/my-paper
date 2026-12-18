@@ -1,0 +1,762 @@
+[
+ {
+  "no": "B-001",
+  "jira": "CSPMPROD-3694",
+  "vendor": "华为云",
+  "kind": "描述信息?",
+  "title": "华为云“禁止使用默认端口”检查项描述信息错误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-002",
+  "jira": "CSPMPROD-3505",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“配置WAF回源IP（源站服务器部署在ECS）”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-003",
+  "jira": "CSPMPROD-3487",
+  "vendor": "华为云",
+  "kind": "检查结果",
+  "title": "华为云“确保限制RDP的Internet公网访问”检查项未实现。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-004",
+  "jira": "CSPMPROD-3014",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云主机扫描未创建扫描器。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-005",
+  "jira": "CSPMPROD-3486",
+  "vendor": "华为云",
+  "kind": "检查结果",
+  "title": "华为云“确保限制SSH的Internet公网访问”检查项未实现。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-006",
+  "jira": "CSPMPROD-3477",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“ 确保IAM密码每180天或更短时间轮换一次”检查项生效有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-007",
+  "jira": "CSPMPROD-3227",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云elb存在vpc，应该展示在vpc内部",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-008",
+  "jira": "CSPMPROD-3499",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云web应用防火墙同步后，未同步资源名称。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-009",
+  "jira": "CSPMPROD-3513",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“ 数据库版本更新到最新版本”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-010",
+  "jira": "CSPMPROD-3509",
+  "vendor": "华为云",
+  "kind": "修复建议",
+  "title": "华为云“DDS数据库实例安全组端口开放检查”检查项修复建议有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-011",
+  "jira": "CSPMPROD-3636",
+  "vendor": "华为云",
+  "kind": "修复建议",
+  "title": "华为云“ 确保安全组不允许源地址0.0.0.0/0访问远程管理端口及高危端口”修复建议需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-012",
+  "jira": "CSPMPROD-3495",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“启用云防火墙CFW功能”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-013",
+  "jira": "CSPMPROD-3692",
+  "vendor": "华为云",
+  "kind": "检查结果",
+  "title": "华为云NoSQL数据库检查项只DDS类型生效，名称建议添加DDS字样。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-014",
+  "jira": "CSPMPROD-3515",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“开启透明数据加密功能”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-015",
+  "jira": "CSPMPROD-3478",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“ 确保管理员账号已启用MFA”检查项生效有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-016",
+  "jira": "CSPMPROD-3473",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云中已删除云防火墙，同步后资产中心未同步删除。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-017",
+  "jira": "CSPMPROD-3206",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云 安全组展示在了vpc外面 并且 重叠展示",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-018",
+  "jira": "CSPMPROD-3516",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“开启用户登录时日志记录功能”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-019",
+  "jira": "CSPMPROD-3479",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“ 确保管理员账号禁用AK/SK”检查项生效有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-020",
+  "jira": "CSPMPROD-3610",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“帐号停用策略检查”检查项生效有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-021",
+  "jira": "CSPMPROD-3482",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“华为云安全组对所有流量过度纵容”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-022",
+  "jira": "CSPMPROD-3507",
+  "vendor": "华为云",
+  "kind": "other",
+  "title": "华为云中DDS数据库的云服务应统一。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-023",
+  "jira": "CSPMPROD-3522",
+  "vendor": "华为云",
+  "kind": "实现有误",
+  "title": "华为云“启用ELB监听器的访问控制”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-024",
+  "jira": "CSPMPROD-3689",
+  "vendor": "华为云",
+  "kind": "修复建议",
+  "title": "华为云“确保存储日志的OBS桶为非公开可读”检查项修复建议需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-025",
+  "jira": "CSPMPROD-3550",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS S3 存储桶可被公开读取\"检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-026",
+  "jira": "CSPMPROD-3590",
+  "vendor": "AWS",
+  "kind": "描述信息?",
+  "title": "AWS云“ AWS EC2实例，创建具有附加策略权限的新组”描述需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-027",
+  "jira": "CSPMPROD-3564",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“确保RDS实例启用了多AZ部署”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-028",
+  "jira": "CSPMPROD-3554",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“ AWS CloudTrail S3桶使用计划删除的客户托管密钥（CMK）加密”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-029",
+  "jira": "CSPMPROD-3705",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS CloudTrail桶可公开访问”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-030",
+  "jira": "CSPMPROD-2966",
+  "vendor": "AWS",
+  "kind": "other",
+  "title": "AWS集群扫描容器后，VPC详情中整个拓扑图不正确。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-031",
+  "jira": "CSPMPROD-3714",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“确保S3存储桶用于CloudTrail日志存储”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-032",
+  "jira": "CSPMPROD-3196",
+  "vendor": "AWS",
+  "kind": "other",
+  "title": "aws云 alb和vpc之间存在连线，alb和网络之间存在连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-033",
+  "jira": "CSPMPROD-3591",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS 应为拥有控制台密码的所有 IAM 用户启用 MFA”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-034",
+  "jira": "CSPMPROD-3173",
+  "vendor": "AWS",
+  "kind": "other",
+  "title": "对接管理 aws策略文件中 有部分配置报错",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-035",
+  "jira": "CSPMPROD-3593",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS在根帐户上启用访问密钥”检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-036",
+  "jira": "CSPMPROD-3602",
+  "vendor": "AWS",
+  "kind": "描述信息?",
+  "title": "AWS云“ AWS 具有管理权限的用户拥有超过90天未使用的活动访问密钥”描述信息需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-037",
+  "jira": "CSPMPROD-3611",
+  "vendor": "AWS",
+  "kind": "描述信息?",
+  "title": "AWS云“AWS 第三方服务账户通过 Lambda 编辑功能传递权限”检查项描述信息需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-038",
+  "jira": "CSPMPROD-3608",
+  "vendor": "AWS",
+  "kind": "描述信息?",
+  "title": "AWS云“AWS IAM 策略不应允许完全的 “*” 管理权限”描述信息需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-039",
+  "jira": "CSPMPROD-3195",
+  "vendor": "AWS",
+  "kind": "other",
+  "title": "aws 负载均衡alb到主机之间没有连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-040",
+  "jira": "CSPMPROD-3606",
+  "vendor": "AWS",
+  "kind": "描述信息?",
+  "title": "AWS云“ AWS IAM 策略允许用户通过 `PassRole` 及 Glue 开发终端节点权限进行权限提升”描述信息需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-041",
+  "jira": "CSPMPROD-3556",
+  "vendor": "AWS",
+  "kind": "检查结果",
+  "title": "AWS云新增安全组相关检查项未实现。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-042",
+  "jira": "CSPMPROD-3192",
+  "vendor": "AWS",
+  "kind": "other",
+  "title": "aws redis数据库没有同步",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-043",
+  "jira": "CSPMPROD-3588",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“ AWS安全组允许RDP端口上的所有流量（3389）”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-044",
+  "jira": "CSPMPROD-3603",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS 应删除90天未使用的 IAM 用户证书”实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-045",
+  "jira": "CSPMPROD-3548",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS S3 存储桶使用策略过度宽松的客户管理密钥（CMK）进行加密“检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-046",
+  "jira": "CSPMPROD-3703",
+  "vendor": "AWS",
+  "kind": "修复建议",
+  "title": "AWS云“确保S3存储桶启用了MFA Delete”检查项修复建议需优化。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-047",
+  "jira": "CSPMPROD-3553",
+  "vendor": "AWS",
+  "kind": "实现有误",
+  "title": "AWS云“AWS S3 存储桶策略未强制要求仅使用 HTTPS 请求\"检查项实现有误。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-048",
+  "jira": "CSPMPROD-2642",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "容器资产详情，数据同步有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-049",
+  "jira": "CSPMPROD-3584",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云人工智能配置风险-检查项  用户的模型在线服务EAS存在过度授权 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-050",
+  "jira": "CSPMPROD-3488",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 云资源配置风险 访问策略设置检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-051",
+  "jira": "CSPMPROD-3050",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "阿里云资产拓扑详情中vpc外展示了acl",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-052",
+  "jira": "CSPMPROD-3212",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "拓扑中公网clb 识别成为内部lb，位置也不对",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-053",
+  "jira": "CSPMPROD-3581",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "安全资产，腾讯云，阿里云上 防火墙和waf已经删除，cspm没有同步删除",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-054",
+  "jira": "CSPMPROD-3220",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "微软云公网nat没有配置dnat 但是也关联了主机",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-055",
+  "jira": "CSPMPROD-2715",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "阿里云windows主机扫描主机风险后，修改主机上webshell文件，再次扫描的风险中存在已经删除的webshell",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-056",
+  "jira": "CSPMPROD-3506",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云云资源配置 VPC防火墙云企业网（企业版）IPS白名单检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-057",
+  "jira": "CSPMPROD-3653",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "阿里云 安全资产 云防火墙  vpc边界防火墙没有同步删除",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-058",
+  "jira": "CSPMPROD-3662",
+  "vendor": "阿里云",
+  "kind": "修复建议",
+  "title": "阿里云 云资源配置风险 检查项 回源配置（3.0版本）的修复建议需要细化",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-059",
+  "jira": "CSPMPROD-3483",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "安全资产 腾讯云阿里云上防火墙和waf已经释放，cspm上资产没有同步删除",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-060",
+  "jira": "CSPMPROD-3601",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云，云防火墙资产，vpc边界防火墙-基础版已经不支持创建，配置风险中不再展示基础版的检查项",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-061",
+  "jira": "CSPMPROD-3583",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云人工智能配置风险-检查项 用户的大模型服务平台百炼存在过度授权 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-062",
+  "jira": "CSPMPROD-3589",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云人工智能配置风险-检查项 角色相关多个检查项 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-063",
+  "jira": "CSPMPROD-3552",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 云身份配置风险   确保不存在root帐户访问密钥 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-064",
+  "jira": "CSPMPROD-3189",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "阿里云删除集群资产后，资产拓扑中存在集群自动创建的交换机",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-065",
+  "jira": "CSPMPROD-3493",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 云资源配置风险  开启互联网防护IPS开关检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-066",
+  "jira": "CSPMPROD-3607",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 云资源配置 检查项  VPC边界策略设置 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-067",
+  "jira": "CSPMPROD-3702",
+  "vendor": "阿里云",
+  "kind": "未显示",
+  "title": "阿里云 资产中心 云企业网vpc防火墙详情中没有展示acl",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-068",
+  "jira": "CSPMPROD-3658",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 云资源配置风险 检查项 回源配置（3.0版本）结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-069",
+  "jira": "CSPMPROD-3621",
+  "vendor": "阿里云",
+  "kind": "检查结果",
+  "title": "阿里云 ai配置 检查项 用户的自然语言处理存在过度授权 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-070",
+  "jira": "CSPMPROD-3177",
+  "vendor": "阿里云",
+  "kind": "other",
+  "title": "nat 和eip以及主机之间没有连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-071",
+  "jira": "CSPMPROD-3570",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 检查项 确保Kubernetes引擎集群的RBAC授权已启用 检查结果 有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-072",
+  "jira": "CSPMPROD-3187",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云网关负载均衡没有同步",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-073",
+  "jira": "CSPMPROD-3629",
+  "vendor": "腾讯云",
+  "kind": "修复建议",
+  "title": "腾讯云 云身份配置风险 多个检查项 的修复建议错误",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-074",
+  "jira": "CSPMPROD-3235",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云clb 带有vpc识别为外部lb，",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-075",
+  "jira": "CSPMPROD-3565",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云资源配置风险 检查项 腾讯云RDS实例不使用SSL没有扫出来",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-076",
+  "jira": "CSPMPROD-2888",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云安全组相关检查项检查有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-077",
+  "jira": "CSPMPROD-3562",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 云资源配置风险   确保用于存储CloudAudit日志的COS不可公开访问有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-078",
+  "jira": "CSPMPROD-3561",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 云资源配置风险   确保COS存储桶的网络访问规则未设置为公共访问有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-079",
+  "jira": "CSPMPROD-3215",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 内网lb配置了弹性ip，拓扑中lb和弹性ip没有连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-080",
+  "jira": "CSPMPROD-3626",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云身份配置风险 检查项 确保不存在root帐户访问密钥有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-081",
+  "jira": "CSPMPROD-3572",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 检查项  确保Kubernetes集群的集群健康检查至少每周触发一次 检查结果 有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-082",
+  "jira": "CSPMPROD-3560",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云资源配置风险   确保强制安全传输设置为启用 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-083",
+  "jira": "CSPMPROD-3545",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云资源配置风险 NoteBook禁止公网访问 检查结果有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-084",
+  "jira": "CSPMPROD-3571",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 检查项  确保Kubernetes引擎集群的云监控设置为已启用检查结果 有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-085",
+  "jira": "CSPMPROD-2928",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云容器资产详情，数据同步有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-086",
+  "jira": "CSPMPROD-3632",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云身份配置风险 检查项确保90天或更长时间未登录的用户被禁用控制台登录有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-087",
+  "jira": "CSPMPROD-3175",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "负载均衡alb 应该展示在vpc中",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-088",
+  "jira": "CSPMPROD-3185",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 nosql数据库没有公网地址，拓扑图里数据库和互联网之间有连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-089",
+  "jira": "CSPMPROD-3568",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 ai资产已经删除，cspm上同步资产后 ai资产没有同步删除",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-090",
+  "jira": "CSPMPROD-3191",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "虚机存在公网ip 但是拓扑图中互联网到主机之间没有连线",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-091",
+  "jira": "CSPMPROD-1700",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "华为云、腾讯云的云身份权限配置风险的检查项过少，不合理。",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-092",
+  "jira": "CSPMPROD-2786",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云 云身份权限配置风险子账号api秘钥检查有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-093",
+  "jira": "CSPMPROD-3647",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云 安全资产 云防火墙  nat边界防火墙同步有问题",
+  "evidence": "E3"
+ },
+ {
+  "no": "B-094",
+  "jira": "CSPMPROD-2672",
+  "vendor": "腾讯云",
+  "kind": "检查结果",
+  "title": "腾讯云云配置安全组检查有问题",
+  "evidence": "E2"
+ },
+ {
+  "no": "B-095",
+  "jira": "CSPMPROD-1831",
+  "vendor": "腾讯云",
+  "kind": "other",
+  "title": "腾讯云公网弹性IP同步不全",
+  "evidence": "E2"
+ }
+]

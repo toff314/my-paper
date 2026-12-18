@@ -1,0 +1,8 @@
+# 知识图谱 × 文档链接 × 概率关联 检索（第七批）
+# 目的：确认「只存文档 URL 的链接图谱 + 问题/答案摘要成关键词 + 词-链接概率关联」这条路有没有人做过
+knowledge graph document linking probability retrieval
+document URL graph crawling site structure knowledge base
+query document association knowledge graph LLM
+keyword extraction LLM document retrieval graph
+anchor text link graph web crawling analysis
+knowledge graph embedding document retrieval probability

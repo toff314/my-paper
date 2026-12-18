@@ -1,0 +1,98 @@
+{
+  "chunk_id": 25,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p9_t16",
+      "type": "paragraph",
+      "text": "Pr𝑑∼𝜒Δ [𝑑= 𝐿]",
+      "zh": "Pr_{𝑑∼𝜒Δ}[𝑑 = 𝐿]（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t17",
+      "type": "note",
+      "text": "𝑤∈Γ Δ>𝛿",
+      "zh": "𝑤∈Γ, Δ>𝛿（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t18",
+      "type": "paragraph",
+      "text": "taking block acceptance into account is bounded. In particular, for each world 𝑤= (T, M, {𝜒Δ}, 𝑝(·)), define the function: Intuitively, this denotes the maximum utility a leader can make",
+      "zh": "拖延 Δ > 𝛿 相对于 Δ ≤ 𝛿 所能获得的最大效用。换言之，通过"
+    },
+    {
+      "id": "p9_t19",
+      "type": "paragraph",
+      "text": "by delaying by Δ > 𝛿compared to Δ ≤𝛿. In other words, by",
+      "zh": "（原文此处截断）"
+    },
+    {
+      "id": "p9_t20",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) = 𝑝(Δ) · eM(Δ)",
+      "zh": "𝑚∗_𝑤(Δ) = 𝑝(Δ) · eM(Δ)（公式保留原文）"
+    },
+    {
+      "id": "p9_t21",
+      "type": "paragraph",
+      "text": "designing R to penalize the leader by 𝐵when its proposal is detected",
+      "zh": "设计 R 在提议被检测为「late」时以 𝐵 惩罚领导者，"
+    },
+    {
+      "id": "p9_t22",
+      "type": "paragraph",
+      "text": "and consider its maximum over all worlds as: as “late”, we can incentivize 𝛿-responsiveness. The full proof is",
+      "zh": "并考虑它在所有世界上的最大值：我们可以激励 𝛿-响应性。完整证明见"
+    },
+    {
+      "id": "p9_t23",
+      "type": "paragraph",
+      "text": "𝑚∗ Γ(Δ) = sup 𝑚∗ 𝑤(Δ). deferred to Theorem A.3 (Appendix A.2).",
+      "zh": "𝑚∗_Γ(Δ) = sup_{𝑤∈Γ} 𝑚∗_𝑤(Δ)。（推迟到附录 A.2 的定理 A.3。）"
+    },
+    {
+      "id": "p9_t24",
+      "type": "note",
+      "text": "𝑤∈Γ",
+      "zh": "𝑤∈Γ（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t25",
+      "type": "paragraph",
+      "text": "We assume that 𝑚∗ Γ(Δ) is upper-bounded for all Δ. We use 𝑀∗ Γ = Undetectable setting. An undetectable setting is one where there supΔ 𝑚∗ Γ(Δ) to denote the bound. This could be satisfied in several are no additional constraints on Γ. Consequently, a mechanism ways—either each M is bounded, or M is unbounded but the expec- that hopes to incentivize responsiveness must also work when 𝜒Δ",
+      "zh": "我们假设 𝑚∗_Γ(Δ) 对所有 Δ 都有上界。我们用 𝑀∗_Γ = sup_Δ 𝑚∗_Γ(Δ) 表示该上界。这可以通过几种方式满足——要么每个 M 有界，要么 M 无界但期望不可检测场景。不可检测场景是指对 Γ 没有额外约束的场景。因此，一个希望激励响应性的机制还必须能在 𝜒Δ"
+    },
+    {
+      "id": "p9_t26",
+      "type": "paragraph",
+      "text": "provides no information about Δ—that is 𝜒Δ1 = 𝜒Δ2 for all Δ1, Δ2.",
+      "zh": "不提供关于 Δ 的任何信息时工作——即对所有 Δ1、Δ2 都有 𝜒Δ1 = 𝜒Δ2。"
+    },
+    {
+      "id": "p9_t27",
+      "type": "paragraph",
+      "text": "tation eM is bounded, or both are unbounded but 𝑝· eM is bounded.",
+      "zh": "eM 有界，或两者都无界但 𝑝 · eM 有界。"
+    },
+    {
+      "id": "p9_t28",
+      "type": "paragraph",
+      "text": "This is a necessary condition for incentivizing responsiveness in As expected based on our results in the two-choice model, with our single-leader model (see Lemma A.2 in Appendix A.2). Later, any MEV, there is no hope of responsiveness since there is no way",
+      "zh": "如基于二选一模型的结果所预期的那样，只要存在任何 MEV，响应性就没有希望，因为机制无法区分领导者选择了 Δ1。这是在我们的单领导者模型中激励响应性的必要条件（见附录 A.2 的引理 A.2）。之后，"
+    },
+    {
+      "id": "p9_t29",
+      "type": "paragraph",
+      "text": "for the mechanism to distinguish between the leader choosing Δ1",
+      "zh": "（还是）Δ2。"
+    },
+    {
+      "id": "p9_t30",
+      "type": "paragraph",
+      "text": "in Section 5, we show how multi-leader designs get around this.",
+      "zh": "在第 5 节中，我们展示多领导者设计如何绕开这一点。"
+    }
+  ]
+}

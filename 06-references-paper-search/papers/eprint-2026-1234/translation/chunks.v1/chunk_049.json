@@ -1,0 +1,98 @@
+{
+  "chunk_id": 49,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p16_t14",
+      "type": "paragraph",
+      "text": "eM(0) For this, consider player 1 deviating to Δ1 = 0. Then, it’s utility",
+      "zh": "eM(0)。为此，考虑玩家 1 偏离到 Δ1 = 0。那么它的效用"
+    },
+    {
+      "id": "p16_t15",
+      "type": "paragraph",
+      "text": "which we use for uniqueness. is Claim proof: We will prove the first inequality follows from the 𝑈1(0; ®Δ∗) = 𝑄(Δ∗) · [T(0) + eM(0) + R(T(0))] + (1 −𝑄(Δ∗)) · 0 second by showing",
+      "zh": "（这是我们用于唯一性的条件）。声明证明：我们通过证明第二个不等式来证明第一个不等式：𝑈1(0; ⃗Δ*) = 𝑄(Δ*) · [T(0) + eM(0) + R(T(0))] + (1 − 𝑄(Δ*)) · 0"
+    },
+    {
+      "id": "p16_t16",
+      "type": "paragraph",
+      "text": "= eM(0) · 𝑄(Δ∗).",
+      "zh": "= eM(0) · 𝑄(Δ*)。（公式保留原文）"
+    },
+    {
+      "id": "p16_t17",
+      "type": "paragraph",
+      "text": "𝐾−(𝐾−1)𝑒−𝑐ΨΔ ≤𝑒(𝐾−1)𝑐ΨΔ",
+      "zh": "𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ} ≤ 𝑒^{(𝐾−1)𝑐ΨΔ}（公式保留原文）"
+    },
+    {
+      "id": "p16_t18",
+      "type": "paragraph",
+      "text": "Now, for ®Δ∗to not be a Nash equilibrium, we need,",
+      "zh": "现在，为使 ⃗Δ* 不构成纳什均衡，我们需要，"
+    },
+    {
+      "id": "p16_t19",
+      "type": "paragraph",
+      "text": "for all Δ ≥0, 𝐾≥2. Start by letting 𝑢= 𝑐ΨΔ ≥0 and rearranging",
+      "zh": "对所有 Δ ≥ 0、𝐾 ≥ 2 成立。令 𝑢 = 𝑐ΨΔ ≥ 0 并整理，"
+    },
+    {
+      "id": "p16_t20",
+      "type": "paragraph",
+      "text": "eM(Δ∗)",
+      "zh": "eM(Δ*)"
+    },
+    {
+      "id": "p16_t21",
+      "type": "paragraph",
+      "text": "to get eM(0) · 𝑄(Δ∗) >",
+      "zh": "得到 eM(0) · 𝑄(Δ*) >"
+    },
+    {
+      "id": "p16_t22",
+      "type": "paragraph",
+      "text": "𝜙(𝑢) = 𝑒(𝐾−1)𝑢−𝐾+ (𝐾−1)𝑒−𝑢 𝐾",
+      "zh": "𝜙(𝑢) = (𝑒^{(𝐾−1)𝑢} − 𝐾 + (𝐾−1)𝑒^{−𝑢})/𝐾（公式保留原文）"
+    },
+    {
+      "id": "p16_t23",
+      "type": "paragraph",
+      "text": "To show this is true, we combine Eqs. (3) and (5) directly to get:",
+      "zh": "为证明这是真的，我们直接把式 (3) 与式 (5) 结合，得到："
+    },
+    {
+      "id": "p16_t24",
+      "type": "paragraph",
+      "text": "We need to show 𝜙(𝑢) ≥0. Note the boundary condition 𝜙(0) = 0.",
+      "zh": "我们需要证明 𝜙(𝑢) ≥ 0。注意边界条件 𝜙(0) = 0。"
+    },
+    {
+      "id": "p16_t25",
+      "type": "paragraph",
+      "text": "eM(0) · 𝑄(Δ∗) · 𝐾",
+      "zh": "eM(0) · 𝑄(Δ*) · 𝐾"
+    },
+    {
+      "id": "p16_t26",
+      "type": "paragraph",
+      "text": "Next, we can compute the derivative as",
+      "zh": "接下来，我们计算导数，"
+    },
+    {
+      "id": "p16_t27",
+      "type": "paragraph",
+      "text": "eM(Δ∗)",
+      "zh": "eM(Δ*)"
+    },
+    {
+      "id": "p16_t28",
+      "type": "paragraph",
+      "text": "𝜙′(𝑢) = (𝐾−1)𝑒(𝐾−1)𝑢−(𝐾−1)𝑒−𝑢= (𝐾−1)[𝑒(𝐾−1)𝑢−𝑒−𝑢]. 𝐾−(𝐾−1)𝑒−𝑐ΨΔ · 𝐾−(𝐾−1)𝑒−𝑐ΨΔ",
+      "zh": "𝜙′(𝑢) = (𝐾−1)[𝑒^{(𝐾−1)𝑢} − 𝑒^{−𝑢}]。𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ} · 𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ}（公式碎片，保留原文）"
+    }
+  ]
+}

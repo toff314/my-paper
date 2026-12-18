@@ -1,0 +1,98 @@
+{
+  "chunk_id": 28,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p10_t14",
+      "type": "paragraph",
+      "text": "Formally, let Ψ denote the unknown distribution of network",
+      "zh": "形式化地，令 Ψ 表示未知的网络"
+    },
+    {
+      "id": "p10_t15",
+      "type": "paragraph",
+      "text": "and suppose that R is 0-responsive w.r.t. Γ. Then, it holds that",
+      "zh": "延迟分布，并假设 R 相对于 Γ 是 0-响应式的。那么，下式成立："
+    },
+    {
+      "id": "p10_t16",
+      "type": "paragraph",
+      "text": "latency. While this could be different for different leaders, we can",
+      "zh": "虽然这对不同领导者可能不同，我们可以"
+    },
+    {
+      "id": "p10_t17",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0)",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t18",
+      "type": "paragraph",
+      "text": "budget(R) ≥sup consider only the one corresponding to the current leader. Then,",
+      "zh": "budget(R) ≥ sup（公式保留原文），只考虑与当前领导者对应的那个。于是，"
+    },
+    {
+      "id": "p10_t19",
+      "type": "paragraph",
+      "text": "sup TVD(𝜒𝑤 Δ , 𝜒𝑤 0 ) the observer receives the block at time 𝑜= Δ +𝜓where 𝜓∼Ψ.",
+      "zh": "sup TVD(𝜒𝑤_Δ, 𝜒𝑤_0)（公式保留原文）；观察者在时刻 𝑜 = Δ + 𝜓 收到区块，其中 𝜓 ∼ Ψ。"
+    },
+    {
+      "id": "p10_t20",
+      "type": "note",
+      "text": "𝑤∈Γ Δ>0",
+      "zh": "𝑤∈Γ, Δ>0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t21",
+      "type": "paragraph",
+      "text": "E[𝜓] is known. When the mean of Ψ is known, the observer effectively learns an unbiased estimator of Δ as 𝑜−E[𝜓]. This will",
+      "zh": "E[𝜓] 是已知的。当 Ψ 的均值已知时，观察者实际上得到一个 Δ 的无偏估计量 𝑜 − E[𝜓]。这将"
+    },
+    {
+      "id": "p10_t22",
+      "type": "paragraph",
+      "text": "Proof. Suppose that R is 0-responsive. Since Γ has no restricserve as the observation 𝑑used by the mechanism. Note here that",
+      "zh": "作为机制所使用的观察 𝑑。注意这里不失一般性地，𝑑 ∼ Δ + 𝜀，其中 𝜀 是均值为 0 的「噪声项」。注意 𝜀：证明。假设 R 是 0-响应式的。由于 Γ 对 T 没有限制，我们可以考虑 𝑅(𝑡, 𝑑) = −𝑡 − 𝑃(𝑑) + 𝑐，其中不失一般性，𝑃(𝑑) ≥ 0 是惩罚项，𝑐 ≥ 0 是加性常数（注意"
+    },
+    {
+      "id": "p10_t23",
+      "type": "paragraph",
+      "text": "tions on T, we can consider 𝑅(𝑡,𝑑) = −𝑡−𝑃(𝑑) + 𝑐where WLG, 𝑑∼Δ + 𝜀where 𝜀is a “noise term” with mean 0. Note that 𝜀is𝑃(𝑑) ≥0 is the penalty and 𝑐≥0 is an additive constant (note that",
+      "zh": "（承上）𝑑 ∼ Δ + 𝜀。为达到最小预算，𝑐 将任意小）。"
+    },
+    {
+      "id": "p10_t24",
+      "type": "paragraph",
+      "text": "allowed to be negative here.",
+      "zh": "此处允许 𝑃 取负值。"
+    },
+    {
+      "id": "p10_t25",
+      "type": "paragraph",
+      "text": "to achieve minimal budget, 𝑐will be arbitrarily small). We find that only knowing the mean of the network latency is Now, for any world 𝑤and Δ > 0, directly from the second",
+      "zh": "我们发现，仅知道网络延迟的均值不足以"
+    },
+    {
+      "id": "p10_t26",
+      "type": "paragraph",
+      "text": "not sufficient to incentivize responsiveness. Theorem 4.4 states a",
+      "zh": "激励响应性。定理 4.4 陈述了这一"
+    },
+    {
+      "id": "p10_t27",
+      "type": "paragraph",
+      "text": "responsiveness condition, stronger version of this impossibility result.",
+      "zh": "不可行性结果的一个更强的版本（响应性条件）。"
+    },
+    {
+      "id": "p10_t28",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0) ≤E𝑦∼𝜒𝑤 Δ [𝑃(𝑦)] −E𝑦∼𝜒𝑤 0 [𝑃(𝑦)] Theorem 4.4. Consider any 𝜏(Δ) : R≥0 →R≥0 and let Γ be any",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0) ≤ E_{𝑦∼𝜒𝑤_Δ}[𝑃(𝑦)] − E_{𝑦∼𝜒𝑤_0}[𝑃(𝑦)]（公式保留原文）。定理 4.4。考虑任意 𝜏(Δ) : R≥0 → R≥0，并令 Γ 为任意"
+    }
+  ]
+}

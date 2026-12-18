@@ -1,0 +1,3433 @@
+{
+ "answer": "我来帮你查询账号下的子用户及其权限情况，先了解一下可用的查询方式。查询账号下的子用户列表。共查到 5 个子用户，继续查询他们各自关联的策略和用户组。修正下参数格式，重新查询策略绑定关系。已查到账号下 5 个子用户及其权限绑定情况，汇总如下：\n\n**一、子用户总览（5 个）**\n\n| 子用户 | UIN | 控制台登录 | 直接绑定策略 | 所属用户组 |\n|---|---|---|---|---|\n| api | 100023907618 | 允许 | AdministratorAccess | 无 |\n| testu1 | 100025228965 | 不允许 | 无 | 无 |\n| testu2 | 100025228987 | 不允许 | 无 | 无 |\n| cspm_dev | 100025826482 | 允许 | AdministratorAccess、ReadOnlyAccess | 无 |\n| tts | 100052525496 | 允许 | 9 个语音类产品策略（见下） | 无 |\n\n**二、策略明细**\n\n- **api**：`AdministratorAccess`（超级管理员，可管理账号内全部用户权限、财务信息和云服务资产）\n- **cspm_dev**：`AdministratorAccess` + `ReadOnlyAccess`（全账号只读）。两者叠加后实际权限等同超级管理员，只读策略在此处没有额外限制作用\n- **tts**：`QcloudASRFullAccess`、`QcloudASRReadOnlyAccess`、`QcloudVMSFullAccess`、`QcloudVMSReadOnlyAccess`、`QcloudTTSFullAccess`、`QcloudTCETFullAccess`、`QcloudGvoiceFullAccess`、`QcloudIHAVAFullAccess`、`QcloudIHAVAReadOnlyaccess`（均为语音识别 / 语音消息 / 语音合成 / 智能语音等产品级预设策略，全读写 6 个、只读 3 个）\n- **testu1 / testu2**：未绑定任何策略、未加入任何用户组，按 CAM 默认规则不具备任何云资源的访问权限\n\n**三、需要注意的点**\n\n1. `api` 和 `cspm_dev` 都持有超级管理员权限，权限为账号级最大，建议按最小权限原则下调（尤其 `api` 是程序化访问账号，长期持有全权风险较高）。\n2. 所有子用户都**没有加入任何用户组**，权限全部是\"用户直绑\"方式管理，后续人员增多时不易统一维护。\n3. `tts` 绑定的是语音类产品全读写权限，如果只用于调用合成/识别接口，可考虑收敛到只读或自定义策略。\n\n以上仅为当前绑定的策略层面信息。如需进一步查看某个子用户的自定义策略具体内容、权限边界设置，或调整权限，可以告诉我具体子用户；也可直接到 CAM 控制台查看：https://console.cloud.tencent.com/cam",
+ "references": [],
+ "session": "default",
+ "events": [
+  {
+   "type": "start",
+   "messageId": "28ad35c3-27ba-42cc-9ef3-fd92c07d3236"
+  },
+  {
+   "type": "start-step"
+  },
+  {
+   "type": "reasoning-start",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-start",
+   "id": "txt-0"
+  },
+  {
+   "type": "reasoning-end",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "tool-input-start",
+   "toolCallId": "call_00_WTVhDNhHKrKoSE5RYwUA3239",
+   "toolName": "skill"
+  },
+  {
+   "type": "tool-input-available",
+   "toolCallId": "call_00_WTVhDNhHKrKoSE5RYwUA3239",
+   "toolName": "skill",
+   "input": {
+    "skillName": "tcloud-query"
+   }
+  },
+  {
+   "type": "tool-output-available",
+   "toolCallId": "call_00_WTVhDNhHKrKoSE5RYwUA3239",
+   "output": {
+    "success": true,
+    "instructionsLength": 3110
+   }
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "我来"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "帮你"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查询"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下的"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "及其"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "情况"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "先"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "了解一下"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "可"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用的"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查询"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "方式"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。"
+  },
+  {
+   "type": "text-end",
+   "id": "txt-0"
+  },
+  {
+   "type": "finish-step"
+  },
+  {
+   "type": "start-step"
+  },
+  {
+   "type": "reasoning-start",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-start",
+   "id": "txt-0"
+  },
+  {
+   "type": "reasoning-end",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "tool-input-start",
+   "toolCallId": "call_00_XqsKHgMgMOSmrG0mZbDt2112",
+   "toolName": "bash"
+  },
+  {
+   "type": "tool-input-available",
+   "toolCallId": "call_00_XqsKHgMgMOSmrG0mZbDt2112",
+   "toolName": "bash",
+   "input": {
+    "explain": "正在查询账号下的子用户列表",
+    "skill": "tcloud-query"
+   }
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查询"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下的"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "列表"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。"
+  },
+  {
+   "type": "text-end",
+   "id": "txt-0"
+  },
+  {
+   "type": "tool-output-available",
+   "toolCallId": "call_00_XqsKHgMgMOSmrG0mZbDt2112",
+   "output": {
+    "exitCode": 0,
+    "stdoutLength": 1438,
+    "stderrLength": 0
+   }
+  },
+  {
+   "type": "finish-step"
+  },
+  {
+   "type": "start-step"
+  },
+  {
+   "type": "reasoning-start",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-start",
+   "id": "txt-0"
+  },
+  {
+   "type": "reasoning-end",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "tool-input-start",
+   "toolCallId": "call_00_FTcydf8TKlRzcJWwQDJk9228",
+   "toolName": "bash"
+  },
+  {
+   "type": "tool-input-available",
+   "toolCallId": "call_00_FTcydf8TKlRzcJWwQDJk9228",
+   "toolName": "bash",
+   "input": {
+    "explain": "查询每个子用户直接绑定的策略和所属用户组",
+    "skill": "tcloud-query"
+   }
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "共"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查到"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "5"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "继续"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查询"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "他们"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "各自"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "关联"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "的策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "和"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "组"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。"
+  },
+  {
+   "type": "text-end",
+   "id": "txt-0"
+  },
+  {
+   "type": "tool-output-available",
+   "toolCallId": "call_00_FTcydf8TKlRzcJWwQDJk9228",
+   "output": {
+    "exitCode": 0,
+    "stdoutLength": 810,
+    "stderrLength": 885
+   }
+  },
+  {
+   "type": "finish-step"
+  },
+  {
+   "type": "start-step"
+  },
+  {
+   "type": "reasoning-start",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-start",
+   "id": "txt-0"
+  },
+  {
+   "type": "reasoning-end",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "tool-input-start",
+   "toolCallId": "call_00_BVNu4hZwbWhT7RqV5WKQ1406",
+   "toolName": "bash"
+  },
+  {
+   "type": "tool-input-available",
+   "toolCallId": "call_00_BVNu4hZwbWhT7RqV5WKQ1406",
+   "toolName": "bash",
+   "input": {
+    "explain": "重新查询每个子用户直接绑定的策略",
+    "skill": "tcloud-query"
+   }
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "修正"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "参数"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "格式"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "重新"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查询"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑定"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "关系"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。"
+  },
+  {
+   "type": "text-end",
+   "id": "txt-0"
+  },
+  {
+   "type": "tool-output-available",
+   "toolCallId": "call_00_BVNu4hZwbWhT7RqV5WKQ1406",
+   "output": {
+    "exitCode": 0,
+    "stdoutLength": 5040,
+    "stderrLength": 0
+   }
+  },
+  {
+   "type": "finish-step"
+  },
+  {
+   "type": "start-step"
+  },
+  {
+   "type": "reasoning-start",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-start",
+   "id": "txt-0"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "已"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查到"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "5"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "及其"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑定"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "情况"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "汇总"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "如下"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "：\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "一"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "总"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "览"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "5"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " U"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "IN"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "控制"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "台"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "登录"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "直接"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑定"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "所属"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "组"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|---|---"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|---|---"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|---"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " api"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "100"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "023"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "907"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "618"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "允许"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " Administrator"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " test"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "u"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "1"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "100"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "025"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "228"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "965"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "不允许"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " test"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "u"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "2"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "100"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "025"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "228"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "987"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "不允许"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " c"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "sp"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "m"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "_dev"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "100"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "025"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "826"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "482"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "允许"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " Administrator"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Read"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Only"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "|"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " t"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "ts"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "100"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "052"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "525"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "496"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "允许"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "9"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "类"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "产品"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "见"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "无"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " |\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "二"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "明细"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "-"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " **"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "api"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "："
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Administ"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "rator"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "超级"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "管理员"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "可"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "管理"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "内"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全部"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "财务"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "信息和"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "云"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "服务"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "资产"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "-"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " **"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "c"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "sp"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "m"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "_dev"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "："
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Administ"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "rator"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " +"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " `"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Read"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Only"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "只"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）。"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "两者"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "叠加"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "后"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "实际"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "等同"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "超级"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "管理员"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "只"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "在此"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "处"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "没有"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "额外"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "限制"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "作用"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "-"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " **"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "tt"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "s"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "："
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "AS"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "R"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Full"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "AS"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "R"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Read"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Only"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "V"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "MS"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Full"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "V"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "MS"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Read"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Only"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "T"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "TS"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Full"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "TC"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "ET"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Full"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "G"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "voice"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Full"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "I"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "HA"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "V"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "AF"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "ull"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Q"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "I"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "HA"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "VA"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Read"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "Only"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "access"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "均为"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "识别"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " /"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "消息"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " /"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "合成"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " /"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "智能"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "等"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "产品"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "级"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "预设"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读写"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "6"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "只"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "3"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "个"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "-"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " **"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "test"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "u"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "1"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " /"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " test"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "u"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "2"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "："
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "未"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑定"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "任何"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "未"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "加入"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "任何"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "组"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "按"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " CAM"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "默认"
+  },
+  {
+   "type": "reasoning-end",
+   "id": "reasoning-0"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "规则"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "不具备"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "任何"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "云"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "资源的"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "访问"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "三"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "需要注意"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "的点"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "1"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "."
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " `"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "api"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "和"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " `"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "c"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "sp"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "m"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "_dev"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "都"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "持有"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "超级"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "管理员"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "为"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "级"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "最大"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "建议"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "按"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "最小"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "原则"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "下调"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "（"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "尤其"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " `"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "api"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "是"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "程序"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "化"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "访问"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "账号"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "长期"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "持有"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "风险"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "较高"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "）。\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "2"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "."
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "所有"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "都"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "没有"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "加入"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "任何"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "组"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "**"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全部"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "是"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "\""
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "直"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "\""
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "方式"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "管理"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "后续"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "人员"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "增多"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "时"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "不易"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "统一"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "维护"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "3"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "."
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " `"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "tt"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "s"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "`"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑定"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "的是"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "语音"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "类"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "产品"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "全"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读写"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "如果"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "只"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用于"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "调用"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "合成"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "/"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "识别"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "接口"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "可"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "考虑"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "收敛"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "到"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "只"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "读"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "或"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "自定义"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。\n\n"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "以上"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "仅为"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "当前"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "绑"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "定的"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "层面"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "信息"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "。"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "如需"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "进一步"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查看"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "某个"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "的自"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "定义"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "策略"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "具体"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "内容"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "、"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "边界"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "设置"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "或"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "调整"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "权限"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "，"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "可以"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "告诉我"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "具体"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "子"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "用户"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "；"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "也可"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "直接"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "到"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " CAM"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": " "
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "控制"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "台"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "查看"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "："
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "https"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "://"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "console"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": ".cloud"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "."
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "ten"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "cent"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": ".com"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "/c"
+  },
+  {
+   "type": "text-delta",
+   "id": "txt-0",
+   "delta": "am"
+  },
+  {
+   "type": "text-end",
+   "id": "txt-0"
+  },
+  {
+   "type": "finish-step"
+  },
+  {
+   "type": "finish",
+   "finishReason": "stop"
+  }
+ ],
+ "_provider": "tencent",
+ "_question": "我们的腾讯云账号现有的子用户，现在有哪些权限？",
+ "_seconds": 26.7
+}

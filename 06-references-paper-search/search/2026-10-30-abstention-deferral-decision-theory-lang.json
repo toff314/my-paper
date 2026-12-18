@@ -1,0 +1,413 @@
+{
+  "query": "abstention deferral decision theory language models",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7167474538",
+      "title": "Calibrated Abstention and Clinical Deferral in Small Language Models via RLVR and GRPO",
+      "authors": [
+        "Narendra Bayutama Wibisono"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-07-06",
+      "url": "https://doi.org/10.21203/rs.3.rs-10198691/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-10198691/latest.pdf",
+      "citations": 0,
+      "score": 0.3297,
+      "titleHits": [
+        "abstention",
+        "deferral",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7201914019",
+      "title": "Provable Limits and Certified Deferral for Verbalized Uncertainty in Small Language Models",
+      "authors": [
+        "Jianru Shen"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-10-09",
+      "url": "https://doi.org/10.1007/978-981-92-6510-7_19",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2869,
+      "titleHits": [
+        "deferral",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211886709",
+      "title": "A Theory of Justified Abstention for Uncertain Materials AI Models",
+      "authors": [
+        "Omar Khalid",
+        "Sara Nadeem",
+        "Bilal Farooq",
+        "Hina Saeed"
+      ],
+      "abstract": "A Theory of Justified AbstentionUncertainty quantification is typically treated as a diagnostic rather than a decision mechanism [14,[18][19][20][21][22].As a result, models operate beyond their competence regions while still producing outputs.Philosophical and ethical discussions of abstention remain largely disconnected from material applications [2], leaving a structural gap: the field has tools for detecting uncertainty and distributional shift.Still, it lacks a framework to act on them.This paper proposes a theory of justified abstention specifically calibrated to the epistemic and practical realities of materials AI.The theory rests on three interlocking principles that together define when withholding a prediction is the rational and responsible choice. Competence boundaryA materials AI model possesses a bounded region of competence defined by the joint distribution of its training data and the inductive biases encoded in its architecture.Outside this region-whether due to compositional novelty, extreme processing parameters, or underrepresented physical phenomena-the model's outputs lack epistemic warrant.Abstention is therefore justified whenever an input violates the competence boundary, preserving the integrity of scientific inference by refusing to extrapolate beyond justified domains.",
+      "venue": "Journal of Artificial Intelligence for Materials Science",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.68159/m232437424",
+      "pdfUrl": "https://iamrp.net/storage/pub-article-files/article-m232437424.pdf?ts=1788793400",
+      "citations": 0,
+      "score": 0.1847,
+      "titleHits": [
+        "abstention",
+        "theory",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216480538",
+      "title": "Benchmarking System One decision models against trained classifiers and language models for automated decision gates",
+      "authors": [
+        "Amir Rafe",
+        "Subasish Das"
+      ],
+      "abstract": "Software that hands branching decisions to a model needs a declared option and a probability it can threshold. Typed decision models, also called System One models, return such probabilities without generating text, while supervised classifiers and generative language models are the established alternatives. One harness sends eight decision-model checkpoints from six families, including the hosted model Jev, and four open generative models from three developers the same semantic requests, and scores trained and zero-shot classifiers on the same workflow, intent, emotion and social-science items. With task labels, a fine-tuned DeBERTa-v3-large has the highest observed accuracy on every labeled benchmark but one. Without labels, no decision model is significantly more accurate than Jev on workflows or intents, but Gemma-4-31B matches it on workflows and exceeds it on CLINC-150 at higher cost and latency. Stated probabilities of generative models become unreadable when replies miss the key format, whereas key likelihoods avoid this but can saturate. A guaranteed 5 percent risk leaves Jev 0.528 of the intent decisions, and an in-scope threshold still accepts 0.310 of out-of-scope requests. On typed-decisions, swapping yes and no flips 50.5 answers per hundred for Jev and at least 16.8 for every generative model tested, against at most 6.5 for four fine-tuned decision checkpoints. Exposure to a benchmark's training data explains the largest lead of an open checkpoint, which vanishes on rater-labeled emotions. An intent-trained first stage escalating to Gemma-4-31B reaches that model's accuracy at about Jev's price. The results yield condition-dependent design rules for automated decision gates.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-29",
+      "url": "https://doi.org/10.48550/arxiv.2610.00346",
+      "pdfUrl": "https://arxiv.org/pdf/2610.00346",
+      "citations": 0,
+      "score": 0.157,
+      "titleHits": [
+        "decision",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162697708",
+      "title": "Auditable Decision Models with Learned Abstention and Real-Time Steering",
+      "authors": [
+        "SANKARANARAYANAN PALAMADAI CHANDRASEKARAN"
+      ],
+      "abstract": "Production AI systems often operate with incomplete, conflicting, or insufficient evidence. Forced classifiers collapse such cases into action labels, while generative systems can produce outputs that are difficult to interpret as auditable execution decisions. We study operational decision control for AI systems, where uncertainty must be explicitly routable, policy-governed, and auditable rather than hidden inside forced predictions or free-form generation. We present EvaluatorDPT, a bounded decision-control model that predicts YES, NO, or TBD, where TBD is learned as a deferral outcome rather than added only as a post-hoc confidence rule. The model uses a transformer encoder with a primary bounded-decision head and structured auxiliary channels for values and emotions/sentiments. The interface is domain-agnostic in form: a deployment domain supplies evidence and policy thresholds, while the model emits a bounded distribution that can be controlled at inference time through recorded operating thresholds and, when validated, auxiliary semantic signals. For the evaluated model version, we report decision performance on held-out validation and test splits; auxiliary emotion metrics are omitted because the emotion head is disabled for this evaluation. On the held-out test split (n=44,597), the model achieves Accuracy = 0.8260 and Macro F1 = 0.8252, with per-class F1 of 0.8314 (YES), 0.8486 (NO), and 0.7956 (TBD). The evaluation record also includes calibration evidence (ECE = 0.0338 on validation), threshold-sweep outputs, multi-seed stability checks, confusion matrices, and reproducibility commands. Our main contribution is a bounded execution interface in which deferral is learned, inference-time routing remains inspectable, auxiliary signals provide a path to auditable behavior control, and evaluation evidence supports external review.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-26",
+      "url": "https://doi.org/10.48550/arxiv.2605.27768",
+      "pdfUrl": "https://arxiv.org/pdf/2605.27768",
+      "citations": 0,
+      "score": 0.1088,
+      "titleHits": [
+        "abstention",
+        "decision",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171876708",
+      "title": "Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention for Imbalanced High-Stakes Decision Support: A Multi-Domain Benchmark",
+      "authors": [
+        "Manpreet Singh",
+        "Akshatha Srikantha",
+        "Shyamal Lakhanpal"
+      ],
+      "abstract": "High-stakes decision systems in credit scoring, fraud detection, healthcare, and industrial safety require reliable uncertainty quantification under severe class imbalance and asymmetric error costs. Standard marginal conformal prediction (CP) provides valid overall coverage guarantees; however, we show that it severely under-covers rare, costly minority classes, with minority-class coverage dropping to as low as 0.5% on certain datasets. To characterize and address this limitation, we conduct a comprehensive benchmark comparing marginal CP, class-conditional (Mondrian) CP, and cost-controlled abstention mechanisms across 15 real-world imbalanced tabular datasets, 7 classification models, 3 probability calibration techniques, and 10 random seeds, resulting in 3,150 experimental runs. Our results show that Mondrian CP restores valid minority-class coverage, achieving an average minority-coverage improvement of 61.7 percentage points over marginal CP (p < 1e-80). Furthermore, combining Mondrian CP with cost-controlled abstention significantly reduces expected decision cost compared with standard decision boundaries, confidence-based rejectors, and risk-controlled rejectors under realistic human review budgets. We further quantify dataset-specific break-even thresholds at which deferring ambiguous instances to human experts becomes cost-effective. These findings provide practical guidance for deploying distribution-free, cost-aware uncertainty quantification in high-stakes decision support systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-29",
+      "url": "https://doi.org/10.48550/arxiv.2607.27143",
+      "pdfUrl": "https://arxiv.org/pdf/2607.27143",
+      "citations": 0,
+      "score": 0.1015,
+      "titleHits": [
+        "abstention",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407571717",
+      "title": "Cost-Saving LLM Cascades with Early Abstention",
+      "authors": [
+        "Michael J. Zellinger",
+        "Rex Liu",
+        "Matt Thomson"
+      ],
+      "abstract": "LLM cascades deploy small LLMs to answer most queries, limiting the use of large and expensive LLMs to difficult queries. This approach can significantly reduce costs without impacting performance. However, risk-sensitive domains such as finance or medicine place an additional premium on avoiding model errors. Since even the most expensive models are susceptible to making mistakes, applications in these domains benefit from allowing LLM systems to completely abstain from answering difficult queries. Introducing abstention poses a design question for LLM cascades: should abstention only be allowed at the final model or also at earlier models? Since the error patterns of small and large models are correlated, allowing earlier models to abstain may reduce inference costs and latency by anticipating abstention decisions by expensive and slow models, thus avoiding the need to run these models. We investigate the benefits of such \"early abstention\" in LLM cascades and find that it reduces overall test loss by 2.2% on average across six benchmarks (GSM8K, MedMCQA, MMLU, TriviaQA, TruthfulQA, and XSum). These gains result from a more effective use of abstention, trading a 4.1% average increase in the overall abstention rate for a 13.0% reduction in cost and a 5.0% reduction in error rate. Our findings demonstrate the possibility of leveraging correlations between the error patterns of different language models to drive performance improvements for LLM systems with abstention.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-13",
+      "url": "https://doi.org/10.48550/arxiv.2502.09054",
+      "pdfUrl": "https://arxiv.org/pdf/2502.09054",
+      "citations": 1,
+      "score": 0.0963,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162044239",
+      "title": "When to Answer and When to Defer: A Decision Framework for Reliable Code Predictions",
+      "authors": [
+        "Ravishka Rathnasuriya",
+        "Wei Yang"
+      ],
+      "abstract": "Code language models are increasingly adopted for both understanding and generative tasks. Despite their success, these models frequently produce overconfident incorrect predictions and underconfident correct predictions, undermining their reliability in deployment. Practical deployment demands three capabilities: accurately estimating the likelihood of correctness, abstaining on uncertain predictions, and invoking external mechanisms to validate or repair abstained outputs. Existing calibration and uncertainty estimation methods, primarily developed for natural language tasks, do not readily transfer to code. Notably, post-hoc calibration techniques often reduce probability misalignment but fail to improve the ranking of predictions by correctness likelihood-a requirement for selective prediction under partial coverage. Furthermore, most approaches treat uncertainty as a passive indicator rather than an actionable signal. This work introduces a unified framework that integrates uncertainty estimation, model calibration, and tool-based abstention handling for code models. The proposed design enables models to assign reliable correctness probabilities, abstain under uncertainty, and invoke lightweight program analysis procedures to process abstained cases. By combining these components within a single deployment-oriented workflow, this framework supports risk-aware, coverage-controlled use of code models across both classification and generation settings.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-19",
+      "url": "https://arxiv.org/abs/2605.19369",
+      "pdfUrl": "https://arxiv.org/pdf/2605.19369",
+      "citations": 0,
+      "score": 0.0864,
+      "titleHits": [
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407422998",
+      "title": "Learning Conformal Abstention Policies for Adaptive Risk Management in Large Language and Vision-Language Models",
+      "authors": [
+        "Sina Tayebati",
+        "Divake Kumar",
+        "Nastaran Darabi",
+        "Dinithi Jayasuriya",
+        "Ranganath Krishnan",
+        "Amit Ranjan Trivedi"
+      ],
+      "abstract": "Large Language and Vision-Language Models (LLMs/VLMs) are increasingly used in safety-critical applications, yet their opaque decision-making complicates risk assessment and reliability. Uncertainty quantification (UQ) helps assess prediction confidence and enables abstention when uncertainty is high. Conformal prediction (CP), a leading UQ method, provides statistical guarantees but relies on static thresholds, which fail to adapt to task complexity and evolving data distributions, leading to suboptimal trade-offs in accuracy, coverage, and informativeness. To address this, we propose learnable conformal abstention, integrating reinforcement learning (RL) with CP to optimize abstention thresholds dynamically. By treating CP thresholds as adaptive actions, our approach balances multiple objectives, minimizing prediction set size while maintaining reliable coverage. Extensive evaluations across diverse LLM/VLM benchmarks show our method outperforms Least Ambiguous Classifiers (LAC) and Adaptive Prediction Sets (APS), improving accuracy by up to 3.2%, boosting AUROC for hallucination detection by 22.19%, enhancing uncertainty-guided selective generation (AUARC) by 21.17%, and reducing calibration error by 70%-85%. These improvements hold across multiple models and datasets while consistently meeting the 90% coverage target, establishing our approach as a more effective and flexible solution for reliable decision-making in safety-critical applications. The code is available at: {https://github.com/sinatayebati/vlm-uncertainty}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-08",
+      "url": "https://doi.org/10.48550/arxiv.2502.06884",
+      "pdfUrl": "https://arxiv.org/pdf/2502.06884",
+      "citations": 0,
+      "score": 0.0751,
+      "titleHits": [
+        "abstention",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162010380",
+      "title": "The Yes-Man Syndrome: Benchmarking Abstention in Embodied Robotic Agents",
+      "authors": [
+        "Doguhan Yeke",
+        "Elif Su Temirel",
+        "Ananth Shreekumar",
+        "Brandon Lee",
+        "Dongyan Xu",
+        "Z. Berkay Celik"
+      ],
+      "abstract": "Vision-language models (VLMs) are used as high-level planners for embodied agents, translating natural language instructions and visual observations into action plans. While prior work has studied abstention in LLMs, existing benchmarks are largely text-only and do not capture the perceptual grounding and physical constraints inherent to embodied robotics environments. In such settings, abstention requires recognizing when instructions are ambiguous, physically infeasible, based on false premises, or otherwise unresolvable given the available sensory modalities and context. To address this gap, we introduce a taxonomy to categorize abstention in the context of embodied robotics and present RoboAbstention, a scalable and auditable framework for generating abstention instructions grounded in images gathered from five robotics datasets. RoboAbstention instantiates the taxonomy through a three-phase pipeline: (1) structured visual grounding, (2) deterministic constraint derivation, and (3) controlled instruction generation via category-specific templates. This enables the construction of a diverse dataset with verifiable abstention conditions. We evaluate several frontier VLMs and find that all models exhibit significant weaknesses in abstention, including those with advanced reasoning capabilities. The best-performing model, Gemini 2.5 Flash, abstains on only 39.0% of our 6,069 benchmark instructions, while the embodied planner Gemini Robotics ER 1.6 Preview abstains on just 16.5%. We further explore methods for improving abstention in VLM planners, such as defensive prompting and in-context learning, and find that these interventions substantially improve performance, reaching 93.6% abstention rate for Gemini Robotics ER 1.6 Preview and 88.6% for GPT 5.4 Mini, yet no approach fully solves the problem. We open-source RoboAbstention at https://purseclab.github.io/RoboAbstention/.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-19",
+      "url": "https://doi.org/10.48550/arxiv.2605.20544",
+      "pdfUrl": "https://arxiv.org/pdf/2605.20544",
+      "citations": 0,
+      "score": 0.0666,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1597769067",
+      "title": "Abstention, Separation of Powers, and Recasting the Meaning of Judicial Restraint",
+      "authors": [
+        "William P. Marshall"
+      ],
+      "abstract": "In his 1984 landmark article, Abstention, Separation of Powers, and the Limits of the Judicial Function, Professor Martin H. Redish advanced the thesis that the abstention doctrines constituted a violation of separation of powers.Redish's theory was, and is, controversial.The suggestion that an embedded area of federal courts law is unconstitutional is, at the least, highly provocative.It is also ultimately unpersuasive.There are too many justifications underlying the legitimacy of abstention to support the conclusion that it violates the Constitution.Yet, as this Essay demonstrates, one does not have to be persuaded by Redish's constitutional conclusion to appreciate the landmark significance of his project.Prior to Abstention, Separation of Powers, and the Limits of the Judicial Function, the virtues of judicial restraint had been reflexively characterized as judicial deference to the decisions of political actors.Professor Redish, however, replaced this understanding with the more nuanced view that judicial restraint might also mean courts performing the tasks to which they were assigned.In so doing, Redish fundamentally recast the debate as to the proper understanding of the role and obligations of the federal judiciary and the meaning of judicial activism and judicial restraint.",
+      "venue": "bepress Legal Repository",
+      "publishedAt": "2013-04-01",
+      "url": "https://scholarlycommons.law.northwestern.edu/nulr/vol107/iss2/12",
+      "pdfUrl": "https://scholarlycommons.law.northwestern.edu/nulr/vol107/iss2/12",
+      "citations": 1,
+      "score": 0.0581,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3033575144",
+      "title": "Consistent Estimators for Learning to Defer to an Expert",
+      "authors": [
+        "Hussein Mozannar",
+        "David Alexander Sontag"
+      ],
+      "abstract": "Learning algorithms are often used in conjunction with expert decision makers in practical scenarios, however this fact is largely ignored when designing these algorithms. In this paper we explore how to learn predictors that can either predict or choose to defer the decision to a downstream expert. Given only samples of the expert's decisions, we give a procedure based on learning a classifier and a rejector and analyze it theoretically. Our approach is based on a novel reduction to cost sensitive learning where we give a consistent surrogate loss for cost sensitive learning that generalizes the cross entropy loss. We show the effectiveness of our approach on a variety of experimental tasks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2020-06-02",
+      "url": "https://doi.org/10.48550/arxiv.2006.01862",
+      "pdfUrl": "https://arxiv.org/pdf/2006.01862",
+      "citations": 61,
+      "score": 0.0509,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221748792",
+      "title": "Strong yet Controllable LLM Abstention without Learning to Abstain",
+      "authors": [
+        "Junwei Zhang",
+        "Yifei Wang",
+        "Wanli Yang",
+        "Hexiang Tan",
+        "Rui Tang",
+        "Chen Xin",
+        "Jingang Wang",
+        "Du Su",
+        "Fei Sun"
+      ],
+      "abstract": "Large language models (LLMs) can reduce hallucination by abstaining from questions they would likely get wrong. Abstention can be implemented outside the model (selective answering) using a confidence threshold that controls the answer rate (coverage), or learned inside it (abstention training), which can perform better but fixes coverage once trained. To compare the two, we match their coverage and decompose risk (error rate) into answering ability and distinguishing ability, i.e., how well the model answers and how accurately it abstains, respectively. The decomposition shows that abstention training performs better mainly by answering better: with strong confidence estimators, the two have nearly equal distinguishing ability. This motivates Train for Accuracy, then Post-hoc Select (TAPS), a modular approach that keeps coverage controllable, needs only standard post-training and an off-the-shelf confidence estimator, and benefits from advances in either component. Across three LLMs and three factual QA benchmarks, TAPS with a probing-based confidence estimator attains 1.5--9.4 percentage points lower mean risk than three representative abstention training methods at matched coverage. Within TAPS, accuracy training often weakens the model's own confidence signals, yet refitting the estimator largely preserves distinguishing ability. Together, these results establish TAPS as a strong yet controllable baseline and raise the bar for future abstention training: sacrificing control over coverage should yield gains beyond what can be achieved by optimizing answering and abstaining separately.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-12",
+      "url": "https://doi.org/10.48550/arxiv.2610.16318",
+      "pdfUrl": "https://arxiv.org/pdf/2610.16318",
+      "citations": 0,
+      "score": 0.0471,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204212645",
+      "title": "Adversary-Controlled Abstention Adversary-Controlled Abstention: How Unevaluable Outcomes Inflate Reported Detection Rates",
+      "authors": [
+        "Osama Saraireh"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7338498",
+      "pdfUrl": "https://doi.org/10.2139/ssrn.7338498",
+      "citations": 0,
+      "score": 0.0467,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393300140",
+      "title": "Few-Shot Recalibration of Language Models",
+      "authors": [
+        "Xiang Lisa Li",
+        "Urvashi Khandelwal",
+        "Kelvin Guu"
+      ],
+      "abstract": "Recent work has uncovered promising ways to extract well-calibrated confidence estimates from language models (LMs), where the model's confidence score reflects how likely it is to be correct. However, while LMs may appear well-calibrated over broad distributions, this often hides significant miscalibration within narrower slices (e.g., systemic over-confidence in math can balance out systemic under-confidence in history, yielding perfect calibration in aggregate). To attain well-calibrated confidence estimates for any slice of a distribution, we propose a new framework for few-shot slice-specific recalibration. Specifically, we train a recalibration model that takes in a few unlabeled examples from any given slice and predicts a curve that remaps confidence scores to be more accurate for that slice. Our trained model can recalibrate for arbitrary new slices, without using any labeled data from that slice. This enables us to identify domain-specific confidence thresholds above which the LM's predictions can be trusted, and below which it should abstain. Experiments show that our few-shot recalibrator consistently outperforms existing calibration methods, for instance improving calibration error for PaLM2-Large on MMLU by 16%, as compared to temperature scaling.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-03-27",
+      "url": "https://doi.org/10.48550/arxiv.2403.18286",
+      "pdfUrl": "https://arxiv.org/pdf/2403.18286",
+      "citations": 0,
+      "score": 0.0454,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W846650326",
+      "title": "The Act of State Doctrine--From Abstention to Activism",
+      "authors": [
+        "Neil J. Kleinman"
+      ],
+      "abstract": "",
+      "venue": "Penn Carey Law Legal Scholarship Repository (University of Pennsylvania)",
+      "publishedAt": "1984-01-01",
+      "url": "https://scholarship.law.upenn.edu/jil/vol6/iss2/1",
+      "pdfUrl": "https://scholarship.law.upenn.edu/cgi/viewcontent.cgi?article=1712&context=jil",
+      "citations": 2,
+      "score": 0.042,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163414329",
+      "title": "Designing for Doubt: The Case for Informed Abstention in Autonomous Agents",
+      "authors": [
+        "Victor Ojewale",
+        "Suresh Venkatasubramanian"
+      ],
+      "abstract": "As large language models gain tool access and are deployed as autonomous agents capable of editing records, executing transactions, and modifying infrastructure, we still evaluate them based on the sole metric of task completion. We argue that this evaluation focus constitutes a systematic design failure. Benchmark scoring, product metrics, and default deployment configurations all reward agents for proceeding even when they lack the inputs, evidence, or authorization required to do so safely. We call this phenomenon compliance bias. This paper makes three contributions. First, we show how compliance bias is embedded in the evaluation regimes that currently shape agent development: prominent benchmarks either penalize agents for pausing or fail to measure whether pausing was appropriate. Second, we introduce the Informed Abstention Framework, which reconceptualizes abstention not as a failure mode but as a structured capability: a precondition-aware pause that blocks the next tool call, names what is missing, and routes to a concrete recovery action. Third, we specify what informed abstention requires in deployment, arguing that runtime enforcement, calibrated guard mechanisms, and auditable trace generation should become standard properties of agentic system design rather than optional additions. We perform a preliminary evaluation of our approach across 144 scenarios and seven model families. Our results show that runtime enforcement achieves 87.5-91% hazardous-action blocking and 75-92% usability on authorized scenarios, that compliance bias takes two structurally opposite forms across model families, and that the safety-usability tradeoff is tunable rather than fixed.",
+      "venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+      "publishedAt": "2026-10-11",
+      "url": "https://doi.org/10.1609/aies.v9i3.43281",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AIES/article/download/43281/50841",
+      "citations": 0,
+      "score": 0.0416,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2795954513",
+      "title": "The Virtues of Abstention: Separation of Powers in Al-Nashiri II",
+      "authors": [
+        "Nicholas A. DiMarco"
+      ],
+      "abstract": "(Excerpt) Part I examines various scholarly approaches to judicial deference, then considers deference in the context of military commissions. In Part II, the history of military commissions in the United States is examined, paying particular attention to the extended dialogue among the coordinate federal branches that created the system currently in operation. The decision in Al-Nashiri II not to adjudicate a collateral attack on one of these commissions is the focus of Part III. That Part embraces the underlying jurisdictional challenge at stake in Al-Nashiri II, the development of abstention doctrine generally and as applied to the current commissions, as well as the role judicial deference played in the panel’s decision. Finally, in Part IV, this Note argues that the path of abstention had many virtues in this case and as a rule of law, because it furthered sound separation of powers principles by respecting the considered judgments of Congress and successive Presidents. Part IV first categorizes the type of deference the panel engaged in by abstaining. Next, it considers the effect the decision will have on future collateral attacks on commission proceedings, as federal courts will now review military commission final judgments, just as Congress and the President intended, rather than intervening indiscriminately. This Note argues that this effect will, in turn, preserve the commission system created by Congress—the branch best suited to weigh the intricate national security considerations involved in prosecuting and bringing to justice those who, in their attempt to thwart our military effort, violate the laws of war.",
+      "venue": "St. John's University School of Law (St. John's University)",
+      "publishedAt": "2018-01-01",
+      "url": "https://scholarship.law.stjohns.edu/lawreview/vol91/iss3/5",
+      "pdfUrl": "https://scholarship.law.stjohns.edu/lawreview/vol91/iss3/5",
+      "citations": 0,
+      "score": 0.041,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131063031",
+      "title": "Distribution-Free Sequential Prediction with Abstentions",
+      "authors": [
+        "Jialin Yu",
+        "Moïse Blanchard"
+      ],
+      "abstract": "We study a sequential prediction problem in which an adversary is allowed to inject arbitrarily many adversarial instances in a stream of i.i.d. instances, but at each round, the learner may also abstain from making a prediction without incurring any penalty if the instance was indeed corrupted. This semi-adversarial setting naturally sits between the classical stochastic case with i.i.d. instances for which function classes with finite VC dimension are learnable; and the adversarial case with arbitrary instances, known to be significantly more restrictive. For this problem, Goel et al. (2023) showed that, if the learner knows the distribution $μ$ of clean samples in advance, learning can be achieved for all VC classes without restrictions on adversary corruptions. This is, however, a strong assumption in both theory and practice: a natural question is whether similar learning guarantees can be achieved without prior distributional knowledge, as is standard in classical learning frameworks (e.g., PAC learning or asymptotic consistency) and other non-i.i.d. models (e.g., smoothed online learning). We therefore focus on the distribution-free setting where $μ$ is unknown and propose an algorithm AbstainBoost based on a boosting procedure of weak learners, which guarantees sublinear error for general VC classes in distribution-free abstention learning for oblivious adversaries. These algorithms also enjoy similar guarantees for adaptive adversaries, for structured function classes including linear classifiers. These results are complemented with corresponding lower bounds, which reveal an interesting polynomial trade-off between misclassification error and number of erroneous abstentions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-20",
+      "url": "https://doi.org/10.48550/arxiv.2602.17918",
+      "pdfUrl": "https://arxiv.org/pdf/2602.17918",
+      "citations": 0,
+      "score": 0.0401,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2954465762",
+      "title": "ABSTENTION AT THE BORDER",
+      "authors": [
+        "Maggie Gardner"
+      ],
+      "abstract": "The lower federal courts have been invoking “international comity abstention” to solve a wide array of problems in cross-border cases. In doing so, they are using a wide array of tests that vary not just across the circuits, but within them as well. That confusion will only grow, as both scholars and the Supreme Court have yet to clarify what exactly “international comity abstention” entails. Meanwhile, the breadth of “international comity abstention” stands in tension with the Supreme Court’s renewed embrace of the federal judiciary’s virtually unflagging obligation to exercise the jurisdiction given to the courts by Congress. Indeed, loose applications of “international comity abstention” risk undermining not only the interests of Congress, but the interests of the states as well.This Article argues against “international comity abstention” both as a label and as a generic doctrine. As a label, it has led courts to conflate abstention with other comity doctrines that are not about abstention at all, increasing the risk of judicial error and jeopardizing federalism protections. And as a generic doctrine, it encourages judges to decline their jurisdiction too readily, in contrast to the Court’s emphasis on the principle of jurisdictional obligation. The solution, however, is not to deny all judicial discretion to decline jurisdiction. Even if such a complete bar on abstention were intended as an act of judicial humility, it may serve to empower the judiciary instead. Absolute rules, whether based on constitutional limits or strict textualism, can override or exclude the other branches’ views regarding the proper scope of transnational litigation in U.S. courts. Leaving some space for judicial discretion to decline jurisdiction also leaves some space for the other branches to continue that conversation.In lieu of a single broad doctrine of “international comity abstention,” then, this Article proposes identifying more narrow bases for abstention in transnational litigation — bases that can be separately justified, candidly addressed, and analyzed through judicially manageable frameworks. In particular, the federal courts need a clear and consistent framework for when to stay cases in light of parallel litigation in foreign courts. A separate doctrine for deferring to foreign comprehensive remedial schemes may also be appropriate.Evaluating the doctrinal design of abstention in transnational litigation also serves as a lens through which to revisit a long-standing debate: To the extent that the principle of jurisdictional obligation reflects separation-of-powers concerns, those concerns can be addressed without insisting that judges’ hands are tied. True judicial humility recognizes both Congress’s role in defining the federal courts’ jurisdiction and the impossibility of asking judges to read Congress’s mind. Leaving space for carefully cabined discretion in hard cases recognizes both the complexity of life and the continuing need for inter-branch dialogue.",
+      "venue": "Comity Supreme court",
+      "publishedAt": "2018-03-21",
+      "url": "https://doi.org/10.31228/osf.io/9zpuw",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.0401,
+      "titleHits": [
+        "abstention"
+      ]
+    }
+  ]
+}

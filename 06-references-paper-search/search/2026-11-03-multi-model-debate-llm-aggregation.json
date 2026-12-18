@@ -1,0 +1,276 @@
+{
+  "query": "multi-model debate LLM aggregation",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7165856946",
+      "title": "Multi-Vendor Critique: Parallel Multi-Model Critique and Debate Loops in LLM Swarms",
+      "authors": [
+        "Kirr Simakovs"
+      ],
+      "abstract": "Multi-Vendor Critique (PMCD) is a parallel LLM evaluation framework that eliminates single-vendor bias through simultaneous independent critique passes across heterogeneous LLM vendors. Key results: N=240, 33.8% debate trigger rate, Fleiss' κ improvement from 0.633 to 0.714 (+12.8%), 34% reduction in measurable evaluator bias. Features: parallel critic dispatch (independence-preserving), per-vendor bias correction, Borda-count aggregation, and consensus-gated selective debate. Evaluated on code refactoring tasks across extract_method, simplify_conditional, optimize_loop categories.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-06-25",
+      "url": "https://doi.org/10.5281/zenodo.20849618",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1635,
+      "titleHits": [
+        "multi-model",
+        "debate",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169845732",
+      "title": "Multi-Model Judgment Quality under Peer Aggregation and Adversarial Debate",
+      "authors": [
+        "Igor Razumny"
+      ],
+      "abstract": "Across the six experts and production tasks evaluated here, no single large language model is consistently best:strengths and blind spots differ across providers. This paper evaluates six expert LLMs under standalone answersand peer aggregation (each model revises with peer outputs as context), with structured adversarial debate reportedas a secondary, descriptive tier. Endpoints are GPQA Diamond accuracy (known answers) and production weightedreference-finding coverage (leave-one-out consensus alignment; not precision). A companion process paper coversfail-closed gates. Production false-positive burden is unmeasured (Limitations).The cleanest result is GPQA Diamond: 77% standalone to 86% with aggregation. Under mixed expert-plus-lightpost-debate context, panel mean accuracy is 88% after debate—near aggregation under non-matched context, sounder that condition debate adds little beyond aggregation. On production, each expert’s aggregation coverage is3.7 to 12.5 percentage points above standalone. Every expert’s aggregation point estimate is higher: the observedfloor, mean, and top all move up. Post-debate scores are 26.1 to 49.2 percentage points above the same standalonebaseline (42–50% to 68–94%; panel +39.9pp) as recognition coverage under a leave-one-out consensus baseline, notindependent ground truth (Limitations). Thus production is where the large observed coverage difference appears,with that caveat. Scorer and finding-extractor roles overlap with panel contestants. Peer information is associatedwith higher observed scores; no ablated causality over extra tokens or majority selection alone is claimed",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-07-21",
+      "url": "https://doi.org/10.5281/zenodo.21480456",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1188,
+      "titleHits": [
+        "multi-model",
+        "debate",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416189552",
+      "title": "Can LLM Agents Really Debate? A Controlled Study of Multi-Agent Debate in Logical Reasoning",
+      "authors": [
+        "H.-N Wu",
+        "Zhenkun Li",
+        "Lingyao Li"
+      ],
+      "abstract": "Multi-agent debate (MAD) has recently emerged as a promising framework for improving the reasoning performance of large language models (LLMs). Yet, whether LLM agents can genuinely engage in deliberative reasoning, beyond simple ensembling or majority voting, remains unclear. We address this question through a controlled study using the Knight--Knave--Spy logic puzzle, which enables precise, step-wise evaluation of debate outcomes and processes under verifiable ground truth. We systematically set up six structural and cognitive factors, including agent team size, composition, confidence visibility, debate order, debate depth, and task difficulty, to disentangle their respective effects on collective reasoning. Our results show that intrinsic reasoning strength and group diversity are the dominant drivers of debate success, while structural parameters such as order or confidence visibility offer limited gains. Beyond outcomes, process-level analyses identify key behavioral patterns: majority pressure suppresses independent correction, effective teams overturn incorrect consensus, and rational, validity-aligned reasoning most strongly predicts improvement. These findings provide valuable insights into how and why LLM debates succeed or fail, offering guidance for designing interpretable and truth-seeking multi-agent reasoning systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-11-11",
+      "url": "https://doi.org/10.48550/arxiv.2511.07784",
+      "pdfUrl": "https://arxiv.org/pdf/2511.07784",
+      "citations": 1,
+      "score": 0.0982,
+      "titleHits": [
+        "debate",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151067131",
+      "title": "An Inspectable LLM Council for Multi-Model Research Answer Aggregation",
+      "authors": [
+        "Shuai Wu",
+        "Xue Li",
+        "Yanna Feng",
+        "Yufang Li",
+        "Zhijun Wang",
+        "Ran Wang"
+      ],
+      "abstract": "Long-form research questions often require answers that combine complementary details, reconcile conflicting estimates, and retain qualifications across several large language model (LLM) outputs. We present an inspectable LLM Council with two synthesis stages: an analyst organizes three independent candidate answers into a structured textual state, and a separately invoked writer composes the final response from the question and that state. We evaluate the workflow on 100 closed-book tasks from the Deep Research Accuracy, Completeness, and Objectivity (DRACO) benchmark, retaining 600 final answers, 100 analyst states, and 720 whole-answer judgments. Under the primary rubric judge, Council scores 70.98, exceeding GPT and Gemini by 6.18 and 8.34 points; its 0.47-point difference from Claude has a 95% paired interval of $[-0.69,1.61]$. In the four-arm fusion comparison, Council scores 1.87 points above direct fusion (95% paired interval $[0.33,3.48]$) and covers 51.1% of positive criteria covered by exactly one candidate, compared with 43.7% for direct fusion. On an exploratory 68-task subset with matching returned model labels, direct fusion scores higher. The full comparison characterizes workflows that differ in structure and generation budget; estimating the analyst stage's effect requires a controlled component study. Traced cases show how selected estimates, provenance qualifications, and selection decisions pass through the saved state into final answers.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-03",
+      "url": "https://doi.org/10.48550/arxiv.2604.02923",
+      "pdfUrl": "https://arxiv.org/pdf/2604.02923",
+      "citations": 0,
+      "score": 0.0827,
+      "titleHits": [
+        "multi-model",
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416968686",
+      "title": "Latent Debate: A Surrogate Framework for Interpreting LLM Thinking",
+      "authors": [
+        "Lihu Chen",
+        "Xiang Yin",
+        "Francesca Toni"
+      ],
+      "abstract": "Understanding the internal thinking process of Large Language Models (LLMs) and the cause of hallucinations remains a key challenge. To this end, we introduce latent debate, a novel framework for interpreting model predictions through the lens of implicit internal arguments. Unlike the current work of self-consistency and multi-agent debate, which relies on explicit debates among multiple answers or multiple models, latent debate captures the hidden supporting and attacking signals that arise within a single model during a single inference. We first present a model- and task-agnostic conceptual framework, and then instantiate it symbolically to approximate the thinking process of LLMs on True/False prediction tasks. Empirical studies demonstrate that latent debate is a faithful structured surrogate model that has highly consistent predictions with the original LLM. Beyond interpretability, we demonstrate that latent debate provides a strong baseline for hallucination detection. Further analysis reveals strong correlations between hallucinations and debate patterns, such as a high degree of latent debates in the middle layers is linked to a higher risk of hallucinations. These findings position latent debate as a potential framework for understanding internal mechanisms of LLMs, especially for scenarios where internal (dis)agreements appear during the inference steps.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-01",
+      "url": "https://doi.org/10.48550/arxiv.2512.01909",
+      "pdfUrl": "https://arxiv.org/pdf/2512.01909",
+      "citations": 0,
+      "score": 0.0702,
+      "titleHits": [
+        "debate",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2512.02405",
+      "title": "WISE: Weighted Iterative Society-of-Experts for Robust Multimodal Multi-Agent Debate",
+      "authors": [
+        "Anoop Cherian",
+        "River Doyle",
+        "Eyal Ben-Dov",
+        "Suhas Lohit",
+        "Kuan-Chuan Peng"
+      ],
+      "abstract": "Recent large language models (LLMs) are trained on diverse corpora and tasks, leading them to develop complementary strengths. Multi-agent debate (MAD) has emerged as a popular way to leverage these strengths for robust reasoning, though it has mostly been applied to language-only tasks, leaving its efficacy on multimodal problems underexplored. In this paper, we study MAD for solving vision-and-language reasoning problems. Our setup enables generalizing the debate protocol with heterogeneous experts that possess single- and multi-modal capabilities. To this end, we present Weighted Iterative Society-of-Experts (WISE), a generalized and modular MAD framework that partitions the agents into Solvers, that generate solutions, and Reflectors, that verify correctness, assign weights, and provide natural language feedback. To aggregate the agents' solutions across debate rounds, while accounting for variance in their responses and the feedback weights, we present a modified Dawid-Skene algorithm for post-processing that integrates our two-stage debate model. We evaluate WISE on SMART-840, VisualPuzzles, EvoChart-QA, and a new SMART-840++ dataset with programmatically generated problem instances of controlled difficulty. Our results show that WISE consistently improves accuracy by 2-7% over the state-of-the-art MAD setups and aggregation methods across diverse multimodal tasks and LLM configurations.",
+      "venue": "cs.CV cs.AI",
+      "publishedAt": "2025-12-02",
+      "url": "http://arxiv.org/abs/2512.02405v1",
+      "pdfUrl": "https://arxiv.org/pdf/2512.02405",
+      "citations": 0,
+      "score": 0.0677,
+      "titleHits": [
+        "debate"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162495549",
+      "title": "Multi-Stakeholder LLM Alignment: Decomposing Estimation from Aggregation",
+      "authors": [
+        "Lulu Zheng",
+        "Wenjin Yang",
+        "Xiangwen Zhang",
+        "Rong Yin",
+        "Yulan Hu",
+        "Zheng Pan",
+        "Xin Li"
+      ],
+      "abstract": "Multi-stakeholder tasks require one output to satisfy users with conflicting preferences. Holistic LLM judges conflate utility estimation and utility aggregation, yielding unstable implicit weights. We show empirically and theoretically that this aggregation-specific \\emph{weighting noise} can create large score shifts when stakeholder satisfaction is dispersed; in our experiments, these weight-induced shifts also increase with stakeholder count. We propose \\textsc{DecompR}: counterfactual-calibrated weights are fixed from query structure before candidate scoring, while per-role utilities are estimated independently, removing candidate-dependent weight drift and reducing estimation noise.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-26",
+      "url": "https://doi.org/10.48550/arxiv.2605.26878",
+      "pdfUrl": "https://arxiv.org/pdf/2605.26878",
+      "citations": 0,
+      "score": 0.067,
+      "titleHits": [
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155383048",
+      "title": "SELENE: Selective and Evidence-Weighted LLM Debating for Efficient and Reliable Reasoning",
+      "authors": [
+        "Association for Computational Linguistics 2026",
+        "Swapnil Gupta",
+        "Deepak Gupta",
+        "Siddharth Pillai",
+        "Prateek Sircar",
+        "Akshay Verma"
+      ],
+      "abstract": "Multi-Agent Debate (MAD) frameworks improve factual reliability in large language models (LLMs) by allowing agents to critique and refine one another’s reasoning. Yet, existing MAD systems are computationally expensive and prone to degradation under prolonged debates due to redundant exchanges and unstable judging. We propose a lightweight,industry-deployable alternative that unifies Selective Debate Initiation (SDI) with Evidence Weighted Self-Consistency (EWSC) for adaptive, debate-on-demand reasoning. SDI dynamically predicts when debate is necessary by detecting confidence-likelihood misalignment and semantic disagreement, skipping well-aligned queries to conserve computation. EWSC replaces a single-judge verdict with a variance-aware, evidence-weighted aggregation across paraphrased evaluations, yielding more stable factual judgments. Combined, SDI and EWSC reduce token consumption by nearly 50% while improving both accuracy and calibration. Evaluated on BoolQ, CosmosQA, and an internal QnA benchmark, our framework achieves higher factual robustness and efficiency, demonstrating that scalable, epistemically reliable multi-agent reasoning is practical for real-world LLM deployments.",
+      "venue": "Underline Science Inc.",
+      "publishedAt": "2026-03-06",
+      "url": "https://doi.org/10.48448/hrrk-x731",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0669,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2410.04663",
+      "title": "Debate, Deliberate, Decide (D3): A Cost-Aware Adversarial Framework for Reliable and Interpretable LLM Evaluation",
+      "authors": [
+        "Abir Harrasse",
+        "Chaithanya Bandi",
+        "Hari Bandi"
+      ],
+      "abstract": "The evaluation of Large Language Models (LLMs) remains challenging due to inconsistency, bias, and the absence of transparent decision criteria in automated judging. We present Debate, Deliberate, Decide (D3), a cost-aware, adversarial multi-agent framework that orchestrates structured debate among role-specialized agents (advocates, a judge, and an optional jury) to produce reliable and interpretable evaluations. D3 instantiates two complementary protocols: (1) Multi-Advocate One-Round Evaluation (MORE), which elicits k parallel defenses per answer to amplify signal via diverse advocacy, and (2) Single-Advocate Multi-Round Evaluation (SAMRE) with budgeted stopping, which iteratively refines arguments under an explicit token budget and convergence checks. We develop a probabilistic model of score gaps that (i) characterizes reliability and convergence under iterative debate and (ii) explains the separation gains from parallel advocacy. Under mild assumptions, the posterior distribution of the round-r gap concentrates around the true difference and the probability of mis-ranking vanishes; moreover, aggregating across k advocates provably increases expected score separation. We complement theory with a rigorous experimental suite across MT-Bench, AlignBench, and AUTO-J, showing state-of-the-art agreement with human judgments (accuracy and Cohen's kappa), reduced positional and verbosity biases via anonymization and role diversification, and a favorable cost-accuracy frontier enabled by budgeted stopping. Ablations and qualitative analyses isolate the contributions of debate, aggregation, and anonymity. Together, these results establish D3 as a principled, practical recipe for reliable, interpretable, and cost-aware LLM evaluation.",
+      "venue": "cs.CL cs.LG",
+      "publishedAt": "2024-10-07",
+      "url": "http://arxiv.org/abs/2410.04663v4",
+      "pdfUrl": "https://arxiv.org/pdf/2410.04663",
+      "citations": 0,
+      "score": 0.0658,
+      "titleHits": [
+        "debate",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2510.12697",
+      "title": "Multi-Agent Debate for LLM Judges with Adaptive Stability Detection",
+      "authors": [
+        "Tianyu Hu",
+        "Zhen Tan",
+        "Song Wang",
+        "Huaizhi Qu",
+        "Tianlong Chen"
+      ],
+      "abstract": "With advancements in reasoning capabilities, Large Language Models (LLMs) are increasingly employed for automated judgment tasks. While LLMs-as-Judges offer promise in automating evaluations, current approaches often rely on simplistic aggregation methods (e.g., majority voting), which can fail even when individual agents provide correct answers. To address this, we propose a multi-agent debate judge framework where agents collaboratively reason and iteratively refine their responses. We formalize the debate process mathematically, analyzing agent interactions and proving that debate amplifies correctness compared to static ensembles. To enhance efficiency, we introduce a stability detection mechanism that models judge consensus dynamics via a time-varying Beta-Binomial mixture, with adaptive stopping based on distributional similarity (Kolmogorov-Smirnov test). This mechanism models the judges' collective correct rate dynamics using a time-varying mixture of Beta-Binomial distributions and employs an adaptive stopping criterion based on distributional similarity (Kolmogorov-Smirnov statistic). Experiments across multiple benchmarks and models demonstrate that our framework improves judgment accuracy over majority voting while maintaining computational efficiency.",
+      "venue": "cs.AI",
+      "publishedAt": "2025-10-14",
+      "url": "http://arxiv.org/abs/2510.12697v1",
+      "pdfUrl": "https://arxiv.org/pdf/2510.12697",
+      "citations": 0,
+      "score": 0.0651,
+      "titleHits": [
+        "debate",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2610.21290",
+      "title": "Bias Control and Injection for Multi-Agent Aggregation",
+      "authors": [
+        "Sungjae Lee",
+        "Soheil Abbasloo",
+        "Jabin Koo",
+        "Jungseul Ok"
+      ],
+      "abstract": "Multi-agent reasoning with large language models (LLMs) raises a central question for collective decision-making: when agents disagree, whose decision should be trusted? Resolving such disagreements is difficult because agents' decisions are susceptible to non-semantic biases such as majority pressure and response-style preferences, which can obscure the quality of the underlying reasoning. Our analysis shows how bias can be both mitigated and exploited: bias control improves initial answer selection, while bias injection elicits decision instability that serves as a reliability signal. Building on these findings, we introduce a test-time aggregation framework that requires neither validation data nor prior knowledge of relative model strength. The framework implements bias control by presenting one style-normalized reasoning trace per distinct answer, and bias injection by placing each aggregating agent's initially selected answer in the minority. Overall, our framework achieves higher average accuracy and better token efficiency than competing non-oracle aggregation methods across three mathematical reasoning benchmarks and four heterogeneous LLM combinations. It also improves final-answer accuracy when applied to multi-agent debate and Mixture-of-Agents, without modifying their interaction or synthesis processes.",
+      "venue": "cs.AI cs.CL",
+      "publishedAt": "2026-10-15",
+      "url": "http://arxiv.org/abs/2610.21290v1",
+      "pdfUrl": "https://arxiv.org/pdf/2610.21290",
+      "citations": 0,
+      "score": 0.063,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415317498",
+      "title": "Self-signals Driven Multi-LLM Debate for Efficient and Accurate Reasoning",
+      "authors": [
+        "Xuhang Chen",
+        "Zhifan Song",
+        "Deyi Ji",
+        "Shuo Gao",
+        "Lanyun Zhu"
+      ],
+      "abstract": "Large Language Models (LLMs) have exhibited impressive capabilities across diverse application domains. Recent work has explored Multi-LLM Agent Debate (MAD) as a way to enhance performance by enabling multiple LLMs to discuss and refine responses iteratively. Nevertheless, existing MAD methods predominantly focus on utilizing external structures, such as debate graphs, using LLM-as-a-Judge, while neglecting the application of self signals, such as token logits and attention, that arise during generation. This omission leads to redundant computation and potential performance degradation. In this paper, we shift the focus to the self signals of multi-LLM debate and introduce a Self-Signals Driven Multi-LLM Debate (SID), which leverages two types of self-signals: model-level confidence and token-level semantic focus, to adaptively guide the debate process. Our approach enables high-confidence agents to exit early at the model level and compress the redundant debate contents based on the attention mechanism. We evaluate our method on various LLMs and Multimodal LLMs across multiple challenging benchmarks. Experimental results demonstrate that our method not only outperforms existing MAD techniques in accuracy but also reduces token consumption, highlighting the effectiveness of utilizing self signals in enhancing both the performance and efficiency of multi-agent debate systems. Our code will be available at~\\href{https://github.com/xuhang2019/SID}{\\texttt{https://github.com/xuhang2019/SID}}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-10-08",
+      "url": "https://doi.org/10.48550/arxiv.2510.06843",
+      "pdfUrl": "https://arxiv.org/pdf/2510.06843",
+      "citations": 0,
+      "score": 0.0618,
+      "titleHits": [
+        "debate",
+        "llm"
+      ]
+    }
+  ]
+}

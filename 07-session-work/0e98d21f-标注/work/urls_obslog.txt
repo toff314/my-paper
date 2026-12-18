@@ -1,0 +1,2 @@
+K-062b https://support.huaweicloud.com/usermanual-obs/obs_03_0715.html
+K-062c https://support.huaweicloud.com/usermanual-obs/zh-cn_topic_0045829095.html

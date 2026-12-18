@@ -1,0 +1,586 @@
+{
+  "query": "holistic evaluation language models HELM",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4378189609",
+      "title": "Holistic Evaluation of Language Models",
+      "authors": [
+        "Rishi Bommasani",
+        "Percy Liang",
+        "Tong Lee"
+      ],
+      "abstract": "Language models (LMs) like GPT-3, PaLM, and ChatGPT are the foundation for almost all major language technologies, but their capabilities, limitations, and risks are not well understood. We present Holistic Evaluation of Language Models (HELM) to improve the transparency of LMs. LMs can serve many purposes and their behavior should satisfy many desiderata. To navigate the vast space of potential scenarios and metrics, we taxonomize the space and select representative subsets. We evaluate models on 16 core scenarios and 7 metrics, exposing important trade-offs. We supplement our core evaluation with seven targeted evaluations to deeply analyze specific aspects (including world knowledge, reasoning, regurgitation of copyrighted content, and generation of disinformation). We benchmark 30 LMs, from OpenAI, Microsoft, Google, Meta, Cohere, AI21 Labs, and others. Prior to HELM, models were evaluated on just 17.9% of the core HELM scenarios, with some prominent models not sharing a single scenario in common. We improve this to 96.0%: all 30 models are now benchmarked under the same standardized conditions. Our evaluation surfaces 25 top-level findings. For full transparency, we release all raw model prompts and completions publicly. HELM is a living benchmark for the community, continuously updated with new scenarios, metrics, and models https://crfm.stanford.edu/helm/latest/.",
+      "venue": "Annals of the New York Academy of Sciences",
+      "publishedAt": "2023-05-25",
+      "url": "https://doi.org/10.1111/nyas.15007",
+      "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nyas.15007",
+      "citations": 479,
+      "score": 0.3293,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416778153",
+      "title": "Structured Prompts Improve Evaluation of Language Models",
+      "authors": [
+        "Asad Aali",
+        "Muhammad Ahmed Mohsin",
+        "Vasiliki Bikia",
+        "Arnav Singhvi",
+        "Richard Gaus",
+        "Suhana Bedi",
+        "Hejie Cui",
+        "Fuentes, Miguel",
+        "Alyssa Unell",
+        "Yifan Mai",
+        "Jordan Cahoon",
+        "Michael A. Pfeffer",
+        "Roxana Daneshjou",
+        "Sanmi Koyejo",
+        "Emily Alsentzer",
+        "Christopher Potts",
+        "Nigam Haresh Shah",
+        "Akshay Sanjay Chaudhari"
+      ],
+      "abstract": "As language models (LMs) are increasingly adopted across domains, high-quality benchmarking frameworks are essential for guiding deployment decisions. In practice, however, frameworks such as Holistic Evaluation of Language Models (HELM) typically evaluate models under a single static prompt configuration, even though model behavior depends strongly on prompt choice. As a result, reported scores can reflect prompt choice as much as model capability. Declarative prompting frameworks such as DSPy offer a scalable way to evaluate models under a set of structured prompting strategies rather than a static prompt configuration. We present a reproducible DSPy+HELM framework for studying how prompt choice impacts reported benchmark outcomes. Using five prompting methods, we evaluate four frontier and two open-source LMs across seven benchmarks against existing HELM baseline scores. By evaluating LMs across a family of prompt configurations, we find that prompt choice can materially impact leaderboard outcomes. In particular, structured prompting improves performance (by 6% on average), alters comparisons (leaderboard rankings shift on 5/7 benchmarks), with most gains coming from introducing chain-of-thought, and little additional benefit from more advanced optimizers. To our knowledge, this is the first study to systematically integrate structured prompting into an established evaluation framework and quantify how prompt choice alone can impact benchmark conclusions. We open-source (i) DSPy+HELM Evaluation (https://github.com/stanford-crfm/helm/pull/3893) and (ii) Prompt Optimization Pipeline (https://github.com/StanfordMIMI/dspy-helm).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-11-25",
+      "url": "https://doi.org/10.48550/arxiv.2511.20836",
+      "pdfUrl": "https://arxiv.org/pdf/2511.20836",
+      "citations": 0,
+      "score": 0.2172,
+      "titleHits": [
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415800385",
+      "title": "VHELM: A Holistic Evaluation of Vision Language Models",
+      "authors": [
+        "Tong Lee",
+        "Haoqin Tu",
+        "Chi Heem Wong",
+        "Wenhao Zheng",
+        "Yiyang Zhou",
+        "Yifan Mai",
+        "Josselin Somerville Roberts",
+        "Michihiro Yasunaga",
+        "Huaxiu Yao",
+        "Cihang Xie",
+        "Percy Liang"
+      ],
+      "abstract": "Current benchmarks for assessing vision-language models (VLMs) often focus on their perception or problem-solving capabilities and neglect other critical aspects such as fairness, multilinguality, or toxicity. Furthermore, they differ in their evaluation procedures and the scope of the evaluation, making it difficult to compare models. To address these issues, we extend the HELM framework to VLMs to present the Holistic Evaluation of Vision Language Models (VHELM). VHELM aggregates various datasets to cover one or more of the 9 aspects: visual perception, knowledge, reasoning, bias, fairness, multilinguality, robustness, toxicity, and safety. In doing so, we produce a comprehensive, multi-dimensional view of the capabilities of the VLMs across these important factors. In addition, we standardize the standard inference parameters, methods of prompting, and evaluation metrics to enable fair comparisons across models. Our framework is designed to be lightweight and automatic so that evaluation runs are cheap and fast. Our initial run evaluates 22 VLMs on 21 existing datasets to provide a holistic snapshot of the models. We uncover new key findings, such as the fact that efficiency-focused models (e.g., Claude 3 Haiku or Gemini 1.5 Flash) perform significantly worse than their full models (e.g., Claude 3 Opus or Gemini 1.5 Pro) on the bias benchmark but not when evaluated on the other aspects. For transparency, we release the raw model generations and complete results on our website (https://crfm.stanford.edu/helm/vhelm/v2.0.1). VHELM is intended to be a living benchmark, and we hope to continue adding new datasets and models over time.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-4464",
+      "pdfUrl": "",
+      "citations": 16,
+      "score": 0.2161,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386721790",
+      "title": "BHASA: A Holistic Southeast Asian Linguistic and Cultural Evaluation Suite for Large Language Models",
+      "authors": [
+        "Wei Qi Leong",
+        "Jian Gang Ngui",
+        "Yosephine Susanto",
+        "Hamsawardhini Rengarajan",
+        "Kengatharaiyer Sarveswaran",
+        "William Chandra Tjhi"
+      ],
+      "abstract": "The rapid development of Large Language Models (LLMs) and the emergence of novel abilities with scale have necessitated the construction of holistic, diverse and challenging benchmarks such as HELM and BIG-bench. However, at the moment, most of these benchmarks focus only on performance in English and evaluations that include Southeast Asian (SEA) languages are few in number. We therefore propose BHASA, a holistic linguistic and cultural evaluation suite for LLMs in SEA languages. It comprises three components: (1) a NLP benchmark covering eight tasks across Natural Language Understanding (NLU), Generation (NLG) and Reasoning (NLR) tasks, (2) LINDSEA, a linguistic diagnostic toolkit that spans the gamut of linguistic phenomena including syntax, semantics and pragmatics, and (3) a cultural diagnostics dataset that probes for both cultural representation and sensitivity. For this preliminary effort, we implement the NLP benchmark only for Indonesian, Vietnamese, Thai and Tamil, and we only include Indonesian and Tamil for LINDSEA and the cultural diagnostics dataset. As GPT-4 is purportedly one of the best-performing multilingual LLMs at the moment, we use it as a yardstick to gauge the capabilities of LLMs in the context of SEA languages. Our initial experiments on GPT-4 with BHASA find it lacking in various aspects of linguistic capabilities, cultural representation and sensitivity in the targeted SEA languages. BHASA is a work in progress and will continue to be improved and expanded in the future. The repository for this paper can be found at: https://github.com/aisingapore/BHASA",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-09-12",
+      "url": "https://doi.org/10.48550/arxiv.2309.06085",
+      "pdfUrl": "https://arxiv.org/pdf/2309.06085",
+      "citations": 3,
+      "score": 0.1257,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415989312",
+      "title": "AHELM: A Holistic Evaluation of Audio-Language Models",
+      "authors": [
+        "Tong Lee",
+        "Haoqin Tu",
+        "Chi Heem Wong",
+        "Wang, Zijun",
+        "Siwei Yang",
+        "Yifan Mai",
+        "Yuyin Zhou",
+        "Cihang Xie",
+        "Percy Liang"
+      ],
+      "abstract": "Evaluations of audio-language models (ALMs) -- multimodal models that take interleaved audio and text as input and output text -- are hindered by the lack of standardized benchmarks; most benchmarks measure only one or two capabilities and omit evaluative aspects such as fairness or safety. Furthermore, comparison across models is difficult as separate evaluations test a limited number of models and use different prompting methods and inference parameters. To address these shortfalls, we introduce AHELM, a benchmark that aggregates various datasets -- including 2 new synthetic audio-text datasets called PARADE, which evaluates the ALMs on avoiding stereotypes, and CoRe-Bench, which measures reasoning over conversational audio through inferential multi-turn question answering -- to holistically measure the performance of ALMs across 10 aspects we have identified as important to the development and usage of ALMs: audio perception, knowledge, reasoning, emotion detection, bias, fairness, multilinguality, robustness, toxicity, and safety. We also standardize the prompts, inference parameters, and evaluation metrics to ensure equitable comparisons across models. We test 14 open-weight and closed-API ALMs from 3 developers and 3 additional simple baseline systems each consisting of an automatic speech recognizer and a language model. Our results show that while Gemini 2.5 Pro ranks top in 5 out of 10 aspects, it exhibits group unfairness ($p=0.01$) on ASR tasks whereas most of the other models do not. We also find that the baseline systems perform reasonably well on AHELM, with one ranking 6th overall despite having only speech-to-text capabilities. For transparency, all raw prompts, model generations, and outputs are available on our website at https://crfm.stanford.edu/helm/audio/v1.0.0. AHELM is intended to be a living benchmark and new datasets and models will be added over time.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-08-29",
+      "url": "https://doi.org/10.48550/arxiv.2508.21376",
+      "pdfUrl": "https://arxiv.org/pdf/2508.21376",
+      "citations": 1,
+      "score": 0.1077,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412887937",
+      "title": "Financial Language Model Evaluation (FLaME)",
+      "authors": [
+        "Glenn Matlin",
+        "Mika Okamoto",
+        "Huzaifa Pardawala",
+        "Yang Yang",
+        "Sudheer Chava"
+      ],
+      "abstract": "Language Models (LMs) have demonstrated impressive capabilities with core Natural Language Processing (NLP) tasks.The effectiveness of LMs for highly specialized knowledgeintensive tasks in finance remains difficult to assess due to major gaps in the methodologies of existing evaluation frameworks.These gaps have caused an erroneous belief in a far lower bound of LMs' performance on common Finance NLP (FinNLP) tasks.To accurately assess LM capabilities and demonstrate their potential for FinNLP tasks, we present the first holistic benchmarking suite for Financial Language Model Evaluation (FLAME).Our work includes the first comprehensive empirical study comparing standard LMs with 'reasoning-reinforced' LMs with 23 foundation LMs over 20 core financial NLP tasks.We open-source our framework software along with all data and results.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1164",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.1164.pdf",
+      "citations": 3,
+      "score": 0.1046,
+      "titleHits": [
+        "evaluation",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416878731",
+      "title": "Pitfalls of Evaluating Language Models with Open Benchmarks",
+      "authors": [
+        "Md. Najib Hasan",
+        "Sibat, Md Mahadi Hassan",
+        "Mohammad Fakhruddin Babar",
+        "Souvika Sarkar",
+        "Monowar Hasan",
+        "Santu Karmaker"
+      ],
+      "abstract": "Open Large Language Model (LLM) benchmarks, such as HELM and BIG-Bench, provide standardized and transparent evaluation protocols that support comparative analysis, reproducibility, and systematic progress tracking in Language Model (LM) research. Yet, this openness also creates substantial risks of data leakage during LM testing--deliberate or inadvertent, thereby undermining the fairness and reliability of leaderboard rankings and leaving them vulnerable to manipulation by unscrupulous actors. We illustrate the severity of this issue by intentionally constructing cheating models: smaller variants of BART, T5, and GPT-2, fine-tuned directly on publicly available test-sets. As expected, these models excel on the target benchmarks but fail terribly to generalize to comparable unseen testing sets. We then examine task specific simple paraphrase-based safeguarding strategies to mitigate the impact of data leakage and evaluate their effectiveness and limitations. Our findings underscore three key points: (i) high leaderboard performance on limited open, static benchmarks may not reflect real-world utility; (ii) private or dynamically generated benchmarks should complement open benchmarks to maintain evaluation integrity; and (iii) a reexamination of current benchmarking practices is essential for reliable and trustworthy LM assessment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-07-01",
+      "url": "https://doi.org/10.48550/arxiv.2507.00460",
+      "pdfUrl": "https://arxiv.org/pdf/2507.00460",
+      "citations": 0,
+      "score": 0.1014,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4388184238",
+      "title": "Evaluating Large Language Models: A Comprehensive Survey",
+      "authors": [
+        "Zishan Guo",
+        "Renren Jin",
+        "Chuang LIU",
+        "Huang, Yufei",
+        "Dan Shi",
+        "Supryadi",
+        "Linhao Yu",
+        "Liu, Yan",
+        "Jiaxuan Li",
+        "Bojian Xiong",
+        "Deyi Xiong"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across a broad spectrum of tasks. They have attracted significant attention and been deployed in numerous downstream applications. Nevertheless, akin to a double-edged sword, LLMs also present potential risks. They could suffer from private data leaks or yield inappropriate, harmful, or misleading content. Additionally, the rapid progress of LLMs raises concerns about the potential emergence of superintelligent systems without adequate safeguards. To effectively capitalize on LLM capacities as well as ensure their safe and beneficial development, it is critical to conduct a rigorous and comprehensive evaluation of LLMs. This survey endeavors to offer a panoramic perspective on the evaluation of LLMs. We categorize the evaluation of LLMs into three major groups: knowledge and capability evaluation, alignment evaluation and safety evaluation. In addition to the comprehensive review on the evaluation methodologies and benchmarks on these three aspects, we collate a compendium of evaluations pertaining to LLMs' performance in specialized domains, and discuss the construction of comprehensive evaluation platforms that cover LLM evaluations on capabilities, alignment, safety, and applicability. We hope that this comprehensive overview will stimulate further research interests in the evaluation of LLMs, with the ultimate goal of making evaluation serve as a cornerstone in guiding the responsible development of LLMs. We envision that this will channel their evolution into a direction that maximizes societal benefit while minimizing potential risks. A curated list of related papers has been publicly available at https://github.com/tjunlp-lab/Awesome-LLMs-Evaluation-Papers.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-10-30",
+      "url": "https://doi.org/10.48550/arxiv.2310.19736",
+      "pdfUrl": "https://arxiv.org/pdf/2310.19736",
+      "citations": 76,
+      "score": 0.0988,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888191",
+      "title": "SEA-HELM: Southeast Asian Holistic Evaluation of Language Models",
+      "authors": [
+        "Yosephine Susanto",
+        "Adithya Venkatadri Hulagadri",
+        "Jann Railey Montalan",
+        "Jian Gang Ngui",
+        "Xianbin Yong",
+        "Wei Qi Leong",
+        "Hamsawardhini Rengarajan",
+        "Peerat Limkonchotiwat",
+        "Yifan Mai",
+        "William Chandra Tjhi"
+      ],
+      "abstract": "Yosephine Susanto, Adithya Venkatadri Hulagadri, Jann Railey Montalan, Jian Gang Ngui, Xianbin Yong, Wei Qi Leong, Hamsawardhini Rengarajan, Peerat Limkonchotiwat, Yifan Mai, William Chandra Tjhi. Findings of the Association for Computational Linguistics: ACL 2025. 2025.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.636",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.636.pdf",
+      "citations": 8,
+      "score": 0.0969,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "language",
+        "models",
+        "helm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402909345",
+      "title": "A framework for human evaluation of large language models in healthcare derived from literature review",
+      "authors": [
+        "Thomas Yu Chow Tam",
+        "Sonish Sivarajkumar",
+        "Sumit Kapoor",
+        "Alisa V Stolyar",
+        "Katelyn Polanska",
+        "Karleigh R McCarthy",
+        "Hunter Osterhoudt",
+        "Xizhi Wu",
+        "Shyam Visweswaran",
+        "Sunyang Fu",
+        "Piyush Mathur",
+        "Giovanni Enrico Cacciamani",
+        "Cong Sun",
+        "Yifan Peng",
+        "Yanshan Wang"
+      ],
+      "abstract": "With generative artificial intelligence (GenAI), particularly large language models (LLMs), continuing to make inroads in healthcare, assessing LLMs with human evaluations is essential to assuring safety and effectiveness. This study reviews existing literature on human evaluation methodologies for LLMs in healthcare across various medical specialties and addresses factors such as evaluation dimensions, sample types and sizes, selection, and recruitment of evaluators, frameworks and metrics, evaluation process, and statistical analysis type. Our literature review of 142 studies shows gaps in reliability, generalizability, and applicability of current human evaluation practices. To overcome such significant obstacles to healthcare LLM developments and deployments, we propose QUEST, a comprehensive and practical framework for human evaluation of LLMs covering three phases of workflow: Planning, Implementation and Adjudication, and Scoring and Review. QUEST is designed with five proposed evaluation principles: Quality of Information, Understanding and Reasoning, Expression Style and Persona, Safety and Harm, and Trust and Confidence.",
+      "venue": "npj Digital Medicine",
+      "publishedAt": "2024-09-27",
+      "url": "https://doi.org/10.1038/s41746-024-01258-7",
+      "pdfUrl": "https://www.nature.com/articles/s41746-024-01258-7.pdf",
+      "citations": 417,
+      "score": 0.0948,
+      "titleHits": [
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391136507",
+      "title": "A Survey on Evaluation of Large Language Models",
+      "authors": [
+        "Yupeng Chang",
+        "Xu Wang",
+        "Jindong Wang",
+        "Yuan Wu",
+        "Linyi Yang",
+        "Kaijie Zhu",
+        "Hao Chen",
+        "Xiaoyuan Yi",
+        "Cunxiang Wang",
+        "Yidong Wang",
+        "Wei Ye",
+        "Yue Zhang",
+        "Yi Chang",
+        "Philip S. Yu",
+        "Qiang Yang",
+        "Xing Xie"
+      ],
+      "abstract": "Large language models (LLMs) are gaining increasing popularity in both academia and industry, owing to their unprecedented performance in various applications. As LLMs continue to play a vital role in both research and daily use, their evaluation becomes increasingly critical, not only at the task level, but also at the society level for better understanding of their potential risks. Over the past years, significant efforts have been made to examine LLMs from various perspectives. This paper presents a comprehensive review of these evaluation methods for LLMs, focusing on three key dimensions: what to evaluate , where to evaluate , and how to evaluate . Firstly, we provide an overview from the perspective of evaluation tasks, encompassing general natural language processing tasks, reasoning, medical usage, ethics, education, natural and social sciences, agent applications, and other areas. Secondly, we answer the ‘where’ and ‘how’ questions by diving into the evaluation methods and benchmarks, which serve as crucial components in assessing the performance of LLMs. Then, we summarize the success and failure cases of LLMs in different tasks. Finally, we shed light on several future challenges that lie ahead in LLMs evaluation. Our aim is to offer invaluable insights to researchers in the realm of LLMs evaluation, thereby aiding the development of more proficient LLMs. Our key point is that evaluation should be treated as an essential discipline to better assist the development of LLMs. We consistently maintain the related open-source materials at: https://github.com/MLGroupJLU/LLM-eval-survey",
+      "venue": "ACM Transactions on Intelligent Systems and Technology",
+      "publishedAt": "2024-01-23",
+      "url": "https://doi.org/10.1145/3641289",
+      "pdfUrl": "",
+      "citations": 3128,
+      "score": 0.0945,
+      "titleHits": [
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400528870",
+      "title": "LLM4Eval: Large Language Model for Evaluation in IR",
+      "authors": [
+        "Hossein A. Rahmani",
+        "Clemencia Siro",
+        "Mohammad Aliannejadi",
+        "Nick Craswell",
+        "Charles L. A. Clarke",
+        "Guglielmo Faggioli",
+        "Bhaskar Mitra",
+        "Paul Thomas",
+        "Emine Yılmaz"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated increasing task-solving abilities not present in smaller models. Utilizing the capabilities and responsibilities of LLMs for automated evaluation (LLM4Eval) has recently attracted considerable attention in multiple research communities. For instance, LLM4Eval models have been studied in the context of automated judgments, natural language generation, and retrieval augmented generation systems. We believe that the information retrieval community can significantly contribute to this growing research area by designing, implementing, analyzing, and evaluating various aspects of LLMs with applications to LLM4Eval tasks. The main goal of LLM4Eval workshop is to bring together researchers from industry and academia to discuss various aspects of LLMs for evaluation in information retrieval, including automated judgments, retrieval-augmented generation pipeline evaluation, altering human evaluation, robustness, and trustworthiness of LLMs for evaluation in addition to their impact on real-world applications. We also plan to run an automated judgment challenge prior to the workshop, where participants will be asked to generate labels for a given dataset while maximising correlation with human judgments. The format of the workshop is interactive, including roundtable and keynote sessions and tends to avoid the one-sided dialogue of a mini-conference.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2024-07-10",
+      "url": "https://doi.org/10.1145/3626772.3657992",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.0813,
+      "titleHits": [
+        "evaluation",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411120158",
+      "title": "OLMES: A Standard for Language Model Evaluations",
+      "authors": [
+        "Yuling Gu",
+        "Oyvind Tafjord",
+        "Bailey Kuehl",
+        "Dany Haddad",
+        "Jesse Dodge",
+        "Hannaneh Hajishirzi"
+      ],
+      "abstract": "Progress in AI is often demonstrated by new models claiming improved performance on tasks measuring model capabilities.Evaluating language models can be particularly challenging, as choices of how a model is evaluated on a task can lead to large changes in measured performance.There is no common standard setup, so different models are evaluated on the same tasks in different ways, leading to claims about which models perform best not being reproducible.We propose OLMES, a completely documented, practical, open standard for reproducible LLM evaluations.In developing this standard, we identify and review the varying factors in evaluation practices adopted by the community -such as details of prompt formatting, choice of in-context examples, probability normalizations, and task formulation.In particular, OLMES supports meaningful comparisons between smaller base models that require the unnatural \"cloze\" formulation of multiple-choice questions against larger models that can utilize the original formulation.OLMES includes well-considered, documented recommendations guided by results from existing literature as well as new experiments resolving open questions.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.282",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.282.pdf",
+      "citations": 7,
+      "score": 0.0808,
+      "titleHits": [
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412377967",
+      "title": "Toward Holistic Evaluation of Recommender Systems Powered by Generative Models",
+      "authors": [
+        "Yashar Deldjoo",
+        "Nikhil Mehta",
+        "Maheswaran Sathiamoorthy",
+        "Shuai Zhang",
+        "Pablo Castells",
+        "Julian McAuley"
+      ],
+      "abstract": "Recommender systems powered by generative models (Gen-RecSys) extend beyond classical item-ranking by producing open-ended content, which simultaneously unlocks richer user experiences and introduces new risks. On one hand, these systems can enhance personalization and appeal through dynamic explanations and multi-turn dialogues. On the other hand, they might venture into unknown territory-hallucinating nonexistent items, amplifying bias, or leaking private information. Traditional accuracy metrics cannot fully capture these challenges, as they fail to measure factual correctness, content safety, or alignment with user intent.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2025-07-13",
+      "url": "https://doi.org/10.1145/3726302.3730354",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3726302.3730354",
+      "citations": 14,
+      "score": 0.0679,
+      "titleHits": [
+        "holistic",
+        "evaluation",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385750172",
+      "title": "CLEVA: Chinese Language Models EVAluation Platform",
+      "authors": [
+        "Yanyang Li",
+        "Jianqiao Zhao",
+        "Zheng, Duo",
+        "Zi-Yuan Hu",
+        "Zhi Chen",
+        "Xiaohui Su",
+        "Yongfeng Huang",
+        "Shijia Huang",
+        "Dahua Lin",
+        "Michael Rung-Tsong Lyu",
+        "Liwei Wang"
+      ],
+      "abstract": "With the continuous emergence of Chinese Large Language Models (LLMs), how to evaluate a model's capabilities has become an increasingly significant issue. The absence of a comprehensive Chinese benchmark that thoroughly assesses a model's performance, the unstandardized and incomparable prompting procedure, and the prevalent risk of contamination pose major challenges in the current evaluation of Chinese LLMs. We present CLEVA, a user-friendly platform crafted to holistically evaluate Chinese LLMs. Our platform employs a standardized workflow to assess LLMs' performance across various dimensions, regularly updating a competitive leaderboard. To alleviate contamination, CLEVA curates a significant proportion of new data and develops a sampling strategy that guarantees a unique subset for each leaderboard round. Empowered by an easy-to-use interface that requires just a few mouse clicks and a model API, users can conduct a thorough evaluation with minimal coding. Large-scale experiments featuring 23 Chinese LLMs have validated CLEVA's efficacy.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-08-09",
+      "url": "https://doi.org/10.48550/arxiv.2308.04813",
+      "pdfUrl": "https://arxiv.org/pdf/2308.04813",
+      "citations": 0,
+      "score": 0.0567,
+      "titleHits": [
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4362515116",
+      "title": "A Survey of Large Language Models",
+      "authors": [
+        "Wayne Xin Zhao",
+        "Kun Zhou",
+        "Junyi Li",
+        "Tianyi Tang",
+        "Zican Dong",
+        "Yupeng Hou",
+        "Beichen Zhang",
+        "Yingqian Min",
+        "Junjie Zhang",
+        "Peiyu Liu",
+        "Xiaolei Wang",
+        "Yifan Du",
+        "Yushuo Chen",
+        "Yushuo Chen",
+        "Zhipeng Chen",
+        "Jinhao Jiang",
+        "Ruiyang Ren",
+        "Yifan Li",
+        "Xinyu Tang",
+        "Peiyu Liu",
+        "Yiwen Hu",
+        "Jian‐Yun Nie",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Abstract The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies, which establish core model capabilities through large-scale self-supervised training, architectural innovations, and data curation strategies; (2) post-training techniques, including supervised fine-tuning and reinforcement learning, which adapt foundational models to downstream tasks and enhance their alignment and safety; (3) utilization strategies, such as in-context learning, prompt engineering, and agentic reasoning, that optimize real-world deployment and enable effective interaction with external environments; and (4) evaluation methods, encompassing benchmarks for key ability dimensions such as core language capabilities, reasoning, and safety, which support comprehensive and reliable assessment of model performance. Additionally, we identify critical research issues, including those concerning theoretical foundations, efficient scaling, alignment, and agentic capability, and highlight the open challenges they present. By synthesizing state-of-the-art insights and emerging trends, this survey aims to provide a systematic and comprehensive framework for understanding the trajectory, current limitations, and future directions of LLM progress.",
+      "venue": "Frontiers of Computer Science",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.1007/s11704-026-60308-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+      "citations": 2077,
+      "score": 0.0551,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4361866125",
+      "title": "BloombergGPT: A Large Language Model for Finance",
+      "authors": [
+        "Shijie Wu",
+        "Ozan İrsoy",
+        "Steven Z. Lu",
+        "Vadim Dabravolski",
+        "Mark H. Dredze",
+        "Sebastian Gehrmann",
+        "Prabhanjan Kambadur",
+        "David Rosenberg",
+        "Mann, Gideon"
+      ],
+      "abstract": "The use of NLP in the realm of financial technology is broad and complex, with applications ranging from sentiment analysis and named entity recognition to question answering. Large Language Models (LLMs) have been shown to be effective on a variety of tasks; however, no LLM specialized for the financial domain has been reported in literature. In this work, we present BloombergGPT, a 50 billion parameter language model that is trained on a wide range of financial data. We construct a 363 billion token dataset based on Bloomberg's extensive data sources, perhaps the largest domain-specific dataset yet, augmented with 345 billion tokens from general purpose datasets. We validate BloombergGPT on standard LLM benchmarks, open financial benchmarks, and a suite of internal benchmarks that most accurately reflect our intended usage. Our mixed dataset training leads to a model that outperforms existing models on financial tasks by significant margins without sacrificing performance on general LLM benchmarks. Additionally, we explain our modeling choices, training process, and evaluation methodology. We release Training Chronicles (Appendix C) detailing our experience in training BloombergGPT.",
+      "venue": "RePEc: Research Papers in Economics",
+      "publishedAt": "2023-03-30",
+      "url": "https://doi.org/10.48550/arxiv.2303.17564",
+      "pdfUrl": "http://arxiv.org/pdf/2303.17564",
+      "citations": 357,
+      "score": 0.0475,
+      "titleHits": [
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670679",
+      "title": "Benchmarking Cognitive Biases in Large Language Models as Evaluators",
+      "authors": [
+        "Ryan Koo",
+        "Minhwa Lee",
+        "Vipul Raheja",
+        "Jong Inn Park",
+        "Zae Myung Kim",
+        "Dongyeop Kang"
+      ],
+      "abstract": "Large Language Models (LLMs) have recently been shown to be effective as automatic evaluators with simple prompting and in-context learning.In this work, we assemble 16 LLMs encompassing four different size ranges and evaluate their output responses by preference ranking from the other LLMs as evaluators, such as System Star is better than System Square.We then evaluate the quality of ranking outputs introducing the COgnitive Bias Benchmark for LLMs as EvaluatoRs (COBBLER) 1 , a benchmark to measure six different cognitive biases in LLM evaluation outputs, such as the EGOCENTRIC bias where a model prefers to rank its own outputs highly in evaluation.We find that LLMs are biased text quality evaluators, exhibiting strong indications on our bias benchmark (≈ 40% of comparisons made by all models) within each of their evaluations that question their robustness as evaluators.Furthermore, we examine the correlation between human and machine preferences and calculate the average Rank-Biased Overlap (RBO) score to be 44%, indicating that machine preferences are misaligned with humans.According to our findings, LLMs may still be unable to be utilized for automatic annotation aligned with human preferences.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.29",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.29.pdf",
+      "citations": 72,
+      "score": 0.0466,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4312089323",
+      "title": "Evaluating Human-Language Model Interaction",
+      "authors": [
+        "Mina Lee",
+        "Megha Srivastava",
+        "Amelia Hardy",
+        "John Thickstun",
+        "Esin Durmus",
+        "Ashwin Paranjape",
+        "Ines C. G. Gerard-Ursin",
+        "Xiang Lisa Li",
+        "Faisal Ladhak",
+        "Frieda Rong",
+        "Rose Wang",
+        "Minae Kwon",
+        "Joon-Sung Park",
+        "Hancheng Cao",
+        "Tong Lee",
+        "Rishi Bommasani",
+        "Michael S. Bernstein",
+        "Percy Liang"
+      ],
+      "abstract": "Many real-world applications of language models (LMs), such as writing assistance and code autocomplete, involve human-LM interaction. However, most benchmarks are non-interactive in that a model produces output without human involvement. To evaluate human-LM interaction, we develop a new framework, Human-AI Language-based Interaction Evaluation (HALIE), that defines the components of interactive systems and dimensions to consider when designing evaluation metrics. Compared to standard, non-interactive evaluation, HALIE captures (i) the interactive process, not only the final output; (ii) the first-person subjective experience, not just a third-party assessment; and (iii) notions of preference beyond quality (e.g., enjoyment and ownership). We then design five tasks to cover different forms of interaction: social dialogue, question answering, crossword puzzles, summarization, and metaphor generation. With four state-of-the-art LMs (three variants of OpenAI's GPT-3 and AI21 Labs' Jurassic-1), we find that better non-interactive performance does not always translate to better human-LM interaction. In particular, we highlight three cases where the results from non-interactive and interactive metrics diverge and underscore the importance of human-LM interaction for LM evaluation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-12-19",
+      "url": "https://doi.org/10.48550/arxiv.2212.09746",
+      "pdfUrl": "https://arxiv.org/pdf/2212.09746",
+      "citations": 61,
+      "score": 0.0381,
+      "titleHits": [
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386730022",
+      "title": "Is ChatGPT Fair for Recommendation? Evaluating Fairness in Large Language Model Recommendation",
+      "authors": [
+        "Jizhi Zhang",
+        "Keqin Bao",
+        "Yang Zhang",
+        "Wenjie Wang",
+        "Fuli Feng",
+        "Xiangnan He"
+      ],
+      "abstract": "The remarkable achievements of Large Language Models (LLMs) have led to the emergence of a novel recommendation paradigm — Recommendation via LLM (RecLLM). Nevertheless, it is important to note that LLMs may contain social prejudices, and therefore, the fairness of recommendations made by RecLLM requires further investigation. To avoid the potential risks of RecLLM, it is imperative to evaluate the fairness of RecLLM with respect to various sensitive attributes on the user side. Due to the differences between the RecLLM paradigm and the traditional recommendation paradigm, it is problematic to directly use the fairness benchmark of traditional recommendation. To address the dilemma, we propose a novel benchmark called Fairness of Recommendation via LLM (FaiRLLM). This benchmark comprises carefully crafted metrics and a dataset that accounts for eight sensitive attributes1 in two recommendation scenarios: music and movies. By utilizing our FaiRLLM benchmark, we conducted an evaluation of ChatGPT and discovered that it still exhibits unfairness to some sensitive attributes when generating recommendations. Our code and dataset can be found at https://github.com/jizhi-zhang/FaiRLLM.",
+      "venue": "ACM Conference on Recommender Systems (RecSys)",
+      "publishedAt": "2023-09-14",
+      "url": "https://doi.org/10.1145/3604915.3608860",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3604915.3608860",
+      "citations": 148,
+      "score": 0.0269,
+      "titleHits": [
+        "language"
+      ]
+    }
+  ]
+}

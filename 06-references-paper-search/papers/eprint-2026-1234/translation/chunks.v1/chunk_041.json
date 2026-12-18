@@ -1,0 +1,100 @@
+{
+  "chunk_id": 41,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t74",
+      "type": "note",
+      "text": "Permissionless Model. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Γ",
+      "zh": "Permissionless Model. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Γ（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t75",
+      "type": "term",
+      "text": "Informatik, 39:1–39:16.",
+      "zh": "Informatik, 39:1–39:16.",
+      "explain": "文献 [30] Hybrid Consensus 的出处信息尾部（DISC 会议论文集页码），参考文献保留原文。"
+    },
+    {
+      "id": "p13_t76",
+      "type": "paragraph",
+      "text": "for all 𝑚1 ≥0. In turn, budget(R) > 𝑚+",
+      "zh": "对所有 𝑚1 ≥ 0 成立。进而 budget(R) > 𝑚+"
+    },
+    {
+      "id": "p13_t77",
+      "type": "paragraph",
+      "text": "Γ which is a contradiction.",
+      "zh": "Γ，这与假设矛盾。"
+    },
+    {
+      "id": "p13_t78",
+      "type": "term",
+      "text": "[31] Rafael Pass and Elaine Shi. 2018. Thunderella: Blockchains with Optimistic Instant Confirmation. In EUROCRYPT (2) (Lecture Notes in Computer Science).",
+      "zh": "[31] Rafael Pass and Elaine Shi. 2018. Thunderella: Blockchains with Optimistic Instant Confirmation. In EUROCRYPT (2) (Lecture Notes in Computer Science).",
+      "explain": "Thunderella 论文，文献 [31]，提出乐观即时确认的区块链协议，是响应式共识的经典设计。"
+    },
+    {
+      "id": "p13_t79",
+      "type": "paragraph",
+      "text": "□",
+      "zh": "□（证毕）"
+    },
+    {
+      "id": "p14_t0",
+      "type": "paragraph",
+      "text": "Theorem A.1. Consider an undetectable setting Γ that only con- ( −𝑡+ 𝜖 if 𝑑= 0 (early)",
+      "zh": "定理 A.1。考虑一个只包含 M = 0 的世界（即没有未知外生效用/MEV）的不可检测场景 Γ。( −𝑡 + 𝜖，若 𝑑 = 0（early）（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t1",
+      "type": "paragraph",
+      "text": "R(𝑡,𝑑) =",
+      "zh": "R(𝑡, 𝑑) =（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t2",
+      "type": "paragraph",
+      "text": "tains worlds with M = 0 (i.e., no unknown exogenous utility / MEV). −𝑡−𝐵 if 𝑑= 𝐷(late) A reward function R is always responsive w.r.t. Γ if and only if it has the form R(𝑡) = −𝑡+𝑔(𝑡) where 𝑔: R≥0 →R≥0 is strictly decreasing. where 𝜖> 0 is arbitrarily small.",
+      "zh": "奖励函数 R 相对于 Γ 是「总是响应」的，当且仅当它具有形式 R(𝑡) = −𝑡 + 𝑔(𝑡)，其中 𝑔: R≥0 → R≥0 严格递减。−𝑡 − 𝐵，若 𝑑 = 𝐷（late），其中 𝜖 > 0 任意小。"
+    },
+    {
+      "id": "p14_t3",
+      "type": "paragraph",
+      "text": "First, observe that the leader receives positive utility for Δ ≤𝛿",
+      "zh": "首先注意，对 Δ ≤ 𝛿，领导者获得正的效用"
+    },
+    {
+      "id": "p14_t4",
+      "type": "paragraph",
+      "text": "(since it is always detected as early). Now, for any world 𝑤and Δ > 𝛿, the leader is detected as late",
+      "zh": "（因为它总被检测为 early）。现在，对任何世界 𝑤 与 Δ > 𝛿，领导者以概率"
+    },
+    {
+      "id": "p14_t5",
+      "type": "paragraph",
+      "text": "Proof. Consider a reward R that is always responsive. Since",
+      "zh": "证明。考虑一个「总是响应」的奖励 R。由于"
+    },
+    {
+      "id": "p14_t6",
+      "type": "paragraph",
+      "text": "with probability 𝑝late = Pr𝑑∼𝜒Δ [𝑑= 𝐿] and penalized 𝐵. Therefore,",
+      "zh": "𝑝late = Pr_{𝑑∼𝜒Δ}[𝑑 = 𝐿] 被检测为 late，并被惩罚 𝐵。因此，"
+    },
+    {
+      "id": "p14_t7",
+      "type": "paragraph",
+      "text": "there is no MEV, the second condition for responsiveness is equivalent to 𝑡0 + R(𝑡0) > 𝑡1 + R(𝑡1) for all (𝑡0,𝑡1). it’s expected utility is: Now, define 𝑔(𝑡) = R(𝑡) +𝑡and rewrite the previous condition as EUleader(Δ) ≤𝑚∗ 𝑤(Δ) −𝑝late · 𝐵𝑔(𝑡0) > 𝑔(𝑡1) where 𝑡0 < 𝑡1. In other words, 𝑔is strictly decreasing. < 𝑚∗ 𝑤(Δ) −[𝑚∗ 𝑤(Δ) −𝑚∗",
+      "zh": "没有 MEV，响应性的第二个条件等价于对所有 (𝑡0, 𝑡1) 有 𝑡0 + R(𝑡0) > 𝑡1 + R(𝑡1)。现在定义 𝑔(𝑡) = R(𝑡) + 𝑡，并把前述条件改写为：其期望效用为：EUleader(Δ) ≤ 𝑚∗_𝑤(Δ) − 𝑝late · 𝐵 𝑔(𝑡0) > 𝑔(𝑡1)（其中 𝑡0 < 𝑡1）。换言之，𝑔 严格递减。< 𝑚∗_𝑤(Δ) − [𝑚∗_𝑤(Δ) − 𝑚∗"
+    },
+    {
+      "id": "p14_t8",
+      "type": "paragraph",
+      "text": "𝑤(𝛿)]",
+      "zh": "𝑤(𝛿)]（公式碎片，保留原文）"
+    }
+  ]
+}

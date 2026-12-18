@@ -1,0 +1,116 @@
+I-001 200 kw=True len=14241 https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-bucket-encryption.html
+I-003 200 kw=False len=1413 https://help.aliyun.com/zh/oss/user-guide/modify-the-acl-of-a-bucket
+I-003 200 kw=False len=1413 https://help.aliyun.com/zh/oss/user-guide/bucket-acl
+I-005 200 kw=False len=26414 https://cloud.tencent.com/document/product/436/13312
+I-005 200 kw=False len=10320 https://cloud.tencent.com/document/product/436/9798
+I-007 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-obs/obs_03_0306.html
+I-007 200 kw=False len=1754 https://support.huaweicloud.com/usermanual-obs/obs_03_0002.html
+I-009 200 kw=False len=7377 https://help.aliyun.com/zh/oss/user-guide/overview-51
+I-011 200 kw=False len=26715 https://cloud.tencent.com/document/product/436/33417
+I-013 200 kw=False len=1751 https://support.huaweicloud.com/productdesc-obs/obs_03_0301.html
+I-015 200 kw=True len=25775 https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html
+I-021 200 kw=True len=36272 https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html
+I-023 200 kw=True len=12293 https://help.aliyun.com/zh/ram/user-guide/create-a-ram-user
+I-025 200 kw=False len=17036 https://cloud.tencent.com/document/product/598/13674
+I-027 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html
+I-029 200 kw=True len=30465 https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html
+I-031 200 kw=True len=33367 https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html
+I-031 200 kw=False len=27209 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_request.html
+I-033 200 kw=False len=12314 https://cloud.tencent.com/document/product/598/33416
+I-035 200 kw=True len=7328 https://help.aliyun.com/zh/ram/user-guide/policy-overview
+I-041 200 kw=True len=4989 https://docs.aws.amazon.com/vpc/latest/userguide/default-security-group.html
+I-041 200 kw=True len=14200 https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html
+I-043 200 kw=True len=16581 https://help.aliyun.com/zh/ecs/user-guide/security-group-rules
+I-045 200 kw=False len=17838 https://cloud.tencent.com/document/product/213/12452
+I-047 200 kw=True len=16581 https://help.aliyun.com/zh/ecs/user-guide/security-group-rules
+I-049 200 kw=True len=7369 https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+I-051 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-vpc/vpc_securitygroup_0002.html
+I-051 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-vpc/vpc_SecurityGroup_0001.html
+I-056 200 kw=True len=4989 https://docs.aws.amazon.com/vpc/latest/userguide/default-security-group.html
+I-057 200 kw=False len=17838 https://cloud.tencent.com/document/product/213/12452
+I-058 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-vpc/vpc_SecurityGroup_0001.html
+I-059 200 kw=True len=16581 https://help.aliyun.com/zh/ecs/user-guide/security-group-rules
+I-060 200 kw=False len=17838 https://cloud.tencent.com/document/product/213/12452
+I-061 200 kw=True len=26700 https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html
+I-063 200 kw=False len=1413 https://help.aliyun.com/zh/kms/user-guide/import-key-material
+I-063 200 kw=False len=1413 https://help.aliyun.com/zh/kms/user-guide/key-management
+I-065 200 kw=False len=1751 https://support.huaweicloud.com/usermanual-dew/dew_01_0001.html
+I-067 200 kw=False len=10445 https://cloud.tencent.com/document/product/573/34395
+I-069 200 kw=False len=1413 https://help.aliyun.com/zh/kms/user-guide/key-management
+I-071 200 kw=True len=7670 https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html
+I-076 200 kw=True len=14850 https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html
+I-077 200 kw=False len=1413 https://help.aliyun.com/zh/kms/user-guide/key-management
+I-078 200 kw=False len=12338 https://cloud.tencent.com/document/product/573/34395
+I-079 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-dew/dew_01_0001.html
+I-080 200 kw=True len=20110 https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html
+I-081 200 kw=True len=137764 https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
+I-083 200 kw=True len=10758 https://help.aliyun.com/zh/actiontrail/product-overview/what-is-actiontrail
+I-085 200 kw=False len=15693 https://cloud.tencent.com/document/product/614/11254
+I-087 200 kw=True len=6983 https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html
+I-089 200 kw=False len=18967 https://cloud.tencent.com/document/product/629/9426
+I-091 200 kw=False len=1752 https://support.huaweicloud.com/usermanual-vpc/vpc_flowlog_0001.html
+I-096 200 kw=False len=1413 https://help.aliyun.com/zh/actiontrail/user-guide/query-events
+I-096 200 kw=True len=10758 https://help.aliyun.com/zh/actiontrail/product-overview/what-is-actiontrail
+I-097 200 kw=False len=1413 https://help.aliyun.com/zh/actiontrail/user-guide/create-a-multi-account-trial
+I-097 200 kw=False len=1413 https://help.aliyun.com/zh/actiontrail/user-guide/multi-account-tracking
+I-098 200 kw=False len=18967 https://cloud.tencent.com/document/product/629/9426
+I-099 200 kw=False len=1754 https://support.huaweicloud.com/usermanual-vpc/vpc_flowlog_0001.html
+I-100 200 kw=False len=1751 https://support.huaweicloud.com/usermanual-lts/lts_04_0100.html
+I-100 200 kw=False len=1753 https://support.huaweicloud.com/usermanual-lts/lts_01_0001.html
+I-101 200 kw=True len=14987 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html
+I-103 200 kw=False len=1413 https://help.aliyun.com/zh/ecs/user-guide/stop-instances
+I-103 200 kw=False len=1413 https://help.aliyun.com/zh/ecs/user-guide/no-charges-for-stopped-instances
+I-105 200 kw=False len=1754 https://support.huaweicloud.com/usermanual-ecs/ecs_03_0110.html
+I-105 200 kw=False len=1752 https://support.huaweicloud.com/usermanual-evs/evs_01_0001.html
+I-107 200 kw=True len=979725 https://help.aliyun.com/zh/ecs/user-guide/overview-of-instance-families
+I-107 200 kw=False len=1413 https://help.aliyun.com/zh/ecs/user-guide/g7
+I-109 200 kw=True len=23298 https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html
+I-111 200 kw=False len=9404 https://cloud.tencent.com/document/product/296/10116
+I-116 200 kw=False len=1752 https://support.huaweicloud.com/usermanual-eip/eip_0001.html
+I-116 200 kw=False len=1752 https://support.huaweicloud.com/productdesc-eip/eip_01_0001.html
+I-117 200 kw=False len=1413 https://help.aliyun.com/zh/ecs/user-guide/copy-a-custom-image
+I-117 200 kw=False len=1413 https://help.aliyun.com/zh/ecs/user-guide/manage-custom-images
+I-118 200 kw=False len=28794 https://cloud.tencent.com/document/product/213/4945
+I-118 200 kw=False len=10151 https://cloud.tencent.com/document/product/213/7036
+I-119 200 kw=False len=1752 https://support.huaweicloud.com/usermanual-ims/ims_01_0001.html
+I-119 200 kw=False len=1754 https://support.huaweicloud.com/usermanual-ecs/ecs_03_0101.html
+I-120 200 kw=False len=13144 https://cloud.tencent.com/document/product/362/5755
+I-120 200 kw=False len=25467 https://cloud.tencent.com/document/product/362/17819
+
+=== 需要人工处理（无 200 或无关键词命中） ===
+I-003 [('https://help.aliyun.com/zh/oss/user-guide/modify-the-acl-of-a-bucket', 200, False), ('https://help.aliyun.com/zh/oss/user-guide/bucket-acl', 200, False)]
+I-005 [('https://cloud.tencent.com/document/product/436/13312', 200, False), ('https://cloud.tencent.com/document/product/436/9798', 200, False)]
+I-007 [('https://support.huaweicloud.com/usermanual-obs/obs_03_0306.html', 200, False), ('https://support.huaweicloud.com/usermanual-obs/obs_03_0002.html', 200, False)]
+I-009 [('https://help.aliyun.com/zh/oss/user-guide/overview-51', 200, False)]
+I-011 [('https://cloud.tencent.com/document/product/436/33417', 200, False)]
+I-013 [('https://support.huaweicloud.com/productdesc-obs/obs_03_0301.html', 200, False)]
+I-025 [('https://cloud.tencent.com/document/product/598/13674', 200, False)]
+I-027 [('https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html', 200, False)]
+I-033 [('https://cloud.tencent.com/document/product/598/33416', 200, False)]
+I-045 [('https://cloud.tencent.com/document/product/213/12452', 200, False)]
+I-051 [('https://support.huaweicloud.com/usermanual-vpc/vpc_securitygroup_0002.html', 200, False), ('https://support.huaweicloud.com/usermanual-vpc/vpc_SecurityGroup_0001.html', 200, False)]
+I-057 [('https://cloud.tencent.com/document/product/213/12452', 200, False)]
+I-058 [('https://support.huaweicloud.com/usermanual-vpc/vpc_SecurityGroup_0001.html', 200, False)]
+I-060 [('https://cloud.tencent.com/document/product/213/12452', 200, False)]
+I-063 [('https://help.aliyun.com/zh/kms/user-guide/import-key-material', 200, False), ('https://help.aliyun.com/zh/kms/user-guide/key-management', 200, False)]
+I-065 [('https://support.huaweicloud.com/usermanual-dew/dew_01_0001.html', 200, False)]
+I-067 [('https://cloud.tencent.com/document/product/573/34395', 200, False)]
+I-069 [('https://help.aliyun.com/zh/kms/user-guide/key-management', 200, False)]
+I-077 [('https://help.aliyun.com/zh/kms/user-guide/key-management', 200, False)]
+I-078 [('https://cloud.tencent.com/document/product/573/34395', 200, False)]
+I-079 [('https://support.huaweicloud.com/usermanual-dew/dew_01_0001.html', 200, False)]
+I-085 [('https://cloud.tencent.com/document/product/614/11254', 200, False)]
+I-089 [('https://cloud.tencent.com/document/product/629/9426', 200, False)]
+I-091 [('https://support.huaweicloud.com/usermanual-vpc/vpc_flowlog_0001.html', 200, False)]
+I-097 [('https://help.aliyun.com/zh/actiontrail/user-guide/create-a-multi-account-trial', 200, False), ('https://help.aliyun.com/zh/actiontrail/user-guide/multi-account-tracking', 200, False)]
+I-098 [('https://cloud.tencent.com/document/product/629/9426', 200, False)]
+I-099 [('https://support.huaweicloud.com/usermanual-vpc/vpc_flowlog_0001.html', 200, False)]
+I-100 [('https://support.huaweicloud.com/usermanual-lts/lts_04_0100.html', 200, False), ('https://support.huaweicloud.com/usermanual-lts/lts_01_0001.html', 200, False)]
+I-103 [('https://help.aliyun.com/zh/ecs/user-guide/stop-instances', 200, False), ('https://help.aliyun.com/zh/ecs/user-guide/no-charges-for-stopped-instances', 200, False)]
+I-105 [('https://support.huaweicloud.com/usermanual-ecs/ecs_03_0110.html', 200, False), ('https://support.huaweicloud.com/usermanual-evs/evs_01_0001.html', 200, False)]
+I-111 [('https://cloud.tencent.com/document/product/296/10116', 200, False)]
+I-116 [('https://support.huaweicloud.com/usermanual-eip/eip_0001.html', 200, False), ('https://support.huaweicloud.com/productdesc-eip/eip_01_0001.html', 200, False)]
+I-117 [('https://help.aliyun.com/zh/ecs/user-guide/copy-a-custom-image', 200, False), ('https://help.aliyun.com/zh/ecs/user-guide/manage-custom-images', 200, False)]
+I-118 [('https://cloud.tencent.com/document/product/213/4945', 200, False), ('https://cloud.tencent.com/document/product/213/7036', 200, False)]
+I-119 [('https://support.huaweicloud.com/usermanual-ims/ims_01_0001.html', 200, False), ('https://support.huaweicloud.com/usermanual-ecs/ecs_03_0101.html', 200, False)]
+I-120 [('https://cloud.tencent.com/document/product/362/5755', 200, False), ('https://cloud.tencent.com/document/product/362/17819', 200, False)]

@@ -1,0 +1,169 @@
+{
+  "query": "Krogh Vedelsby ambiguity decomposition ensemble error",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W2604868979",
+      "title": "Generalized Ambiguity Decompositions for Classification with Applications in Active Learning and Unsupervised Ensemble Pruning",
+      "authors": [
+        "Zhengshen Jiang",
+        "Hongzhi Liu",
+        "Bin Fu",
+        "Zhonghai Wu"
+      ],
+      "abstract": "Error decomposition analysis is a key problem for ensemble learning. Two commonly used error decomposition schemes, the classic Ambiguity Decomposition and Bias-Variance-Covariance decomposition, are only suitable for regression tasks with square loss. We generalized the classic Ambiguity Decomposition from regression problems with square loss to classification problems with any loss functions that are twice differentiable, including the logistic loss in Logistic Regression, the exponential loss in Boosting methods, and the 0-1 loss in many other classification tasks. We further proved several important properties of the Ambiguity term, armed with which the Ambiguity terms of logistic loss, exponential loss and 0-1 loss can be explicitly computed and optimized. We further discussed the relationship between margin theory, \"good'' and \"bad'' diversity theory and our theoretical results, and provided some new insights for ensemble learning. We demonstrated the applications of our theoretical results in active learning and unsupervised ensemble pruning, and the experimental results confirmed the effectiveness of our methods.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2017-02-13",
+      "url": "https://doi.org/10.1609/aaai.v31i1.10834",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.2138,
+      "titleHits": [
+        "ambiguity",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2136906914",
+      "title": "General bias/variance decomposition with target independent variance of error functions derived from the exponential family of distributions",
+      "authors": [
+        "Jakob Vogdrup Hansen",
+        "Tom Heskes"
+      ],
+      "abstract": "An important theoretical tool in machine learning is the bias/variance decomposition of the generalization error. It was introduced for the mean square error. The bias/variance decomposition includes the concept of the average predictor. The bias is the error of the average predictor, and the systematic part of the generalization error, while the variability around the average predictor is the variance. We present a large group of error functions with the same desirable properties as the bias/variance decomposition. The error functions are derived from the exponential family of distributions via the statistical deviance measure. We prove that this family of error functions contains all error functions decomposable in that manner. We state the connection between the bias/variance decomposition and the ambiguity decomposition and present a useful approximation of ambiguity that is quadratic in the ensemble coefficients.",
+      "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+      "publishedAt": "2002-11-11",
+      "url": "https://doi.org/10.1109/icpr.2000.906049",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.2004,
+      "titleHits": [
+        "decomposition",
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1749113828",
+      "title": "Generalized Ambiguity Decomposition for Understanding Ensemble Diversity",
+      "authors": [
+        "Kartik Audhkhasi",
+        "Abhinav Sethy",
+        "Bhuvana Ramabhadran",
+        "Shrikanth Shri Narayanan"
+      ],
+      "abstract": "Diversity or complementarity of experts in ensemble pattern recognition and information processing systems is widely-observed by researchers to be crucial for achieving performance improvement upon fusion. Understanding this link between ensemble diversity and fusion performance is thus an important research question. However, prior works have theoretically characterized ensemble diversity and have linked it with ensemble performance in very restricted settings. We present a generalized ambiguity decomposition (GAD) theorem as a broad framework for answering these questions. The GAD theorem applies to a generic convex ensemble of experts for any arbitrary twice-differentiable loss function. It shows that the ensemble performance approximately decomposes into a difference of the average expert performance and the diversity of the ensemble. It thus provides a theoretical explanation for the empirically-observed benefit of fusing outputs from diverse classifiers and regressors. It also provides a loss function-dependent, ensemble-dependent, and data-dependent definition of diversity. We present extensions of this decomposition to common regression and classification loss functions, and report a simulation-based analysis of the diversity term and the accuracy of the decomposition. We finally present experiments on standard pattern recognition data sets which indicate the accuracy of the decomposition for real-world classification and regression problems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2013-12-28",
+      "url": "https://doi.org/10.48550/arxiv.1312.7463",
+      "pdfUrl": "https://arxiv.org/pdf/1312.7463",
+      "citations": 1,
+      "score": 0.1269,
+      "titleHits": [
+        "ambiguity",
+        "decomposition",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410818443",
+      "title": "Global and Diverse Ensemble model for regression",
+      "authors": [
+        "Antonio M. Durán-Rosal",
+        "Thomas Ashley",
+        "Javier Pérez-Rodríguez",
+        "Francisco Fernández‐Navarro"
+      ],
+      "abstract": "Diversity is a fundamental component in ensemble methods, crucial for enhancing the overall performance and robustness of predictive models. In bagging and boosting, diversity is implicitly generated through the data sampling process. In stacking, diversity is introduced by incorporating heterogeneous machine learning models as base learners, and an error function is created to focus on minimizing the meta-learner’s overall errors. Some models promote diversity directly within the error function; however, they often prioritize generating competitive and diverse individual learners, neglecting the necessity of creating an ensemble that is collectively accurate, as seen in stacking, whilst ensuring diversity among its members. Motivated by this point, two ensemble models are proposed in this manuscript, named Global and Diverse Ensemble Methods. These models incorporate implicit diversity through data, diversity in the heterogeneity of base learners, and an error function designed to produce a competitive overall ensemble with diverse individuals. The two diversity proposals included in the models are negative correlation and squared Pearson correlation. In both cases, the error function incorporates the minimization of the ensemble’s overall error (global error measure) in addition to promoting diversity. The proposed methods have been rigorously tested on 45 publicly available regression datasets using shallow base learners, as well as on 7 additional datasets using deep base learners, yielding very promising results. These findings underscore the importance of integrating these diversity-promoting elements and minimizing the global errors of the ensemble, rather than focusing solely on the errors of individual base learners, in the design of ensemble methods.",
+      "venue": "Neurocomputing",
+      "publishedAt": "2025-05-28",
+      "url": "https://doi.org/10.1016/j.neucom.2025.130520",
+      "pdfUrl": "",
+      "citations": 7,
+      "score": 0.0893,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4225004666",
+      "title": "Bias-Variance Decompositions for Margin Losses",
+      "authors": [
+        "Danny Wood",
+        "Tingting Mu",
+        "Gavin Brown B"
+      ],
+      "abstract": "We introduce a novel bias-variance decomposition for a range of strictly convex margin losses, including the logistic loss (minimized by the classic LogitBoost algorithm), as well as the squared margin loss and canonical boosting loss. Furthermore, we show that, for all strictly convex margin losses, the expected risk decomposes into the risk of a \"central\" model and a term quantifying variation in the functional margin with respect to variations in the training data. These decompositions provide a diagnostic tool for practitioners to understand model overfitting/underfitting, and have implications for additive ensemble models -- for example, when our bias-variance decomposition holds, there is a corresponding \"ambiguity\" decomposition, which can be used to quantify model diversity.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-04-26",
+      "url": "https://doi.org/10.48550/arxiv.2204.12155",
+      "pdfUrl": "https://arxiv.org/pdf/2204.12155",
+      "citations": 3,
+      "score": 0.0827,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4221038105",
+      "title": "Optimising Diversity in Classifier Ensembles",
+      "authors": [
+        "Carina Ivaşcu",
+        "Richard Everson",
+        "Jonathan Edward Fieldsend"
+      ],
+      "abstract": "Abstract Ensembles of predictors have been generally found to have better performance than single predictors. Although diversity is widely thought to be an important factor in building successful ensembles, there have been contradictory results in the literature regarding the influence of diversity on the generalisation error. Fundamental to this may be the way diversity itself is defined. We present two new diversity measures, based on the idea of ambiguity, obtained from the bias-variance decomposition using the cross-entropy error or the hinge-loss. If random sampling is used to select patterns on which ensemble members are trained, we find that the generalisation error is negatively correlated with diversity at high sampling rates; conversely generalisation error is positively correlated with diversity when the sampling rate is low and the diversity high. We use evolutionary optimisers for small ensembles to select the subsets of patterns for predictor training by maximising these diversity measures on training data. Evaluation of their generalisation performance on a range of classification datasets from the literature shows that the ensembles obtained by maximising the cross-entropy diversity measure generalise well, enhancing the performance of small ensembles. Regarding big ensembles, we define tree selection methods that favour ambiguous ensembles over unambiguous ensembles. Our results show that the approach that prefers ambiguous ensembles reduces the generalisation error the most and considerably reduces the number of trees needed to obtain good generalisation performance.",
+      "venue": "SN Computer Science",
+      "publishedAt": "2022-03-16",
+      "url": "https://doi.org/10.1007/s42979-022-01063-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s42979-022-01063-7.pdf",
+      "citations": 2,
+      "score": 0.072,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W829547146",
+      "title": "A Probabilistic Perspective on Ensemble Diversity",
+      "authors": [
+        "Manuela Zanda"
+      ],
+      "abstract": "We study diversity in classifier ensembles from a broader perspectivethan the 0/1 loss function, the main reason being that thebias-variance decomposition of the 0/1 loss function is not unique,and therefore the relationship between ensemble accuracy and diversityis still unclear. In the parallel field of regression ensembles,where the loss function of interest is the mean squared error, thisdecomposition not only exists, but it has been shown that diversitycan be managed via the Negative Correlation (NC) framework. In thefield of probabilistic modelling the expected value of the negativelog-likelihood loss function is given by its conditional entropy; thisresult suggests that interaction information might provide someinsight into the trade off between accuracy and diversity. Ourobjective is to improve our understanding of classifier diversity byfocusing on two different loss functions -- the mean squared error andthe negative log-likelihood.In a study of mean squared error functions, we reformulate the Tumer &Ghosh model for the classification error as a regression problem, andwe show how the NC learning framework can be deployed to managediversity in classification problems. In an empirical study ofclassifiers that minimise the negative log-likelihood loss function,we discuss model diversity as opposed to error diversity in ensemblesof Naive Bayes classifiers. We observe that diversity in low-varianceclassifiers has to be structurally inferred. We apply interactioninformation to the problem of monitoring diversity in classifierensembles. We present empirical evidence that interaction informationcan capture the trade-off between accuracy and diversity, and thatdiversity occurs at different levels of interactions between baseclassifiers. We use interaction information properties to buildensembles of structurally diverse averaged Augmented Naive Bayesclassifiers. Our empirical study shows that this novel ensembleapproach is computationally more efficient than an accuracy basedapproach and at the same time it does not negatively affect theensemble classification performance.",
+      "venue": "Research Explorer (The University of Manchester)",
+      "publishedAt": "2010-11-14",
+      "url": "https://research.manchester.ac.uk/en/studentTheses/06296f74-806a-42dc-a65f-f7607f67d9f5",
+      "pdfUrl": "https://pure.manchester.ac.uk/ws/files/54595867/FULL_TEXT.PDF",
+      "citations": 1,
+      "score": 0.0649,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2124951716",
+      "title": "Managing Diversity in Regression Ensembles",
+      "authors": [
+        "Gavin Brown B",
+        "Jeremy Wyatt",
+        "Peter Tiňo B"
+      ],
+      "abstract": "Ensembles are a widely used and effective technique in machine learning—their success is commonly attributed to the degree of disagreement, or ‘diversity’, within the ensemble. For ensembles where the individual estimators output crisp class labels, this ‘diversity’ is not well understood and remains an open research issue. For ensembles of regression estimators, the diversity can be exactly formulated in terms of the covariance between individual estimator outputs, and the optimum level is expressed in terms of a bias-variancecovariance trade-off. Despite this, most approaches to learning ensembles use heuristics to encourage the right degree of diversity. In this work we show how to explicitly control diversity through the error function. The first contribution of this paper is to show that by taking the combination mechanism for the ensemble into account we can derive an error function for each individual that balances ensemble diversity with individual accuracy. We show the relationship between this error function and an existing algorithm called negative correlation learning, which uses a heuristic penalty term added to the mean squared error function. It is demonstrated that these methods control the bias-variance-covariance tradeoff systematically, and can be utilised with any estimator capable of minimising a quadratic error function, for example MLPs, or RBF networks. As a second contribution, we derive a strict upper bound on the coefficient of the penalty term, which holds for any estimator that can be cast in a generalised linear regression framework, with mild assumptions on the basis functions. Finally we present the results of an empirical study, showing significant improvements over simple ensemble learning, and finding that this technique is competitive with a variety of methods, including boosting, bagging, mixtures of experts, and Gaussian processes, on a number of tasks.",
+      "venue": "Research Explorer (The University of Manchester)",
+      "publishedAt": "2005-12-01",
+      "url": "https://doi.org/10.5555/1046920.1194899",
+      "pdfUrl": "",
+      "citations": 354,
+      "score": 0.0644,
+      "titleHits": []
+    }
+  ]
+}

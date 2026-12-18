@@ -1,0 +1,100 @@
+{
+  "chunk_id": 34,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p12_t9",
+      "type": "paragraph",
+      "text": "blocks), but worse competition, i.e., needs a larger 𝐾to incentivize",
+      "zh": "区块），但竞争更弱，即需要更大的 𝐾 来激励"
+    },
+    {
+      "id": "p12_t10",
+      "type": "paragraph",
+      "text": "(i.e., all leaders playing 0 delay) is the unique pure Nash equilibrium.",
+      "zh": "（即所有领导者都选择 0 延迟）是唯一的纯纳什均衡。"
+    },
+    {
+      "id": "p12_t11",
+      "type": "paragraph",
+      "text": "responsiveness—this may force a bound on the ratio 𝜅/𝐾. We give",
+      "zh": "响应性——这可能迫使比值 𝜅/𝐾 有一个上界。我们在附录 A.3 中给出简要直觉，并把完整的博弈论分析留作未来工作。我们还在第 5.3 节中提供了讨论。"
+    },
+    {
+      "id": "p12_t12",
+      "type": "paragraph",
+      "text": "The full proof is deferred to Appendix A.3. Note that as before, a brief intuition in Appendix A.3 and leave a full game-theoretic",
+      "zh": "完整证明推迟到附录 A.3。注意与之前一样，一个简单的推论是：通过增加领导者数量，我们总可以"
+    },
+    {
+      "id": "p12_t13",
+      "type": "paragraph",
+      "text": "simple corollary is that by increasing the number of leaders, we can analysis to future work. We also provide a discussion in Section 5.3.",
+      "zh": "（承上）使上述不等式成立，从而"
+    },
+    {
+      "id": "p12_t14",
+      "type": "paragraph",
+      "text": "always force the above inequality to be satisfied, and consequently",
+      "zh": "（承上）满足该不等式，进而"
+    },
+    {
+      "id": "p12_t15",
+      "type": "heading",
+      "level": 2,
+      "text": "5.3 Discussion",
+      "zh": "5.3 讨论"
+    },
+    {
+      "id": "p12_t16",
+      "type": "paragraph",
+      "text": "incentivize the honest strategy of playing Δ = 0. Remark on heterogeneous networks. If leaders have heteroge- Multi-leader consensus with competition. A key observation in neous latencies (e.g., one leader is better connected than others), our work is that competition is inherently useful for incentivizing",
+      "zh": "激励诚实策略 Δ = 0。关于异构网络的注记。如果领导者具有异构的延迟（例如某个领导者与其他领导者相比连接更好），保守的做法是使用与定理 5.1 相同的界，我们工作中的一个关键观察是：竞争对于激励响应性天然是有用的。这促使我们设计在多个区块提议者之间引入竞争的共识协议。"
+    },
+    {
+      "id": "p12_t17",
+      "type": "paragraph",
+      "text": "a conservative approach is to use the same bound as Theorem 5.1, responsiveness. This motivates the design of consensus protocols",
+      "zh": "但使用与最慢的竞争领导者对应的危险率。"
+    },
+    {
+      "id": "p12_t18",
+      "type": "paragraph",
+      "text": "but the hazard rate corresponding to the slowest leader competing. that incorporate competition between multiple block proposers.",
+      "zh": "我们下面的例子表明这在实践中应当是足够的。"
+    },
+    {
+      "id": "p12_t19",
+      "type": "paragraph",
+      "text": "Our example below shows that this should be sufficient in practice. While some existing protocols involve multiple parties proposing Practical example. We consider our concrete example from Sec- blocks (e.g., DAG-based protocols [6, 23, 36]), as mentioned earlier, tion 4.4 in the context of multiple leaders. While MEV variance is their goals are different and accordingly the multiple proposers are large, conservatively, suppose that eM(0) is 0.041 ETH (c.f., [39]) and generally not competing with each other. it grows linearly as before at 6.5 × 10−3 ETH/s [29]. Given hazard For our purposes, a consensus protocol with competing leaders rate 0.5 (e.g., exponential network latency with mean 2 seconds), would ideally guarantee that earlier block proposals are more likely we only need 𝐾= 2 leaders to incentivize the honest equilibrium to be chosen for finalization than later ones. This property has the at ®0. Even using a conservative hazard rate of 0.1 (e.g., 10 second flavor of order-fair protocols [10, 24] that aim to order transactions network latency for the slowest leader) requires only 𝐾= 3. in the way they were received by a majority of the network—a kind Even with super-linear MEV, we find that only a few leaders are of “distributed first-come-first-serve.” Here, an analogous property sufficient. Concretely, consider the analysis from [39] which fit the would be required for block proposals rather than user transactions. polynomial eM(Δ) = (−1.99Δ3 + 2.44Δ2 + 32.5Δ + 40.7) × 10−3 ETH We leave the exploration of such designs, as well as a broader to MEV bids submitted by builders in practice. For this, our result consensus-level exploration of leader competition, to future work. shows that 4 competing leaders are sufficient. Competition vs cooperation. One concern with leader competi-",
+      "zh": "实践示例。我们在多领导者的语境下考虑第 4.4 节中的具体例子。虽然 MEV 方差很大，保守地假设 eM(0) 为 0.041 ETH（参见 [39]），并如之前一样以 6.5 × 10⁻³ ETH/s 线性增长 [29]。给定危险率 0.5（例如均值为 2 秒的指数网络延迟），我们只需要 𝐾 = 2 位领导者就能激励 ⃗0 处的诚实均衡。即使使用保守的危险率 0.1（例如最慢领导者的网络延迟为 10 秒），也只需要 𝐾 = 3。即使 MEV 是超线性增长的，我们发现也只需要少数几个领导者。具体地，考虑 [39] 中的分析，它用多项式 eM(Δ) = (−1.99Δ³ + 2.44Δ² + 32.5Δ + 40.7) × 10⁻³ ETH 拟合了实践中 builder 提交的 MEV 出价。对此，我们的结果表明 4 个相互竞争的领导者就足够了。虽然一些现有协议涉及多个参与方提议区块（例如基于 DAG 的协议 [6, 23, 36]），但如前所述，它们的目标不同，相应地多个提议者通常并不相互竞争。竞争 vs 合作。对领导者竞争的一个担忧是努力浪费——如果许多领导者提议区块，但只有一个被确认，那么其他领导者使用的资源在某种程度上就（原文此处截断）（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p12_t20",
+      "type": "paragraph",
+      "text": "Note that the budget required by the mechanism is 0 in all cases. tion is wasted effort—if many leaders propose a block, but only one",
+      "zh": "注意在所有情形下机制所需的预算都是 0。"
+    },
+    {
+      "id": "p12_t21",
+      "type": "paragraph",
+      "text": "gets confirmed, any resources used by others are to some extent",
+      "zh": "（承上）就最终产出而言被浪费了。另一方面，领导者合作"
+    },
+    {
+      "id": "p12_t22",
+      "type": "heading",
+      "level": 2,
+      "text": "5.2 An Extension: Joint Proposal Protocols",
+      "zh": "5.2 一个扩展：联合提议协议"
+    },
+    {
+      "id": "p12_t23",
+      "type": "paragraph",
+      "text": "wasted in terms of the final output. Leader cooperation, on the other",
+      "zh": "在诚实情形下可以有更好的性能，但在激励攻击（如时机博弈）下可能失去其优势。这类权衡也存在于例如抗审查性 [1, 13] 中。一个有趣的开放方向是设计在参与各方之间同时平衡合作与竞争的共识协议。"
+    }
+  ]
+}

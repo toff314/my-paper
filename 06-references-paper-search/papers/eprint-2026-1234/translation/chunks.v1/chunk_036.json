@@ -1,0 +1,98 @@
+{
+  "chunk_id": 36,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p12_t39",
+      "type": "note",
+      "text": "Consensus Protocols. arXiv:2510.25144",
+      "zh": "Consensus Protocols. arXiv:2510.25144（文献条目 [2] 结尾，保留原文）"
+    },
+    {
+      "id": "p13_t0",
+      "type": "note",
+      "text": "Tucci Piergiovanni. 2020. Rational vs Byzantine Players in Consensus-based [32] Kaihua Qin, Liyi Zhou, and Arthur Gervais. 2022. Quantifying Blockchain Ex-",
+      "zh": "Tucci Piergiovanni. 2020. Rational vs Byzantine Players in Consensus-based [32] Kaihua Qin, Liyi Zhou, and Arthur Gervais. 2022. Quantifying Blockchain Ex-（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t1",
+      "type": "note",
+      "text": "Blockchains. In AAMAS. International Foundation for Autonomous Agents and tractable Value: How dark is the forest?. In IEEE S&P. 198–214.",
+      "zh": "Blockchains. In AAMAS. International Foundation for Autonomous Agents and tractable Value: How dark is the forest?. In IEEE S&P. 198–214.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t2",
+      "type": "note",
+      "text": "Multiagent Systems, 43–51. [33] Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar. 2016. Optimal Selfish",
+      "zh": "Multiagent Systems, 43–51. [33] Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar. 2016. Optimal Selfish（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t3",
+      "type": "note",
+      "text": "[5] Hagit Attiya, Cynthia Dwork, Nancy A. Lynch, and Larry J. Stockmeyer. 1994. Mining Strategies in Bitcoin. In Financial Cryptography (Lecture Notes in Computer Bounds on the Time to Reach Agreement in the Presence of Timing Uncertainty. Science). Springer, 515–532.",
+      "zh": "[5] Hagit Attiya, Cynthia Dwork, Nancy A. Lynch, and Larry J. Stockmeyer. 1994. Mining Strategies in Bitcoin. In Financial Cryptography (Lecture Notes in Computer Bounds on the Time to Reach Agreement in the Presence of Timing Uncertainty. Science). Springer, 515–532.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t4",
+      "type": "note",
+      "text": "J. ACM 41, 1 (1994), 122–152. [34] Caspar Schwarz-Schilling. 2022. Retroactive proposer rewards. https://notes.",
+      "zh": "J. ACM 41, 1 (1994), 122–152. [34] Caspar Schwarz-Schilling. 2022. Retroactive proposer rewards. https://notes.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t5",
+      "type": "note",
+      "text": "[6] Kushal Babel, Andrey Chursin, George Danezis, Anastasios Kichidis, Lefteris ethereum.org/@casparschwa/S1vcyXZL9",
+      "zh": "[6] Kushal Babel, Andrey Chursin, George Danezis, Anastasios Kichidis, Lefteris ethereum.org/@casparschwa/S1vcyXZL9（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t6",
+      "type": "note",
+      "text": "Kokoris-Kogias, Arun Koshy, Alberto Sonnino, and Mingwei Tian. 2025. Mysticeti: [35] Caspar Schwarz-Schilling, Fahad Saleh, Thomas Thiery, Jennifer Pan, Nihar",
+      "zh": "Kokoris-Kogias, Arun Koshy, Alberto Sonnino, and Mingwei Tian. 2025. Mysticeti: [35] Caspar Schwarz-Schilling, Fahad Saleh, Thomas Thiery, Jennifer Pan, Nihar（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t7",
+      "type": "note",
+      "text": "Reaching the Latency Limits with Uncertified DAGs. In NDSS. Shah, and Barnabé Monnot. 2023. Time Is Money: Strategic Timing Games in[7] Kushal Babel, Philip Daian, Mahimna Kelkar, and Ari Juels. 2023. Clockwork Proof-Of-Stake Protocols. In AFT (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum Finance: Automated Analysis of Economic Security in Smart Contracts. In IEEE für Informatik, 30:1–30:17.",
+      "zh": "Reaching the Latency Limits with Uncertified DAGs. In NDSS. Shah, and Barnabé Monnot. 2023. Time Is Money: Strategic Timing Games in[7] Kushal Babel, Philip Daian, Mahimna Kelkar, and Ari Juels. 2023. Clockwork Proof-Of-Stake Protocols. In AFT (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum Finance: Automated Analysis of Economic Security in Smart Contracts. In IEEE für Informatik, 30:1–30:17.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t8",
+      "type": "note",
+      "text": "S&P. 2499–2516. [36] Alexander Spiegelman, Neil Giridharan, Alberto Sonnino, and Lefteris Kokoris-[8] Michael Ben-Or. 1985. Fast Asynchronous Byzantine Agreement (Extended Kogias. 2022. Bullshark: DAG BFT Protocols Made Practical. In CCS. ACM, Abstract). In PODC. ACM, 149–151. 2705–2718.",
+      "zh": "S&P. 2499–2516. [36] Alexander Spiegelman, Neil Giridharan, Alberto Sonnino, and Lefteris Kokoris-[8] Michael Ben-Or. 1985. Fast Asynchronous Byzantine Agreement (Extended Kogias. 2022. Bullshark: DAG BFT Protocols Made Practical. In CCS. ACM, Abstract). In PODC. ACM, 149–151. 2705–2718.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t9",
+      "type": "note",
+      "text": "[9] Jonah Brown-Cohen, Arvind Narayanan, Alexandros Psomas, and S. Matthew [37] Aikaterini-Panagiota Stouka, Julian Ma, and Thomas Thiery. 2025. Multiple Pro-",
+      "zh": "[9] Jonah Brown-Cohen, Arvind Narayanan, Alexandros Psomas, and S. Matthew [37] Aikaterini-Panagiota Stouka, Julian Ma, and Thomas Thiery. 2025. Multiple Pro-（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t10",
+      "type": "note",
+      "text": "Weinberg. 2019. Formal Barriers to Longest-Chain Proof-of-Stake Protocols. In poser Transaction Fee Mechanism Design: Robust Incentives Against Censorship",
+      "zh": "Weinberg. 2019. Formal Barriers to Longest-Chain Proof-of-Stake Protocols. In poser Transaction Fee Mechanism Design: Robust Incentives Against Censorship（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t11",
+      "type": "note",
+      "text": "EC. ACM, 459–473. and Bribery. arXiv:2505.13751",
+      "zh": "EC. ACM, 459–473. and Bribery. arXiv:2505.13751（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t12",
+      "type": "note",
+      "text": "[10] Christian Cachin, Jovana Micic, and Nathalie Steinhauer. 2022. Quick Order [38] Weijie Sun, Zihuan Xu, Wangze Ni, and Lei Chen. 2025. InTime: Towards Per-",
+      "zh": "[10] Christian Cachin, Jovana Micic, and Nathalie Steinhauer. 2022. Quick Order [38] Weijie Sun, Zihuan Xu, Wangze Ni, and Lei Chen. 2025. InTime: Towards Per-（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t13",
+      "type": "note",
+      "text": "Fairness. In FC. 316–333. formance Predictability In Byzantine Fault Tolerant Proof-of-Stake Consensus.",
+      "zh": "Fairness. In FC. 316–333. formance Predictability In Byzantine Fault Tolerant Proof-of-Stake Consensus.（文献条目，保留原文）"
+    }
+  ]
+}

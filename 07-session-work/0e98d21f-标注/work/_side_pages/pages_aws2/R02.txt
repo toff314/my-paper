@@ -1,0 +1,3 @@
+URL: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_identities.html
+
+AWS Identity and Access Management

@@ -1,0 +1,98 @@
+{
+  "chunk_id": 14,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p6_t3",
+      "type": "paragraph",
+      "text": "In this section, we design responsive rewards for multi-leader",
+      "zh": "本节中，我们即使在单领导者情形下不可行的案例中，也为多领导者场景设计响应式奖励。作为额外的收益，我们还展示了使用多个领导者的其他显著优势——体现在机制的简洁性、预算要求"
+    },
+    {
+      "id": "p6_t4",
+      "type": "paragraph",
+      "text": "Proof. We define the undetectable setting Γ that intuitively settings, even in cases that are infeasible with a single leader. As an contains all worlds with point-mass distributions less than 𝜖as added benefit, we show significant other advantages of using multifollows: First, consider any T = (𝑡0,𝑡1) and M = (𝑚0,𝑚1) with ple leaders—on simplicity of the mechanism, budget requirements, 0 < 𝑡0 < 𝑡1 < 𝜖and 0 < 𝑚0 < 𝑚1 < 𝜖. Next, define the world and robustness.",
+      "zh": "证明。我们如下定义直观上包含所有点质量分布小于 𝜖 的世界的不可检测场景 Γ：首先，考虑任意满足 0 < 𝑡0 < 𝑡1 < 𝜖 且 0 < 𝑚0 < 𝑚1 < 𝜖 的 T = (𝑡0, 𝑡1) 与 M = (𝑚0, 𝑚1)。接下来，定义分布 T 与 M 为集中在 (T, M) 处的点分布的世界 𝑤(T,M)。场景 Γ 包含所有这样的世界 𝑤(T,M)。以及稳健性方面。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p6_t5",
+      "type": "paragraph",
+      "text": "𝑤(T,M) in which the distributions T and M are point distributions at (T, M). The setting Γ contains all such worlds 𝑤(T,M). The vision Multiple leader preliminaries. Since early proposal can be incentivized in detectable settings even with a single leader, here we",
+      "zh": "考虑这种逐点分布的原因，是为了把问题有效地化归为证明不存在「总是响应式」的 R。多领导者预备知识。由于在可检测场景中即使只有单个领导者也能激励尽早提议，这里我们"
+    },
+    {
+      "id": "p6_t6",
+      "type": "paragraph",
+      "text": "for considering such point-wise distributions is to effectively reduce",
+      "zh": "（承上）把问题化归为逐点情形的论证。"
+    },
+    {
+      "id": "p6_t7",
+      "type": "paragraph",
+      "text": "will focus on undetectable settings to demonstrate the advantage of",
+      "zh": "将聚焦于不可检测场景，以展示使用"
+    },
+    {
+      "id": "p6_t8",
+      "type": "paragraph",
+      "text": "the problem to showing that there is no always responsive R.",
+      "zh": "多个领导者的优势。"
+    },
+    {
+      "id": "p6_t9",
+      "type": "paragraph",
+      "text": "Suppose now for contradiction that some R is responsive w.r.t. using multiple leaders.",
+      "zh": "现在假设（为了推出矛盾）某个 R 相对于 Γ 是响应式的。"
+    },
+    {
+      "id": "p6_t10",
+      "type": "paragraph",
+      "text": "Γ. Since the distributions are point masses, for any 𝑤(T,M) ∈Γ, and First, we observe that there are several ways that consensus action a, we have protocols may use multiple leaders. As one example, each leader",
+      "zh": "由于分布是点质量，对任何 𝑤(T,M) ∈ Γ 以及任何行动 a，我们都有。首先，我们观察到共识协议使用多个领导者的方式有好几种。例如，每位领导者"
+    },
+    {
+      "id": "p6_t11",
+      "type": "paragraph",
+      "text": "may propose its own block with only one of them being selected.",
+      "zh": "可以提议自己的区块，但只有一个被选中。"
+    },
+    {
+      "id": "p6_t12",
+      "type": "paragraph",
+      "text": "EUleader (a) = Uleader (T,M) (a).",
+      "zh": "EUleader(a) = Uleader_{(T,M)}(a)。（公式保留原文）"
+    },
+    {
+      "id": "p6_t13",
+      "type": "paragraph",
+      "text": "Another possibility is that multiple leaders propose but the final",
+      "zh": "另一种可能是多位领导者都进行提议，但最终"
+    },
+    {
+      "id": "p6_t14",
+      "type": "note",
+      "text": "𝑤",
+      "zh": "𝑤（公式碎片，保留原文）"
+    },
+    {
+      "id": "p6_t15",
+      "type": "paragraph",
+      "text": "block is jointly decided by all proposers (e.g., as the union of all",
+      "zh": "区块由所有提议者共同决定（例如取所有交易的并集）。"
+    },
+    {
+      "id": "p6_t16",
+      "type": "paragraph",
+      "text": "The responsiveness condition therefore collapses to the point-wise",
+      "zh": "因此，响应性条件化归为如下的逐点"
+    },
+    {
+      "id": "p6_t17",
+      "type": "paragraph",
+      "text": "transactions). For the purpose of this section, we will focus on",
+      "zh": "条件。就本节而言，我们将聚焦于"
+    }
+  ]
+}

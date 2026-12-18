@@ -1,0 +1,514 @@
+{
+  "query": "cloud documentation version aware question answering",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 23,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7152741289",
+      "title": "Evaluating Repository-level Software Documentation via Question Answering and Feature-Driven Development",
+      "authors": [
+        "Xinchen Wang",
+        "Ruida Hu",
+        "Cuiyun Gao",
+        "Pengfei Gao",
+        "Chao Peng"
+      ],
+      "abstract": "Software documentation is crucial for repository comprehension. While Large Language Models (LLMs) advance documentation generation from code snippets to entire repositories, existing benchmarks have two key limitations: (1) they lack a holistic, repository-level assessment, and (2) they rely on unreliable evaluation strategies, such as LLM-as-a-judge, which suffers from vague criteria and limited repository-level knowledge. To address these issues, we introduce SWD-Bench, a novel benchmark for evaluating repository-level software documentation. Inspired by documentation-driven development, our strategy evaluates documentation quality by assessing an LLM's ability to understand and implement functionalities using the documentation, rather than by directly scoring it. This is measured through function-driven Question Answering (QA) tasks. SWD-Bench comprises three interconnected QA tasks: (1) Functionality Detection, to determine if a functionality is described; (2) Functionality Localization, to evaluate the accuracy of locating related files; and (3) Functionality Completion, to measure the comprehensiveness of implementation details. We construct the benchmark, containing 4,170 entries, by mining high-quality Pull Requests and enriching them with repository-level context. Experiments reveal limitations in current documentation generation methods and show that source code provides complementary value. Notably, documentation from the best-performing method improves the issue-solving rate of SWE-Agent by 20.00%, which demonstrates the practical value of high-quality documentation in supporting documentation-driven development.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-08",
+      "url": "https://doi.org/10.48550/arxiv.2604.06793",
+      "pdfUrl": "https://arxiv.org/pdf/2604.06793",
+      "citations": 0,
+      "score": 0.2707,
+      "titleHits": [
+        "documentation",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2772682521",
+      "title": "Property and the cloud",
+      "authors": [
+        "Cesare Bartolini",
+        "Cristiana Teixeira Santos",
+        "Carsten G. Ullrich"
+      ],
+      "abstract": "",
+      "venue": "Computer law & security review",
+      "publishedAt": "2017-12-06",
+      "url": "https://doi.org/10.1016/j.clsr.2017.10.005",
+      "pdfUrl": "",
+      "citations": 24,
+      "score": 0.1102,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1818180064",
+      "title": "Cloud computing synopsis and recommendations",
+      "authors": [
+        "Mark L. Badger",
+        "T Grance",
+        "Robert Patt-Corner",
+        "Jeffrey Voas"
+      ],
+      "abstract": "Cloud computing allows computer users to conveniently rent access to fully featured applications, to software development and deployment environments, and to computing infrastructure assets such as network-accessible data storage and processing.This document reprises the NIST-established definition of cloud computing, describes cloud computing benefits and open issues, presents an overview of major classes of cloud technology, and provides guidelines and recommendations on how organizations should consider the relative opportunities and risks of cloud computing.Cloud computing has been the subject of a great deal of commentary.Attempts to describe cloud computing in general terms, however, have been problematic because cloud computing is not a single kind of system, but instead spans a spectrum of underlying technologies, configuration possibilities, service models, and deployment models.This document describes cloud systems and discusses their strengths and weaknesses.Depending on an organization's requirements, different technologies and configurations are appropriate.To understand which part of the spectrum of cloud systems is most appropriate for a given need, an organization should consider how clouds can be deployed (deployment models), what kinds of services can be provided to customers (service models), the economic opportunities and risks of using cloud services (economic considerations), the technical characteristics of cloud services such as performance and reliability (operational characteristics), typical terms of service (service level agreements), and the security opportunities and risks (security).Deployment Models.A cloud computing system may be deployed privately or hosted on the premises of a cloud customer, may be shared among a limited number of trusted partners, may be hosted by a third party, or may be a publically accessible service, i.e., a public cloud.Depending on the kind of cloud deployment, the cloud may have limited private computing resources, or may have access to large quantities of remotely accessed resources.The different deployment models present a number of tradeoffs in how customers can control their resources, and the scale, cost, and availability of resources. Service Models.A cloud can provide access to software applications such as email or office productivity tools (the Software as a Service, or SaaS, service model), or can provide an environment for customers to use to build and operate their own software (the Platform as a Service, or PaaS, service model), or can provide network access to traditional computing resources such as processing power and storage (the Infrastructure as a Service, or IaaS, service model).The different service models have different strengths and are suitable for different customers and business objectives.Generally, interoperability and portability of customer workloads is more achievable in the IaaS service model because the building blocks of IaaS offerings are relatively well-defined, e.g., network protocols, CPU instruction sets, and legacy device interfaces. Economic Considerations.In outsourced and public deployment models, cloud computing provides convenient rental of computing resources: users pay service charges while using a service but need not pay large up-front acquisition costs to build a computing infrastructure.The reduction of up-front costs reduces the risks for pilot projects and experimental efforts, thus reducing a barrier to organizational flexibility, or agility.In outsourced and public deployment models, cloud computing also can provide elasticity, that is, the ability for customers to quickly request, receive, and later release as many resources as needed.By using an elastic cloud, customers may be able to avoid excessive costs from overprovisioning, i.e., building enough capacity for peak demand and then not using the capacity in non-peak periods.Whether or not cloud computing reduces overall costs for an organization depends on a careful analysis of all the costs of operation, compliance, and security, including costs to migrate to and, if necessary, migrate from a cloud.",
+      "venue": "Outreach Implementation",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.6028/nist.sp.800-146",
+      "pdfUrl": "https://doi.org/10.6028/nist.sp.800-146",
+      "citations": 291,
+      "score": 0.0807,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2171104217",
+      "title": "Trust as a facilitator in cloud computing: a survey",
+      "authors": [
+        "Sheikh Mahbub Habib",
+        "Sascha Hauke",
+        "Sebastian Ries",
+        "Max Mühlhäuser"
+      ],
+      "abstract": "Cloud computing offers massively scalable, elastic resources (e.g., data, computing power, and services) over the internet from remote data centres to the consumers. The growing market penetration, with an evermore diverse provider and service landscape, turns Cloud computing marketplaces a highly competitive one. In this highly competitive and distributed service environment, the assurances are insufficient for the consumers to identify the dependable and trustworthy Cloud providers. This paper provides a landscape and discusses incentives and hindrances to adopt Cloud computing from Cloud consumers’ perspective. Due to these hindrances, potential consumers are not sure whether they can trust the Cloud providers in offering dependable services. Trust-aided unified evaluation framework by leveraging trust and reputation systems can be used to assess trustworthiness (or dependability) of Cloud providers. Hence, cloud-related specific parameters (QoS + ) are required for the trust and reputation systems in Cloud environments. We identify the essential properties and corresponding research challenges to integrate the QoS + parameters into trust and reputation systems. Finally, we survey and analyse the existing trust and reputation systems in various application domains, characterizing their individual strengths and weaknesses. Our work contributes to understanding 1) why trust establishment is important in the Cloud computing landscape, 2) how trust can act as a facilitator in this context and 3) what are the exact requirements for trust and reputation models (or systems) to support the consumers in establishing trust on Cloud providers.",
+      "venue": "Journal of Cloud Computing Advances Systems and Applications",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.1186/2192-113x-1-19",
+      "pdfUrl": "https://journalofcloudcomputing.springeropen.com/counter/pdf/10.1186/2192-113X-1-19",
+      "citations": 161,
+      "score": 0.0747,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211964017",
+      "title": "Text Based Question Answering System",
+      "authors": [
+        "Mrs.Komal Mote-Bagal",
+        "Mr.Ajinkya Patil",
+        "Mr.Sagar Chavan"
+      ],
+      "abstract": "The “Question Answering System Based on Paragraph” is a Python-based web application designed to provide users with a seamless experience in extracting answers from textual content. Built with Flask, the application allows users to securely log in, paste a paragraph of text into an input field, and ask questions about the content. By leveraging the Gemini/OpenAI API, the system comprehends the provided paragraph’s context, enabling it to generate accurate and context-aware answers to user queries. This application is particularly useful for students, researchers, and professionals who need quick insights from large texts without manually searching for information. The project also includes basic user authentication through login and registration features, ensuring a personalized experience. This innovative approach combines natural language processing with advanced AI capabilities to offer an efficient and user- friendly solution for text-based question answering.",
+      "venue": "International journal of research and scientific innovation",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1308000117",
+      "pdfUrl": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss8-pg2358-2361-202609_pdf.pdf",
+      "citations": 0,
+      "score": 0.0695,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3000445487",
+      "title": "MT-EA4Cloud: A Methodology For testing and optimising energy-aware cloud systems",
+      "authors": [
+        "Pablo C. Cañizares",
+        "Alberto Núñez",
+        "Juan D. Lara",
+        "Luis Llana"
+      ],
+      "abstract": "",
+      "venue": "Journal of Systems and Software",
+      "publishedAt": "2020-01-13",
+      "url": "https://doi.org/10.1016/j.jss.2020.110522",
+      "pdfUrl": "",
+      "citations": 26,
+      "score": 0.0517,
+      "titleHits": [
+        "cloud",
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385565472",
+      "title": "DisentQA: Disentangling Parametric and Contextual Knowledge with Counterfactual Question Answering",
+      "authors": [
+        "Ella Neeman",
+        "Roee Aharoni",
+        "Or Honovich",
+        "Leshem Choshen",
+        "Idan Szpektor",
+        "Omri Abend"
+      ],
+      "abstract": "Ella Neeman, Roee Aharoni, Or Honovich, Leshem Choshen, Idan Szpektor, Omri Abend. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2023.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.559",
+      "pdfUrl": "https://aclanthology.org/2023.acl-long.559.pdf",
+      "citations": 25,
+      "score": 0.0503,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2489349297",
+      "title": "Multi-User Aware Cloud Storage",
+      "authors": [
+        "Oleksiy Syrotkin"
+      ],
+      "abstract": "Collaborative work in shared folders is one popular use case of personal cloud storage services (e.g., Dropbox, Google Drive).In such collaborative scenarios, some of the following problems occur: poor awareness of team members' latest activities, difficulty in tracking moved and renamed files, lack of understanding of the origin (provenance) of files, reluctance to delete other users' files, and the need to use external communication channels to notify other team members.As part of this thesis, we developed MUBox, a web application that serves as a platform for experimenting with different features to help alleviate the problems.We implemented features to improve awareness (activity view), file traceability (shadow files and traces) and asynchronous collaboration (voting).We evaluated the use of the activity view and shadow files in a user study where participants had to perform realistic folder exploration tasks.The tasks were designed to make the users focus on the activities of the collaborators (workspace awareness) and operations performed on files (file traceability).The results of the study showed that the activity view has a significant effect on users' accuracy and confidence performing the awareness-related tasks.Shadow files significantly improve users' speed, accuracy and confidence in traceability tasks.We can therefore argue that the implemented features are useful for increasing workspace awareness and file traceability.",
+      "venue": "Repository for Publications and Research Data (ETH Zurich)",
+      "publishedAt": "2013-01-01",
+      "url": "https://doi.org/10.3929/ethz-a-010056903",
+      "pdfUrl": "http://hdl.handle.net/20.500.11850/154278",
+      "citations": 0,
+      "score": 0.0459,
+      "titleHits": [
+        "cloud",
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128926176",
+      "title": "CARAG: Context-Aware Retrieval-Augmented Generation for Railway Operation and Maintenance Question Answering over Spatial Knowledge Graph",
+      "authors": [
+        "Wenkui Zheng",
+        "Mengzheng Yang",
+        "Yanfei Ren",
+        "Haoyu Wang",
+        "Zeng Chun",
+        "Yong Zhang"
+      ],
+      "abstract": "General-purpose large language models excel at open-domain question answering, but in railway operation and maintenance (O&M) scenarios they still suffer from hallucinated knowledge and poor domain adaptation. In practice, railway O&M knowledge mainly arises from two heterogeneous sources: spatio-temporal data such as train trajectories, which are organized along the spatial layout of railway lines, and domain documents such as operating rules, which exhibit varying degrees of structural regularity. Traditional retrieval-augmented generation (RAG) systems usually flatten these multi-source data into a single unstructured text space and perform global retrieval in one embedding space, which easily introduces noisy context and makes it difficult to precisely target knowledge for specific lines, sections, or equipment states. To overcome these limitations, we propose CARAG, a context-aware RAG framework tailored to railway O&M data. CARAG treats domain documents and spatial data as a unified knowledge substrate and builds a spatial knowledge graph with concept and instance levels. On top of this knowledge graph, a GraphReAct-based multi-turn interaction mechanism guides the LLM to reason and act over the concept knowledge graph, dynamically navigating to spatially and semantically relevant candidate regions, within which vector retrieval and instance-level graph retrieval are performed. Experiments show that CARAG significantly outperforms baseline RAG methods on RAGAS metrics, confirming the effectiveness of structure-guided multi-step reasoning for question answering over multi-source heterogeneous railway O&M data.",
+      "venue": "ISPRS International Journal of Geo-Information",
+      "publishedAt": "2026-02-14",
+      "url": "https://doi.org/10.3390/ijgi15020078",
+      "pdfUrl": "https://www.mdpi.com/2220-9964/15/2/78/pdf",
+      "citations": 7,
+      "score": 0.0455,
+      "titleHits": [
+        "aware",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417504113",
+      "title": "AI-Based Code Generator and Context-Aware PDF Question Answering System",
+      "authors": [
+        "Kh Dipayan Singha"
+      ],
+      "abstract": "Recent advancements in Natural Language Process-ing (NLP), particularly through Large Language Models (LLMs),have dramatically improved human-like text understanding and generation. However, these models often fall short when it comes to grounding responses in external knowledge, especially from structured documents like PDFs. To address this, Retrieval- Augmented Generation (RAG) has emerged as a powerful hybrid architecture that combines semantic retrieval with generative reasoning. This paper presents the design and development of a Mul-tilingual AI Platform that leverages the RAG framework to perform two key functions: contextual question answering from PDF documents and natural language-based code generation and optimization. The system employs PyMuPDF for PDF parsing, Sentence Transformers for multilingual embeddings, FAISS for vector-based similarity search, and Ollama-powered LLaMA 3 for response generation. It supports both English and Manipuri, providing accessibility in low-resource language settings. Fur-thermore, the assistant enables users to generate code snippets in languages like Python, JavaScript, C++ and refine them using an in-built optimization pipeline. By tightly integrating retrieval and generation, the platform delivers highly relevant answers and efficient, human-readable code—making it useful for developers, researchers and learners",
+      "venue": "International Journal For Multidisciplinary Research",
+      "publishedAt": "2025-12-12",
+      "url": "https://doi.org/10.36948/ijfmr.2025.v07i06.63315",
+      "pdfUrl": "https://www.ijfmr.com/papers/2025/6/63315.pdf",
+      "citations": 0,
+      "score": 0.0454,
+      "titleHits": [
+        "aware",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162400784",
+      "title": "CyberMaskQA: A Privacy-Aware Benchmark for Evaluating Large Language Models in Cybersecurity Question Answering",
+      "authors": [
+        "Matilda Gaddi",
+        "노진",
+        "Onat Güngör",
+        "Tajana Rosing"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly applied to cybersecurity question answering (QA) for critical tasks such as incident response and vulnerability analysis. However, real-world operational contexts, including system logs and network configurations, inherently contain sensitive identifiers, e.g., IP addresses, host names, and user accounts. Processing this data with cloud-based models is often unsafe or infeasible in regulated environments. Furthermore, progress in privacy-preserving QA is hindered by the lack of annotated, context-rich datasets capable of jointly evaluating operational reasoning and privacy preservation. To address this gap, we introduce CYBERMASKQA, a privacy-aware QA benchmark covering key security domains. Unlike existing benchmarks that primarily test factual knowledge, CYBERMASKQA grounds questions in realistic organizational contexts with explicit causal dependencies among assets and privileges. Generated through a systematic pipeline, the dataset combines human-curated base scenarios with LLM-driven semantic expansion, annotating each instance with precise private entity labels to enable controlled information disclosure. Evaluations of QA accuracy and masking performance demonstrate the benchmark's utility for developing deployable, context-aware cybersecurity models and facilitating nuanced studies of privacy-utility trade-offs. Upon acceptance, we will release the dataset and the generation framework.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-23",
+      "url": "https://doi.org/10.48550/arxiv.2605.24765",
+      "pdfUrl": "https://arxiv.org/pdf/2605.24765",
+      "citations": 0,
+      "score": 0.0436,
+      "titleHits": [
+        "aware",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2747433268",
+      "title": "Question answering with the RoboTutor Nao",
+      "authors": [
+        "Selman Ercan"
+      ],
+      "abstract": "This thesis project worked towards extending the interactive capabilities of the RoboTutor Nao, by enabling it to answers natural language questions about topics such as computers, robots and the Nao itself. The main questions we focused on were 1) what a system for answering questions in Dutch and intended for elementary school age children should look like, 2) how the interaction with users should be structured for a smooth interaction and 3) what type of experimental studies and metrics are best for evaluating the quality of the QA system and assess its impact on users. We chose an existing English-language QA system and adapted it to work with Dutch content. An interaction manager was developed for handling the interaction between the system and users. Finally, the system was configured so that it could be interacted with via the Nao robot. The system was then evaluated via two experimental studies. First a quantitative evaluation without users was carried out, evaluating the performance of the system using a collection of test questions. Secondly, a field study with users was done. We took the robot to a day care center where children could ask it questions and assessed the effects of these interactive Q\\\\&A sessions. Results from the quantitative evaluation highlighted slow answering times as the main shortcoming, while recall (70%) and precision (50%) scores were more competitive. The field study showed that even though the occasional repetitiveness and lack of speed were picked up on by users, this did little to curb their enthusiasm. Interaction was smooth, users were interested in many topics the system supported and they continued interacting with it despite the occasional mishap. Overall, the results indicate that, with some speedup, the delivered QA system would be a suitable choice for answering questions about the mentioned topics.",
+      "venue": "Research Repository (Delft University of Technology)",
+      "publishedAt": "2017-01-01",
+      "url": "http://resolver.tudelft.nl/uuid:c034919a-0b1c-442a-8001-eeb95d93694d",
+      "pdfUrl": "http://resolver.tudelft.nl/uuid:c034919a-0b1c-442a-8001-eeb95d93694d",
+      "citations": 0,
+      "score": 0.0386,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202170744",
+      "title": "How Much Does It Cost to Answer My Question? Benchmarking Cloud VLM-based VQA Systems",
+      "authors": [
+        "Henri Vanhuynegem",
+        "Weitao Xu",
+        "Yiran Shen",
+        "Guohao Lan"
+      ],
+      "abstract": "Vision-language models (VLMs) are becoming a practical backend for mobile visual question answering (VQA) systems, enabling smartphones and smart glasses to answer users' questions about the physical world. Since modern VLMs remain difficult to run on mobile and edge devices, VQA systems increasingly offload inference to cloud-based VLMs. This gives mobile devices access to stronger computation, but it also makes visual input preparation a key system variable: how the image is prepared before offloading affects not only answer quality but also payload size, token cost, and system latency. Proprietary APIs expose little control over model internals or serving behavior, leaving client-side preprocessing as the main practical optimization space for downstream developers. Many such techniques have been proposed for visual offloading, yet their cost-quality impact on commercial cloud VLMs has never been studied. To fill this gap, we present VQABench, the first systematic benchmark that treats client-side input preprocessing as a controlled variable for cloud-VLM-based VQA. We evaluate 12 preprocessing techniques across three VQA datasets and four commercial VLMs from three providers, totaling 95,168 API calls. Our results show that preprocessing is not universally beneficial: its effectiveness depends on the target model, API paradigm, provider token-accounting rule, and task formulation. A poorly selected preprocessing strategy can increase deployment cost or latency while degrading answer accuracy. Overall, our benchmark clarifies when preprocessing helps, when it fails, and why, providing insights to guide future research and real-world deployment of VQA systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-08",
+      "url": "https://doi.org/10.48550/arxiv.2608.07861",
+      "pdfUrl": "https://arxiv.org/pdf/2608.07861",
+      "citations": 0,
+      "score": 0.0385,
+      "titleHits": [
+        "cloud",
+        "question"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2171357781",
+      "title": "Role of Standards in Cloud-Computing Interoperability",
+      "authors": [
+        "Grace A. Lewis"
+      ],
+      "abstract": "In cloud computing, interoperability typically refers to the ability to easily move workloads and data from one cloud provider to another or between private and public clouds. A common tactic for enabling interoperability is the use of open standards, so there is currently a large amount of active work in standards development for the Cloud. This paper explores the role of standards in cloud-computing interoperability. It covers standard-related efforts, discusses several cloud interoperability use cases, and provides some recommendations for moving forward with cloud-computing adoption regardless of the maturity of standards for the cloud.",
+      "venue": "Hawaii International Conference on System Sciences (HICSS)",
+      "publishedAt": "2013-01-01",
+      "url": "https://doi.org/10.1109/hicss.2013.470",
+      "pdfUrl": "",
+      "citations": 103,
+      "score": 0.0384,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1981208470",
+      "title": "An overview of the BIOASQ large-scale biomedical semantic indexing and question answering competition",
+      "authors": [
+        "George Tsatsaronis",
+        "Georgios Balikas",
+        "Prodromos Malakasiotis",
+        "Ioannis Partalas",
+        "Matthias Zschunke",
+        "Michael R. Alvers",
+        "Dirk Weissenborn",
+        "Anastasia Krithara",
+        "Sergios Petridis",
+        "Dimitris Polychronopoulos",
+        "Yannis Almirantis",
+        "John Pavlopoulos",
+        "Nicolas Baskiotis",
+        "Patrick Gallinari",
+        "Thierry Artières",
+        "Axel-Cyrille Ngonga Ngomo",
+        "Norman Heino",
+        "Éric Gaussier",
+        "Liliana Barrio-Alvers",
+        "Michael Schroeder",
+        "Ion Androutsopoulos",
+        "Γεώργιος Παλιούρας"
+      ],
+      "abstract": "BACKGROUND: This article provides an overview of the first BIOASQ challenge, a competition on large-scale biomedical semantic indexing and question answering (QA), which took place between March and September 2013. BIOASQ assesses the ability of systems to semantically index very large numbers of biomedical scientific articles, and to return concise and user-understandable answers to given natural language questions by combining information from biomedical articles and ontologies. RESULTS: The 2013 BIOASQ competition comprised two tasks, Task 1a and Task 1b. In Task 1a participants were asked to automatically annotate new PUBMED documents with MESH headings. Twelve teams participated in Task 1a, with a total of 46 system runs submitted, and one of the teams performing consistently better than the MTI indexer used by NLM to suggest MESH headings to curators. Task 1b used benchmark datasets containing 29 development and 282 test English questions, along with gold standard (reference) answers, prepared by a team of biomedical experts from around Europe and participants had to automatically produce answers. Three teams participated in Task 1b, with 11 system runs. The BIOASQ infrastructure, including benchmark datasets, evaluation mechanisms, and the results of the participants and baseline methods, is publicly available. CONCLUSIONS: A publicly available evaluation infrastructure for biomedical semantic indexing and QA has been developed, which includes benchmark datasets, and can be used to evaluate systems that: assign MESH headings to published articles or to English questions; retrieve relevant RDF triples from ontologies, relevant articles and snippets from PUBMED Central; produce \"exact\" and paragraph-sized \"ideal\" answers (summaries). The results of the systems that participated in the 2013 BIOASQ competition are promising. In Task 1a one of the systems performed consistently better from the NLM's MTI indexer. In Task 1b the systems received high scores in the manual evaluation of the \"ideal\" answers; hence, they produced high quality summaries as answers. Overall, BIOASQ helped obtain a unified view of how techniques from text classification, semantic indexing, document and passage retrieval, question answering, and text summarization can be combined to allow biomedical experts to obtain concise, user-understandable answers to questions reflecting their real information needs.",
+      "venue": "BMC Bioinformatics",
+      "publishedAt": "2015-04-29",
+      "url": "https://doi.org/10.1186/s12859-015-0564-6",
+      "pdfUrl": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-015-0564-6",
+      "citations": 585,
+      "score": 0.0356,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2780632914",
+      "title": "Multi-layer quality-aware (MULQA) cloud framework",
+      "authors": [
+        "Arash Morattab"
+      ],
+      "abstract": "In the past few years, the popularity of cloud-based solutions in the IT domain has been increased significantly as the consequence of the industry shift towards IoT, super-fast computer networks and notably the benefits of emerged cloud computing. However, this leads to many technical challenges such as optimizing the infrastructure for heterogeneous applications especially the quality sensitive types, and issues toward addressing different quality attributes simultaneously. In this research, we propose MULQA, an autonomic framework that monitors and estimates the quality metrics in physical, infrastructure, platform and software layers of an open source cloud system, and ensures the quality of the targeted metrics by triggering appropriate actions. MULQA is a novel approach providing such framework which targets different quality metrics in all layers of the cloud. \\n \\nDuring this thesis, we describe MULQA framework where the analyze module, predicts the violation status of the quality metrics and this predicted information will be used to create events for the finite state machine of the planning platform. This control mechanism consists of Normal, Warning and Transition states. Warning state is used to prepare the cloud for the transition state, while transition state prevents the violations and brings back the system to the normal state. Being a modular framework, MULQA provides generic functionalities and modules that can be selectively changed by additional user-written code, which can be used to test proposed algorithms for Monitor, Analyze, Plan and Execute modules. MULQA framework is built to overcome the challenges in providing a loosely coupled system which can be easily distributed and customized through an API. Furthermore, this framework is compatible with Openstack architecture and is able to monitor and control the components that the cloud middleware doesn’t have access to. \\n \\nThe use-case in this thesis, is a three-tier Web application which is deployed with Openstack. Experimental results of the tests which focus on the performance QA, show that MULQA can increase the success rate of requests sent by 32%, 69% and 94% for request concurrency numbers of 200, 500 and 1000 in order. Moreover, throughput has been improved five times with low impact on the CPU utilization.",
+      "venue": "Espace ÉTS (ETS)",
+      "publishedAt": "2017-06-09",
+      "url": "http://espace.etsmtl.ca/1937/1/MORATTAB_Arash.pdf",
+      "pdfUrl": "http://espace.etsmtl.ca/1937/1/MORATTAB_Arash.pdf",
+      "citations": 0,
+      "score": 0.0334,
+      "titleHits": [
+        "cloud",
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3164382303",
+      "title": "Severity: a QoS-aware approach to cloud application elasticity",
+      "authors": [
+        "Ανδρέας Τσαγκαρόπουλος",
+        "Yiannis Verginadis",
+        "Nikos Papageorgiou",
+        "Fotis Paraskevopoulos",
+        "Dimitris Apostolou",
+        "Gregoris N. Mentzas"
+      ],
+      "abstract": "Abstract While a multitude of cloud vendors exist today offering flexible application hosting services, the application adaptation capabilities provided in terms of autoscaling are rather limited. In most cases, a static adaptation action is used having a fixed scaling response. In the cases that a dynamic adaptation action is provided, this is based on a single scaling variable. We propose Severity, a novel algorithmic approach aiding the adaptation of cloud applications. Based on the input of the DevOps, our approach detects situations, calculates their Severity and proposes adaptations which can lead to better application performance. Severity can be calculated for any number of application QoS attributes and any type of such attributes, whether bounded or unbounded. Evaluation with four distinct workload types and a variety of monitoring attributes shows that QoS for particular application categories is improved. The efficacy of our approach is demonstrated with a prototype implementation of an application adaptation manager, for which the source code is provided.",
+      "venue": "Journal of Cloud Computing Advances Systems and Applications",
+      "publishedAt": "2021-08-21",
+      "url": "https://doi.org/10.1186/s13677-021-00255-5",
+      "pdfUrl": "https://journalofcloudcomputing.springeropen.com/track/pdf/10.1186/s13677-021-00255-5",
+      "citations": 12,
+      "score": 0.0288,
+      "titleHits": [
+        "cloud",
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401635206",
+      "title": "Evaluating the Adaptability of Large Language Models for Knowledge-aware Question and Answering",
+      "authors": [
+        "Jay Thakkar",
+        "Suresh Kolekar",
+        "Shilpa Gite",
+        "Biswajeet Pradhan",
+        "Abdullah M. Alamri"
+      ],
+      "abstract": "Abstract Large language models (LLMs) have transformed open-domain abstractive summarization, delivering coherent and precise summaries. However, their adaptability to user knowledge levels is largely unexplored. This study investigates LLMs’ efficacy in tailoring summaries to user familiarity. We assess various LLM architectures across different familiarity settings using metrics like linguistic complexity and reading grade levels. Findings expose current capabilities and constraints in knowledge-aware summarization, paving the way for personalized systems. We analyze LLM performance across three familiarity levels: none, basic awareness, and complete familiarity. Utilizing established readability metrics, we gauge summary complexity. Results indicate LLMs can adjust summaries to some extent based on user familiarity. Yet, challenges persist in accurately assessing user knowledge and crafting informative, comprehensible summaries. We highlight areas for enhancement, including improved user knowledge modeling and domain-specific integration. This research informs the advancement of adaptive summarization systems, offering insights for future development.",
+      "venue": "International Journal on Smart Sensing and Intelligent Systems",
+      "publishedAt": "2024-04-01",
+      "url": "https://doi.org/10.2478/ijssis-2024-0021",
+      "pdfUrl": "https://reference-global.com/2/v2/download/article/10.2478/ijssis-2024-0021.pdf",
+      "citations": 2,
+      "score": 0.0226,
+      "titleHits": [
+        "aware",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4398762689",
+      "title": "Mining for cost awareness in the infrastructure as code artifacts of cloud-based applications: An exploratory study",
+      "authors": [
+        "Daniel Feitosa",
+        "Matei-Tudor Penca",
+        "Massimiliano Berardi",
+        "Rares-Dorian Boza",
+        "Vasilios Andrikopoulos"
+      ],
+      "abstract": "Cloud computing’s rise as the primary platform for software development and delivery is largely driven by the potential cost savings. However, it is surprising that no empirical evidence has been collected to determine whether cost awareness permeates the development process and how it manifests in practice. This study aims to provide empirical evidence of cost awareness by mining open source repositories of cloud-based applications. The focus is on Infrastructure-as-Code artifacts that automate software (re)deployment on the cloud. A systematic examination of 152735 repositories yielded 2010 relevant hits. We then analyzed 538 relevant commits and 208 relevant issues using inductive and deductive coding and corroborated findings with discussions from Stack Overflow. The findings indicate that developers are not only concerned with the cost of their application deployments but also take actions to reduce these costs beyond selecting cheaper cloud services. We also identify research areas for future consideration. Although we focus on a particular Infrastructure-as-Code technology (Terraform), the findings can be applicable to cloud-based application development in general. The provided empirical grounding can serve developers seeking to reduce costs through service selection, resource allocation, deployment optimization, and other techniques.",
+      "venue": "Journal of Systems and Software",
+      "publishedAt": "2024-05-24",
+      "url": "https://doi.org/10.1016/j.jss.2024.112112",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.0188,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3002511615",
+      "title": "A Context-Aware Middleware Cloud Approach for Integrating Precision Farming Facilities into the IoT toward Agriculture 4.0",
+      "authors": [
+        "Eleni G. Symeonaki",
+        "Konstantinos G. Arvanitis",
+        "Dimitrios D. Piromalis"
+      ],
+      "abstract": "The adoption of Precision Farming (PF) practices involving ubiquitous computing advancements and conceptual innovations of “smart” agricultural production toward Agriculture 4.0 is a significant factor for the benefit of sustainable growth. In this context, the dynamic integration of PF facility systems into the Internet of Things (IoT) represents an excessive challenge considering the large amount of heterogeneous raw data acquired in agricultural environments by Wireless Sensor and Actuator Networks (WSANs). This paper focuses on the issue of facilitating the management, process, and exchange of the numerous and diverse data points generated in multiple PF environments by introducing a framework of a cloud-based context-aware middleware solution as part of a responsive, adaptive, and service-oriented IoT integrated system. More particularly, the paper presents in detail a layered hierarchical structure according to which all functional elements of the system cope with context, while the context awareness operation is accomplished into a cloud-based distributed middleware component that is the core of the entire system acting as a Decision Support System (DSS). Furthermore, as proof of concept, the functionality of the proposed system is studied in real conditions where some evaluation results regarding its performance are quoted.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2020-01-23",
+      "url": "https://doi.org/10.3390/app10030813",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/10/3/813/pdf?version=1580732169",
+      "citations": 117,
+      "score": 0.01,
+      "titleHits": [
+        "cloud",
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4383221434",
+      "title": "Securing Container-based Clouds with Syscall-aware Scheduling",
+      "authors": [
+        "Michael V. Le",
+        "Salman Ahmed",
+        "Dan Williams",
+        "Hani T. Jamjoom"
+      ],
+      "abstract": "Container-based clouds—in which containers are the basic unit of isolation—face security concerns because, unlike Virtual Machines, containers directly interface with the underlying highly privileged kernel through the wide and vulnerable system call interface. Regardless of whether a container itself requires dangerous system calls, a compromised or malicious container sharing the host (a bad neighbor) can compromise the host kernel using a vulnerable syscall, thereby compromising all other containers sharing the host.",
+      "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+      "publishedAt": "2023-07-05",
+      "url": "https://doi.org/10.1145/3579856.3582835",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3579856.3582835",
+      "citations": 8,
+      "score": 0.0,
+      "titleHits": [
+        "aware"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4394836492",
+      "title": "Answers to Review Questions",
+      "authors": [
+        "Sharif Nijim",
+        "Mike Chapple"
+      ],
+      "abstract": "Cassandra is a column-oriented database, MongoDB is a document database, DynamoDB is a key-value database, and Neo4j is a graph database.",
+      "venue": "Computer science Row",
+      "publishedAt": "2023-04-15",
+      "url": "https://doi.org/10.1002/9781394277094.app1",
+      "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394277094.app1",
+      "citations": 1,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411883757",
+      "title": "Answers to Chapter Questions",
+      "authors": [
+        "Jason Edwards"
+      ],
+      "abstract": "Correct Answer: B. To protect accounts from unauthorized access Explanation: Strong, unique passwords are the first line of defense against unauthorized access.They prevent cybercriminals from easily guessing or cracking account credentials, thereby securing personal data. Correct Answer: B. Using multi-factor authentication (MFA)Explanation: Multi-factor authentication provides an additional layer of security by requiring a second form of verification, such as a code sent to your phone.This makes it much harder for attackers to gain access even if they have your password. Correct Answer: B. To prevent vulnerabilities from being exploited by cybercriminalsExplanation: Cybercriminals often exploit outdated software that has known vulnerabilities.Regular updates and patches close these security gaps, making it harder for attackers to breach systems. Correct Answer: C. To make informed decisions and recognize potential cyber threatsExplanation: Understanding the latest cybersecurity threats helps individuals recognize risky behavior and take necessary precautions.Education allows people to avoid common traps like phishing emails or fake websites.5. Correct Answer: C. They contribute to the security of the entire network by adopting safe practices Explanation: Individuals play a key role in collective cybersecurity by adopting secure behaviors, such as using strong passwords and avoiding risky online activities.A lapse in one person's security can affect the whole network. Correct Answer: B. Financial and reputational damageExplanation: Ignoring cybersecurity can lead to severe financial consequences, such as the costs associated with data breaches or ransomware attacks.Reputation damage can also be long-lasting, especially if sensitive data is exposed.7. Correct Answer: B. To ensure cybersecurity becomes part of daily routines and decision-making Explanation: A culture of security mindfulness means that security is always top of mind when making online decisions.This proactive approach minimizes the risks associated with careless behavior, such as opening suspicious emails.",
+      "venue": "Computational biology Computer science",
+      "publishedAt": "2025-06-06",
+      "url": "https://doi.org/10.1002/9781394337040.answ1",
+      "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394337040.answ1",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

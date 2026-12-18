@@ -1,0 +1,145 @@
+{
+  "chunk_id": 11,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t3",
+      "type": "list",
+      "items": [
+        "𝑝𝑖(®a) = 0 if a𝑖= late and ∃𝑗with a𝑗= early.",
+        "𝑝𝑖(®a) = 1/𝐸if a𝑖= early and {𝑗| a𝑗= early} = 𝐸.",
+        "𝑝𝑗(®a) = 1/𝐾if a𝑗= late for all 𝑗∈{1, . . . , 𝐾}."
+      ],
+      "zh_items": [
+        "𝑝𝑖(®a) = 0 if a𝑖= late and ∃𝑗with a𝑗= early.",
+        "𝑝𝑖(®a) = 1/𝐸if a𝑖= early and {𝑗| a𝑗= early} = 𝐸.",
+        "𝑝𝑗(®a) = 1/𝐾if a𝑗= late for all 𝑗∈{1, . . . , 𝐾}."
+      ]
+    },
+    {
+      "id": "p7_t4",
+      "type": "paragraph",
+      "text": "In the simple competitive setting, a leader who plays late will never be chosen ahead of another leader playing early. Leaders playing early will be chosen with equal probability. In effect, this",
+      "zh": "在简单的竞争场景中，选择晚出块的领导者永远不会被优先选中，胜过一个选择早出块的领导者。选择早出块的领导者会以相同概率被选中。实际上，这"
+    },
+    {
+      "id": "p7_t5",
+      "type": "paragraph",
+      "text": "captures the simplest framing of leader competing to be “first.”",
+      "zh": "刻画了领导者竞争「争当第一」的最简单图景。"
+    },
+    {
+      "id": "p7_t6",
+      "type": "paragraph",
+      "text": "We will define a broader notion of leader competition within",
+      "zh": "我们将在第 5 节的一般多领导者模型中"
+    },
+    {
+      "id": "p7_t7",
+      "type": "paragraph",
+      "text": "our general multi-leader model in Section 5. Still, we emphasize",
+      "zh": "定义更宽泛的领导者竞争概念。不过我们强调，"
+    },
+    {
+      "id": "p7_t8",
+      "type": "paragraph",
+      "text": "that the insights from the above simple competitive setting carry",
+      "zh": "上述简单竞争场景中的洞见会延续"
+    },
+    {
+      "id": "p7_t9",
+      "type": "paragraph",
+      "text": "over to more general settings and already illustrate the potency of",
+      "zh": "到更一般的场景，并且已经展示了多领导者方法的有效性。"
+    },
+    {
+      "id": "p7_t10",
+      "type": "paragraph",
+      "text": "a multi-leader approach.",
+      "zh": "多领导者方法的效力。"
+    },
+    {
+      "id": "p7_t11",
+      "type": "paragraph",
+      "text": "Also note that a competitive setting can still be undetectable—the",
+      "zh": "还要注意，竞争场景仍然可以是不可检测的——"
+    },
+    {
+      "id": "p7_t12",
+      "type": "paragraph",
+      "text": "mechanism has no information about what actions were chosen by the leaders including the winner. It only learns whose proposal was",
+      "zh": "机制并不知道领导者（包括胜出者）选择了什么行动。它只知道谁的提案"
+    },
+    {
+      "id": "p7_t13",
+      "type": "paragraph",
+      "text": "picked as a result of the consensus protocol. Note that even if 𝑖was chosen, this does not guarantee that 𝑖played early—it could have been because all leaders played late. Theorem 3.7 below shows that as long as the ratio between M(late) and M(early) is not too large, there exists a reward R that makes early the dominant strategy. In addition, we essentially find a sharp phase transition—there is a threshold below which, we achieve the best-possible game-theoretic notion for incentivizing early, and above which, playing early is arguably worse than playing late.",
+      "zh": "被共识协议选中。注意，即使 𝑖 被选中，也并不能保证 𝑖 是早出块的——也可能是因为所有领导者都晚出块。下文定理 3.7 表明，只要 M(late) 与 M(early) 之间的比值不太大，就存在一个奖励 R 使早出块成为占优策略。此外，我们实际上发现了一个尖锐的相变——存在一个阈值，低于该阈值时，我们能够实现激励早出块的最佳博弈论概念；而高于该阈值时，早出块可以说比晚出块更糟。"
+    },
+    {
+      "id": "p7_t14",
+      "type": "paragraph",
+      "text": "Following that, Section 3.4.1 provides a discussion on how the",
+      "zh": "随后，第 3.4.1 节将讨论该"
+    },
+    {
+      "id": "p7_t15",
+      "type": "paragraph",
+      "text": "result illustrates advantages of multi-leader protocol designs.",
+      "zh": "结果如何体现多领导者协议设计的优势。"
+    },
+    {
+      "id": "p7_t16",
+      "type": "paragraph",
+      "text": "Theorem 3.7. Consider an undetectable and simple competitive Γwith 𝐾≥2 leaders. Define eMΓ as the maximum ratio of the MEV for proposing late to the MEV for early over all worlds in Γ. That is,",
+      "zh": "定理 3.7。考虑一个不可检测的简单竞争场景 Γ，其中有 𝐾≥2 个领导者。定义 eMΓ 为在所有 Γ 中的世界上，晚提议的 MEV 与早提议的 MEV 之比的最大值。即，"
+    },
+    {
+      "id": "p7_t17",
+      "type": "paragraph",
+      "text": "EM∈M [M(late)]",
+      "zh": "EM∈M [M(late)]"
+    },
+    {
+      "id": "p7_t18",
+      "type": "paragraph",
+      "text": "eMΓ = sup EM∈M [M(early)] .",
+      "zh": "eMΓ = sup ( E_{M∈M}[M(late)] / E_{M∈M}[M(early)] )。（公式保留原文）"
+    },
+    {
+      "id": "p7_t19",
+      "type": "term",
+      "text": "M∈Γ",
+      "zh": "M∈Γ",
+      "explain": "页边术语标注，表示 MEV 分布 M 取遍场景 Γ 中所有可能世界，用于界定晚/早 MEV 比值的取值范围。"
+    },
+    {
+      "id": "p7_t20",
+      "type": "paragraph",
+      "text": "There exists a reward function R with budget(R) = 0 such that:",
+      "zh": "存在一个奖励函数 R，满足 budget(R) = 0，使得："
+    },
+    {
+      "id": "p7_t21",
+      "type": "list",
+      "items": [
+        "If eMΓ < 𝐾, then for all leaders, playing early is a strictly dominant strategy."
+      ],
+      "zh_items": [
+        "若 eMΓ < 𝐾，则对所有领导者而言，早出块是严格占优策略。"
+      ]
+    },
+    {
+      "id": "p7_t22",
+      "type": "list",
+      "items": [
+        "If eMΓ > 𝐾while ®s(early) (everyone plays early) is still a Nash equilibrium, it is dominated by ®s(late) (everyone plays late)."
+      ],
+      "zh_items": [
+        "若 eMΓ > 𝐾，而 ®s(early)（所有人都早出块）仍是纳什均衡，那么它被 ®s(late)（所有人都晚出块）所支配。"
+      ]
+    }
+  ]
+}

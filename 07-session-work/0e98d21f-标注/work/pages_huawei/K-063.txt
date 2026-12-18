@@ -1,0 +1,974 @@
+URL: https://support.huaweicloud.com/usermanual-lts/lts_04_0004.html
+
+管理日志流_日志管理_用户指南_云日志服务 LTS-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+云日志服务 LTS
+云日志服务 LTS
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+功能总览
+产品介绍
+图解云日志服务
+什么是云日志服务
+产品功能
+应用场景
+安全
+身份认证与访问控制
+数据保护技术
+审计与日志
+服务韧性
+监控安全风险
+认证证书
+约束与限制
+基础资源限制
+日志读写限制
+ICAgent限制
+搜索与分析限制
+日志转储限制
+日志告警限制
+日志生成指标限制
+操作系统限制
+权限管理
+隐私与敏感信息保护声明
+采集器隐私声明
+华为云日志服务移动端日志采集SDK开发者合规指南
+华为云日志服务移动端日志采集SDK隐私声明
+基本概念
+与其他云服务的关系
+计费说明
+计费概述
+计费模式
+云日志服务LTS计费模式概述
+按需计费
+资源包（包年/包月）
+资源包概述
+购买LTS资源包
+叠加购买资源包
+资源包抵扣规则
+查看资源包详情
+计费项
+计费样例
+费用账单
+欠费说明
+停止计费
+成本管理
+通过日志流标签统计不同部门在LTS的费用开销
+计费FAQ
+云日志服务LTS提供的500M免费额度怎么算？
+LTS日志计费相关问题？
+在LTS页面如何停止计费
+云日志服务LTS资源包相关问题
+云端结构化日志读写流量、索引流量、存储流量的收费变化说明
+快速入门
+使用ICAgent插件采集ECS文本日志到云日志服务
+入门实践
+用户指南
+通过IAM授予使用LTS的权限
+通过IAM角色或策略授予使用LTS的权限
+通过IAM身份策略授予使用LTS的权限
+购买LTS资源包
+日志管理
+日志管理概述
+管理日志组
+管理日志流
+查看日志管理
+设置多账号日志汇聚
+日志接入
+日志接入概述
+接入中心总览
+使用ICAgent插件采集主机日志
+ICAgent采集主机场景日志概述
+安装ICAgent（区域内主机）
+安装ICAgent（区域外主机）
+主机场景管理ICAgent
+管理LTS主机组
+云主机ECS文本日志接入LTS
+裸金属服务BMS文本日志接入LTS
+ServiceStage云主机日志接入LTS
+使用ICAgent插件采集容器日志
+ICAgent采集容器场景日志概述
+容器场景管理ICAgent
+云容器引擎CCE应用日志接入LTS
+ServiceStage容器应用日志接入LTS
+自建K8s应用日志接入LTS
+配置ICAgent结构化解析
+使用云服务接入LTS
+云服务接入LTS概述
+应用运维管理AOM接入LTS
+API网关APIG接入LTS
+Astro轻应用接入LTS
+云堡垒机CBH接入LTS
+内容分发网络CDN接入LTS
+云防火墙CFW接入LTS
+云审计服务CTS接入LTS
+云专线DC接入LTS
+分布式缓存服务DCS接入LTS
+文档数据库服务DDS接入LTS
+DDoS防护 AAD接入LTS
+分布式消息服务Kafka版接入LTS
+数据复制服务DRS接入LTS
+数据仓库服务DWS接入LTS
+弹性负载均衡ELB接入LTS
+企业路由器ER接入LTS
+函数工作流FunctionGraph接入LTS
+云数据库GaussDB接入LTS
+图引擎服务GES接入LTS
+云数据库TaurusDB接入LTS
+云数据库GeminiDB接入LTS
+云数据库GeminiDB Mongo接入LTS
+云数据库GeminiDB Cassandra接入LTS
+设备接入IoTDA接入LTS
+AI开发平台ModelArts接入LTS
+MapReduce服务MRS接入LTS
+对象存储服务OBS接入LTS（邀测）
+云数据库RDS for MySQL接入LTS
+云数据库RDS for PostgreSQL接入LTS
+云数据库RDS for SQLServer接入LTS
+应用与数据集成平台ROMA Connect接入LTS
+视频直播Live接入LTS
+消息通知服务SMN接入LTS
+安全云脑SecMaster接入LTS
+虚拟私有云VPC接入LTS
+虚拟专用网络VPN接入LTS
+Web应用防火墙WAF接入LTS
+云解析服务DNS接入LTS
+全球加速GA接入LTS
+企业主机安全HSS接入LTS
+云连接CC接入LTS
+云应用引擎CAE接入LTS
+DEW接入LTS
+云容器实例CCI接入LTS
+云桌面Workspace接入LTS
+WSA接入LTS
+华为云UCS接入LTS
+使用API接入LTS
+API接入概述
+上报日志接口参考
+上报高精度日志接口参考
+使用SDK接入LTS
+云日志服务Java SDK
+云日志服务Log4j2 SDK
+云日志服务LogBack SDK
+云日志服务Go SDK
+云日志服务C++ SDK
+云日志服务Python SDK
+云日志服务Net SDK
+云日志服务鸿蒙SDK
+云日志服务Web SDK
+云日志服务iOS SDK
+云日志服务Android SDK
+云日志服务百度小程序SDK
+云日志服务微信小程序SDK
+云日志服务钉钉小程序SDK
+云日志服务支付宝小程序SDK
+云日志服务快应用SDK
+LTS SDK接入错误码
+使用开源与第三方协议接入LTS
+使用KAFKA协议上报日志到LTS
+使用Flume采集器上报日志到LTS
+使用匿名写入采集日志
+跨IAM账号接入LTS
+应用与中间件集成
+中间件-MySQL日志
+中间件-Redis日志
+中间件-Kafka日志
+中间件-Nginx日志
+中间件-ElasticSearch日志
+中间件-Zookeeper日志
+中间件-IIS日志
+服务器-DNS日志
+中间件-Flink日志
+日志搜索与分析（管道符方式）
+日志搜索与分析概述
+设置云端结构化解析日志
+设置日志云端结构化解析
+设置云端结构化字段和tag字段
+设置云端结构化自定义日志时间
+设置云端结构化模板
+创建LTS日志索引
+搜索与分析日志
+搜索语法介绍
+创建快速分析
+保存搜索与分析语句
+查看上下文
+查看实时日志
+SQL函数
+聚合函数
+字符串函数
+日期和时间函数
+正则式函数
+同比和环比函数
+窗口函数
+类型转换函数
+数学计算函数
+URL函数
+IP地址函数
+电话号码函数
+数组函数
+text_search表函数
+日志搜索与分析（即将下线SQL分析方式）
+日志搜索与分析概述
+设置云端结构化解析日志
+设置日志云端结构化解析
+设置云端结构化字段和tag字段
+设置云端结构化自定义日志时间
+设置云端结构化模板
+创建LTS日志索引
+搜索日志
+搜索语法介绍
+分析日志
+创建快速分析
+保存搜索与分析语句
+查看上下文
+查看实时日志
+SQL分析语法介绍
+SQL查询语法概述
+SQL聚合函数
+SQL同比和环比函数
+SQL JSON函数
+SQL IP函数
+SQL数学函数
+SQL时间函数
+SQL最值函数
+SQL字符串函数
+SQL SPLIT函数
+SQL比较运算符
+SQL IP地址函数
+SQL归约函数
+SQL其他函数
+SQL JOIN语法
+SQL查询样例
+日志可视化
+日志可视化概述
+使用统计图表将日志可视化
+统计图表概述
+LTS表格
+LTS柱状图
+LTS折线图
+LTS饼图
+LTS数字图
+LTS数字折线图
+LTS地图
+LTS漏斗图
+使用仪表盘将日志可视化
+创建日志仪表盘
+添加日志仪表盘过滤器
+日志仪表盘模板（管道符方式）
+APIG仪表盘模板
+CCE仪表盘模板
+CDN仪表盘模板
+CFW仪表盘模板
+CSE仪表盘模板
+CoreDNS仪表盘模板
+DCS仪表盘模板
+DDS仪表盘模板
+DMS仪表盘模板
+ELB仪表盘模板（共享型）
+ELB仪表盘模板（独享型）
+ER仪表盘模板
+LTS仪表盘模板
+NGINX-INGRESS仪表盘模板
+NGINX仪表盘模板
+VPC仪表盘模板
+WAF仪表盘模板
+采集诊断仪表盘模板
+日志仪表盘模板（SQL分析方式）
+APIG仪表盘模板
+CCE仪表盘模板
+CDN仪表盘模板
+CFW仪表盘模板
+CSE仪表盘模板
+DCS仪表盘模板
+DDS仪表盘模板
+DMS仪表盘模板
+DSL仪表盘模板
+ELB仪表盘模板（共享型）
+ELB仪表盘模板（独享型）
+ER仪表盘模板
+LTS仪表盘模板
+NGINX-INGRESS仪表盘模板
+NGINX仪表盘模板
+VPC仪表盘模板
+WAF仪表盘模板
+采集诊断仪表盘模板
+日志告警
+日志告警概述
+配置日志告警规则
+配置日志告警通知规则
+在LTS页面创建消息模板
+创建告警通知规则
+查看LTS告警列表
+日志转储
+日志转储概述
+日志转储至OBS
+日志转储至DIS
+日志转储至DMS
+日志转储至DWS
+日志转储至DLI
+日志消费与加工
+DSL加工（邀测）
+DSL加工概述
+创建DSL加工任务
+DSL数据加工语法（邀测）
+操作符函数
+解析函数
+资源函数
+字典函数
+列表函数
+编码解码函数
+IP解析函数
+特定结构化数据函数
+正则表达式函数
+日期时间函数
+字符串函数
+概述
+多字符串和排序、反转、替换
+常见操作
+查找判断、切分和格式化
+字符集判断
+算术函数
+转换函数
+操作符函数
+事件检查函数
+表格函数
+全局操作函数
+映射富化函数
+字段值提取函数
+字段操作函数
+事件操作函数
+流程控制函数
+使用定时SQL进行日志加工
+使用FunctionGraph服务提供的函数模板进行日志加工
+日志生成指标（邀测）
+使用消费组管理消费数据（邀测）
+创建消费组
+使用Java SDK管理消费组
+使用Go SDK管理消费组
+使用Python SDK管理消费组
+Flink消费
+LTS-Flink-Connector参数说明
+LTS配置中心管理
+设置LTS日志采集配额和使用量预警
+设置LTS日志内容分词
+设置ICAgent日志采集开关
+日志流展示设置
+查看LTS审计事件
+最佳实践
+LTS最佳实践总览
+日志接入
+采集第三方云厂商、互联网数据中心、华为云其他Region云主机日志到LTS
+采集第三方云厂商、互联网数据中心、华为云其他Region的Kubernetes日志到LTS
+采集Syslog汇聚服务器日志到LTS
+将自建ELK日志导入云日志服务LTS
+基于VPN打通网络实现API或SDK跨云上报日志到LTS
+使用Flume采集器上报日志到LTS
+通过ECS接入LTS采集Zabbix数据
+采集多渠道日志数据到LTS
+将对象存储服务OBS文件接入LTS
+通过跨IAM账号接入LTS采集数据
+日志搜索与分析
+在LTS页面分析华为云ELB日志
+通过LTS仪表盘可视化ELB日志分析结果
+通过统计图表可视化分析CCE应用日志
+在LTS页面分析华为云WAF日志
+将LTS日志查询页面嵌入用户自建系统
+分页显示查询分析结果
+使用时间函数将日志时间字段转换为指定格式
+优化正则表达式提升日志解析效率
+查询和分析网站日志
+使用LTS实现日志TopN统计与时间排序可视化
+日志转储
+批量修改LTS日志文件转储时区
+日志转储OBS场景下创建OBS桶自定义策略
+日志告警
+多图表查询结果应用于告警检测和告警通知
+日志计费
+通过日志流标签统计不同部门在LTS的费用开销
+日志加工（邀测）
+使用DSL加工函数清洗LTS日志数据
+场景一：过滤LTS日志
+场景二：使用e_set函数为日志空缺字段赋值
+场景三：删除和重命名字段（e_drop_fields函数和e_rename函数）
+场景四：转换日志参数类型（v函数、cn_int函数和dt_totimestamp函数）
+场景五：使用default传参为日志不存在的字段填充默认值
+场景六：使用e_if函数或e_switch函数判断日志并增加字段
+场景七：数据转化纳秒级的Unix时间戳
+场景八：数据转化微秒级标准 ISO8601 时间戳
+使用DSL加工函数进行事件判断
+使用DSL加工函数处理日期时间
+概念解释
+数据类型转换和转换函数
+日期时间对象和Unix时间戳的相互转换
+日期时间字符串和Unix时间戳的相互转换
+日期时间对象和日期时间字符串的相互转换
+日期时间偏移
+使用DSL加工函数对LTS日志数据脱敏
+文本解析
+解析Nginx日志
+提取字符串动态键值对
+解析CSV格式日志
+加工复杂JSON数据
+解析与更新JSON数据
+数据富化
+从OBS获取csv文件进行数据富化
+使用e_dict_map、e_search_dict_map函数进行数据富化
+构建字典与表格进行数据富化
+使用DSL加工函数过滤VPC流日志公网流量
+LTS安全配置建议
+开发指南
+控制台使用方式概览
+将LTS日志查询页面嵌入用户自建系统
+对接Grafana插件（即将下线）
+对接Grafana插件（Windows）
+对接Grafana插件（Linux）
+对接Grafana插件（管道符方式）
+对接Grafana插件（Windows）
+对接Grafana插件（Linux）
+API参考
+使用前必读
+API概览
+如何调用API
+构造请求
+认证鉴权
+返回结果
+接口调用示例
+应用示例
+示例1：创建日志组
+示例2：查询账号下所有日志组
+示例3：创建日志流
+示例4：查询指定日志组下的所有日志流
+示例5：创建OBS转储
+API说明
+主机组管理
+查询主机列表 - ListHost
+查询主机组 - ListHostGroup
+创建主机组 - CreateHostGroup
+删除主机组 - DeleteHostGroup
+修改主机组 - UpdateHostGroup
+日志组管理
+创建日志组 - CreateLogGroup
+查询账号下所有日志组 - ListLogGroups
+删除日志组 - DeleteLogGroup
+修改日志组 - UpdateLogGroup
+日志流管理
+创建日志流 - CreateLogStream
+查询指定日志组下的所有日志流 - ListLogStream
+查询日志流信息 - ListLogStreams
+删除日志流 - DeleteLogStream
+创建日志流索引 - CreateLogStreamIndex
+修改日志流 - UpdateLogStream
+查询日志流索引 - ListLogStreamIndex
+日志管理
+统计top n的日志组或日志流流量 - ListTopnTrafficStatistics
+按时间段统计查询资源 - ListTimeLineTrafficStatistics
+查询日志 - ListLogs
+查询结构化日志（已下线，仅保留存量用户功能） - ListQueryStructuredLogs
+查询结构化日志（即将下线，不建议使用） - ListStructuredLogsWithTimeRange
+查询日志直方图 - ListLogHistogram
+查询上下文日志 - ListLogContext
+取消收藏 - Deletefavorite
+创建日志流收藏 - Createfavorite
+日志接入
+新建跨账号日志接入 - CreateAgencyAccess
+查询日志接入 - ListAccessConfig
+删除日志接入 - DeleteAccessConfig
+创建日志接入 - CreateAccessConfig
+修改日志接入 - UpdateAccessConfig
+日志转储
+创建日志转储（新版） - CreateTransfer
+删除日志转储 - DeleteTransfer
+更新日志转储 - UpdateTransfer
+查询日志转储 - ListTransfers
+注册DMS kafka实例 - RegisterDmsKafkaInstance
+超额采集
+关闭超额采集开关 - DisableLogCollection
+打开超额采集开关 - EnableLogCollection
+云端结构化配置
+创建结构化配置（推荐） - CreateStructConfig
+修改结构化配置（推荐） - UpdateStructConfig
+删除结构化配置 - DeleteStructTemplate
+查询结构化配置 - ShowStructTemplate
+查询结构化模板简略列表 - ListBreifStructTemplate
+查询结构化模板 - ListStructTemplate
+创建结构化配置（不推荐） - CreateStructTemplate
+修改结构化配置（不推荐） - UpdateStructTemplate
+AOM容器日志接入LTS
+创建接入规则 - CreateAomMappingRules
+修改接入规则 - UpdateAomMappingRules
+删除接入规则 - DeleteAomMappingRules
+查询所有接入规则 - ShowAomMappingRules
+查询单个接入规则 - ShowAomMappingRule
+告警主题
+查询SMN主题 - ListNotificationTopics
+消息模板管理
+创建消息模板 - CreateNotificationTemplate
+修改消息模板 - UpdateNotificationTemplate
+查询消息模板列表 - ListNotificationTemplates
+删除消息模板 - DeleteNotificationTemplate
+查询单个消息模板 - ShowNotificationTemplate
+预览消息模板邮件格式 - ListNotificationTemplate
+SQL告警规则
+创建SQL告警规则 - CreateSqlAlarmRule
+修改SQL告警规则 - UpdateSqlAlarmRule
+删除SQL告警规则 - DeleteSqlAlarmRule
+查询SQL告警规则 - ListSqlAlarmRules
+切换告警规则状态 - UpdateAlarmRuleStatus
+关键词告警规则
+创建关键词告警规则 - CreateKeywordsAlarmRule
+修改关键词告警规则 - UpdateKeywordsAlarmRule
+查询关键词告警规则 - ListKeywordsAlarmRules
+删除关键词告警规则 - DeleteKeywordsAlarmRule
+告警列表
+查询活动或历史告警列表 - ListActiveOrHistoryAlarms
+删除活动告警 - DeleteActiveAlarms
+标签管理
+创建标签 - CreateTags
+仪表盘管理
+创建仪表盘分组 - CreateDashboardGroup
+创建仪表盘 - CreateDashBoard
+日志流图表
+查询日志流图表 - ListCharts
+快速查询
+查询用户历史sql - ListHistorySql
+添加快速查询 - CreateSearchCriterias
+获取快速查询 - ListCriterias
+删除快速查询 - DeleteSearchCriterias
+查询日志组下所有快速查询 - ListQueryAllSearchCriterias
+多账号日志汇聚
+获取日志汇聚开关 - GetAdminConfig
+修改日志汇聚开关 - UpdateSwitch
+获取组织成员汇聚配置 - GetLogConvergeConfig
+获取组织成员日志组日志流 - GetMemberGroupAndStream
+更新汇聚配置 - UpdateLogConvergeConfig
+对接QM平台
+查询配额 - ListConsoleQuota
+权限和授权项
+权限和授权项说明
+策略授权参考
+身份策略授权参考
+附录
+状态码
+错误码
+获取项目ID
+获取账号ID
+获取企业项目ID
+获取日志组ID和日志流ID
+OBS转储时区表
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考
+场景代码示例
+常见问题
+问题总览
+产品咨询问题
+AOM1.0、AOM2.0与LTS分别有什么关系？
+如何从第三方云厂商将日志搬迁到华为云LTS?
+存储在LTS的日志是否可以用于安全合规审计？
+云日志服务LTS使用建议有哪些？
+云日志服务LTS对比自建ELK Stack有什么优势？
+日志管理
+LTS日志使用冷存储保存后遇到问题怎么办？
+设置多账号日志汇聚后如何只保存一份日志内容？
+主机管理
+在Windows环境下ICAgent安装失败并提示SERVICE STOP怎么办？
+在LTS页面升级ICAgent失败怎么办？
+在LTS页面无法查询新产生的日志怎么办？
+ICAgent安装完成后反复重启怎么办？
+在LTS页面完成ICAgent安装后显示离线怎么办？
+ICAgent安装完成后，在LTS页面不显示怎么办？
+如何在VPCEP控制台创建终端节点？
+如何获取AK/SK？
+如何通过创建委托授权安装ICAgent？
+日志接入
+主机接入LTS后无法采集到日志？
+在AOM关闭超额继续采集日志开关，会影响LTS收集日志吗？
+使用ICAgent收集日志时CPU占用较高怎么处理？
+云日志服务LTS支持采集的日志类型和文件类型有哪些？
+如何在LTS页面关闭CCE标准输出日志采集到AOM？
+使用ICAgent采集日志时，推荐的日志轮转方案是什么？
+是否支持Log4j插件上报日志到LTS？
+LTS配置日志接入后多久有日志？
+通过ICAgent接入LTS后无法采集到日志？
+日志搜索与分析
+查看LTS实时最新日志，每一次加载数据时延是多久？
+无法查看上报到LTS的日志怎么办？
+在LTS控制台如何手动删除日志数据？
+在LTS页面无法搜索日志时怎么办？
+LTS新版SQL引擎（管道符搜索分析）的优势
+日志转储
+日志转储后，LTS会删除转储的日志内容吗？
+LTS日志转储状态显示异常是什么原因？
+如何转储云审计服务CTS的日志？
+配置LTS日志转储至OBS后，OBS桶无法查看历史数据？
+日志转储至DLI后，在DLI表中查不到新增分区怎么处理？
+日志转储至DMS失败怎么办？
+SDK接入
+使用LTS SDK相关问题
+使用端侧SDK日志上报，如何配置权限认证？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+前提条件
+创建日志流
+智能冷存储
+修改日志流
+删除日志流
+其他操作
+相关文档
+展开导读
+0/0
+文档首页 / 云日志服务 LTS / 用户指南 / 日志管理 / 管理日志流
+链接复制成功！
+管理日志流
+更新时间： 2026-10-20 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+云日志服务以日志流（LogStream）作为日志管理维度。每个日志流只能属于一个日志组，每个日志组中可创建多个日志流。
+日志采集后，以日志流为单位，将不同类型的日志分类存储在不同的日志流上，方便对日志进一步分类管理。如果日志较多，需要分门别类，建议您创建多个日志流，并给日志流做好命名，方便后续快速查找日志。例如，您可以将操作日志、访问日志等接入不同的日志流，查询日志时可以进入对应的日志流快速查看日志。支持按照业务需求对不同的日志流添加对应的标签，方便运维人员管理业务。
+1个日志组中最多可以创建100个日志流，如果无法创建日志流，建议删除不再需要使用的日志流后重试，或者在新的日志组中创建日志流。
+前提条件
+已创建日志组。详细请参考 管理日志组 。
+创建日志流
+登录 云日志服务控制台 。
+单击日志组名称对应的 。
+单击“创建日志流”，在创建日志流页面，参考 表1 填写日志流相关信息。
+表1 日志流参数说明
+参数
+说明
+日志组名称
+默认显示所属日志组名称，不支持修改。
+日志流类型
+说明：
+白名单功能，如果需要使用，请 提交工单 申请开通。
+根据业务需要选择日志流类型。
+标准型包含LTS完整功能，适用于构建完整可观测性系统。
+搜索型仅支持关键词搜索。不支持快速分析/统计图表/日志分析/SQL告警，适用于日志搜索场景，其优点是索引流量费用是标准型的31%。更多信息请参考 计费项 。
+日志流名称
+LTS会自动生成一个默认的日志流名称，建议您根据业务自定义日志流的名称，创建成功后支持修改日志流名称。命名规范如下：
+只支持输入英文、数字、中文、中划线、下划线及小数点，且不能以小数点、下划线开头或以小数点结尾。
+长度为1-64个字符。
+日志流名称不能重复。
+企业项目
+选择业务需要的企业项目，默认为default。也可单击“查看企业项目”，在企业项目管理页面查看全部企业项目。
+企业项目需要开通后才能使用，请参考 开通并进入企业管理页面 。
+支持将该企业项目资源迁出，详细请参考 迁出企业项目资源 。 如果创建转储任务时选择多个日志流，则这些日志流无法进行企业项目迁移。
+日志存储
+若关闭日志存储，则无法开启日志存储时间。
+开启“日志存储”：日志将会被存入搜索引擎，能使用日志全量功能。
+关闭“日志存储”：日志不会存储到LTS，可节约索引流量和存储费用，只能使用日志生成指标、转储功能，不能使用日志搜索分析、告警、消费加工等其他功能。
+日志存储时间(天)
+日志流的存储时间，即日志上报到LTS后日志存储的时间。
+勾选“使用日志组的存储时间”：日志的存储时间使用日志组设置的日志存储时间。
+勾选“使用日志流的存储时间”：日志的存储时间使用日志流设置的日志存储时间。
+日志数据默认存储30天，可以在1~365天之间设置。
+超出存储时间的日志将会被自动删除，您可以按需将日志数据转储至OBS桶中进行长期存储。
+说明：
+目前白名单用户的日志存储时间支持1095天，如有需要，请提工单申请。详细操作请参考 提交工单 。但是存量Region需要根据底层资源评估是否支持1095天。
+智能冷存储
+白名单功能，开启日志存储时间后，根据业务需要设置 智能冷存储 功能。详细请参考 智能冷存储 。
+开启智能冷存储需要日志存储时间大于7天。
+标准存储层数据保存时间
+开启 智能冷存储 后，需要设置标准存储层数据的保存时间。
+标准存储数据至少需保存7天才能转换为智能冷存储层数据。当日志保存时间大于 标准存储层数据保存时间 ，且小于 日志存储时间 时，日志数据将自动转换为智能冷存储层数据存储。
+匿名写入
+匿名写入功能默认关闭。仅安卓、IOS、小程序、浏览器端上报日志时，才能使用匿名写入功能。
+需要 提交工单 开通白名单。
+打开匿名写入则表示该日志流打开匿名写入权限，不会经过有效鉴权，可能产生脏数据。关于SDK使用请参考 使用SDK接入LTS 。
+说明：
+使用匿名写入采集日志 功能仅支持华北-北京四、华东-上海一、华南-广州区域的白名单用户使用，如有需要，请 提交工单 ，其他区域暂不支持申请开通。
+分区数量
+分区数量仅对消费日志有效。每个分区支持5MB/S写流量，10MB/S读流量；当读写流量超过分区的读写能力时，LTS会自动扩容读写分区数量，您也可以手动扩容读写分区数量，来提供更高的读写能力。输入值范围1~64。
+单击“查看当前分区详情”进入分区详情页面，查看分区、状态、创建时间。
+说明：
+白名单功能，如果需要使用，请 提交工单 申请开通。
+标签
+按照业务需求对不同的日志流添加对应的标签，单击“添加”，分别填写标签键key和标签值value。如需添加多个标签可重复该步骤，最多支持添加20个标签。
+标签键key限制条件：
+标签键可以包含任意语种的字母、数字和空格，以及_.:=+-@字符，但首尾不能包含空格，且不能以_sys_开头。
+标签键长度不能超过128个字符。
+标签键名称不可重复。
+标签值value限制条件：
+标签值可以包含任意语种的字母、数字和空格，以及_.:=+-@字符。
+标签值长度不能超过255个字符。
+标签策略：
+若您的组织已经设定云日志服务的相关标签策略，则需按照标签策略规则为日志组、日志流、日志接入、主机组、告警规则添加标签。标签如果不符合标签策略的规则，则可能会导致日志组、日志流、日志接入、主机组、告警规则创建失败，请联系组织管理员了解标签策略详情。标签策略详细介绍请参考 标签策略概述 ，标签管理详细介绍请参考 标签管理 。
+删除标签：
+如需删除标签，请单击标签操作列的“删除”。
+警告：
+删除标签无法恢复，请谨慎操作。
+如果配置转储时使用了该标签，删除标签后，请同步修改转储配置信息。关于转储信息请参考 日志转储至OBS 。
+备注
+自定义填写备注信息，字符长度0~1024个字符。
+单击“确定”，完成日志流的创建，在日志组下方生成一条日志流信息。
+图1 创建日志流
+支持查看日志流计费状态，日志计费请参考 价格计算器 。
+按日志流维度上报话单功能目前在友好用户内测中，您可以 提交工单 申请开通。
+智能冷存储
+说明：
+冷存储是白名单功能，如有需要请 提交工单 申请开通。
+云日志服务LTS提供冷存储和标准存储功能。冷存储费用低，响应速度慢，对长期存储的数据进行冷存储。
+在日志流创建或修改页面，开启智能冷存储功能，将标准存储层数据转为冷存储。
+在开启智能冷存储功能后，如果标准存储时间增大，冷存储数据的存储时间仅对最新数据生效，冷存储数据不会重新转为标准存储。
+在开启智能冷存储功能后，在日志分析、仪表盘、定时SQL、管道符搜索方式的查询时间范围查询日志时，不支持查询涉及冷存储的时间段，需将查询时间设置为标准存储的时间范围。
+表2 冷存储和标准存储区别
+对比项
+标准存储
+冷存储
+适用场景
+数据高频查询场景
+数据低频查询场景
+查询与分析性能
+高，秒级返回
+较低，存在8s延迟
+日志分析、仪表盘等性能
+高，秒级返回
+不支持此功能
+存储价格
+0.000479元/GB/小时
+0.000208元/GB/小时
+修改日志流
+日志流默认的存储时间和日志组保持一致。
+在日志流列表中，单击待修改日志流操作列的“修改”。
+在弹出框中，支持修改日志流名称、日志存储时间、标签等信息。
+支持修改分区数量。单击“查看当前分区详情”进入分区详情页面，查看分区、状态、创建时间。
+单击“确定”。修改完成后，鼠标悬浮在日志流名称上，显示修改后日志流名称、日志流原始名称、日志流ID。
+删除日志流
+如果日志流不再需要使用，可以删除日志流，日志流删除后，日志流中的日志数据将被同时删除。
+删除日志流前请确认该日志流是否被其他业务使用，否则删除后可能影响正常的日志上报。例如日志接入配置、日志转储任务、日志告警规则等。
+警告：
+删除日志流会导致用户日志相关业务异常，日志流删除后无法恢复，请谨慎操作。
+当日志流存在关联对象时，删除日志流会同步删除已关联对象，请谨慎操作。
+在日志流列表中，单击待删除日志流操作列的“删除”。
+在弹出框中输入“DELETE”或单击“一键输入”。
+图2 删除日志流
+单击“确定”，完成日志流删除。
+已删除的日志流不再显示在日志流列表中，表明日志流已成功删除。
+其他操作
+支持通过如下筛选条件进行搜索日志流：
+日志流名称/ID ：日志流名称或日志流ID（鼠标悬浮在日志流名称上即可查看日志流ID）。
+日志流原始名称/ID ：日志流修改名称之前的原始名称（第一次创建日志组或日志流时定义的原始名称）、日志流ID（鼠标悬浮在日志流名称上即可查看日志流ID）。
+企业项目 ：创建日志流选择的企业项目。
+标签 ：日志流设置的标签。
+备注 ：创建日志流时自定义的备注信息。
+收藏日志流 ：单击日志流中操作列“更多 > 编辑收藏”，收藏日志流，即可在我的收藏/我的收藏（本地缓存）中展示已收藏的日志流。
+查看日志流详情 ：单击日志流中操作列下“更多 > 详情”，可查看日志流详情。包括日志流名称、日志流ID、创建时间等信息。
+ICAgent采集诊断： 需要先开启“ICAgent诊断开关”，请参考 设置ICAgent日志采集开关 。单击目标日志流操作列“更多 > ICAgent采集诊断”，可查看该日志流的ICAgent异常监控、ICAgent采集监控、ICAgent整体状态。更多信息请参考 采集诊断仪表盘模板 。
+查看流量监控： 单击目标日志流操作列的“更多 > 流量监控”，可查看该日志流的资源用量明细和用量Top排序。（白名单功能，开通可观测后才能看到，详细请参考 设置LTS日志采集配额和使用量预警 。 ）
+支持分别按日志流名称或创建时间对日志流进行升序或降序。
+相关文档
+LTS支持通过调用API接口实现创建日志流、修改日志流、删除日志流、查询日志流信息等，详细请参考 日志流管理 。
+父主题： 日志管理
+上一篇：管理日志组
+下一篇：查看日志管理
+相关文档
+最新动态
+功能总览
+图解云日志服务
+什么是云日志服务
+产品功能
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

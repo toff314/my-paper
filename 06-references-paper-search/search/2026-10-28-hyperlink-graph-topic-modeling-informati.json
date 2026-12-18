@@ -1,0 +1,428 @@
+{
+  "query": "hyperlink graph topic modeling information retrieval",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4385568389",
+      "title": "Hyperbolic Graph Topic Modeling Network with Continuously Updated Topic Tree",
+      "authors": [
+        "Delvin Ce Zhang",
+        "Rex Ying",
+        "Hady Wirawan Lauw"
+      ],
+      "abstract": "Connectivity across documents often exhibits a hierarchical network structure. Hyperbolic Graph Neural Networks (HGNNs) have shown promise in preserving network hierarchy. However, they do not model the notion of topics, thus document representations lack semantic interpretability. On the other hand, a corpus of documents usually has high variability in degrees of topic specificity. For example, some documents contain general content (e.g., sports), while others focus on specific themes (e.g., basketball and swimming). Topic models indeed model latent topics for semantic interpretability, but most assume a flat topic structure and ignore such semantic hierarchy. Given these two challenges, we propose a Hyperbolic Graph Topic Modeling Network to integrate both network hierarchy across linked documents and semantic hierarchy within texts into a unified HGNN framework. Specifically, we construct a two-layer document graph. Intra- and cross-layer encoding captures network hierarchy. We design a topic tree for text decoding to preserve semantic hierarchy and learn interpretable topics. Supervised and unsupervised experiments verify the effectiveness of our model.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2023-08-04",
+      "url": "https://doi.org/10.1145/3580305.3599384",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599384",
+      "citations": 7,
+      "score": 0.2524,
+      "titleHits": [
+        "graph",
+        "topic",
+        "modeling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2329431965",
+      "title": "Text Mining for Information Systems Researchers: An Annotated Topic Modeling Tutorial",
+      "authors": [
+        "Stefan Debortoli",
+        "Oliver M. Müller",
+        "Iris A. Junglas",
+        "Jan vom Brocke"
+      ],
+      "abstract": "Analysts have estimated that more than 80 percent of today’s data is stored in unstructured form (e.g., text, audio, image, video)—much of it expressed in rich and ambiguous natural language. Traditionally, to analyze natural language, one has used qualitative data-analysis approaches, such as manual coding. Yet, the size of text data sets obtained from the Internet makes manual analysis virtually impossible. In this tutorial, we discuss the challenges encountered when applying automated text-mining techniques in information systems research. In particular, we showcase how to use probabilistic topic modeling via Latent Dirichlet allocation, an unsupervised text-mining technique, with a LASSO multinomial logistic regression to explain user satisfaction with an IT artifact by automatically analyzing more than 12,000 online customer reviews. For fellow information systems researchers, this tutorial provides guidance for conducting text-mining studies on their own and for evaluating the quality of others.",
+      "venue": "Communications of the Association for Information Systems",
+      "publishedAt": "2016-01-01",
+      "url": "https://doi.org/10.17705/1cais.03907",
+      "pdfUrl": "",
+      "citations": 199,
+      "score": 0.1467,
+      "titleHits": [
+        "topic",
+        "modeling",
+        "information"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1960169192",
+      "title": "Information Retrieval and Graph Analysis Approaches for Book Recommendation",
+      "authors": [
+        "Chahinez Benkoussas",
+        "Patrice Bellot"
+      ],
+      "abstract": "A combination of multiple information retrieval approaches is proposed for the purpose of book recommendation. In this paper, book recommendation is based on complex user's query. We used different theoretical retrieval models: probabilistic as InL2 (Divergence from Randomness model) and language model and tested their interpolated combination. Graph analysis algorithms such as PageRank have been successful in Web environments. We consider the application of this algorithm in a new retrieval approach to related document network comprised of social links. We called Directed Graph of Documents (DGD) a network constructed with documents and social information provided from each one of them. Specifically, this work tackles the problem of book recommendation in the context of INEX (Initiative for the Evaluation of XML retrieval) Social Book Search track. A series of reranking experiments demonstrate that combining retrieval models yields significant improvements in terms of standard ranked retrieval metrics. These results extend the applicability of link analysis algorithms to different environments.",
+      "venue": "The Scientific World JOURNAL",
+      "publishedAt": "2015-01-01",
+      "url": "https://doi.org/10.1155/2015/926418",
+      "pdfUrl": "https://downloads.hindawi.com/journals/tswj/2015/926418.pdf",
+      "citations": 11,
+      "score": 0.1391,
+      "titleHits": [
+        "graph",
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2119247897",
+      "title": "Web Structure Mining: Exploring Hyperlinks and Algorithms for Information Retrieval",
+      "authors": [
+        "Kumar"
+      ],
+      "abstract": "Problem statement: A study on hyperlink analysis and the algorithms used for link analysis in the Web Information retrieval was done.Approach: This research was initiated because of the dependability of search engines for information retrieval in the web.Understand the web structure mining and determine the importance of hyperlink in web information retrieval particularly using the Google Search engine.Hyperlink analysis was important methodology used by famous search engine Google to rank the pages.Results: The different algorithms used for link analysis like PageRank (PR), Weighted PageRank (WPR) and Hyperlink-Induced Topic Search (HITS) algorithms are discussed and compared.PageRank algorithm was implemented using a Java program and the convergence of the PageRank values are shown in a chart form.Conclusion: This study was done basically to explore the link structure algorithms for ranking and compare those algorithms.The further research on this area will be problems facing PageRank algorithm and how to handle those problems.",
+      "venue": "American Journal of Applied Sciences",
+      "publishedAt": "2010-06-01",
+      "url": "https://doi.org/10.3844/ajassp.2010.840.845",
+      "pdfUrl": "https://thescipub.com/pdf/ajassp.2010.840.845.pdf",
+      "citations": 37,
+      "score": 0.1251,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1549014378",
+      "title": "Information Retrieval in Folksonomies: Search and Ranking",
+      "authors": [
+        "Andreas Hotho A",
+        "Robert Jäschke",
+        "Christoph Schmitz",
+        "Gerd Stumme A"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2006-01-01",
+      "url": "https://doi.org/10.1007/11762256_31",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007%2F11762256_31.pdf",
+      "citations": 846,
+      "score": 0.1204,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414938563",
+      "title": "Exploring Relations and Graphs for Information Retrieval",
+      "authors": [
+        "Chris Kamphuis"
+      ],
+      "abstract": "Finding relevant information in a large collection of documents can be challenging, especially when only text is considered when determining relevancy. This research leverages graph data to express information needs that consider more information than just text data. In some cases, instead of using inverted indexes for the data representation in our work, we use database management systems to store data. First, we show that relational database systems are suited for retrieval experiments. A prototype system we built implements many proposed improvements to the BM25 ranking algorithm. In a large-scale reproduction study, we compare these improvements and find that the differences in effectiveness are smaller than we would expect, given the literature. We can easily change between versions of BM25 by rewriting the SQL query slightly, validating the usefulness of relational databases for reproducible IR research. Then, we extend the data model to a graph data model. Using a graph data model; we can include more diverse data than just text. We show that we can more easily express complex information needs with a corresponding graph query language than when a relational language is used. This model is built on top of an embedded database system, allowing fast materialization of output data and using it for further steps. One of the aspects we capture in the graph is information about entities. We use the Radboud Entity Linking (REL) system to connect entity information with documents. In order to efficiently annotate a large document collection with REL, we improved its efficiency. After these improvements, we used REL to create annotations for the MS MARCO document and passage collections. We can significantly improve recall for harder MS MARCO queries using these annotations. These entities are also used for an interactive demonstration where the geographical data of entities is used.",
+      "venue": "Radboud University Press eBooks",
+      "publishedAt": "2025-10-08",
+      "url": "https://doi.org/10.54195/9789465151298",
+      "pdfUrl": "https://books.radbouduniversitypress.nl/index.php/rup/catalog/download/275/603/376",
+      "citations": 0,
+      "score": 0.1118,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1994605344",
+      "title": "Fusing different information retrieval systems according to query-topics: a study based on correlation in information retrieval systems and TREC topics",
+      "authors": [
+        "Anthony Bigot",
+        "Claude Chrisment",
+        "Taoufiq Dkaki",
+        "Gilles Hubert",
+        "Josiane Mothe"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2011-06-20",
+      "url": "https://doi.org/10.1007/s10791-011-9169-5",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-011-9169-5.pdf",
+      "citations": 30,
+      "score": 0.1112,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4321454574",
+      "title": "A Repartitioning Temporary Customized Model for Interest-Point Recommendations with Hyperlink-Induced Topic Search",
+      "authors": [
+        "John Vaseekaran",
+        "N Srinivasan"
+      ],
+      "abstract": "Objectives: To determine the significance of each object (node) in a graph, researchers often employ link analysis techniques, such as the Hyperlink- Induced Topic Search (HITS) algorithm. This will be performed for several reasons, including analyzing the confidentiality of social networks and optimizing search results based on the hierarchical nature of the Internet’s interconnections. Methods: This work proposes a new version of HITS called the Boundary grading HITS method (BG-HITS). We offer a technique for calculating edge weights that uses just the graph’s hub and authority parameters but considers the significance of each edge, its associated relationships and associations, and other relevant qualities such as whether or not they are ”organization”. Findings: Experiments on both simulated and realworld web-graph data demonstrate conclusively that our suggested method, when combined with edge weighting, may mitigate the effects of superfluous edges and nodes on the analysis, yielding more favourable and objective results than the previous HITS approach. Novelty: HITS is a method for doing link analysis that treats all edges the same in every calculation, much like nearly all other link analysis algorithms. The novelty of the proposed work is, the value of edges in practice varies from case to case and is influenced by the connections and associations between the two terminals. This has been resolved in the proposed approach. Keywords: Graph; HyperlinkInduced Topic Search (HITS); Link Analysis; Edge Weight Analysis; Recommendation Model; Points of Interest (POI)",
+      "venue": "Indian Journal of Science and Technology",
+      "publishedAt": "2023-02-05",
+      "url": "https://doi.org/10.17485/ijst/v16i5.1996",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.1038,
+      "titleHits": [
+        "hyperlink",
+        "topic"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1979963107",
+      "title": "Graph-based term weighting for information retrieval",
+      "authors": [
+        "Roi Blanco",
+        "Christina Lioma"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2011-06-28",
+      "url": "https://doi.org/10.1007/s10791-011-9172-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-011-9172-x.pdf",
+      "citations": 187,
+      "score": 0.0991,
+      "titleHits": [
+        "graph",
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2087035354",
+      "title": "PageRank without hyperlinks: Reranking with PubMed related article networks for biomedical text retrieval",
+      "authors": [
+        "Jimmy Lin"
+      ],
+      "abstract": "BACKGROUND: Graph analysis algorithms such as PageRank and HITS have been successful in Web environments because they are able to extract important inter-document relationships from manually-created hyperlinks. We consider the application of these techniques to biomedical text retrieval. In the current PubMed(R) search interface, a MEDLINE(R) citation is connected to a number of related citations, which are in turn connected to other citations. Thus, a MEDLINE record represents a node in a vast content-similarity network. This article explores the hypothesis that these networks can be exploited for text retrieval, in the same manner as hyperlink graphs on the Web. RESULTS: We conducted a number of reranking experiments using the TREC 2005 genomics track test collection in which scores extracted from PageRank and HITS analysis were combined with scores returned by an off-the-shelf retrieval engine. Experiments demonstrate that incorporating PageRank scores yields significant improvements in terms of standard ranked-retrieval metrics. CONCLUSION: The link structure of content-similarity networks can be exploited to improve the effectiveness of information retrieval systems. These results generalize the applicability of graph analysis algorithms to text retrieval in the biomedical domain.",
+      "venue": "BMC Bioinformatics",
+      "publishedAt": "2008-06-06",
+      "url": "https://doi.org/10.1186/1471-2105-9-270",
+      "pdfUrl": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-9-270",
+      "citations": 33,
+      "score": 0.0982,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4297833822",
+      "title": "Pre-training for Information Retrieval: Are Hyperlinks Fully Explored?",
+      "authors": [
+        "Jiawen Wu",
+        "Xinyu Zhang",
+        "Yutao Zhu",
+        "Zheng Liu",
+        "Zikai Guo",
+        "Zhaoye Fei",
+        "Ruofei Lai",
+        "Yongkang Wu",
+        "Zhao Cao",
+        "Zhicheng Dou"
+      ],
+      "abstract": "Recent years have witnessed great progress on applying pre-trained language models, e.g., BERT, to information retrieval (IR) tasks. Hyperlinks, which are commonly used in Web pages, have been leveraged for designing pre-training objectives. For example, anchor texts of the hyperlinks have been used for simulating queries, thus constructing tremendous query-document pairs for pre-training. However, as a bridge across two web pages, the potential of hyperlinks has not been fully explored. In this work, we focus on modeling the relationship between two documents that are connected by hyperlinks and designing a new pre-training objective for ad-hoc retrieval. Specifically, we categorize the relationships between documents into four groups: no link, unidirectional link, symmetric link, and the most relevant symmetric link. By comparing two documents sampled from adjacent groups, the model can gradually improve its capability of capturing matching signals. We propose a progressive hyperlink predication ({PHP}) framework to explore the utilization of hyperlinks in pre-training. Experimental results on two large-scale ad-hoc retrieval datasets and six question-answering datasets demonstrate its superiority over existing pre-training methods.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-09-14",
+      "url": "https://doi.org/10.48550/arxiv.2209.06583",
+      "pdfUrl": "https://arxiv.org/pdf/2209.06583",
+      "citations": 2,
+      "score": 0.0862,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2061622728",
+      "title": "A Taxonomy of Information Retrieval Models and Tools",
+      "authors": [
+        "Gerardo Canfora",
+        "Luigi Cerulo"
+      ],
+      "abstract": "Information retrieval is attracting significant attention due to the exponential growth of the amount of information available in digital format. The proliferation of information retrieval objects, including algorithms, methods, technologies, and tools, makes it difficult to assess their capabilities and features and to understand the relationships that exist among them. In addition, the terminology is often confusing and misleading, as different terms are used to denote the same, or similar, tasks. This paper proposes a taxonomy of information retrieval models and tools and provides precise definitions for the key terms. The taxonomy consists of superimposing two views: a vertical taxonomy, that classifies IR models with respect to a set of basic features, and a horizontal taxonomy, which classifies IR systems and services with respect to the tasks they support. The aim is to provide a framework for classifying existing information retrieval models and tools and a solid point to assess future developments in the field.",
+      "venue": "Journal of Computing and Information Technology",
+      "publishedAt": "2004-01-01",
+      "url": "https://doi.org/10.2498/cit.2004.03.01",
+      "pdfUrl": "",
+      "citations": 32,
+      "score": 0.0815,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2006104930",
+      "title": "Role of Ranking Algorithms for Information Retrieval",
+      "authors": [
+        "Laxmi Choudhary"
+      ],
+      "abstract": "As the use of web is increasing more day by day, the web users get easily lost in the web's rich hyper structure.The main aim of the owner of the website is to give the relevant information according their needs to the users.We explained the Web mining is used to categorize users and pages by analyzing user's behavior, the content of pages and then describe Web Structure mining.This paper includes different Page Ranking algorithms and compares those algorithms used for Information Retrieval.Different Page Rank based algorithms like Page Rank (PR), WPR (Weighted Page Rank), HITS (Hyperlink Induced Topic Selection), Distance Rank and EigenRumor algorithms are discussed and compared.Simulation Interface has been designed for PageRank algorithm and Weighted PageRank algorithm but PageRank is the only ranking algorithm on which Google search engine works.",
+      "venue": "International Journal of Artificial Intelligence & Applications",
+      "publishedAt": "2012-07-31",
+      "url": "https://doi.org/10.5121/ijaia.2012.3415",
+      "pdfUrl": "https://doi.org/10.5121/ijaia.2012.3415",
+      "citations": 18,
+      "score": 0.074,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4384388099",
+      "title": "Information Retrieval: Recent Advances and Beyond",
+      "authors": [
+        "Kailash Hambarde",
+        "Hugo Pedro Martins Carriço Proença"
+      ],
+      "abstract": "This paper provides an extensive and thorough overview of the models and techniques utilized in the first and second stages of the typical information retrieval processing chain. Our discussion encompasses the current state-of-the-art models, covering a wide range of methods and approaches in the field of information retrieval. We delve into the historical development of these models, analyze the key advancements and breakthroughs, and address the challenges and limitations faced by researchers and practitioners in the domain. By offering a comprehensive understanding of the field, this survey is a valuable resource for researchers, practitioners, and newcomers to the information retrieval domain, fostering knowledge growth, innovation, and the development of novel ideas and techniques.",
+      "venue": "IEEE Access",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.1109/access.2023.3295776",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10184013.pdf",
+      "citations": 159,
+      "score": 0.0725,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2023111600",
+      "title": "Information search and retrieval in microblogs",
+      "authors": [
+        "Miles Efron"
+      ],
+      "abstract": "Modern information retrieval (IR) has come to terms with numerous new media in efforts to help people find information in increasingly diverse settings. Among these new media are so-called microblogs. A microblog is a stream of text that is written by an author over time. It comprises many very brief updates that are presented to the microblog's readers in reverse-chronological order. Today, the service called Twitter is the most popular microblogging platform. Although microblogging is increasingly popular, methods for organizing and providing access to microblog data are still new. This review offers an introduction to the problems that face researchers and developers of IR systems in microblog settings. After an overview of microblogs and the behavior surrounding them, the review describes established problems in microblog retrieval, such as entity search and sentiment analysis, and modeling abstractions, such as authority and quality. The review also treats user-created metadata that often appear in microblogs. Because the problem of microblog search is so new, the review concludes with a discussion of particularly pressing research issues yet to be studied in the field.",
+      "venue": "Journal of the American Society for Information Science and Technology",
+      "publishedAt": "2011-03-16",
+      "url": "https://doi.org/10.1002/asi.21512",
+      "pdfUrl": "",
+      "citations": 138,
+      "score": 0.0721,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2490526491",
+      "title": "Robust information retrieval and graphs",
+      "authors": [
+        "Clyde Lee Giles",
+        "David M. Pennock",
+        "Seung-Taek Park"
+      ],
+      "abstract": "This thesis consists of three important topics on information retrieval research: (a) robust information retrieval on the web, (b) characterization and modelization of network graphs, and (c) design and development of an information retrieval tool by using the knowledge and techniques we obtained from our graph analysis study. \r\nFirst, the thesis proposes new lexical signature (LS) generative methods for managing broken link (invalid hyperlink) problems. A lexical signature consisting of several keywords from a web document is often sufficient information in order to find the document later, even if its URL has changed. We first extend the performance criteria of LSs by replacing the first unique extraction property with a slightly weaker notation. As long as LSs return the target documents in the first rank, the first criterion is satisfied. Then, we add another criterion so that LSs extract highly relevant (or similar) information when the target documents cannot be found. Other performance criteria of LSs, proposed by previous research but not investigated, are search engine independence, robustness against minor document modification, and minimal conflict between existing and new LSs. We conduct a large-scale empirical study on nine methods for generating LSs, including Phelps and Wilensky's original proposal (PW), seven of our own static variations, and one new dynamic method. We examine their performances on the web over a ten-month period, and on a TREC data set, evaluating their abilities based on the five previously-mentioned performance criteria. DF is good at unique identification but poor at finding relevant documents. PW performs well on the latter data set, but more like DF on the web. TF is easy to compute and maintain, and often performs well, but depends on how the search engine ranks the documents. TFIDF and hybrid methods perform well on both real web data and on the idealized TREC data. We also propose a method called Test and Select (TS) that chooses a LS dynamically. TS attempts to avoid LS conflict at the time a new one is generated. We find that TS dominates all eight static approaches over three different search engines. All LS methods experience significant performance degradation when documents are modified significantly. To ensure reasonable performance, periodic updating of LSs may be required. (Abstract shortened by UMI.)",
+      "venue": "Computer science Information retrieval",
+      "publishedAt": "2004-01-01",
+      "url": "https://etda.libraries.psu.edu/catalog/6396",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0674,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2046325278",
+      "title": "Information retrieval on the web",
+      "authors": [
+        "Mei Kobayashi",
+        "Koichi Takeda"
+      ],
+      "abstract": "In this paper we review studies of the growth of the Internet and technologies that are useful for information search and retrieval on the Web. We present data on the Internet from several different sources, e.g., current as well as projected number of users, hosts, and Web sites. Although numerical figures vary, overall trends cited by the sources are consistent and point to exponential growth in the past and in the coming decade. Hence it is not surprising that about 85% of Internet users surveyed claim using search engines and search services to find specific information. The same surveys show, however, that users are not satisfied with the performance of the current generation of search engines; the slow retrieval speed, communication delays, and poor quality of retrieved results (e.g., noise and broken links) are commonly cited problems. We discuss the development of new techniques targeted to resolve some of the problems associated with Web-based information retrieval and speculate on future trends.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2000-06-01",
+      "url": "https://doi.org/10.1145/358923.358934",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/358923.358934",
+      "citations": 573,
+      "score": 0.06,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4376864968",
+      "title": "Augmenting Low-Resource Text Classification with Graph-Grounded Pre-training and Prompting",
+      "authors": [
+        "Zhihao Wen",
+        "Yuan Fang"
+      ],
+      "abstract": "Text classification is a fundamental problem in information retrieval with many real-world applications, such as predicting the topics of online articles and the categories of e-commerce product descriptions. However, low-resource text classification, with few or no labeled samples, poses a serious concern for supervised learning. Meanwhile, many text data are inherently grounded on a network structure, such as a hyperlink/citation network for online articles, and a user-item purchase network for e-commerce products. These graph structures capture rich semantic relationships, which can potentially augment low-resource text classification. In this paper, we propose a novel model called Graph-Grounded Pre-training and Prompting (G2P2) to address low-resource text classification in a two-pronged approach. During pre-training, we propose three graph interaction-based contrastive strategies to jointly pre-train a graph-text model; during downstream classification, we explore prompting for the jointly pre-trained model to achieve low-resource classification. Extensive experiments on four real-world datasets demonstrate the strength of G2P2 in zero- and few-shot low-resource text classification tasks",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2023-07-18",
+      "url": "https://doi.org/10.1145/3539618.3591641",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3539618.3591641",
+      "citations": 69,
+      "score": 0.0595,
+      "titleHits": [
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3153069173",
+      "title": "A Graph-guided Multi-round Retrieval Method for Conversational Open-domain Question Answering",
+      "authors": [
+        "Yongqi Li",
+        "Wenjie Li",
+        "Liqiang Nie"
+      ],
+      "abstract": "In recent years, conversational agents have provided a natural and convenient access to useful information in people's daily life, along with a broad and new research topic, conversational question answering (QA). Among the popular conversational QA tasks, conversational open-domain QA, which requires to retrieve relevant passages from the Web to extract exact answers, is more practical but less studied. The main challenge is how to well capture and fully explore the historical context in conversation to facilitate effective large-scale retrieval. The current work mainly utilizes history questions to refine the current question or to enhance its representation, yet the relations between history answers and the current answer in a conversation, which is also critical to the task, are totally neglected. To address this problem, we propose a novel graph-guided retrieval method to model the relations among answers across conversation turns. In particular, it utilizes a passage graph derived from the hyperlink-connected passages that contains history answers and potential current answers, to retrieve more relevant passages for subsequent answer extraction. Moreover, in order to collect more complementary information in the historical context, we also propose to incorporate the multi-round relevance feedback technique to explore the impact of the retrieval context on current question understanding. Experimental results on the public dataset verify the effectiveness of our proposed method. Notably, the F1 score is improved by 5% and 11% with predicted history answers and true history answers, respectively.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2021-04-17",
+      "url": "https://doi.org/10.48550/arxiv.2104.08443",
+      "pdfUrl": "https://arxiv.org/pdf/2104.08443",
+      "citations": 4,
+      "score": 0.0543,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2769835763",
+      "title": "Impact of placing icons next to hyperlinks on information-retrieval tasks on the web",
+      "authors": [
+        "Saraschandra Karanam",
+        "Janhavi Viswanathan",
+        "Anand Theertha",
+        "Bipin Indurkhya",
+        "Herre van Oostendorp"
+      ],
+      "abstract": "Though several studies have demonstrated the usefulness of pictures in multimedia learning, memory, cognitive load and visual search, there have been very few attempts to study their impact in the web-navigation scenario.Also, cognitive models of web-navigation (like CoLiDeS, CoLiDeS+) ignore the information from visual modality and focus solely on the information from text.We conducted an experiment to study the extent to which providing icons next to hyperlinks facilitates information retrieval tasks on the web.Three different versions of navigation styles were created: Hyperlinks with Icons, Hyperlinks alone and Icons alone.Users took significantly less time, were significantly less disoriented and made fewer clicks to finish their tasks when icons were provided along with hyperlink text.These results suggest that it is important for a cognitive model on webnavigation to include information from pictures.An important practical implication is to provide meaningful icons next to hyperlinks for better navigation.",
+      "venue": "eScholarship (California Digital Library)",
+      "publishedAt": "2010-01-01",
+      "url": "https://escholarship.org/uc/item/27w0n9kc",
+      "pdfUrl": "https://escholarship.org/uc/item/27w0n9kc",
+      "citations": 4,
+      "score": 0.0497,
+      "titleHits": [
+        "information",
+        "retrieval"
+      ]
+    }
+  ]
+}

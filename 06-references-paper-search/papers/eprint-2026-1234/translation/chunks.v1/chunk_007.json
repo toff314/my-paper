@@ -1,0 +1,99 @@
+{
+  "chunk_id": 7,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p3_t44",
+      "type": "paragraph",
+      "text": "many blocks as possible during their allotted window. However, in E 𝑖.",
+      "zh": "收入（例如以太坊 59% 的区块 [29]）。E[𝑈𝑖(·)] 对所有 𝑖 取期望。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p3_t45",
+      "type": "paragraph",
+      "text": "A strategy s𝑖is strictly dominant if E [𝑈𝑖(s𝑖, ®s−𝑖)] > E \u0002 𝑈𝑖(s′ 𝑖, ®s−𝑖) \u0003",
+      "zh": "若对每个 s′𝑖 ≠ s𝑖 和每个 ⃗s−𝑖，都有 E[𝑈𝑖(s𝑖, ⃗s−𝑖)] > E[𝑈𝑖(s′𝑖, ⃗s−𝑖)]，则称策略 s𝑖 为严格占优策略；"
+    },
+    {
+      "id": "p3_t46",
+      "type": "paragraph",
+      "text": "practice, protocol-level block rewards are usually smaller than MEV",
+      "zh": "此外，正如 [2] 所指出的，这类缓解策略对随时间超线性增长的"
+    },
+    {
+      "id": "p3_t47",
+      "type": "paragraph",
+      "text": "for every s′ 𝑖≠s𝑖and every ®s−𝑖; weak dominance is defined by",
+      "zh": "弱占优的定义是将 > 替换为 ≥，并要求对某个 ⃗s−𝑖 成立严格不等式。我们"
+    },
+    {
+      "id": "p3_t48",
+      "type": "paragraph",
+      "text": "revenue (e.g., in 59% of Ethereum blocks [29]). Further, as identified by [2], such a mitigation strategy does not work for prominent replacing > with ≥and requiring strict inequality for some ®s−𝑖. We",
+      "zh": "主流 MEV 来源（如 CEX-DEX 套利）不起作用。换言之，领导者仍有很强的激励"
+    },
+    {
+      "id": "p3_t49",
+      "type": "paragraph",
+      "text": "say that s𝑖is (strictly) dominated by s′ 𝑖when s′",
+      "zh": "说当 s′𝑖（严格）占优"
+    },
+    {
+      "id": "p3_t50",
+      "type": "paragraph",
+      "text": "MEV sources like CEX-DEX arbitrage which scale super-linearly 𝑖(strictly) dominates",
+      "zh": "（随时间超线性增长 [26, 39]）时，s𝑖 被 s′𝑖（严格）占优。"
+    },
+    {
+      "id": "p3_t51",
+      "type": "paragraph",
+      "text": "s𝑖. For strategy profiles, we say that ®s dominates ®s′ if E [𝑈𝑖(®s)] ≥",
+      "zh": "s𝑖。对策略组合，我们说 ⃗s 占优 ⃗s′，若 E[𝑈𝑖(⃗s)] ≥"
+    },
+    {
+      "id": "p3_t52",
+      "type": "paragraph",
+      "text": "with time [26, 39]. In other words, there are still strong incentives",
+      "zh": "去拖延其区块提议。E[𝑈𝑖(⃗s′)] 对所有 𝑖 成立，且至少对一个 𝑖 取严格不等式。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p3_t53",
+      "type": "paragraph",
+      "text": "\u0002 𝑈𝑖(®s′) \u0003",
+      "zh": "E[𝑈𝑖(⃗s′)]。"
+    },
+    {
+      "id": "p3_t54",
+      "type": "paragraph",
+      "text": "for a leader to delay its block proposals. E for all 𝑖, with strict inequality for at least one 𝑖.",
+      "zh": "拖延其区块提议。（原文此处截断）"
+    },
+    {
+      "id": "p3_t55",
+      "type": "paragraph",
+      "text": "Comparison with [2]. Recent work by Alpturer et al. [2] is the",
+      "zh": "与 [2] 的比较。Alpturer 等人 [2] 的最新工作是"
+    },
+    {
+      "id": "p3_t56",
+      "type": "heading",
+      "level": 2,
+      "text": "3 The Basic Two-Choice Model",
+      "zh": "3 基本二选一模型"
+    },
+    {
+      "id": "p3_t57",
+      "type": "paragraph",
+      "text": "one closest to ours. [2] uses a timeliness measure of the leader’s block to set a dynamic reward that decays with time. Abstractly, the We start by considering a leader-based setting where a single leader block reward R is a function of the timeliness measure that decreases (or block proposer) is in charge of proposing the current block.",
+      "zh": "与我们最接近的工作。[2] 使用领导者区块的时效性度量来设定一个随时间衰减的动态奖励。抽象地说，区块奖励 R 是时效性度量的一个函数，它随时间递减。我们首先考虑一个基于领导者的场景，其中单个领导者（或区块提议者）负责提议当前区块。"
+    },
+    {
+      "id": "p3_t58",
+      "type": "paragraph",
+      "text": "faster than the growth of MEV (with time). Their work formally Here, the leader will only have two choices for its action: (1) It can analyzes incentives to show that the leader will play honestly since propose the block early (the honest action); or (2) It can propose any delay hurts its revenue. the block late to potentially obtain additional utility. Concretely, the leader takes an action a ∈{early, late}. Broadly, our goal (as our model, we will define a setting Γ as a set of possible “worlds”the mechanism designer) is to incentivize early proposal. (e.g., set of tuples (T, M)) that will be known to all parties. Nature Our purpose with this simple two-choice model is to develop will choose any world among these.",
+      "zh": "其下降速度快于 MEV（随时间）的增长。他们的工作在形式上分析激励，以表明领导者会诚实行事，因为任何延迟都会损害其收入。在这里，领导者对自己的行动只有两个选择：(1) 尽早提议区块（诚实行动）；或 (2) 晚提议区块，以可能获得额外效用。具体地，领导者采取行动 a ∈ {early, late}。总体上，我们的目标（作为机制设计者）是激励尽早提议。在我们的模型中，我们将定义一个场景 Γ 为一组可能的「世界」（例如元组 (T, M) 的集合），所有参与方都知道这些世界，自然（Nature）将从中选择一个世界。（原文两栏交错，按版面顺序照译）"
+    }
+  ]
+}

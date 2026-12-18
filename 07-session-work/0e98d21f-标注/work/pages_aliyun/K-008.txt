@@ -1,0 +1,199 @@
+URL: https://help.aliyun.com/zh/oss/user-guide/block-public-access
+
+开启阻止公共访问禁止匿名访问OSS-对象存储(OSS)-阿里云帮助中心
+大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云
+查看 "" 全部搜索结果
+AI 助理
+文档 备案 控制台
+官方文档
+用户指南
+开发参考
+产品计费
+常见问题
+动态与公告
+首页
+对象存储
+用户指南
+权限与访问控制
+阻止公共访问
+阻止公共访问
+更新时间：
+复制 MD 格式
+产品详情
+我的收藏
+阻止公共访问是 OSS 提供的安全防护功能。当需要防止数据被匿名用户访问时，可在 OSS 全局、Bucket、接入点或对象 FC 接入点维度开启此功能。开启后，已有的公共访问权限会被忽略，且无法创建新的公共访问权限。
+工作原理
+阻止公共访问通过多层级访问限制机制保护数据安全。开启后，OSS 会忽略 Bucket Policy 和 ACL 中的公共访问权限配置，同时阻止创建新的公共访问权限；关闭后，已有权限恢复生效，并允许创建新的公共访问权限。
+OSS 支持在以下四个维度开启阻止公共访问，当不同维度的设置不一致时，遵循以下优先级：
+OSS全局 ＞ 单个Bucket > 单个接入点 > 单个对象FC接入点
+上层开启阻止公共访问后，下层无论如何设置都不允许公共访问：
+如果希望单个 Bucket 允许公共访问，需关闭 OSS 全局和该 Bucket 的阻止公共访问。
+如果希望单个接入点允许公共访问，需关闭 OSS 全局、接入点关联的 Bucket 和该接入点的阻止公共访问。
+如果希望单个对象 FC 接入点允许公共访问，需关闭 OSS 全局、对象 FC 接入点关联的接入点、接入点关联的 Bucket 和该对象 FC 接入点的阻止公共访问。
+开启方式
+控制台
+OSS 全局
+前往 OSS 管理控制台 。
+在左侧导航栏，选择 数据服务 > 阻止公共访问 。
+开启 阻止公共访问 ，按照页面指引完成操作。
+Bucket
+前往 Bucket 列表 ，单击目标 Bucket 名称。
+在左侧导航栏，选择 权限控制 > 阻止公共访问 。
+开启 阻止公共访问 ，按照页面指引完成操作。
+接入点
+前往 OSS 管理控制台 。
+在左侧导航栏，单击 接入点列表 ，然后单击目标接入点。
+在 接入点基础信息 区域，开启 阻止公共访问 ，按照页面指引完成操作。
+对象 FC 接入点
+前往 OSS 管理控制台 。
+在左侧导航栏，单击 对象 FC 接入点列表 ，然后单击目标对象 FC 接入点。
+在 FC 接入点基础信息 区域，开启 阻止公共访问 ，按照页面指引完成操作。
+命令行工具 ossutil
+可以使用 命令行工具 ossutil 2.0 开启阻止公共访问。
+OSS 全局
+put-public-access-block 命令用于开启 OSS 全局阻止公共访问。
+ossutil api put-public-access-block --public-access-block-configuration "{\"BlockPublicAccess\":\"true\"}"
+Bucket
+put-bucket-public-access-block 命令用于开启 Bucket 的阻止公共访问。
+ossutil api put-bucket-public-access-block --bucket example-bucket --public-access-block-configuration "{\"BlockPublicAccess\":\"true\"}"
+接入点
+put-access-point-public-access-block 命令用于开启接入点的阻止公共访问。
+ossutil api put-access-point-public-access-block --bucket example-bucket --access-point-name example-ap --public-access-block-configuration "{\"BlockPublicAccess\":\"true\"}"
+判断是否包含公共访问语义
+需要结合 Bucket Policy 和 ACL（包括 Bucket ACL 和 Object ACL）判断 OSS 资源是否包含公共访问的语义。如果存在任意一种包含公共访问的语义，资源可能存在安全风险，建议开启阻止公共访问功能。
+Bucket Policy
+（推荐）调用 API 接口判断
+可以调用 GetBucketPolicyStatus 接口判断当前 Bucket Policy 是否包含公共访问的语义。
+如果 IsPublic 返回字段取值为 true ，表示当前 Bucket Policy 包含公共访问的语义。
+如果 IsPublic 返回字段取值为 false ，表示当前 Bucket Policy 不包含公共访问的语义或者没有设置 Bucket Policy。
+自行判断
+Bucket Policy 中每条 Statement 的判定规则：满足以下任一条件即视为非公共访问，否则为公共访问。
+Effect 为 Deny
+Principal 指定固定值（不含通配符 * ）
+Condition 包含以下任一限制条件：
+Condition 字段
+取值要求
+acs:SourceVpcId
+指定固定值（不含通配符 * ）
+acs:SourceVpc
+指定固定值（不含通配符 * ）
+acs:AccessId
+指定固定值（不含通配符 * ）
+acs:SourceIp
+IPv4 掩码≥8，IPv6 掩码≥32
+说明
+Action 和 Resource 不作为判断公共访问的条件。
+点击查看非公共访问/公共访问 Bucket Policy 示例
+非公共访问
+Principal 指定了固定用户 UID，视为非公共访问。
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": [
+"oss:GetObject"
+],
+"Principal": [
+"20214760404935xxxx"
+],
+"Resource": [
+"acs:oss:*:174649585760xxxx:examplebucket/*"
+]
+}
+]
+}
+公共访问
+示例 1：Principal 为通配符 * 且无限制条件，视为公共访问。
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": "oss:GetObject",
+"Principal": "*",
+"Resource": "acs:oss:*:17464958576xxxx:examplebucket/*"
+}
+]
+}
+示例 2：Policy 中同时包含公共访问（允许所有 VPC 访问）和非公共访问（仅允许指定用户访问）的策略时，最终判断结果仍被视为公共访问。
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": "oss:GetObject",
+"Principal": "*",
+"Resource": "acs:oss:*:17464958576xxxx:examplebucket/*",
+"Condition": {
+"StringLike": {
+"acs:SourceVpc": [
+"vpc-*"
+]
+}
+}
+},
+{
+"Effect": "Allow",
+"Action": "oss:*",
+"Principal": "27464958576xxxx",
+"Resource": "*"
+}
+]
+}
+ACL
+Bucket ACL 或者 Object ACL 设置为公共读或者公共读写，允许公共访问。
+Bucket ACL 和 Object ACL 同时设置为私有，不允许公共访问。
+配额与限制
+RAM 用户设置阻止公共访问需要以下权限：
+阻止公共访问维度
+所需权限
+OSS 全局
+oss:PutPublicAccessBlock 、 oss:GetPublicAccessBlock 、 oss:DeletePublicAccessBlock
+Bucket
+oss:PutBucketPublicAccessBlock 、 oss:GetBucketPublicAccessBlock 、 oss:DeleteBucketPublicAccessBlock
+接入点
+oss:PutAccessPointPublicAccessBlock 、 oss:GetAccessPointPublicAccessBlock 、 oss:DeleteAccessPointPublicAccessBlock
+对象 FC 接入点
+oss:PutAccessPointConfigForObjectProcess 、 oss:GetAccessPointConfigForObjectProcess 、 oss:DeleteAccessPointForObjectProcess
+如果在 Bucket Policy 中设置了允许任何人操作接入点的管控 API，即使该接入点开启了阻止公共访问，用户仍然可以通过 Bucket 三级域名修改该接入点的阻止公共访问，原因是通过 Bucket 三级域名访问的请求不受接入点的配置影响。
+对于跨区域或者同区域复制，无论源 Bucket 和目标 Bucket 是否开启阻止公共访问，均不影响复制前后的 Object ACL。如果目标 Bucket 开启了阻止公共访问，则复制到目标 Bucket 中 ACL 为公共读或者公共读写的 Object，仍不允许公共访问。
+API 说明
+如果程序自定义要求较高，可以直接发起 REST API 请求。直接发起 REST API 请求需要手动编写代码计算签名。
+API
+说明
+PutPublicAccessBlock
+OSS 全局开启阻止公共访问
+PutBucketPublicAccessBlock
+Bucket 开启阻止公共访问
+PutAccessPointPublicAccessBlock
+接入点开启阻止公共访问
+PutAccessPointConfigForObjectProcess
+对象 FC 接入点开启阻止公共访问
+相关文档
+阻止公共访问用于管控 OSS 全局、Bucket、接入点及对象 FC 接入点的权限。
+如果需要细粒度地管控 Bucket 内的部分资源或单个 Object 的权限，请结合使用 Bucket Policy 和 Object ACL 。
+在多账号场景下，如需强制统一开启阻止公共访问功能，请使用 Control Policy 进行集中管控。
+上一篇：授权语法与元素 下一篇：Bucket ACL
+该文章对您有帮助吗？
+反馈
+为什么选择阿里云
+什么是云计算 全球基础设施 技术领先 稳定可靠 安全合规 分析师报告
+大模型
+大模型服务平台 千问大模型 模型市场
+产品和定价
+全部产品 免费试用 产品动态 产品定价 配置报价器 云上成本管理
+技术内容
+技术解决方案 帮助文档 开发者社区 天池大赛 阿里云认证
+权益
+免费试用 解决方案免费试用 高校计划 推荐返现计划
+服务
+基础服务 企业增值服务 迁云服务 官网公告 健康看板 信任中心
+关注阿里云
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+联系我们：4008013260
+法律声明 Cookies 政策 廉正举报 安全举报 联系我们 加入我们
+友情链接
+阿里巴巴集团 淘宝网 千问AI平台 千问办公 天猫 全球速卖通 阿里巴巴国际交易市场 1688 阿里妈妈 飞猪 阿里云计算 万网 高德 UC 友盟 优酷 钉钉 支付宝 达摩院 淘宝海外 阿里云盘
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： 浙B2-20080101 域名注册服务机构许可： 浙D3-20210002
+浙公网安备 33010602009975号

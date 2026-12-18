@@ -1,0 +1,98 @@
+{
+  "chunk_id": 27,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p9_t46",
+      "type": "paragraph",
+      "text": "There exists a 𝛿-responsive reward R with budget 𝐵≥0 if 𝑏𝛿< 𝐵. tion 4.4, we discuss details on exactly how this plays out.",
+      "zh": "存在预算 𝐵 ≥ 0 的 𝛿-响应式奖励 R，当 𝑏𝛿 < 𝐵。在第 4.4 节中，我们讨论其具体表现的细节。"
+    },
+    {
+      "id": "p10_t0",
+      "type": "paragraph",
+      "text": "distribution of network latency is known, there exists a responsive We now discuss how to interpret our lower-bound result in practice R with a budget that matches the lower bound.",
+      "zh": "我们现在讨论如何在实践中解释我们的下界结果，已知网络延迟分布时，存在预算与该下界匹配的响应式 R。"
+    },
+    {
+      "id": "p10_t1",
+      "type": "paragraph",
+      "text": "and also show concrete mechanisms to achieve responsiveness.",
+      "zh": "并展示实现响应性的具体机制。"
+    },
+    {
+      "id": "p10_t2",
+      "type": "paragraph",
+      "text": "4.3.1 A general budget lower-bound. We now describe our general In particular, we show what kinds of {𝜒Δ} will arise in practice lower bound on the budget of a responsive R. We make two sim- given specific information about the distribution of network latency, plifications that make the description cleaner but do not affect the and how this affects both the feasibility of responsiveness and the",
+      "zh": "4.3.1 一般预算下界。我们现在描述关于响应式 R 预算的一般下界。我们做两个简化，使表述更简洁但不影响结果。特别地，我们展示在实践中给定关于网络延迟分布的具体信息时，会出现何种 {𝜒Δ}，以及这既如何影响响应性的可行性、"
+    },
+    {
+      "id": "p10_t3",
+      "type": "paragraph",
+      "text": "nature of the result. First, we focus only on 0-responsiveness but budget required by our mechanism. We further show that our lower",
+      "zh": "结果的本质。首先，我们只关注 0-响应性，但注意我们的下界自然可推广到 𝛿-响应性。又如何影响我们机制所需的预算。我们进一步证明：当网络分布精确已知时，我们的下界是紧的。"
+    },
+    {
+      "id": "p10_t4",
+      "type": "paragraph",
+      "text": "note that our bound will naturally extend to 𝛿-responsiveness. bound is tight when the exact network distribution is known.",
+      "zh": "（承上）下界是紧的。"
+    },
+    {
+      "id": "p10_t5",
+      "type": "paragraph",
+      "text": "Second, we consider settings Γ that have no constraints on T The core idea is to have observers (e.g., other consensus nodes)(i.e., exogenous fees). In other words, the mechanism R we design report on when the leader’s proposal was received so that the mechwill need to work for any T. While this restriction is not necessary anism can appropriately apply penalties. Section 4.4.1 considers a since we make it more challenging for the mechanism designer, it single honest observer, while Section 4.4.2 shows how to simulate",
+      "zh": "其次，我们考虑对 T（即外生费用）没有约束的场景 Γ。换言之，我们设计的机制 R 需要对任意 T 都有效。虽然这一限制并非必需，但它使机制设计者的任务更具挑战性，同时核心思想是让观察者（例如其他共识节点）报告领导者提议被收到的时间，以便机制能恰当地施加惩罚。第 4.4.1 节考虑单个诚实观察者，第 4.4.2 节展示如何用多个恶意合谋或理性逐利的观察者来模拟"
+    },
+    {
+      "id": "p10_t6",
+      "type": "paragraph",
+      "text": "results in a cleaner formulation and budget bounds. Doing so also an honest observer using multiple maliciously colluding or rational allows to consider only those R that “burn” all transaction fees. utility-seeking observers.",
+      "zh": "得到一个更简洁的表述和预算界。这样做还允许我们只考虑那些「销毁」全部交易费的 R。一个诚实观察者。"
+    },
+    {
+      "id": "p10_t7",
+      "type": "paragraph",
+      "text": "We are now ready to state our budget lower bound (in Theo- 4.4.1 A single observer. Suppose that an observer in the system rem 4.3). Note that the even in the best case, budget(R) cannot be",
+      "zh": "我们现在可以陈述预算下界（定理 4.3）。注意即使在最好的情形下，budget(R) 也不可能小于"
+    },
+    {
+      "id": "p10_t8",
+      "type": "paragraph",
+      "text": "(e.g., another consensus node) receives the leader’s block proposal",
+      "zh": "（例如另一个共识节点）收到领导者的区块提议"
+    },
+    {
+      "id": "p10_t9",
+      "type": "paragraph",
+      "text": "smaller than the MEV gained by delaying dishonestly—this will be and reports on the time. Assume for now that the observer is honest",
+      "zh": "并报告时间。暂时假设该观察者是诚实的"
+    },
+    {
+      "id": "p10_t10",
+      "type": "paragraph",
+      "text": "an important contrast to the multi-leader case where responsive- or at least weakly rational (i.e., reports honestly if it receives no",
+      "zh": "通过不诚实拖延所获得的 MEV——这将是或至少是弱理性的（即如果没有从虚假报告中获益，就会诚实报告）。"
+    },
+    {
+      "id": "p10_t11",
+      "type": "paragraph",
+      "text": "ness can be incentivized even without any budget requirements! benefit from dishonest reporting). Intuitively, our mechanism can",
+      "zh": "与多领导者情形的一个重要对比：在多领导者情形下，即使没有任何预算要求也能激励响应性！直观上，我们的机制可以"
+    },
+    {
+      "id": "p10_t12",
+      "type": "paragraph",
+      "text": "use this report for its “detection” of the leader’s delay Δ.",
+      "zh": "利用这份报告来「检测」领导者的延迟 Δ。"
+    },
+    {
+      "id": "p10_t13",
+      "type": "paragraph",
+      "text": "Theorem 4.3. Consider any setting Γ (with no restriction on T)",
+      "zh": "定理 4.3。考虑任何场景 Γ（对 T 无限制）"
+    }
+  ]
+}

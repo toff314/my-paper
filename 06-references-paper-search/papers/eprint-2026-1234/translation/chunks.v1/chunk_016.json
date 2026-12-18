@@ -1,0 +1,98 @@
+{
+  "chunk_id": 16,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p6_t33",
+      "type": "paragraph",
+      "text": "0 < 𝜖.",
+      "zh": "0 < 𝜖。（公式碎片，保留原文）"
+    },
+    {
+      "id": "p6_t34",
+      "type": "paragraph",
+      "text": "Consider T′ = (𝑡′ 0,𝑡′ 1) and M′ = (𝑚′ 0,𝑚′ 1). Observe that, of (a single leader) playing a and ®s(a) denotes the corresponding",
+      "zh": "考虑 T′ = (𝑡′0, 𝑡′1) 与 M′ = (𝑚′0, 𝑚′1)。注意，对（单个领导者）采取行动 a 的情形，以及 ⃗s(a) 表示相应的"
+    },
+    {
+      "id": "p6_t35",
+      "type": "paragraph",
+      "text": "pure strategy profile where all leaders play a.",
+      "zh": "所有领导者都采取行动 a 的纯策略组合。"
+    },
+    {
+      "id": "p6_t36",
+      "type": "paragraph",
+      "text": "Uleader (T′,M′) (late) −Uleader (T′,M′) (early) = 𝑚′ 1 + 𝑔(𝑡′ 0 + 𝜏) −𝑚′ 0 −𝑔(𝑡′ 0)",
+      "zh": "Uleader_{(T′,M′)}(late) − Uleader_{(T′,M′)}(early) = 𝑚′1 + 𝑔(𝑡′0 + 𝜏) − 𝑚′0 − 𝑔(𝑡′0)（公式保留原文）"
+    },
+    {
+      "id": "p6_t37",
+      "type": "paragraph",
+      "text": "Probability of selection. Given an action vector ®a, we use 𝑝𝑖(®a) to",
+      "zh": "被选中的概率。给定行动向量 ⃗a，我们用 𝑝𝑖(⃗a) 来"
+    },
+    {
+      "id": "p6_t38",
+      "type": "paragraph",
+      "text": "= (𝑚′ 1 −𝑚′ 0) + (𝑔(𝑡′ 0 + 𝜏) −𝑔(𝑡′ 0))",
+      "zh": "= (𝑚′1 − 𝑚′0) + (𝑔(𝑡′0 + 𝜏) − 𝑔(𝑡′0))（公式保留原文）"
+    },
+    {
+      "id": "p6_t39",
+      "type": "paragraph",
+      "text": "denote the probability that 𝑖’s proposal is selected (e.g., by being the",
+      "zh": "表示 𝑖 的提议被选中（例如成为第一个获得足够多投票的提议）的概率。"
+    },
+    {
+      "id": "p6_t40",
+      "type": "paragraph",
+      "text": "> 𝜈−𝜈= 0. first proposal to receive enough votes). Note that 𝑝𝑖may depend on",
+      "zh": "> 𝜈 − 𝜈 = 0。注意 𝑝𝑖 可能依赖于"
+    },
+    {
+      "id": "p6_t41",
+      "type": "paragraph",
+      "text": "factors specific to the chosen consensus protocol as well as network",
+      "zh": "所选共识协议特有的因素以及网络"
+    },
+    {
+      "id": "p6_t42",
+      "type": "paragraph",
+      "text": "In other words, R does not incentivize playing early in the world latencies. Without loss of generality, we have Í 𝑖𝑝𝑖(®a) = 1. For our𝑤(T′,M′) which contradicts the assumption that R is responsive. □ multi-leader setting, we expand Γ to also include ®𝑝= (𝑝1, . . . , 𝑝𝐾).",
+      "zh": "延迟。不失一般性，我们有 Σ𝑖 𝑝𝑖(⃗a) = 1。对于我们的多领导者场景，我们将 Γ 扩展为还包含 ⃗𝑝 = (𝑝1, . . . , 𝑝𝐾)。换言之，R 在世界 𝑤(T′,M′) 中并不激励早行动，这与「R 是响应式的」假设矛盾。□"
+    },
+    {
+      "id": "p6_t43",
+      "type": "paragraph",
+      "text": "Fee burning. From the results above, observe that any responsive Responsive reward. R now represents the reward given to the R (in both the detectable and undetectable settings) includes a −𝑡",
+      "zh": "费用销毁。从上述结果可以观察到：任何响应式 R（无论在可检测还是不可检测场景中）都包含一个 −𝑡 项。响应式奖励。R 现在表示给予"
+    },
+    {
+      "id": "p6_t44",
+      "type": "paragraph",
+      "text": "leader whose proposal is selected; other leaders receive no utility.",
+      "zh": "其提议被选中的领导者的奖励；其他领导者得不到任何效用。"
+    },
+    {
+      "id": "p6_t45",
+      "type": "paragraph",
+      "text": "term. Consequently, as a corollary, it is not hard to see that a re- The goal of a responsive R in the multi-leader setting is to incensponsive R with minimum budget essentially “burns” all observable tivize all leaders to play early, i.e., the conditions in Definition 3.2",
+      "zh": "多领导者场景中响应式 R 的目标，是激励所有领导者都尽早行动，即定义 3.2 中的条件需对每位领导者单独成立。因此，作为推论不难看出：最小预算的响应式 R 实质上「销毁」了全部可观察效用（例如交易费）。"
+    },
+    {
+      "id": "p6_t46",
+      "type": "paragraph",
+      "text": "utility (e.g., transaction fees). This is perhaps not surprising and need to hold individually for all leaders. is in fact a core reason why the same R can work without any",
+      "zh": "这也许并不令人意外，事实上，这正是同一个 R 可以在不对 T 的分布（包括其无界时）施加任何限制的情况下仍起作用的核心原因。"
+    },
+    {
+      "id": "p6_t47",
+      "type": "paragraph",
+      "text": "A nicer way to capture this goal is through standard gamerestriction on the distribution T (including when it is unbounded).",
+      "zh": "刻画这一目标的一种更优雅的方式是标准的博弈论均衡概念。具体地，一个最低要求"
+    }
+  ]
+}

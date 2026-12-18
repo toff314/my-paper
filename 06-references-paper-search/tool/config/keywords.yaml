@@ -1,0 +1,132 @@
+# L1 关键词过滤词表（调研报告 §3.4）
+# 匹配方式：标题+摘要不区分大小写子串匹配，命中任一即入选
+# 校准方法：python -m src --all 跑全量，观察未命中分布后增删
+# 注意：组名会进入日报统计（今日水情 - 各主题组命中分布）
+
+云与云原生:
+  - cloud computing
+  - cloud native
+  - kubernetes
+  - k8s
+  - container
+  - microservice
+  - serverless
+  - service mesh
+  - istio
+  - docker
+  - devops
+  - multi-cloud
+  - hybrid cloud
+  - edge computing
+  - fog computing
+  - cloudlet
+  - cloud storage
+  - cloud migration
+  - cloud orchestration
+  - cloud workload
+  - resource scheduling
+  - task scheduling
+  - load balancing
+  - autoscaling
+  - virtual machine
+  - virtualized
+  - virtualization
+  - openstack
+  - qemu
+  - kvm
+
+AI与大模型:
+  - large language model
+  - llm
+  - foundation model
+  - gpt
+  - transformer
+  - fine-tuning
+  - finetuning
+  - rag
+  - retrieval-augmented
+  - agent
+  - multi-agent
+  - in-context learning
+  - prompt engineering
+  - chain-of-thought
+  - quantization
+  - distillation
+  - multimodal
+  - diffusion model
+  - reinforcement learning from human feedback
+  - rlhf
+  - reasoning
+  - embedding
+  - vector database
+  - attention mechanism
+  - mixture of experts
+  - moe
+  - training efficiency
+  - inference optimization
+  - token
+
+AI安全:
+  - adversarial
+  - backdoor
+  - jailbreak
+  - prompt injection
+  - alignment
+  - data poisoning
+  - model poisoning
+  - federated learning
+  - privacy attack
+  - membership inference
+  - model inversion
+  - model extraction
+  - model stealing
+  - gradient leakage
+  - trojan
+  - hallucination
+  - ai safety
+  - ai security
+  - machine unlearning
+  - differential privacy in ml
+  - trustworthy ai
+  - explainable ai
+  - watermarking
+  - deepfake detection
+
+网络安全与数据安全:
+  - vulnerability
+  - vulnerabilities
+  - malware
+  - ransomware
+  - trojan detection
+  - intrusion detection
+  - zero-day
+  - exploit
+  - phishing
+  - botnet
+  - ddos
+  - zero trust
+  - access control
+  - encryption
+  - homomorphic encryption
+  - differential privacy
+  - anonymous
+  - anonymization
+  - k-anonymity
+  - confidential computing
+  - trusted execution environment
+  - secure enclave
+  - intel sgx
+  - key management
+  - data breach
+  - data leakage
+  - privacy preserving
+  - secure multi-party computation
+  - zero-knowledge
+  - zk-snark
+  - blockchain security
+  - smart contract
+  - network security
+  - firewall
+  - tls
+  - side-channel
+  - supply chain attack

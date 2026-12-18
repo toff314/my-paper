@@ -1,0 +1,456 @@
+{
+  "query": "atomic claim decomposition veracity estimation",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W2759995659",
+      "title": "A thermodynamics-system approach to software resource estimation",
+      "authors": [
+        "Cyril Massey Harry"
+      ],
+      "abstract": "",
+      "venue": "Spiral (Imperial College London)",
+      "publishedAt": "1991-01-01",
+      "url": "http://hdl.handle.net/10044/1/46807",
+      "pdfUrl": "http://hdl.handle.net/10044/1/46807",
+      "citations": 0,
+      "score": 0.1678,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386148379",
+      "title": "Pareto optimal driven automation framework for quantitative microstructure simulation towards spinodal decomposition",
+      "authors": [
+        "Tongdi Zhang",
+        "Jing Zhong",
+        "Lijun Zhang"
+      ],
+      "abstract": "",
+      "venue": "MRS Communications",
+      "publishedAt": "2023-08-15",
+      "url": "https://doi.org/10.1557/s43579-023-00429-z",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.1259,
+      "titleHits": [
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410776821",
+      "title": "Quantifying Truthfulness: A Probabilistic Framework for Atomic Claim-Based Misinformation Detection",
+      "authors": [
+        "Fahim K Sufi",
+        "Musleh Alsulami"
+      ],
+      "abstract": "The increasing sophistication and volume of misinformation on digital platforms necessitate scalable, explainable, and semantically granular fact-checking systems. Existing approaches typically treat claims as indivisible units, overlooking internal contradictions and partial truths, thereby limiting their interpretability and trustworthiness. This paper addresses this gap by proposing a novel probabilistic framework that decomposes complex assertions into semantically atomic claims and computes their veracity through a structured evaluation of source credibility and evidence frequency. Each atomic unit is matched against a curated corpus of 11,928 cyber-related news entries using a binary alignment function, and its truthfulness is quantified via a composite score integrating both source reliability and support density. The framework introduces multiple aggregation strategies—arithmetic and geometric means—to construct claim-level veracity indices, offering both sensitivity and robustness. Empirical evaluation across eight cyber misinformation scenarios—encompassing over 40 atomic claims—demonstrates the system’s effectiveness. The model achieves a Mean Squared Error (MSE) of 0.037, Brier Score of 0.042, and a Spearman rank correlation of 0.88 against expert annotations. When thresholded for binary classification, the system records a Precision of 0.82, Recall of 0.79, and an F1-score of 0.805. The Expected Calibration Error (ECE) of 0.068 further validates the trustworthiness of the score distributions. These results affirm the framework’s ability to deliver interpretable, statistically reliable, and operationally scalable misinformation detection, with implications for automated journalism, governmental monitoring, and AI-based verification platforms.",
+      "venue": "Mathematics",
+      "publishedAt": "2025-05-27",
+      "url": "https://doi.org/10.3390/math13111778",
+      "pdfUrl": "https://www.mdpi.com/2227-7390/13/11/1778/pdf?version=1748340263",
+      "citations": 1,
+      "score": 0.1039,
+      "titleHits": [
+        "atomic",
+        "claim"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411113018",
+      "title": "FIRE: Fact-checking with Iterative Retrieval and Verification",
+      "authors": [
+        "Zhuohan Xie",
+        "Rui Xing",
+        "Yuxia Wang",
+        "Jiahui Geng",
+        "Iqbal Hasan",
+        "Dhruv Sahnan",
+        "Iryna Gurevych",
+        "Preslav Nakov"
+      ],
+      "abstract": "Fact-checking long-form text is challenging, and it is therefore common practice to break it down into multiple atomic claims.The typical approach to fact-checking these atomic claims involves retrieving a fixed number of pieces of evidence, followed by a verification step.However, this method is usually not cost-effective, as it underutilizes the verification model's internal knowledge of the claim and fails to replicate the iterative reasoning process in human search strategies.To address these limitations, we propose FIRE, a novel agent-based framework that integrates evidence retrieval and claim verification in an iterative manner.Specifically, FIRE employs a unified mechanism to decide whether to provide a final answer or generate a subsequent search query, based on its confidence in the current judgment.We compare FIRE with other strong fact-checking frameworks and find that it achieves slightly better performance while reducing large language model (LLM) costs by an average of 7.6 times and search costs by 16.5 times.These results indicate that FIRE holds promise for application in large-scale fact-checking operations.Our code is available at https:// github.com/mbzuai-nlp/fire.git.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.158",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.158.pdf",
+      "citations": 12,
+      "score": 0.0821,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166812253",
+      "title": "ClaimCLAIRE: A Trust-Aware Multi-Component Fact-Checking Agent for Open-World Claims",
+      "authors": [
+        "Xinman Liu",
+        "Mayank Sharma"
+      ],
+      "abstract": "Verifying complex real-world claims against diverse and potentially unreliable open-web sources requires balancing evidence comprehensiveness with rigorous source reliability.Current automated fact-checking approaches often fail to address this holistically, losing contextual dependencies and applying trust signals monolithically at the document level.We introduce ClaimCLAIRE 1 , a multi-component fact-checking agent that integrates four key innovations: (1) iterative component-aware decomposition with exhaustiveness validation, (2) holistic evidence gathering using a ReAct agent that maintains cross-component semantic awareness, (3) trust-modulated retrieval that weights evidence by source credibility to mitigate the influence of misinformation, and (4) adaptive gap-filling to address recall bottlenecks in under-supported sub-claims.Evaluated on the AVeriTeC benchmark, Claim-CLAIRE achieves 84.27% accuracy and a macro-F1 of 0.806.Our systematic ablations demonstrate that while decomposition alone can degrade performance, its integration with trust-aware retrieval and adaptive gap-filling yields a pipeline where component-level verdicts, source trust ratings, and deterministic AND-logic synthesis together support transparent, accountable fact verification.",
+      "venue": "Workshop on Trustworthy NLP (TrustNLP)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.trustnlp-main.6",
+      "pdfUrl": "https://aclanthology.org/2026.trustnlp-main.6.pdf",
+      "citations": 0,
+      "score": 0.0667,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W118273872",
+      "title": "Nitrogen Isotopes in the Measurement of N2-Fixation and the Estimation of Denitrification in the Global Ocean",
+      "authors": [
+        "Richard Dabundo"
+      ],
+      "abstract": "Environmental controls on the isotope effect of denitrification inParacoccus denitrificans and its implications for the global oceanic nitrogen budget",
+      "venue": "OpenCommons - UConn (University of Connecticut)",
+      "publishedAt": "2014-01-01",
+      "url": "https://opencommons.uconn.edu/gs_theses/703",
+      "pdfUrl": "https://opencommons.uconn.edu/gs_theses/703",
+      "citations": 2,
+      "score": 0.0658,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7206174818",
+      "title": "InSight: A Benchmark for Agentic Claim Verification in Interactive Visualizations",
+      "authors": [
+        "Maeve Hutchinson",
+        "S. Huq",
+        "Mohammad Albinhassan",
+        "Radu Jianu",
+        "Aidan Slingsby",
+        "Pranava Madhyastha"
+      ],
+      "abstract": "Vision Language Models have demonstrated remarkable proficiency in interpreting static visual artifacts, but modern data analysis is inherently dynamic, requiring the active interrogation of interactive environments. Existing benchmarks are predominantly constrained to static imagery and one-shot question answering and fail to capture the epistemic demands of this domain, where evidence is frequently occluded, distributed across linked views, or conditionally revealed through user agency. In this paper, we introduce InSight, a benchmark for agentic claim verification over interactive visualizations. The dataset consists of 21,349 claims derived from human-authored analytical narratives and grounded in fully interactive web-based environments. Agents must navigate these environments to determine whether a natural language claim is supported, refuted or not verifiable given the available evidence. Unlike traditional evaluations, InSight treats interaction traces as intrinsic proxies for reasoning, enabling a rigorous audit of how models seek and synthesize visual evidence. We evaluate state-of-the-art models, revealing that interactive verification remains a non-trivial challenge. We release InSight at https://github.com/maevehutch/insight.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.48550/arxiv.2609.01383",
+      "pdfUrl": "https://arxiv.org/pdf/2609.01383",
+      "citations": 0,
+      "score": 0.0636,
+      "titleHits": [
+        "claim"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389520739",
+      "title": "QA-NatVer: Question Answering for Natural Logic-based Fact Verification",
+      "authors": [
+        "Rami Aly",
+        "Marek Strong",
+        "Andreas Vlachos"
+      ],
+      "abstract": "Fact verification systems assess a claim's veracity based on evidence.An important consideration in designing them is faithfulness, i.e. generating explanations that accurately reflect the reasoning of the model.Recent works have focused on natural logic, which operates directly on natural language by capturing the semantic relation of spans between an aligned claim with its evidence via set-theoretic operators.However, these approaches rely on substantial resources for training, which are only available for high-resource languages.To this end, we propose to use question answering to predict natural logic operators, taking advantage of the generalization capabilities of instruction-tuned language models.Thus, we obviate the need for annotated training data while still relying on a deterministic inference system.In a few-shot setting on FEVER, our approach outperforms the best baseline by 4.3 accuracy points, including a state-of-the-art pre-trained seq2seq natural logic system, as well as a state-of-the-art prompt-based classifier.Our system demonstrates its robustness and portability, achieving competitive performance on a counterfactual dataset and surpassing all approaches without further annotation on a Danish verification dataset.A human evaluation indicates that our approach produces more plausible proofs with fewer erroneous natural logic operators than previous natural logic-based systems.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.521",
+      "pdfUrl": "https://aclanthology.org/2023.emnlp-main.521.pdf",
+      "citations": 10,
+      "score": 0.062,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404451269",
+      "title": "Piecing It All Together: Verifying Multi-Hop Multimodal Claims",
+      "authors": [
+        "Wang, Haoran",
+        "Aman Rangapur",
+        "Xiongxiao Xu",
+        "Yueqing Liang",
+        "Haroon Gharwi",
+        "Carl Yang",
+        "Kai Shu"
+      ],
+      "abstract": "Existing claim verification datasets often do not require systems to perform complex reasoning or effectively interpret multimodal evidence. To address this, we introduce a new task: multi-hop multimodal claim verification. This task challenges models to reason over multiple pieces of evidence from diverse sources, including text, images, and tables, and determine whether the combined multimodal evidence supports or refutes a given claim. To study this task, we construct MMCV, a large-scale dataset comprising 16k multi-hop claims paired with multimodal evidence, generated and refined using large language models, with additional input from human feedback. We show that MMCV is challenging even for the latest state-of-the-art multimodal large language models, especially as the number of reasoning hops increases. Additionally, we establish a human performance benchmark on a subset of MMCV. We hope this dataset and its evaluation task will encourage future research in multimodal multi-hop claim verification.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-14",
+      "url": "https://doi.org/10.48550/arxiv.2411.09547",
+      "pdfUrl": "https://arxiv.org/pdf/2411.09547",
+      "citations": 0,
+      "score": 0.0619,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140188261",
+      "title": "Entropy of affine permutations and universality of affine atomic lengths",
+      "authors": [
+        "Nathan Chapelier‐Laget",
+        "Thomas Gerber",
+        "Nicolas Jacon",
+        "Cédric Lecouvey"
+      ],
+      "abstract": "We introduce and study the notion of entropy of affine permutations and prove that it coincides with the atomic length associated with the sum of the fundamental weights for a type $A$ affine root system, as defined by the first two authors. We then establish an analogue of the Granville-Ono theorem by showing that any nonnegative integer can be realised as the entropy of an affine permutation or alternatively, as the size of a core multipartition as introduced by the last two authors. Our proof uses an additive combinatorics theorem due to Hall on difference sets of permutations modulo $n$. More generally, we give a polynomial expression of the atomic length associated with any dominant weight in affine type $A$ and investigate the problem of its universality. Beyond type $A$, we are able to prove that the entropy of affine type $C_n$ permutations is universal when $2n+1$ is prime. This is achieved by establishing an analogue of Hall's theorem for the hyperoctahedral group based on Alon's combinatorial Nullstellensatz. We also propose conjectures generalising the results presented in the paper, each supported by computational evidence. Finally, we show that in any affine classical type, the problem of the universality of the atomic length simplifies in large rank when the weight considered is conveniently adjusted.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-23",
+      "url": "https://doi.org/10.48550/arxiv.2603.22256",
+      "pdfUrl": "https://arxiv.org/pdf/2603.22256",
+      "citations": 0,
+      "score": 0.0585,
+      "titleHits": [
+        "atomic"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409671987",
+      "title": "Scenario-independent Uncertainty Estimation for LLM-based Question Answering via Factor Analysis",
+      "authors": [
+        "Zhihua Wen",
+        "Zhizhao Liu",
+        "Zhiliang Tian",
+        "Shilong Pan",
+        "Zhen Huang",
+        "Dongsheng Li",
+        "Minlie Huang"
+      ],
+      "abstract": "Large language models (LLMs) demonstrate significant potential in various applications; however, they are susceptible to generating hallucinations, which can lead to the spread of online misinformation. Existing studies address hallucination detection by (1) employing reference-based methods that consult external resources for verification or (2) utilizing reference-free methods that mainly estimate answer uncertainty based on LLM's internal states. However, reference-based methods incur significant costs and can be infeasible for obtaining reliable external references. Besides, existing uncertainty estimation (UE) methods often overlook the impact of scenario backgrounds inherited from the query's lexical resources, leading to noise in UE. In almost all real-world applications, users care about the uncertainty concerning semantics or facts instead of the query's scenario information. Therefore, we argue that mitigating scenario-related noise and focusing on semantic information can yield a more desirable UE. In this paper, we introduce a plug-and-play scenario-independent framework to enhance unsupervised UE in LLMs by removing scenario-related noise and focusing on semantic information. This framework is compatible with most existing UE methods, as it leverages only the existing UE methods' outputs. Specifically, we design a scenario-specific sampling to paraphrase queries, maintaining their common semantics while diversifying the scenario distribution. Subsequently, to estimate the contribution of the common semantics, we design a factor analysis (FA) model to disentangle the UE score obtained from the given UE method into a combination of multiple latent factors, which represent the contribution of the common semantics and scenario-related noise. By solving the FA model, we decompose the impact of the most significant factor to approximate the uncertainty caused by the common semantics, thus achieving scenario-independent UE. Extensive experiments and analysis across multiple models and datasets demonstrate the effectiveness of our approach.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2025-04-22",
+      "url": "https://doi.org/10.1145/3696410.3714880",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3696410.3714880",
+      "citations": 0,
+      "score": 0.0359,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2525254816",
+      "title": "Big, Deep, and Smart Data in Scanning Probe Microscopy",
+      "authors": [
+        "Sergei V. Kalinin",
+        "Evgheni Strelcov",
+        "Alex Belianinov",
+        "Suhas Somnath",
+        "Rama Krishnan Vasudevan",
+        "Eric J. Lingerfelt",
+        "Richard K. Archibald",
+        "Chaomei Chen",
+        "Roger B. Proksch",
+        "Nouamane Laanait",
+        "Stephen Jesse"
+      ],
+      "abstract": "Scanning probe microscopy (SPM) techniques have opened the door to nanoscience and nanotechnology by enabling imaging and manipulation of the structure and functionality of matter at nanometer and atomic scales. Here, we analyze the scientific discovery process in SPM by following the information flow from the tip-surface junction, to knowledge adoption by the wider scientific community. We further discuss the challenges and opportunities offered by merging SPM with advanced data mining, visual analytics, and knowledge discovery technologies.",
+      "venue": "ACS Nano",
+      "publishedAt": "2016-09-27",
+      "url": "https://doi.org/10.1021/acsnano.6b04212",
+      "pdfUrl": "",
+      "citations": 135,
+      "score": 0.0279,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4408347326",
+      "title": "Towards Detecting LLMs Hallucination via Markov Chain-based Multi-agent Debate Framework",
+      "authors": [
+        "Xiaoxi Sun",
+        "Jinpeng Li",
+        "Yan Zhong",
+        "Dongyan Zhao",
+        "Rui Yan"
+      ],
+      "abstract": "The advent of large language models has facilitated the development of natural language text generation. It also poses unprecedented challenges, with content hallucination emerging as a significant concern. Existing solutions often involve expensive and complex interventions during the training process. Moreover, some approaches emphasize problem disassembly while neglecting the crucial validation process, leading to performance degradation or limited applications. To overcome these limitations, we propose a Markov Chain-based multi-agent debate verification framework to enhance hallucination detection accuracy in concise claims. Our method integrates the fact-checking process, including claim detection, evidence retrieval, and multi-agent verification. In the verification stage, we deploy multiple agents through flexible Markov Chain-based debates to validate individual claims, ensuring meticulous verification outcomes. Experimental results across three generative tasks demonstrate that our approach achieves significant improvements over baselines.",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "publishedAt": "2025-03-12",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10889448",
+      "pdfUrl": "",
+      "citations": 11,
+      "score": 0.0247,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402922930",
+      "title": "Atomic-scale strain engineering of atomically resolved Pt clusters transcending natural enzymes",
+      "authors": [
+        "Ke Chen",
+        "Guo Li",
+        "Xiaoqun Gong",
+        "Qinjuan Ren",
+        "Junying Wang",
+        "Shuang Zhao",
+        "Ling Liu",
+        "Yuxing Yan",
+        "Qingshan Liu",
+        "Yang Cao",
+        "Yaoyao Ren",
+        "Qiong Qin",
+        "Xin Qi",
+        "Shu‐Lin Liu",
+        "Peiyu Yao",
+        "Bo Zhang",
+        "Jingkai Yang",
+        "Ruoli Zhao",
+        "Yuan Li",
+        "Ran Luo",
+        "Yikai Fu",
+        "Yonghui Li",
+        "Wei Long",
+        "Shu Hua Zhang",
+        "Haitao Dai",
+        "Changlong Liu",
+        "Jianning Zhang",
+        "Jin Keun Chang",
+        "Xiaoyu Mu",
+        "Xiaodong Zhang"
+      ],
+      "abstract": "Strain engineering plays an important role in tuning electronic structure and improving catalytic capability of biocatalyst, but it is still challenging to modify the atomic-scale strain for specific enzyme-like reactions. Here, we systematically design Pt single atom (Pt1), several Pt atoms (Ptn) and atomically-resolved Pt clusters (Ptc) on PdAu biocatalysts to investigate the correlation between atomic strain and enzyme-like catalytic activity by experimental technology and in-depth Density Functional Theory calculations. It is found that Ptc on PdAu (Ptc-PA) with reasonable atomic strain upshifts the d-band center and exposes high potential surface, indicating the sufficient active sites to achieve superior biocatalytic performances. Besides, the Pd shell and Au core serve as storage layers providing abundant energetic charge carriers. The Ptc-PA exhibits a prominent peroxidase (POD)-like activity with the catalytic efficiency (Kcat/Km) of 1.50 × 109 mM−1 min−1, about four orders of magnitude higher than natural horseradish peroxidase (HRP), while catalase (CAT)-like and superoxide dismutase (SOD)-like activities of Ptc-PA are also comparable to those of natural enzymes. Biological experiments demonstrate that the detection limit of the Ptc-PA-based catalytic detection system exceeds that of visual inspection by 132-fold in clinical cancer diagnosis. Besides, Ptc-PA can reduce multi-organ acute inflammatory damage and mitigate oxidative stress disorder. Strain engineering is promising for improving catalytic capability of biocatalysts, but it is challenging to modify the atomic-scale strain for specific enzyme-like reactions. Here, the authors report the biocatalysts with atomically-resolved Pt clusters laminated on PdAu nanocrystals and show that the tensile strains contribute to the enzyme-like activities greater than that of natural enzymes.",
+      "venue": "Nature Communications",
+      "publishedAt": "2024-09-27",
+      "url": "https://doi.org/10.1038/s41467-024-52684-w",
+      "pdfUrl": "https://www.nature.com/articles/s41467-024-52684-w.pdf",
+      "citations": 36,
+      "score": 0.0241,
+      "titleHits": [
+        "atomic"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399523518",
+      "title": "Highly efficient piezocatalytic composite with chitosan biopolymeric membranes and bismuth ferrite nanoparticles for dye decomposition and pathogenic S. aureus bacteria killing",
+      "authors": [
+        "Yunhong Liu",
+        "Jhilik Roy",
+        "Shubham Roy",
+        "Nur Amin Hoque",
+        "Bing Guo"
+      ],
+      "abstract": "Untreated wastewater harbors dangerous pathogens, chemicals, and pollutants, posing grave public health threats. Nowadays, there is a rising demand for eco-friendly technologies for wastewater treatment. Recently, piezoelectric materials-based wastewater treatment technology has captured considerable interest among researchers because of its noninvasiveness and rapidity. Herein, a highly efficient piezoelectric composite material is designed with chitosan-incorporated bismuth ferrite (BFO) nanocrystals, to decompose pollutants and ablate bacteria in wastewater. On one hand, piezoelectric BFO has shown exclusive piezo-coefficient for ultrasound-mediated reactive oxygen species (ROS) production. On the other hand, chitosan depicts its biocompatible nature, which not only promotes cellular adhesion but also significantly elevates the ROS production capabilities of BFO under ultrasound. The synergistic effect of these two piezoelectric units in one composite entity shows an improved ROS production, eradicating ∼87.8% of Rhodamine B within 80 min under soft ultrasound treatment (rate constant, k ≈ 0.02866 min −1 ). After performing the scavenger experiment, it has been found that hydroxyl radicals are the dominating factor in this case. Further, the reusability of the composite piezocatalyst is confirmed through multiple cycles (five times) of the same experiment. The high polarizability of the composite material facilitates the generation of piezoelectric power through finger tapping (∼12.05 V), producing substantial instantaneous piezo-voltage. Moreover, the sample exhibits remarkable antibacterial activity, with nearly 99% bacterial eradication within 30 min. This indicates a significant advancement in utilizing biopolymeric composites incorporated with BFO for fabricating versatile devices with multidimensional applications.",
+      "venue": "Frontiers in Chemistry",
+      "publishedAt": "2024-06-06",
+      "url": "https://doi.org/10.3389/fchem.2024.1420040",
+      "pdfUrl": "",
+      "citations": 18,
+      "score": 0.0228,
+      "titleHits": [
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409535813",
+      "title": "Spectroscopic Techniques Application for Wine and Wine Byproduct Authentication",
+      "authors": [
+        "Teresa Pinto",
+        "Fernanda Cosme",
+        "Elisete Correia",
+        "Alice Vilela"
+      ],
+      "abstract": "The growing concern regarding the authenticity of wine and wine byproducts, particularly in terms of their origin and grape varieties, is of great importance to both consumers and the wine industry. Verifying the accuracy of information presented on labels is crucial for this sector, as regulatory frameworks strictly govern the veracity of claims made to consumers. This concern has driven the development and application of innovative analytical methods, such as spectroscopic techniques, which utilize different wavelengths of the electromagnetic spectrum, including the visible (Vis), ultraviolet (UV), and infrared (IR) regions. This review aims to highlight the importance of understanding a wine’s unique fingerprint. To achieve this, it will explore various analytical methods used to verify the authenticity of consumer information, assess the composition of grapes and wine, and discuss the statistical techniques employed to extract valuable insights from the resulting datasets.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2025-04-17",
+      "url": "https://doi.org/10.3390/app15084457",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/15/8/4457/pdf?version=1744949753",
+      "citations": 10,
+      "score": 0.0212,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7206151230",
+      "title": "CoVer: Conflict-Aware Claim Verification",
+      "authors": [
+        "Shuning Zhang",
+        "Dai Shi",
+        "Bohao Chu",
+        "Hui Wang",
+        "Yuwei Chuai",
+        "Yifan Wang",
+        "Jingruo Chen",
+        "Simin Li",
+        "Xin Yi",
+        "Hewu Li"
+      ],
+      "abstract": "Social media fact-checking has long been challenged by evidence-level and aggregation-level conflicts, where erroneous evidence mimics authoritative news sources. To capture this challenge and support conflict verification tasks, we present ContraNote, a large-scale real-world dataset curated from X's Community Notes system. It includes 33,686 posts for evaluating evidence-level conflict resolution, and 54,474 instances for evaluating aggregation-level prioritization. Additionally, we propose CoVer, a factual adjudication framework with three-stage pipelines: evidence schema normalization, factual consensus and support verification. This prioritizes evidence over noise to prevent it from compromising the final verdict. Technical evaluations show that CoVer achieves strong performance compared with state-of-the-art baselines across ContraNote (86.0% Acc., 68.0% mac. F1, 64.5 bal. Acc. on Conflict; and 88.5% Acc., 88.5 mac. F1 and 89.2 bal. Acc. on Prioritization), CONFACT-HumC (88.4% Acc.) and CONFACT-ModC (89.4% Acc.).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.48550/arxiv.2609.00508",
+      "pdfUrl": "https://arxiv.org/pdf/2609.00508",
+      "citations": 0,
+      "score": 0.0205,
+      "titleHits": [
+        "claim"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417307965",
+      "title": "Fact-Augmented Lookahead Planning for LLM Agents",
+      "authors": [
+        "Samuel Holt",
+        "Max Ruiz Luyten",
+        "Pouplin, Thomas",
+        "Mihaela van der Schaar"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly capable, but LLM agents still struggle to plan effectively in interactive, partially observable, long-horizon environments when search is unguided or recent history is insufficient. We introduce LWM-Planner, a fact-augmented lookahead planning framework that improves agent behavior purely through in-context learning. After each episode, the agent extracts task-critical atomic facts from its trajectories, validates candidates with a lightweight predictive-consistency filter (and optionally compresses them), and uses the resulting fact set to condition action proposal, single-step latent world-model simulation, and state-value estimation. Planning then proceeds via recursive, depth-limited lookahead over candidate trajectories conditioned on the accumulated facts and recent history, enabling online improvement without parameter updates. We provide abstraction-style motivation: treating facts as reducing state aliasing (proxy $ε_{\\mathrm{sim}}$) and fact-conditioned simulation as lowering one-step error (proxy $δ_{\\mathrm{model}}$), without claiming formal guarantees. Empirically, on text FrozenLake variants, CrafterMini, and ALFWorld, the approach improves cumulative return over ReAct/Reflexion and search-only baselines, suggesting that additional test-time search is most useful when grounded by compact, experience-derived facts.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-10",
+      "url": "https://doi.org/10.48550/arxiv.2506.09171",
+      "pdfUrl": "https://arxiv.org/pdf/2506.09171",
+      "citations": 0,
+      "score": 0.0183,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404310796",
+      "title": "LoGU: Long-form Generation with Uncertainty Expressions",
+      "authors": [
+        "Ruihan Yang",
+        "Caiqi Zhang",
+        "Zhisong Zhang",
+        "Xinting Huang",
+        "Sen Yang",
+        "Nigel Collier",
+        "Yu, Dong",
+        "Deqing Yang"
+      ],
+      "abstract": "While Large Language Models (LLMs) demonstrate impressive capabilities, they still struggle with generating factually incorrect content (i.e., hallucinations). A promising approach to mitigate this issue is enabling models to express uncertainty when unsure. Previous research on uncertainty modeling has primarily focused on short-form QA, but realworld applications often require much longer responses. In this work, we introduce the task of Long-form Generation with Uncertainty(LoGU). We identify two key challenges: Uncertainty Suppression, where models hesitate to express uncertainty, and Uncertainty Misalignment, where models convey uncertainty inaccurately. To tackle these challenges, we propose a refinement-based data collection framework and a two-stage training pipeline. Our framework adopts a divide-and-conquer strategy, refining uncertainty based on atomic claims. The collected data are then used in training through supervised fine-tuning (SFT) and direct preference optimization (DPO) to enhance uncertainty expression. Extensive experiments on three long-form instruction following datasets show that our method significantly improves accuracy, reduces hallucinations, and maintains the comprehensiveness of responses.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-10-18",
+      "url": "https://doi.org/10.48550/arxiv.2410.14309",
+      "pdfUrl": "https://arxiv.org/pdf/2410.14309",
+      "citations": 0,
+      "score": 0.0169,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4289323723",
+      "title": "Fact Checking with Insufficient Evidence",
+      "authors": [
+        "Pepa Atanasova",
+        "Jakob Grue Simonsen",
+        "Christina Lioma",
+        "Isabelle Augenstein"
+      ],
+      "abstract": "Abstract Automating the fact checking (FC) process relies on information obtained from external sources. In this work, we posit that it is crucial for FC models to make veracity predictions only when there is sufficient evidence and otherwise indicate when it is not enough. To this end, we are the first to study what information FC models consider sufficient by introducing a novel task and advancing it with three main contributions. First, we conduct an in-depth empirical analysis of the task with a new fluency-preserving method for omitting information from the evidence at the constituent and sentence level. We identify when models consider the remaining evidence (in)sufficient for FC, based on three trained models with different Transformer architectures and three FC datasets. Second, we ask annotators whether the omitted evidence was important for FC, resulting in a novel diagnostic dataset, SufficientFacts1, for FC with omitted evidence. We find that models are least successful in detecting missing evidence when adverbial modifiers are omitted (21% accuracy), whereas it is easiest for omitted date modifiers (63% accuracy). Finally, we propose a novel data augmentation strategy for contrastive self-learning of missing evidence by employing the proposed omission method combined with tri-training. It improves performance for Evidence Sufficiency Prediction by up to 17.8 F1 score, which in turn improves FC performance by up to 2.6 F1 score.",
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "publishedAt": "2022-01-01",
+      "url": "https://doi.org/10.1162/tacl_a_00486",
+      "pdfUrl": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00486/2037141/tacl_a_00486.pdf",
+      "citations": 21,
+      "score": 0.0163,
+      "titleHits": []
+    }
+  ]
+}

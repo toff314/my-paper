@@ -1,0 +1,448 @@
+{
+  "query": "anchor text based retrieval web document ranking",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W1644717689",
+      "title": "Venue Recommendation and Web Search Based on Anchor Text",
+      "authors": [
+        "Seyyed Hadi Hashemi",
+        "Jaap Kamps",
+        "Voorhees, E.M.",
+        "Ellis, A."
+      ],
+      "abstract": "This paper presents the University of Amsterdam's participation in TREC 2014.For the Contextual Suggestion Track, we experimented with the use of anchor text representations in the language modeling framework, and base our runs either on full ClueWeb12 or the subset of touristic aggregators (e.g., tripadvisor) provided by the organizers of the track.We also look at the effectiveness of priors (in particular, PageRank) and ways of formulating the query based on the context.Our main finding is that the anchor text representation is effective for retrieving candidate attractions, and performs better than a standard document text index.A linear combination of both anchor and document text leads to further improvement.For the Web Track, we continued our experiment with the fusion of anchor text relative to the text-based baseline run.Our main finding is, again, that the combination of anchor and document text leads to improvement, and we demonstrate how the fusion weight can be used as a handle to tune the amount of risk acceptable for the risk sensitive evaluation.",
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "publishedAt": "2014-01-01",
+      "url": "https://handle.uba.uva.nl/personal/pure/en/publications/venue-recommendation-and-web-search-based-on-anchor-text(2e420a40-8c66-4289-9c80-87a723a16a75).html",
+      "pdfUrl": "https://pure.uva.nl/ws/files/61226183/pro_UAmsterdam_cs_web.pdf",
+      "citations": 7,
+      "score": 0.3844,
+      "titleHits": [
+        "anchor",
+        "text",
+        "based",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2119875355",
+      "title": "Result diversity and entity ranking experiments: anchors, links, text and Wikipedia",
+      "authors": [
+        "Rianne Kaptein",
+        "Marijn Koolen",
+        "Jaap Kamps"
+      ],
+      "abstract": "In this paper, we document our efforts in participating to the TREC 2009 Entity Ranking and Web Tracks. We had multiple aims: For the Web Track’s Adhoc task we experiment with document text and anchor text representation, and the use of the link structure. For the Web Track’s Diversity task we experiment with using a top down sliding window that, given the top ranked documents, chooses as the next ranked document the one that has the most unique terms or links. We test our sliding window method on a standard document text index and an index of propagated anchor texts. We also experiment with extreme query expansions by taking the top n results of the initial ranking as multi-faceted aspects of the topic to construct n relevance models to obtain n sets of results. A final diverse set of results is obtained by merging the n results lists. For the Entity Ranking Track, we also explore the effectiveness of the anchor text representation, look at the co-citation graph, and experiment with using Wikipedia as a pivot. Our main findings can be summarized as follows: Anchor text is very effective for diversity. It gives high early precision and the results cover more relevant sub-topics than the document text index. Our baseline runs have low diversity, which limits the possible impact of the sliding window approach. New link information seems more effective for diversifying text-based search results than the amount of unique terms added by a document. In the entity ranking task, anchor text finds few primary pages , but it does retrieve a large number of relevant pages. Using Wikipedia as a pivot results in large gains of P10 and NDCG when only primary pages are considered. Although the links between the Wikipedia entities and pages in the Clueweb collection are sparse, the precision of the existing links is very high.",
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "publishedAt": "2010-01-01",
+      "url": "https://handle.uba.uva.nl/personal/pure/en/publications/result-diversity-and-entity-ranking-experiments-anchors-links-text-and-wikipedia(4ba83d03-e072-4496-9a03-ec49f0bac947).html",
+      "pdfUrl": "http://trec.nist.gov/pubs/trec18/papers/uamsterdam-kamps.ENT.WEB.pdf",
+      "citations": 22,
+      "score": 0.2902,
+      "titleHits": [
+        "text",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W234982330",
+      "title": "Web Searching Using Term Entropy on Virtual Document and Query Independent Importance in NTCIR-4 Web Task",
+      "authors": [
+        "Xu Xinghui",
+        "Kyoji Umemura"
+      ],
+      "abstract": "In this paper, we report our experiments on the NTCIR-4 Web Task. We submit results for the information retrieval task. Our goal is to evaluate the effectiveness of some important Web search functions, such as anchor text and link analysis, as well as explore the impact of combining link and content information. The distinguished characteristic of our experiment system lies in: 1. Constructing the virtual document collections of Web pages based on DOM tree structure. 2. Introducing query term weighting through term entropy in virtual document collection space into general Okapi model for relevance ranking function.",
+      "venue": "Computer science Information retrieval",
+      "publishedAt": "2004-01-01",
+      "url": "https://research.nii.ac.jp/ntcir/ntcir-ws4/NTCIR4-WN/WEB/NTCIR4WN-WEB-XuY.pdf",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2424,
+      "titleHits": [
+        "web",
+        "document"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1592943434",
+      "title": "Analysing anchor links to enhance the web snippet clustering technique",
+      "authors": [
+        "Fatma A. Omara",
+        "Mohammed Amoon",
+        "Nawal Ahmed El-Fishawy",
+        "S. El-kazaz"
+      ],
+      "abstract": "New generations of Search Engines aim to focus on user's needs rather than user's queries. This means personalization of the returned results to suit the user needs and expectations. In this paper, we believe that in order to enhance the personalization process, we have to enhance the data that used as an input to the personalization algorithm. According to this work, we will analyze the web structure (anchor text) to group all anchors refers to each search results and use it to enhance the search results returned search engines and then enhance the total personalization technique. In this paper, we introduce a comparative study between clustering search results using snippets returned from search engines and clustering search results using enriched snippet. The enriched snippet is a collection of the returned snippet and a very precise description of the original page of this snippet called the anchor text ofthat page. The summation of the enriched snippet and the anchor text will be called enriched snippet. Anchor text is used in a web page to point to a related document/picture/media application. Many existing approaches are based on the use of anchor-text contained in the anchor tag and analyze them to get out the information about an associated web page. In the information retrieval field, many search engines analyze the anchor text and use it as a main factor in its ranking algorithm. It is known that anchor text is the most important factor in Google ranking algorithm. In this paper, we show that these enriched snippets are powerful than the normal snippet and theses enriched snippets give higher precision to the resulted clusters.",
+      "venue": "International Conference on Informatics and Systems",
+      "publishedAt": "2012-01-01",
+      "url": "http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.ieee-000006236574",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.2348,
+      "titleHits": [
+        "anchor",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1878118535",
+      "title": "Using anchor text, spam filtering and Wikipedia for web search and entity ranking",
+      "authors": [
+        "Jaap Kamps",
+        "Rianne Kaptein",
+        "Marijn Koolen"
+      ],
+      "abstract": "In this paper, we document our efforts in participating to the TREC 2010 Entity Ranking and Web Tracks. We had multiple aims: For the Web Track we wanted to compare the effectiveness of anchor text of the category A and B collections and the impact of global document quality measures such as PageRank and spam scores. We find that documents in ClueWeb09 category B have a higher probability of being retrieved than other documents in category A. In ClueWeb09 category B, spam is mainly an issue for full-text retrieval. Anchor text suffers little from spam. Spam scores can be used to filter spam but also to find key resources. Documents that are least likely to be spam tend to be high-quality results. For the Entity Ranking Track, we use Wikipedia as a pivot to find relevant entities on the Web. Using category information to retrieve entities within Wikipedia leads to large improvements. Although we achieve large improvements over our baseline run that does not use category information, our best scores are still weak. Following the external links on Wikipedia pages to find the homepages of the entities in the ClueWeb collection, works better than searching an anchor text index, and combining the external links with searching an anchor text index.",
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "publishedAt": "2010-01-01",
+      "url": "https://dare.uva.nl/personal/pure/en/publications/using-anchor-text-spam-filtering-and-wikipedia-for-web-search-and-entity-ranking(e6e21939-73a4-4529-b02b-3a6d3819cb0f).html",
+      "pdfUrl": "",
+      "citations": 15,
+      "score": 0.2332,
+      "titleHits": [
+        "anchor",
+        "text",
+        "web",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1988824403",
+      "title": "Incorporating web browsing activities into anchor texts for web search",
+      "authors": [
+        "Bo Ru Zhou",
+        "Yiqun Liu",
+        "Min Zhang",
+        "Yijiang Jin",
+        "Shaoping Ma"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2010-11-27",
+      "url": "https://doi.org/10.1007/s10791-010-9151-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-010-9151-7.pdf",
+      "citations": 5,
+      "score": 0.2274,
+      "titleHits": [
+        "anchor",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2057872229",
+      "title": "Ontology based Similarity Measure in Document Ranking",
+      "authors": [
+        "U. K. Sridevi",
+        "N. Nagaveni"
+      ],
+      "abstract": "This paper presents a methodology for the ontology based semantic annotation of web pages with annotation weighting scheme that takes advantage of the different relevance of structured document fields.The retrieval model is based on the importance factors of the structural elements, which are used to re-rank the documents retrieval by the ontology based distance measure.The relevance concept similarity are combined with the annotation-weighting scheme to improve the relevance measures.The proposed method has been evaluated on USGS Science directory collection.Preliminary experiments results show that our method may generate relevant document in the top rank.",
+      "venue": "International Journal of Computer Applications",
+      "publishedAt": "2010-02-25",
+      "url": "https://doi.org/10.5120/469-774",
+      "pdfUrl": "https://doi.org/10.5120/469-774",
+      "citations": 7,
+      "score": 0.2263,
+      "titleHits": [
+        "based",
+        "document",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2105008421",
+      "title": "Multi-style language model for web scale information retrieval",
+      "authors": [
+        "Kuansan Wang",
+        "Xiaolong Li",
+        "Jianfeng Gao"
+      ],
+      "abstract": "Web documents are typically associated with many text streams, including the body, the title and the URL that are determined by the authors, and the anchor text or search queries used by others to refer to the documents. Through a systematic large scale analysis on their cross entropy, we show that these text streams appear to be composed in different language styles, and hence warrant respective language models to properly describe their properties. We propose a language modeling approach to Web document retrieval in which each document is characterized by a mixture model with components corresponding to the various text streams associated with the document. Immediate issues for such a mixture model arise as all the text streams are not always present for the documents, and they do not share the same lexicon, making it challenging to properly combine the statistics from the mixture components. To address these issues, we introduce an 'open-vocabulary' smoothing technique so that all the component language models have the same cardinality and their scores can simply be linearly combined. To ensure that the approach can cope with Web scale applications, the model training algorithm is designed to require no labeled data and can be fully automated with few heuristics and no empirical parameter tunings. The evaluation on Web document ranking tasks shows that the component language models indeed have varying degrees of capabilities as predicted by the cross-entropy analysis, and the combined mixture model outperforms the state-of-the-art BM25F based system.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2010-07-19",
+      "url": "https://doi.org/10.1145/1835449.1835528",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.199,
+      "titleHits": [
+        "retrieval",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2130912141",
+      "title": "Taggers versus Linkers: Comparing Tags and Anchor Text of Web Pages",
+      "authors": [
+        "Yiming Liu",
+        "R. Kumar R. Kumar",
+        "Kevin Lim"
+      ],
+      "abstract": "The Web is home to information services that generate vast quantities of content. This presents a tremendous challenge for services that organize this content and facilitate efficient and relevant retrieval. Tagging is one way to organize this information. Tags are short, user-selected keywords and phrases applied to a Web resource, which can serve as concise semantic descriptions of that resource. Hyperlink anchor text appears to serve similar purposes — namely, as user-generated, concise resource descriptions, useful for navigation and search. In this paper, various aspects of tags and anchors are compared using qualitative characterization, textual properties and usage metrics. We aim to validate perceptions of similarity between these two types of metadata, and to assess the possibility of improving current tag recommendation systems using anchor text. The properties of general level and specific tags are studied and observations are made about how user-generated categorization systems could emerge. A window-based method is used to discover when tags and anchor terms pertain to subtopics within a given document, or to the document as a whole.",
+      "venue": "eScholarship (California Digital Library)",
+      "publishedAt": "2008-04-01",
+      "url": "https://escholarship.org/uc/item/8b40q59k",
+      "pdfUrl": "https://escholarship.org/uc/item/8b40q59k",
+      "citations": 2,
+      "score": 0.1795,
+      "titleHits": [
+        "anchor",
+        "text",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3092952717",
+      "title": "Pretrained Transformers for Text Ranking: BERT and Beyond",
+      "authors": [
+        "Jimmy Lin",
+        "Rodrigo Frassetto Nogueira",
+        "Andrew Yates"
+      ],
+      "abstract": "The goal of text ranking is to generate an ordered list of texts retrieved from a corpus in response to a query. Although the most common formulation of text ranking is search, instances of the task can also be found in many natural language processing applications. This survey provides an overview of text ranking with neural network architectures known as transformers, of which BERT is the best-known example. The combination of transformers and self-supervised pretraining has been responsible for a paradigm shift in natural language processing (NLP), information retrieval (IR), and beyond. In this survey, we provide a synthesis of existing work as a single point of entry for practitioners who wish to gain a better understanding of how to apply transformers to text ranking problems and researchers who wish to pursue work in this area. We cover a wide range of modern techniques, grouped into two high-level categories: transformer models that perform reranking in multi-stage architectures and dense retrieval techniques that perform ranking directly. There are two themes that pervade our survey: techniques for handling long documents, beyond typical sentence-by-sentence processing in NLP, and techniques for addressing the tradeoff between effectiveness (i.e., result quality) and efficiency (e.g., query latency, model and index size). Although transformer architectures and pretraining techniques are recent innovations, many aspects of how they are applied to text ranking are relatively well understood and represent mature techniques. However, there remain many open research questions, and thus in addition to laying out the foundations of pretrained transformers for text ranking, this survey also attempts to prognosticate where the field is heading.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2020-10-13",
+      "url": "https://doi.org/10.48550/arxiv.2010.06467",
+      "pdfUrl": "https://arxiv.org/pdf/2010.06467",
+      "citations": 101,
+      "score": 0.1701,
+      "titleHits": [
+        "text",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3170841641",
+      "title": "Pre-trained Language Model based Ranking in Baidu Search",
+      "authors": [
+        "Lixin Zou",
+        "Shengqiang Zhang",
+        "Hengyi Cai",
+        "Dehong Ma",
+        "Suqi Cheng",
+        "Shuaiqiang Wang",
+        "Daiting Shi",
+        "Zhicong Cheng",
+        "Dawei Yin"
+      ],
+      "abstract": "As the heart of a search engine, the ranking system plays a crucial role in satisfying users' information demands. More recently, neural rankers fine-tuned from pre-trained language models (PLMs) establish state-of-the-art ranking effectiveness. However, it is nontrivial to directly apply these PLM-based rankers to the large-scale web search system due to the following challenging issues: (1) the prohibitively expensive computations of massive neural PLMs, especially for long texts in the web document, prohibit their deployments in an online ranking system that demands extremely low latency; (2) the discrepancy between existing ranking-agnostic pre-training objectives and the ad-hoc retrieval scenarios that demand comprehensive relevance modeling is another main barrier for improving the online ranking system; (3) a real-world search engine typically involves a committee of ranking components, and thus the compatibility of the individually fine-tuned ranking model is critical for a cooperative ranking system. In this work, we contribute a series of successfully applied techniques in tackling these exposed issues when deploying the state-of-the-art Chinese pre-trained language model, i.e., ERNIE, in the online search engine system. We first articulate a novel practice to cost-efficiently summarize the web document and contextualize the resultant summary content with the query using a cheap yet powerful Pyramid-ERNIE architecture. Then we endow an innovative paradigm to finely exploit the large-scale noisy and biased post-click behavioral data for relevance-oriented pre-training. We also propose a human-anchored fine-tuning strategy tailored for the online ranking system, aiming to stabilize the ranking signals across various online components. Extensive offline and online experimental results show that the proposed techniques significantly boost the search engine's performance.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2021-08-12",
+      "url": "https://doi.org/10.1145/3447548.3467147",
+      "pdfUrl": "",
+      "citations": 57,
+      "score": 0.1604,
+      "titleHits": [
+        "based",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389921502",
+      "title": "Dense Text Retrieval Based on Pretrained Language Models: A Survey",
+      "authors": [
+        "Wayne Xin Zhao",
+        "Jing Liu",
+        "Ruiyang Ren",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Text retrieval is a long-standing research topic on information seeking, where a system is required to return relevant information resources to user’s queries in natural language. From heuristic-based retrieval methods to learning-based ranking functions, the underlying retrieval models have been continually evolved with the ever-lasting technical innovation. To design effective retrieval models, a key point lies in how to learn text representations and model the relevance matching. The recent success of pretrained language models (PLM) sheds light on developing more capable text-retrieval approaches by leveraging the excellent modeling capacity of PLMs. With powerful PLMs, we can effectively learn the semantic representations of queries and texts in the latent representation space, and further construct the semantic matching function between the dense vectors for relevance modeling. Such a retrieval approach is called dense retrieval , since it employs dense vectors to represent the texts. Considering the rapid progress on dense retrieval, this survey systematically reviews the recent progress on PLM-based dense retrieval. Different from previous surveys on dense retrieval, we take a new perspective to organize the related studies by four major aspects, including architecture, training, indexing and integration, and thoroughly summarize the mainstream techniques for each aspect. We extensively collect the recent advances on this topic, and include 300+ reference papers. To support our survey, we create a website for providing useful resources, and release a code repository for dense retrieval. This survey aims to provide a comprehensive, practical reference focused on the major progress for dense text retrieval.",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2023-12-18",
+      "url": "https://doi.org/10.1145/3637870",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3637870",
+      "citations": 211,
+      "score": 0.1273,
+      "titleHits": [
+        "text",
+        "based",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1591377317",
+      "title": "Boosting Web Retrieval Through Query Operations",
+      "authors": [
+        "Gilad Mishne",
+        "Maarten de Rijke"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2005-01-01",
+      "url": "https://doi.org/10.1007/978-3-540-31865-1_36",
+      "pdfUrl": "",
+      "citations": 75,
+      "score": 0.124,
+      "titleHits": [
+        "retrieval",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4232354930",
+      "title": "Document Ranking of Web Document Retrieval Systems",
+      "authors": [
+        "Dong-Un An",
+        "In-Ho Kang"
+      ],
+      "abstract": "인터넷의 발달로 인해 웹에서 얻을 수 있는 정보의 종류와 수는 급진적으로 증가하고 있다. 기존의 문서 위주의 구성에서 멀티미디어 서비스, 쇼핑몰 등 종류와 매체에 있어서 다양한 변화를 보이고 있다. 이에 따라 사용자가 요구하는 정보의 단위는 문서 뿐만 아니라, 사이트 그리고 서비스 단위로 확장되고 있다. 웹 환경에서 사용자의 정보 요구를 보면 크게 세가지로 볼 수 있다. 첫째는 원하는 정보를 설명하는 혹은 정보와 관련된 문서를 찾는 내용검색, 둘째는 사용자가 관심 있어 하는 개인이나 단체의 사이트 입구를 찾는 사이트 검색, 셋째는 사용자가 관심 있어 하는 서비스를 제공하는 웹 페이지를 찾는 서비스 검색을 들 수 있다. 본 논문에서는 이러한 사용자의 정보 요구 목적에 따라서 문서 순위화가 달라져야 함을 보인다. 지금까지 정보 검색에서 언급된 내용 정보, 링크 정보 그리고 URL 정보의 유용함을 사용자의 정보 요구 형태에 따라서 분류한다. 내용 검색에서는 내용 정보가 유용한 반면 링크 정보와 URL 정보를 결합할 경우 성능의 저하를 초래했다. 반면 사이트 검색에서는 내용 정보만 쓰는 것 보다는 링크 정보와 URL 정보를 결합할 경우 성능의 향상을 얻을 수 있었다. The Web is rich with various sources of information. It contains the contents of documents, multimedia data, shopping materials and so on. Due to the massive and heterogeneous web document collections, users want to find various types of target pages. We can classify user queries as three categories according to users'intent, content search, the site search, and the service search. In this paper, we present that different strategies are needed to meet the need of a user. Also we show the properties of content information, link information and URL information according to the class of a user query. In the content search, content information showed the good result. However, we lost the performance by combining link information and URL information. In the site search, we could increase the performance by combining link information and URL information.",
+      "venue": "Journal of Information Management",
+      "publishedAt": "2003-06-30",
+      "url": "https://doi.org/10.1633/jim.2003.34.2.055",
+      "pdfUrl": "http://koreascience.or.kr:80/article/JAKO200304439171812.pdf",
+      "citations": 0,
+      "score": 0.108,
+      "titleHits": [
+        "retrieval",
+        "web",
+        "document",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2284884870",
+      "title": "A Comparative Study Of Page Ranking Algorithms For Information Retrieval",
+      "authors": [
+        "Ashutosh Kumar Singh",
+        "Ravi Kumar P"
+      ],
+      "abstract": "This paper gives an introduction to Web mining, then describes Web Structure mining in detail, and explores the data structure used by the Web. This paper also explores different Page Rank algorithms and compare those algorithms used for Information Retrieval. In Web Mining, the basics of Web mining and the Web mining categories are explained. Different Page Rank based algorithms like PageRank (PR), WPR (Weighted PageRank), HITS (Hyperlink-Induced Topic Search), DistanceRank and DirichletRank algorithms are discussed and compared. PageRanks are calculated for PageRank and Weighted PageRank algorithms for a given hyperlink structure. Simulation Program is developed for PageRank algorithm because PageRank is the only ranking algorithm implemented in the search engine (Google). The outputs are shown in a table and chart format.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2009-04-20",
+      "url": "https://doi.org/10.5281/zenodo.1058594",
+      "pdfUrl": "",
+      "citations": 32,
+      "score": 0.0967,
+      "titleHits": [
+        "retrieval",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1516228069",
+      "title": "Heuristic ranking and diversification of web documents",
+      "authors": [
+        "Jiyuan He",
+        "Krisztian Balog",
+        "Katja Hofmann",
+        "Edgar Meij",
+        "Maarten de Rijke",
+        "Manos Tsagkias",
+        "Wouter Weerkamp"
+      ],
+      "abstract": "We describe the participation of the University of Amsterdam’s Intelligent Systems Lab in the web track at TREC 2009. We participated in the adhoc and diversity task. We find that spam is an important issue in the ad hoc task and that Wikipedia-based heuristic optimization approaches help to boost the retrieval performance, which is assumed to potentially reduce spam in the top ranked results. As for the diversity task, we explored different methods. Clustering and a topic model-based approach have a similar performance and both are relatively better than a query log based approach.",
+      "venue": "Data Archiving and Networked Services (DANS)",
+      "publishedAt": "2010-01-01",
+      "url": "https://dare.uva.nl/personal/pure/en/publications/heuristic-ranking-and-diversification-of-web-documents(5841444f-36e7-49d5-b568-aefec11d7419).html",
+      "pdfUrl": "https://dare.uva.nl/personal/pure/en/publications/heuristic-ranking-and-diversification-of-web-documents(5841444f-36e7-49d5-b568-aefec11d7419).html",
+      "citations": 11,
+      "score": 0.0951,
+      "titleHits": [
+        "web",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2792952625",
+      "title": "The fourteenth text retrieval conference TREC 2005",
+      "authors": [
+        "Ellen M. Voorhees",
+        "Lori P Buckland"
+      ],
+      "abstract": "TREC 2005, held in Gaithersburg, Maryland",
+      "venue": "Computer science Information retrieval",
+      "publishedAt": "2006-01-01",
+      "url": "https://doi.org/10.6028/nist.sp.500-266",
+      "pdfUrl": "https://doi.org/10.6028/nist.sp.500-266",
+      "citations": 66,
+      "score": 0.0863,
+      "titleHits": [
+        "text",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3014066870",
+      "title": "Temporal models for mining, ranking and recommendation in the Web",
+      "authors": [
+        "Nguyen Hoang Tu"
+      ],
+      "abstract": "Due to their first-hand, diverse and evolution-aware reflection of nearly all areas of life, heterogeneous temporal datasets i.e., the Web, collaborative knowledge bases and social networks have been emerged as gold-mines for content analytics of many sorts. In those collections, time plays an essential role in many crucial information retrieval and data mining tasks, such as from user intent understanding, document ranking to advanced recommendations. There are two semantically closed and important constituents when modeling along the time dimension, i.e., entity and event. Time is crucially served as the context for changes driven by happenings and phenomena (events) that related to people, organizations or places (so-called entities) in our social lives. Thus, determining what users expect, or in other words, resolving the uncertainty confounded by temporal changes is a compelling task to support consistent user satisfaction. In this thesis, we address the aforementioned issues and propose temporal models that capture the temporal dynamics of such entities and events to serve for the end tasks. Specifically, we make the following contributions in this thesis: (1) Query recommendation and document ranking in the Web - we address the issues for suggesting entity-centric queries and ranking effectiveness surrounding the happening time period of an associated event. In particular, we propose a multi-criteria optimization framework that facilitates the combination of multiple temporal models to smooth out the abrupt changes when transitioning between event phases for the former and a probabilistic approach for search result diversification of temporally ambiguous queries for the latter. (2) Entity relatedness in Wikipedia - we study the long-term dynamics of Wikipedia as a global memory place for high-impact events, specifically the reviving memories of past events. Additionally, we propose a neural network-based approach to measure the temporal relatedness of entities and events. The model engages different latent representations of an entity (i.e., from time, link-based graph and content) and use the collective attention from user navigation as the supervision. (3) Graph-based ranking and temporal anchor-text mining inWeb Archives - we tackle the problem of discovering important documents along the time-span ofWeb Archives, leveraging the link graph. Specifically, we combine the problems of relevance, temporal authority, diversity and time in a unified framework. The model accounts for the incomplete link structure and natural time lagging in Web Archives in mining the temporal authority. (4) Methods for enhancing predictive models at early-stage in social media and clinical domain - we investigate several methods to control model instability and enrich contexts of predictive models at the “cold-start” period. We demonstrate their effectiveness for the rumor detection and blood glucose prediction cases respectively. Overall, the findings presented in this thesis demonstrate the importance of tracking these temporal dynamics surround salient events and entities for IR applications. We show that determining such changes in time-based patterns and trends in prevalent temporal collections can better satisfy user expectations, and boost ranking and recommendation effectiveness over time.",
+      "venue": "Institutional Repository of Leibniz Universität Hannover (Leibniz Universität Hannover)",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.15488/9750",
+      "pdfUrl": "https://repo.uni-hannover.de/bitstreams/edcbab5a-c159-4955-b94f-809b5250aea7/download",
+      "citations": 0,
+      "score": 0.0767,
+      "titleHits": [
+        "web",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1886498467",
+      "title": "A LDA-based approach to promoting ranking diversity for genomics information retrieval",
+      "authors": [
+        "Yan Chen",
+        "Xiaoshi Yin",
+        "Zhoujun Li",
+        "Xiaohua Hu",
+        "Jimmy Xiangji Huang"
+      ],
+      "abstract": "BACKGROUND: In the biomedical domain, there are immense data and tremendous increase of genomics and biomedical relevant publications. The wealth of information has led to an increasing amount of interest in and need for applying information retrieval techniques to access the scientific literature in genomics and related biomedical disciplines. In many cases, the desired information of a query asked by biologists is a list of a certain type of entities covering different aspects that are related to the question, such as cells, genes, diseases, proteins, mutations, etc. Hence, it is important of a biomedical IR system to be able to provide relevant and diverse answers to fulfill biologists' information needs. However traditional IR model only concerns with the relevance between retrieved documents and user query, but does not take redundancy between retrieved documents into account. This will lead to high redundancy and low diversity in the retrieval ranked lists. RESULTS: In this paper, we propose an approach which employs a topic generative model called Latent Dirichlet Allocation (LDA) to promoting ranking diversity for biomedical information retrieval. Different from other approaches or models which consider aspects on word level, our approach assumes that aspects should be identified by the topics of retrieved documents. We present LDA model to discover topic distribution of retrieval passages and word distribution of each topic dimension, and then re-rank retrieval results with topic distribution similarity between passages based on N-size slide window. We perform our approach on TREC 2007 Genomics collection and two distinctive IR baseline runs, which can achieve 8% improvement over the highest Aspect MAP reported in TREC 2007 Genomics track. CONCLUSIONS: The proposed method is the first study of adopting topic model to genomics information retrieval, and demonstrates its effectiveness in promoting ranking diversity as well as in improving relevance of ranked lists of genomics search. Moreover, we proposes a distance measure to quantify how much a passage can increase topical diversity by considering both topical importance and topical coefficient by LDA, and the distance measure is a modified Euclidean distance.",
+      "venue": "BMC Genomics",
+      "publishedAt": "2012-06-01",
+      "url": "https://doi.org/10.1186/1471-2164-13-s3-s2",
+      "pdfUrl": "https://bmcgenomics.biomedcentral.com/track/pdf/10.1186/1471-2164-13-S3-S2",
+      "citations": 14,
+      "score": 0.0695,
+      "titleHits": [
+        "based",
+        "retrieval",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1979963107",
+      "title": "Graph-based term weighting for information retrieval",
+      "authors": [
+        "Roi Blanco",
+        "Christina Lioma"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2011-06-28",
+      "url": "https://doi.org/10.1007/s10791-011-9172-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-011-9172-x.pdf",
+      "citations": 187,
+      "score": 0.0669,
+      "titleHits": [
+        "based",
+        "retrieval"
+      ]
+    }
+  ]
+}

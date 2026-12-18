@@ -1,0 +1,106 @@
+{
+  "chunk_id": 18,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t7",
+      "type": "paragraph",
+      "text": "{𝑗| a𝑗= early} = 𝐸. Suppose that 𝐸players play early in ®s. If 𝐸≠0, then 𝑖has 0",
+      "zh": "{𝑗 | a𝑗 = early} = 𝐸。假设在 ⃗s 中有 𝐸 位玩家早行动。若 𝐸 ≠ 0，则 𝑖 在 ⃗s 中的效用为 0，"
+    },
+    {
+      "id": "p7_t8",
+      "type": "list",
+      "items": [
+        "𝑝𝑖(®a) = 1/𝐸if a𝑖= early and"
+      ],
+      "zh_items": [
+        "𝑝𝑖(⃗a) = 1/𝐸，若 a𝑖 = early 且"
+      ]
+    },
+    {
+      "id": "p7_t9",
+      "type": "paragraph",
+      "text": "utility in ®s since it plays late, i.e., 𝑈®s 𝑖= 0. In this case, switching to",
+      "zh": "因为它行动 late，即 𝑈⃗s_𝑖 = 0。此时，切换到"
+    },
+    {
+      "id": "p7_t10",
+      "type": "list",
+      "items": [
+        "𝑝𝑗(®a) = 1/𝐾if a𝑗= late for all 𝑗∈{1, . . . , 𝐾}."
+      ],
+      "zh_items": [
+        "𝑝𝑗(⃗a) = 1/𝐾，若 a𝑗 = late 对所有 𝑗 ∈ {1, . . . , 𝐾} 成立。"
+      ]
+    },
+    {
+      "id": "p7_t11",
+      "type": "paragraph",
+      "text": "playing early already gives it positive utility.",
+      "zh": "早行动已经能给 𝑖 带来正的效用。"
+    },
+    {
+      "id": "p7_t12",
+      "type": "paragraph",
+      "text": "In the simple competitive setting, a leader who plays late will On the other hand, if 𝐸= 0, this means that all leaders are playing never be chosen ahead of another leader playing early. Leaders late. In this case, playing early will be chosen with equal probability. In effect, this 𝑖= 1",
+      "zh": "另一方面，若 𝐸 = 0，这意味着所有领导者都在晚行动。此时，早行动将以相等概率被选中。事实上，这对 𝑖 = 1（原文此处截断）。在简单竞争场景中，晚行动的领导者永远不会先于另一位早行动的领导者被选中。领导者"
+    },
+    {
+      "id": "p7_t13",
+      "type": "paragraph",
+      "text": "𝑈®s 𝐾· EM∈M [M(late)].",
+      "zh": "𝑈⃗s_𝑖 = (1/𝐾) · E_{M∈M}[M(late)]。（公式保留原文）"
+    },
+    {
+      "id": "p7_t14",
+      "type": "paragraph",
+      "text": "captures the simplest framing of leader competing to be “first.”",
+      "zh": "刻画了领导者竞争「争当第一」的最简单图景。"
+    },
+    {
+      "id": "p7_t15",
+      "type": "paragraph",
+      "text": "We will define a broader notion of leader competition within Now, if 𝑖switches to early as in ®s′, it will be the only one playing our general multi-leader model in Section 5. Still, we emphasize early. This means that 𝑖will receive utility that the insights from the above simple competitive setting carry",
+      "zh": "我们将在第 5 节的一般多领导者模型中定义更广义的领导者竞争概念。尽管如此，我们强调：上述简单竞争场景中的洞见可以推广。现在，若 𝑖 如 ⃗s′ 那样切换到早行动，它将是唯一早行动的人。这意味着 𝑖 将获得效用"
+    },
+    {
+      "id": "p7_t16",
+      "type": "paragraph",
+      "text": "𝑈®s′ = EM∈M [M(early)].",
+      "zh": "𝑈⃗s′_𝑖 = E_{M∈M}[M(early)]。（公式保留原文）"
+    },
+    {
+      "id": "p7_t17",
+      "type": "paragraph",
+      "text": "over to more general settings and already illustrate the potency of",
+      "zh": "到更一般的场景，并且已经展示了多领导者方法的有效性。"
+    },
+    {
+      "id": "p7_t18",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    },
+    {
+      "id": "p7_t19",
+      "type": "paragraph",
+      "text": "a multi-leader approach. Observe that 𝑖will prefer playing early exactly when 𝑈®s′ > 𝑈®s",
+      "zh": "可以观察到：当且仅当 𝑈⃗s′_𝑖 > 𝑈⃗s_𝑖 时，𝑖 更偏好早行动。"
+    },
+    {
+      "id": "p7_t20",
+      "type": "paragraph",
+      "text": "𝑖. In",
+      "zh": "𝑖。换言之，"
+    },
+    {
+      "id": "p7_t21",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    }
+  ]
+}

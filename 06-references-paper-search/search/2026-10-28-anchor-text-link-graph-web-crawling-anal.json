@@ -1,0 +1,487 @@
+{
+  "query": "anchor text link graph web crawling analysis",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 23,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W2807965280",
+      "title": "A Focused Crawling Method Based on Detecting Communities in Complex Networks",
+      "authors": [
+        "Shen Gui-lan",
+        "Sun Jie",
+        "Xiaoping Yang"
+      ],
+      "abstract": "The rapid growth of the large-scale World-Wide Web poses great challenge to existing focused crawling methods.Whetheranalyzing text content or link structure, traditional focused crawler were mainly based on the page granularity.Random walking in the network composed of a large number of pages, the focused crawler is easy to get lost.Obviously, narrowing the focused crawling range from the entireWeb can improve the precision and efficiency.A focused crawling method based on the twogranularitiesis put forward.Firstly, using detectingcommunity algorithm to analyze the link structure of the network composed of websites, a given topic web sites group is built up.It contributes to narrow the crawling range.Secondly, all topic relevant analysis for web pages and link prediction are performed inside this generated group.Topic relevant analysis is implemented through calculating the topic similarity for title and content separately.The similarity of father pages, anchor texts and the string text for URL all are considered to predict the topic relevance for unknown links.The experimental results suggest that this method is very effective for given topic, and it can improve the precision.",
+      "venue": "International Journal of Smart Home",
+      "publishedAt": "2015-08-31",
+      "url": "https://doi.org/10.14257/ijsh.2015.9.8.20",
+      "pdfUrl": "https://doi.org/10.14257/ijsh.2015.9.8.20",
+      "citations": 0,
+      "score": 0.2256,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7132955061",
+      "title": "Extending link analysis for novel Web mining applications",
+      "authors": [
+        "Hyun  Chul Lee"
+      ],
+      "abstract": "After years of development, and especially since the introduction of some powerful algorithmic approaches including those for link, anchor, title analysis, and so on, web search has become amazingly powerful in its ability to discover and exploit nearly any kind of information within the billions of pages that comprise the Web. However, as powerful and large as current web search engines are, they are still limited in their ability to always deliver key services to their users especially when there is a considerable number of users with different search intentions and needs. Consequently, there is a recent merge of interest and efforts within both industry and academia in developing novel search applications to satisfy different needs. This is especially true for those application domains that have been not fully considered by traditional web search engines. The aim of the present thesis is to propose different ways of extending or using classical link analysis methods, that have been extensively applied in many classical web mining contexts, for several novel search applications which are appearing as a response to recent trends in web search. We consider different semantics related to each application domain and propose different ways of combining these semantic features with classical link analysis to enhance the corresponding web mining task. In particular, we study both analytically and empirically web communities, personalized search, geographically-oriented search, and meta-search emphasizing their retrieval aspect. While most techniques used by traditional information retrieval (IR) are mainly focused on content analysis, the modern WebIR has clearly shown that almost any web mining retrieval task can be enhanced through the exploitation of other features that are inherent in the Web (e.g. anchor text) beyond simple content. In this thesis, we again validate such hypothesis (in most cases through a set of experiments) verifying that the exploitation of features particular to each corresponding web mining task can enhance search effectiveness. For web communities, we propose a model for their extraction and the ranking of their members based on the Random Field Ising Model (RFIM), capable of representing both semantic and linkage information of web pages through node and edge weights. For personalized search, we propose an analytical model for personalized search unifying four critical aspects of the problem, namely link structure, document content, user query, and user preference. For geographically-oriented search, we study how geographic semantics can be combined with classical link analysis to improve geographically-oriented search especially in crawling and ranking aspects. For metasearch, we recast the metasearch problem as a ranking problem on a bipartite graph, constructed for a given query, and we propose a solution based on classical link analysis.",
+      "venue": "TSpace (University of Toronto)",
+      "publishedAt": "2007-01-01",
+      "url": "http://gateway.proquest.com/openurl?url_ver=Z39.88-2004=info:ofi/fmt:kev:mtx:dissertation=xri:pqm=xri:pqdiss:NR27912",
+      "pdfUrl": "https://utoronto.scholaris.ca/bitstreams/4a697330-325c-4bc4-af72-8f6ec2e17e43/download",
+      "citations": 0,
+      "score": 0.2161,
+      "titleHits": [
+        "link",
+        "web",
+        "analysis"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4235469532",
+      "title": "Higher-order web link analysis using multilinear algebra.",
+      "authors": [
+        "Joseph P. Kenny",
+        "Brett W. Bader",
+        "Tamara G. Kolda"
+      ],
+      "abstract": "Linear algebra is a powerful and proven tool in web search. Techniques, such as the PageRank algorithm of Brin and Page and the HITS algorithm of Kleinberg, score web pages based on the principal eigenvector (or singular vector) of a particular non-negative matrix that captures the hyperlink structure of the web graph. We propose and test a new methodology that uses multilinear algebra to elicit more information from a higher-order representation of the hyperlink graph. We start by labeling the edges in our graph with the anchor text of the hyperlinks so that the associated linear algebra representation is a sparse, three-way tensor. The first two dimensions of the tensor represent the web pages while the third dimension adds the anchor text. We then use the rank-1 factors of a multilinear PARAFAC tensor decomposition, which are akin to singular vectors of the SVD, to automatically identify topics in the collection along with the associated authoritative web pages.",
+      "venue": "Multilinear algebra Hyperlink",
+      "publishedAt": "2005-07-01",
+      "url": "https://doi.org/10.2172/974401",
+      "pdfUrl": "",
+      "citations": 30,
+      "score": 0.1863,
+      "titleHits": [
+        "link",
+        "web",
+        "analysis"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2130912141",
+      "title": "Taggers versus Linkers: Comparing Tags and Anchor Text of Web Pages",
+      "authors": [
+        "Yiming Liu",
+        "R. Kumar R. Kumar",
+        "Kevin Lim"
+      ],
+      "abstract": "The Web is home to information services that generate vast quantities of content. This presents a tremendous challenge for services that organize this content and facilitate efficient and relevant retrieval. Tagging is one way to organize this information. Tags are short, user-selected keywords and phrases applied to a Web resource, which can serve as concise semantic descriptions of that resource. Hyperlink anchor text appears to serve similar purposes — namely, as user-generated, concise resource descriptions, useful for navigation and search. In this paper, various aspects of tags and anchors are compared using qualitative characterization, textual properties and usage metrics. We aim to validate perceptions of similarity between these two types of metadata, and to assess the possibility of improving current tag recommendation systems using anchor text. The properties of general level and specific tags are studied and observations are made about how user-generated categorization systems could emerge. A window-based method is used to discover when tags and anchor terms pertain to subtopics within a given document, or to the document as a whole.",
+      "venue": "eScholarship (California Digital Library)",
+      "publishedAt": "2008-04-01",
+      "url": "https://escholarship.org/uc/item/8b40q59k",
+      "pdfUrl": "https://escholarship.org/uc/item/8b40q59k",
+      "citations": 2,
+      "score": 0.1595,
+      "titleHits": [
+        "anchor",
+        "text",
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412673544",
+      "title": "Neural Prioritisation for Web Crawling",
+      "authors": [
+        "Francesca Pezzuti",
+        "Sean MacAvaney",
+        "Nicola Tonellotto"
+      ],
+      "abstract": "Given the vast scale of the Web, crawling prioritisation techniques based on link graph traversal, popularity, link analysis, and textual content are frequently applied to surface documents that are most likely to be valuable. While existing techniques are effective for keyword-based search, both retrieval methods and user search behaviours are shifting from keyword-based matching to natural language semantic matching. The remarkable success of applying semantic matching and quality signals during ranking leads us to hypothesize that crawling could be improved by prioritizing Web pages with high semantic quality. To investigate this, we propose a semantic quality-driven prioritisation technique to enhance the effectiveness of crawling and align the crawler behaviour with recent shift towards natural language search. We embed semantic understanding directly into the crawling process -- leveraging recent neural semantic quality estimators to prioritise the crawling frontier -- with the goal of surfacing content that is semantically rich and valuable for modern search needs. Our experiments on the English subset of ClueWeb22-B and the Researchy Questions query set show that, compared to existing crawling techniques, neural crawling policies significantly improve harvest rate, maxNDCG, and search effectiveness during the early stages of crawling. Meanwhile, crawlers based on our proposed neural policies maintain comparable search performance on keyword queries from the MS MARCO Web Search query set. While this work does not propose a definitive and complete solution, it presents a forward-looking perspective on Web crawling and opens the door to a new line of research on leveraging semantic analysis to effectively align crawlers with the ongoing shift toward natural language search.",
+      "venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+      "publishedAt": "2025-07-18",
+      "url": "https://doi.org/10.1145/3731120.3744597",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.1446,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2981532004",
+      "title": "Estimating PageRank deviations in crawled graphs",
+      "authors": [
+        "Helge Holzmann",
+        "Avishek Anand",
+        "Megha Khosla"
+      ],
+      "abstract": "Abstract Most real-world graphs collected from the Web like Web graphs and social network graphs are partially discovered or crawled. This leads to inaccurate estimates of graph properties based on link analysis such asPageRank. In this paper we focus on studying such deviations in ordering/ranking imposed byPageRankover crawled graphs. We first show that deviations in rankings induced byPageRankare indeed possible. We measure how much a ranking, induced byPageRank, on an input graph could deviate from the original unseen graph. More importantly, we are interested in conceiving a measure that approximates the rank correlation among them without any knowledge of the original graph. To this extent we formulate theHAKmeasure that is based on computing the impact redistribution ofPageRankaccording to the local graph structure. We further propose an algorithm that identifies connected subgraphs over the input graph for which the relative ordering is preserved. Finally, we perform extensive experiments on both real-world Web and social network graphs with more than 100M vertices and 10B edges as well as synthetic graphs to showcase the utility ofHAKand ourHigh-fidelity Component Selectionapproach.",
+      "venue": "Applied Network Science",
+      "publishedAt": "2019-10-22",
+      "url": "https://doi.org/10.1007/s41109-019-0201-9",
+      "pdfUrl": "https://appliednetsci.springeropen.com/track/pdf/10.1007/s41109-019-0201-9",
+      "citations": 3,
+      "score": 0.1315,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2528903917",
+      "title": "Comparing Topic Coverage in Breadth-First and Depth-First Crawls Using Anchor Texts",
+      "authors": [
+        "Thaer Samar",
+        "Myriam C. Traub",
+        "Jacco van Ossenbruggen",
+        "Arjen P. de Vries"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2016-01-01",
+      "url": "https://doi.org/10.1007/978-3-319-43997-6_11",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1199,
+      "titleHits": [
+        "anchor"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2529726670",
+      "title": "Survey of Web Crawling Algorithms",
+      "authors": [
+        "Rahul Kumar",
+        "Anurag Jain",
+        "Chetan Agrawal"
+      ],
+      "abstract": "The World Wide Web is the largest collection of data today and it continues increasing day by day.A web crawler is a program from the huge downloading of web pages from World Wide Web and this process is called Web crawling.To collect the web pages from www a search engine uses web crawler and the web crawler collects this by web crawling.Due to limitations of network bandwidth, time-consuming and hardware's a Web crawler cannot download all the pages, it is important to select the most important ones as early as possible during the crawling process and avoid downloading and visiting many irrelevant pages.This paper reviews help the researches on web crawling methods used for searching.",
+      "venue": "Advances in Vision Computing An International Journal",
+      "publishedAt": "2016-09-30",
+      "url": "https://doi.org/10.5121/avc.2016.3301",
+      "pdfUrl": "https://doi.org/10.5121/avc.2016.3301",
+      "citations": 10,
+      "score": 0.1169,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3044367042",
+      "title": "Crawling the German Health Web: Exploratory Study and Graph Analysis",
+      "authors": [
+        "Richard Zowalla",
+        "Thomas Christian Wetter",
+        "Daniel Pfeifer"
+      ],
+      "abstract": "BACKGROUND: The internet has become an increasingly important resource for health information. However, with a growing amount of web pages, it is nearly impossible for humans to manually keep track of evolving and continuously changing content in the health domain. To better understand the nature of all web-based health information as given in a specific language, it is important to identify (1) information hubs for the health domain, (2) content providers of high prestige, and (3) important topics and trends in the health-related web. In this context, an automatic web crawling approach can provide the necessary data for a computational and statistical analysis to answer (1) to (3). OBJECTIVE: This study demonstrates the suitability of a focused crawler for the acquisition of the German Health Web (GHW) which includes all health-related web content of the three mostly German speaking countries Germany, Austria and Switzerland. Based on the gathered data, we provide a preliminary analysis of the GHW's graph structure covering its size, most important content providers and a ratio of public to private stakeholders. In addition, we provide our experiences in building and operating such a highly scalable crawler. METHODS: A support vector machine classifier was trained on a large data set acquired from various German content providers to distinguish between health-related and non-health-related web pages. The classifier was evaluated using accuracy, recall and precision on an 80/20 training/test split (TD1) and against a crowd-validated data set (TD2). To implement the crawler, we extended the open-source framework StormCrawler. The actual crawl was conducted for 227 days. The crawler was evaluated by using harvest rate and its recall was estimated using a seed-target approach. RESULTS: In total, n=22,405 seed URLs with country-code top level domains .de: 85.36% (19,126/22,405), .at: 6.83% (1530/22,405), .ch: 7.81% (1749/22,405), were collected from Curlie and a previous crawl. The text classifier achieved an accuracy on TD1 of 0.937 (TD2=0.966), a precision on TD1 of 0.934 (TD2=0.954) and a recall on TD1 of 0.944 (TD2=0.989). The crawl yields 13.5 million presumably relevant and 119.5 million nonrelevant web pages. The average harvest rate was 19.76%; recall was 0.821 (4105/5000 targets found). The resulting host-aggregated graph contains 215,372 nodes and 403,175 edges (network diameter=25; average path length=6.466; average degree=1.872; average in-degree=1.892; average out-degree=1.845; modularity=0.723). Among the 25 top-ranked pages for each country (according to PageRank), 40% (30/75) were web sites published by public institutions. 25% (19/75) were published by nonprofit organizations and 35% (26/75) by private organizations or individuals. CONCLUSIONS: The results indicate, that the presented crawler is a suitable method for acquiring a large fraction of the GHW. As desired, the computed statistical data allows for determining major information hubs and important content providers on the GHW. In the future, the acquired data may be used to assess important topics and trends but also to build health-specific search engines.",
+      "venue": "Journal of Medical Internet Research",
+      "publishedAt": "2020-07-24",
+      "url": "https://doi.org/10.2196/17853",
+      "pdfUrl": "https://www.jmir.org/2020/7/e17853/PDF",
+      "citations": 14,
+      "score": 0.0954,
+      "titleHits": [
+        "graph",
+        "web",
+        "crawling",
+        "analysis"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133193759",
+      "title": "Coverage-Aware Web Crawling for Domain-Specific Supplier Discovery via a Web--Knowledge--Web Pipeline",
+      "authors": [
+        "Yijiashun Qi",
+        "Qi Yu",
+        "Tanmay Wagh"
+      ],
+      "abstract": "Identifying the full landscape of small and medium-sized enterprises (SMEs) in specialized industry sectors is critical for supply-chain resilience, yet existing business databases suffer from substantial coverage gaps—particularly for sub-tier suppliers and firms in emerging niche markets. We propose a Web–Knowledge–Web (W → K → W) pipeline that iteratively (1) crawls domain-specific web sources to discover candidate supplier entities, (2) extracts and consolidates structured knowledge into a heterogeneous knowledge graph using domain-adapted few-shot LLM prompting, and (3) uses the knowledge graph’s topology and coverage signals to guide subsequent crawling toward under-represented regions of the supplier space. To quantify discovery completeness, we introduce a coverage estimation framework inspired by ecological species-richness estimators (Chao1, ACE) adapted for web-entity populations. Experiments on the semiconductor equipment manufacturing sector (NAICS 333242) demonstrate that the W → K → W pipeline achieves the highest precision (0.165) and F1 (0.123) among all methods while using only 144 pages—32% fewer than the 213-page baseline budget—building a knowledge graph of 664 entities and 542 relations with 100% relation type-consistency.",
+      "venue": "International Conference on Computer Information and Big Data Applications (CIBDA)",
+      "publishedAt": "2026-03-20",
+      "url": "https://doi.org/10.1145/3813822.3814125",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0917,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4395669106",
+      "title": "Performance Analysis of Regex-Based Processing for Dark Web Targeted Crawling",
+      "authors": [
+        "Muhammad Faris Ruriawan",
+        "Yudha Purwanto",
+        "Putri Rahmasari Yunelfi",
+        "Agus Setiawan Popalia"
+      ],
+      "abstract": "Data crawling in the dark web holds a critical significance in bolstering security intelligence efforts.Previous research has successfully developed fast crawlers for specific purposes such as digital investigations, abusive content, automated captcha breaking, etc.However, this research mostly focuses on faster download time and has not paid attention to the importance of assessing crawl accuracy.Due to the fast-changing dark web shape and content, accurate and complete crawled data is a vital part of security intelligence.This research has successfully developed a targeted dark web crawler by combining the focus and in-depth crawling for The Onion Router (TOR) network.Regex Text, Regex Wildcard, and Regex Optional are used to automatically filter the content by a specific keyword.The effectiveness of the crawler was tested in the five real-world dark website environments.From the testing with a depth of 3, the application achieved more than 98% accuracy.The Regex Optional processing performance was faster than the Regex Text and Regex Wildcard by over a second, due to the swift crawling attempt.In terms of accuracy, the Regex Optional achieved 99.14% which is 4.83% higher than Regex Text.The best keyword processing method in targeted crawling is Regex Optional, with an accuracy rate of over 99%.",
+      "venue": "International Journal of Safety and Security Engineering",
+      "publishedAt": "2024-04-26",
+      "url": "https://doi.org/10.18280/ijsse.140214",
+      "pdfUrl": "https://iieta.org/download/file/fid/127263",
+      "citations": 0,
+      "score": 0.0901,
+      "titleHits": [
+        "web",
+        "crawling",
+        "analysis"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220244848",
+      "title": "Integrating traditional web crawling with declarative XML output",
+      "authors": [
+        "Рашид Тургунбаев"
+      ],
+      "abstract": "The proliferation of dynamic web content and complex site architectures presents significant challenges for automated web indexing and search engine optimization. While the Sitemap XML protocol offers a standardized format for declaring a website’s structure, the automated generation of accurate and comprehensive sitemaps remains a non-trivial computational task. This article presents a detailed analysis of a novel software artifact, a Sitemap Crawler, which synthesizes traditional breadth-first web crawling techniques with robust XML generation to produce protocol-compliant sitemaps. We examine the architectural decisions, data structures, and algorithms embodied in its Java implementation, focusing on its dual nature as both a graphical user interface application and a background processing engine. The crawler’s innovative use of batched disk I/O for memory management, its heuristic for polite crawling, and its sophisticated URL filtering mechanism are critically evaluated. This analysis contributes to the discourse on practical web data extraction tools by demonstrating a functional model that balances efficiency, robustness, and user accessibility in the domain of automated sitemap creation.",
+      "venue": "Technical Science Integrated Research",
+      "publishedAt": "2026-02-09",
+      "url": "https://altumnova.com/index.php/tsir/article/view/49",
+      "pdfUrl": "https://altumnova.com/index.php/tsir/article/download/49/46",
+      "citations": 0,
+      "score": 0.0865,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2729595233",
+      "title": "Hybrid focused crawling on the Surface and the Dark Web",
+      "authors": [
+        "Christos Iliou",
+        "George Kalpakis",
+        "Theodora Tsikrika",
+        "Stefanos Vrochidis",
+        "Ioannis Yiannis Kompatsiaris"
+      ],
+      "abstract": "Focused crawlers enable the automatic discovery of Web resources about a given topic by automatically navigating through the Web link structure and selecting the hyperlinks to follow by estimating their relevance to the topic of interest. This work proposes a generic focused crawling framework for discovering resources on any given topic that reside on the Surface or the Dark Web. The proposed crawler is able to seamlessly navigate through the Surface Web and several darknets present in the Dark Web (i.e., Tor, I2P, and Freenet) during a single crawl by automatically adapting its crawling behavior and its classifier-guided hyperlink selection strategy based on the destination network type and the strength of the local evidence present in the vicinity of a hyperlink. It investigates 11 hyperlink selection methods, among which a novel strategy proposed based on the dynamic linear combination of a link-based and a parent Web page classifier. This hybrid focused crawler is demonstrated for the discovery of Web resources containing recipes for producing homemade explosives. The evaluation experiments indicate the effectiveness of the proposed focused crawler both for the Surface and the Dark Web.",
+      "venue": "EURASIP Journal on Information Security",
+      "publishedAt": "2017-07-04",
+      "url": "https://doi.org/10.1186/s13635-017-0064-5",
+      "pdfUrl": "https://jis-eurasipjournals.springeropen.com/track/pdf/10.1186/s13635-017-0064-5",
+      "citations": 22,
+      "score": 0.078,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1515339153",
+      "title": "Exploiting Multiple Features with MEMMs for Focused Web Crawling",
+      "authors": [
+        "Hongyu Liu",
+        "Evangelos Milios",
+        "Larry W. Korba"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2008-07-31",
+      "url": "https://doi.org/10.1007/978-3-540-69858-6_11",
+      "pdfUrl": "",
+      "citations": 4,
+      "score": 0.0733,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2408026396",
+      "title": "Focused Web Crawling Algorithms",
+      "authors": [
+        "Andas Amrin",
+        "Chunlei Xia",
+        "Shuguang Dai"
+      ],
+      "abstract": "Nowadays the web is rich of any kind of information.And this information is freely available thanks to the hypermedia information systems and the Internet.This information greatly influenced our lives, our lifestyle and way of thinking.A web search engine is a complex multi-level system that helps us to search the information that available on the Internet.A web crawler is one of the most important parts of the search engine.It's a robot that systematically browses and indexes the World Wide Web.A focused web crawler is used crawling only web pages that are relevant to the user given topic or web page link.A focused crawler is a part of the search system that helps user to find most relevant information from the Internet.In our days, this area of computer science is very popular and important for the development of science and technology, because The Internet is constantly and rapidly growing, and the information in it.In this article we will review most effective focused web crawling algorithms that determines the fate of the search system.",
+      "venue": "Journal of Computers",
+      "publishedAt": "2015-01-01",
+      "url": "https://doi.org/10.17706/jcp.10.4.245-251",
+      "pdfUrl": "http://www.jcomputers.us/vol10/jcp1004-04.pdf",
+      "citations": 4,
+      "score": 0.0708,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128875720",
+      "title": "Efficient Crawling for Scalable Web Data Acquisition",
+      "authors": [
+        "Antoine Gauquier",
+        "Ioana Manolescu",
+        "Pierre P. Senellart"
+      ],
+      "abstract": "Journalistic fact-checking, as well as social or economic research, require analyzing high-quality statistics datasets (SDs, in short). However, retrieving SD corpora at scale may be hard, inefficient, or impossible, depending on how they are published online. To improve open statistics data accessibility, we present a focused Web crawling algorithm that retrieves as many targets, i.e., resources of certain types, as possible, from a given website, in an efficient and scalable way, by crawling (much) less than the full website. We show that optimally solving this problem is intractable, and propose an approach based on reinforcement learning, namely using sleeping bandits. We propose SB-CLASSIFIER, a crawler that efficiently learns which hyperlinks lead to pages that link to many targets, based on the paths leading to the links in their enclosing webpages. Our experiments on websites with millions of webpages show that our crawler is highly efficient, delivering high fractions of a site's targets while crawling only a small part.",
+      "venue": "HAL",
+      "publishedAt": "2026-03-24",
+      "url": "https://doi.org/10.48786/edbt.2026.30",
+      "pdfUrl": "https://inria.hal.science/hal-05508707/document",
+      "citations": 0,
+      "score": 0.0707,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1559492731",
+      "title": "MultiCrawler: A Pipelined Architecture for Crawling and Indexing Semantic Web Data",
+      "authors": [
+        "Andreas Harth",
+        "Jürgen Umbrich A",
+        "Stefan Decker"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2006-01-01",
+      "url": "https://doi.org/10.1007/11926078_19",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/11926078_19.pdf",
+      "citations": 75,
+      "score": 0.0682,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W58068859",
+      "title": "Concurrent Multi-browser Crawling of Ajax-based Web Applications",
+      "authors": [
+        "Stefan Lenselink"
+      ],
+      "abstract": "Web applications are becoming more and more the replacement of desktop applications, using Ajax as their main technology to achieve user-friendly and interactive user interfaces. The best known example is the email application GMail, other examples include Google Docs, Google Maps, Facebook, Yahoo Mail and Twitter. These technological advantages brings some number of challenges when crawling those applications. The state of the user interface can not be accessed directly as with original web applications. This disables the usage of traditional web crawlers, which uses static analysis to find new pages. A dynamic approach, using a real browser of explore the user interface, was proven to be very successful. The dynamic approach did not scale well to large application, when applications grew the limits of this approach were reached. In this thesis we first perform a measurement to find the exact limitations of using this dynamic approach, knowing the limitations we propose a technique to improve the scalability of Ajax web crawlers. We use the model of web application to apply a dynamic partition function, which we use to analyse the different parts of an Ajax application concurrently using multiple browsers. We implemented our approach in the open source testing tool Crawljax. We describe three case-studies evaluating the effectiveness of our implemented performance improvements. The results are very promising, showing expected performance improvements, and enabled us to use crawljax successfully in large production environments.",
+      "venue": "Research Repository (Delft University of Technology)",
+      "publishedAt": "2010-12-10",
+      "url": "http://resolver.tudelft.nl/uuid:0ccc131f-a7b7-48ac-bffc-7d67ab7f756f",
+      "pdfUrl": "http://resolver.tudelft.nl/uuid:0ccc131f-a7b7-48ac-bffc-7d67ab7f756f",
+      "citations": 3,
+      "score": 0.0531,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W757864652",
+      "title": "A Domain Based Approach to Crawl the Hidden Web",
+      "authors": [
+        "Milan Pandya"
+      ],
+      "abstract": "There is a lot of research work being performed on indexing the Web. More and more sophisticated Web crawlers are been designed to search and index the Web faster. But all these traditional crawlers crawl only the part of Web we call ?Surface Web?. They are unable to crawl the hidden portion of the Web. These traditional crawlers retrieve contents only from surface Web pages which are just a set of Web pages linked by some hyperlinks and ignoring the hidden information. Hence, they ignore tremendous amount of information hidden behind these search forms in Web pages. Most of the published research has been done to detect such searchable forms and make a systematic search over these forms. Our approach here will be based on a Web crawler that analyzes search forms and fills tem with appropriate content to retrieve maximum relevant information from the database.",
+      "venue": "Digital Archive @ GSU",
+      "publishedAt": "2022-05-11",
+      "url": "https://doi.org/10.57709/1059377",
+      "pdfUrl": "https://scholarworks.gsu.edu/cs_theses/32",
+      "citations": 1,
+      "score": 0.0524,
+      "titleHits": [
+        "web"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1564728522",
+      "title": "Structure-Based Crawling in the Hidden Web",
+      "authors": [
+        "Márcio L. A. Vidal",
+        "Altigran Soares da Silva",
+        "Edleno Silva de Moura",
+        "João M. B. Cavalcanti"
+      ],
+      "abstract": "Abstract: The number of applications that need to crawl the Web to gather data is growing at an ever increasing pace. In some cases, the criterion to determine what pages must be included in a collection is based on theirs contents; in others, it would be wiser to use a structure-based criterion. In this article, we present a proposal to build structure-based crawlers that just requires a few examples of the pages to be crawled and an entry point to the target web site. Our crawlers can deal with form-based web sites. Contrarily to other proposals, ours does not require a sample database to fill in the forms, and does not require the user to interact heavily. Our experiments prove that our precision is 100 % in seventeen real-world web sites, with both static and dynamic content, and that our recall is 95 % in the eleven static web sites examined.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2008-06-01",
+      "url": "https://doi.org/10.3217/jucs-014-11-1857",
+      "pdfUrl": "https://zenodo.org/record/7000342",
+      "citations": 15,
+      "score": 0.0503,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2110780226",
+      "title": "Probabilistic models for focused web crawling",
+      "authors": [
+        "Hongyu Liu",
+        "Evangelos Milios",
+        "Jeannette Janssen"
+      ],
+      "abstract": "A Focused crawler must use information gleaned from previously crawled page sequences to estimate the relevance of a newly seen URL. Therefore, good performance depends on powerful modelling of context as well as the current observations. Probabilistic models, such as Hidden Markov Models(HMMs) and Conditional Random Fields(CRFs), can potentially capture both formatting and context. In this paper, we present the use of HMM for focused web crawling, and compare it with Best-First strategy. Furthermore, we discuss the concept of using CRFs to overcome the difficulties with HMMs and support the use of many, arbitrary and overlapping features. Finally, we describe a design of a system applying CRFs for focused web crawling, that is currently being implemented.",
+      "venue": "ACM International Workshop on Web Information and Data Management (WIDM)",
+      "publishedAt": "2004-11-12",
+      "url": "https://doi.org/10.1145/1031453.1031458",
+      "pdfUrl": "",
+      "citations": 37,
+      "score": 0.0486,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2109725137",
+      "title": "Analyzing Different Web Crawling Methods",
+      "authors": [
+        "Bhavin M.Jasani",
+        "C. K. Kumbharana"
+      ],
+      "abstract": "As we know that the no of internet users are increasing day by day at a enormous rate.To maintain the resource discovery of World Wide Web (WWW) is a crucial task in today\"s scenario.There are many algorithms and architectures have been introduced to make effective WWW resource discovery.",
+      "venue": "International Journal of Computer Applications",
+      "publishedAt": "2014-12-18",
+      "url": "https://doi.org/10.5120/18747-0000",
+      "pdfUrl": "https://doi.org/10.5120/18747-0000",
+      "citations": 0,
+      "score": 0.0383,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1503135441",
+      "title": "Models and methods for web archive crawling",
+      "authors": [
+        "Dimitar Denev"
+      ],
+      "abstract": "Web archives offer a rich and plentiful source of information to researchers, analysts, and legal experts. For this purpose, they gather Web sites as the sites change over time. In order to keep up to high standards of data quality, Web archives have to collect all versions of the Web sites. Due to limited resuources and technical constraints this is not possible. Therefore, Web archives consist of versions archived at various time points without guarantee for mutual consistency.\r\nThis thesis presents a model for assessing the data quality in Web archives as well as a family of crawling strategies yielding high-quality captures. We distinguish between single-visit crawling strategies for exploratory and visit-revisit crawling strategies for evidentiary purposes. Single-visit strategies download every page exactly once aiming for an “undistorted” capture of the ever-changing Web. We express the quality of such the resulting capture with the “blur” quality measure. In contrast, visit-revisit strategies download every page twice. The initial downloads of all pages form the visit phase of the crawling strategy. The second downloads are grouped together in the revisit phase. These two phases enable us to check which pages changed during the crawling process. Thus, we can identify the pages that are consistent with each other. The quality of the visit-revisit captures is expressed by the “coherence” measure. Quality-conscious strategies are based on predictions of the change behaviour of individual pages. We model the Web site dynamics by Poisson processes with pagespecific change rates. Furthermore, we show that these rates can be statistically predicted. Finally, we propose visualization techniques for exploring the quality of the resulting Web archives.\r\nA fully functional prototype demonstrates the practical viability of our approach. \nEin Webarchiv ist eine umfassende Informationsquelle fur eine Vielzahl von Anwendern, wie etwa Forscher, Analysten und Juristen. Zu diesem Zweck enthalt es Repliken von Webseiten, die sich typischerweise im Laufe der Zeit geandert haben. Um ein moglichst umfassendes und qualitativ hochwertiges Archiv zu erhalten, sollten daher - im Idealfall - alle Versionen der Webseiten archiviert worden sein. Dies ist allerdings sowohl aufgrund mangelnder Ressourcen als auch technischer Rahmenbedingungen nicht einmal annahernd moglich. Das Archiv besteht daher aus zahlreichen zu unterschiedlichen Zeitpunkten erstellten “Mosaiksteinen”, die mehr oder minder gut zueinander passen.\r\nDiese Dissertation fuhrt ein Modell zur Beurteilung der Datenqualitat eines Webarchives ein und untersucht Archivierungsstrategien zur Optimierung der Datenqualitat. Zu diesem Zweck wurden im Rahmen der Arbeit “Einzel-” und “Doppelarchivierungsstrategien” entwickelt. Bei der Einzelarchivierungsstrategie werden die Inhalte fur jede zu erstellende Replik genau einmal gespeichert, wobei versucht wird, das Abbild des sich kontinuierlich verandernden Webs moglichst “unverzerrt” zu archivieren. Die Qualitat einer solchen Einzelarchivierungsstrategie kann dabei durch den Grad der “Verzerrung” (engl. “blur”) gemessen werden. Bei einer Doppelarchivierungsstrategie hingegen werden die Inhalte pro Replik genau zweimal besucht. Dazu teilt man den Archivierungsvorgang in eine “Besuchs-” und “Kontrollphase” ein. Durch die Aufteilung in die zuvor genannten Phasen ist es dann moglich festzustellen, welche Inhalte sich im Laufe des Archivierungsprozess geandert haben. Dies ermoglicht exakt festzustellen, ob und welche Inhalte zueinander passen. Die Gute einer Doppelarchivierungsstrategie wird dazu mittels der durch sie erzielten “Koharenz” (engl. “coherence”) gemessen. Die Archivierungsstrategien basieren auf Vorhersagen uber das Anderungsverhalten der zur archivierenden Inhalte, die als Poissonprozesse mit inhaltsspezifischen Anderungsraten modelliert wurden. Weiterhin wird gezeigt, dass diese Anderungsraten statistisch bestimmt werden konnen. Abschliesend werden Visualisierungstechniken fur die Qualitatsanalyse des resultierenden Webarchivs vorgestellt. Ein voll funktionsfahiger Prototyp demonstriert die Praxistauglichkeit unseres Ansatzes.",
+      "venue": "Publications of the UdS (Saarland University)",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.22028/d291-26396",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.0343,
+      "titleHits": [
+        "web",
+        "crawling"
+      ]
+    }
+  ]
+}

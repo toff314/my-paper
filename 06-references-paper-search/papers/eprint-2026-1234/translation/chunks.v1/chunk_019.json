@@ -1,0 +1,98 @@
+{
+  "chunk_id": 19,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t22",
+      "type": "paragraph",
+      "text": "Also note that a competitive setting can still be undetectable—the",
+      "zh": "还要注意，竞争场景仍然可以是不可检测的——"
+    },
+    {
+      "id": "p7_t23",
+      "type": "paragraph",
+      "text": "other words, when eMΓ < 𝐾holds, playing early is strictly dominant",
+      "zh": "机制完全没有关于领导者们（包括获胜者）选择了什么行动的信息。换言之，当 eMΓ < 𝐾 成立时，早行动对 𝑖、进而对所有领导者都是严格占优的。"
+    },
+    {
+      "id": "p7_t24",
+      "type": "paragraph",
+      "text": "mechanism has no information about what actions were chosen by",
+      "zh": "它只知道谁的提议被共识协议选中。"
+    },
+    {
+      "id": "p7_t25",
+      "type": "paragraph",
+      "text": "the leaders including the winner. It only learns whose proposal was for 𝑖, and consequently for all leaders. picked as a result of the consensus protocol. Note that even if 𝑖was As a corollary, it is also easy to see that increasing the number chosen, this does not guarantee that 𝑖played early—it could have of leaders to above the ratio eMΓ will always allow us to recover the been because all leaders played late. strict dominance of playing early.",
+      "zh": "注意，即使 𝑖 被选中，也不能保证 𝑖 早行动过——也可能是因为所有领导者都晚行动。作为推论，也容易看出：只要将领导者数量增加到超过比值 eMΓ，就总能使早行动恢复严格占优性。"
+    },
+    {
+      "id": "p7_t26",
+      "type": "paragraph",
+      "text": "Now, for the second part of the result, it is easy to see that ®s(early)",
+      "zh": "现在，对于结果的第二部分，容易看出 ⃗s(early)"
+    },
+    {
+      "id": "p7_t27",
+      "type": "paragraph",
+      "text": "Theorem 3.7 below shows that as long as the ratio between M(late) and M(early) is not too large, there exists a reward R that is always a Nash equilibrium regardless of eMΓ. This is because playmakes early the dominant strategy. In addition, we essentially find a ing early has strictly positive utility while individually switching sharp phase transition—there is a threshold below which, we achieve to late from ®s(early) will always result in 0 utility. the best-possible game-theoretic notion for incentivizing early, and When eMΓ > 𝐾, there is another equilibrium where everyone above which, playing early is arguably worse than playing late. plays late that dominates the pure early equilibrium. The proof for Following that, Section 3.4.1 provides a discussion on how the this is a direct consequence of the 𝐸= 0 case from the first part.",
+      "zh": "下面的定理 3.7 表明：只要 M(late) 与 M(early) 之间的比值不太大，就存在一个使早行动成为占优策略的奖励 R。此外，我们实质上还发现了一个尖锐的相变——存在一个阈值：在阈值以下，我们实现了激励早行动所能达到的最好的博弈论概念；在阈值以上，早行动可以说比晚行动更糟。无论 eMΓ 如何，⃗s(early) 总是一个纳什均衡。这是因为早行动具有严格为正的效用，而从 ⃗s(early) 单独切换到 late 总是导致效用为 0。当 eMΓ > 𝐾 时，还存在另一个所有人都晚行动的均衡，它优于纯早行动均衡。其证明是第一部分中 𝐸 = 0 情形的直接推论。随后，第 3.4.1 节讨论了这一结果所展示的多领导者协议设计的优势。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p7_t28",
+      "type": "paragraph",
+      "text": "result illustrates advantages of multi-leader protocol designs. In particular, when all leaders play late in ®s (i.e., 𝐸= 0), a leader",
+      "zh": "特别地，当 ⃗s 中所有领导者都晚行动时（即 𝐸 = 0），领导者"
+    },
+    {
+      "id": "p7_t29",
+      "type": "paragraph",
+      "text": "does not want to individually switch to early (i.e., resulting in ®s′)",
+      "zh": "并不想单独切换到早行动（即导致 ⃗s′）"
+    },
+    {
+      "id": "p7_t30",
+      "type": "paragraph",
+      "text": "Theorem 3.7. Consider an undetectable and simple competitive Γ",
+      "zh": "定理 3.7。考虑一个不可检测且简单竞争的 Γ，"
+    },
+    {
+      "id": "p7_t31",
+      "type": "paragraph",
+      "text": "exactly when 𝑈®s 𝑖> 𝑈®s′ 𝑖. Over all worlds in Γ, the profile ®s(late) is an",
+      "zh": "当且仅当 𝑈⃗s_𝑖 > 𝑈⃗s′_𝑖 时（才会如此）。在 Γ 的所有世界上，⃗s(late) 是一个"
+    },
+    {
+      "id": "p7_t32",
+      "type": "paragraph",
+      "text": "with 𝐾≥2 leaders. Define eMΓ as the maximum ratio of the MEV for proposing late to the MEV for early over all worlds in Γ. That is, equilibrium exactly when eMΓ > 𝐾. Note further in this case, the",
+      "zh": "具有 𝐾 ≥ 2 位领导者。定义 eMΓ 为 Γ 中所有世界上「晚提议 MEV 与早提议 MEV 之比」的最大值。即：均衡，当且仅当 eMΓ > 𝐾。进一步注意，在这种情况下，"
+    },
+    {
+      "id": "p7_t33",
+      "type": "paragraph",
+      "text": "equilibrium ®s(late) dominates ®s(early).",
+      "zh": "均衡 ⃗s(late) 优于 ⃗s(early)。"
+    },
+    {
+      "id": "p7_t34",
+      "type": "paragraph",
+      "text": "EM∈M [M(late)] □",
+      "zh": "E_{M∈M}[M(late)] □（公式碎片，保留原文）"
+    },
+    {
+      "id": "p7_t35",
+      "type": "paragraph",
+      "text": "eMΓ = sup EM∈M [M(early)] .",
+      "zh": "eMΓ = sup ( E_{M∈M}[M(late)] / E_{M∈M}[M(early)] )。（公式保留原文）"
+    },
+    {
+      "id": "p7_t36",
+      "type": "paragraph",
+      "text": "3.4.1 Discussion. Theorem 3.7 shows that leader competition al-",
+      "zh": "3.4.1 讨论。定理 3.7 表明，领导者竞争让"
+    }
+  ]
+}

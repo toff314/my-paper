@@ -1,0 +1,426 @@
+URL: https://support.huaweicloud.com/productdesc-cts/cts_01_0005.html
+
+计费说明_产品介绍_云审计服务 CTS-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+云审计服务 CTS
+云审计服务 CTS
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+产品介绍
+图解云审计服务
+什么是云审计服务
+工作原理
+使用场景
+产品功能
+安全
+身份认证与访问控制
+数据保护技术
+审计与日志
+服务韧性
+监控安全风险
+认证证书
+Organizations可信服务
+计费说明
+权限管理
+约束与限制
+与其他服务的关系
+基本概念
+快速入门
+在CTS事件列表查看云审计事件
+配置云审计事件转储至OBS并查看
+配置云审计事件转储至LTS并查看
+用户指南
+入门指引
+通过IAM授予使用CTS的权限
+通过IAM角色或策略授予使用CTS的权限
+通过IAM身份策略授予使用CTS的权限
+查询云审计事件
+在CTS事件列表查看云审计事件
+查询云审计服务转储事件
+管理类事件追踪器
+创建追踪器
+配置追踪器
+停用/启用追踪器
+删除追踪器
+数据类事件追踪器
+创建追踪器
+配置追踪器
+停用/启用追踪器
+删除追踪器
+组织追踪器
+组织追踪器概述
+启用云审计可信服务
+配置组织追踪器
+在CTS高级查询审计事件
+开启事件高级查询并配置字段索引
+查询AccessKey相关事件
+查询华为云账号相关事件
+创建关键操作通知
+配置特定云服务的查询类操作事件上报到云审计
+云审计服务应用示例
+安全审计
+问题定位
+资源跟踪
+云审计服务事件参考
+事件结构
+事件样例
+IAM身份与操作用户对应关系
+跨租户转储授权
+校验云审计事件文件完整性
+开启事件文件完整性校验功能
+摘要文件
+事件文件完整性校验
+支持审计的关键操作
+配额调整
+支持审计的服务及操作列表
+最佳实践
+CTS最佳实践汇总
+CTS安全最佳实践
+启用云审计服务，便于云上用户对操作的事后审查
+开启云审计服务配置OBS桶，将审计事件归档OBS永久存储
+开启云审计服务，请配置审计事件通知
+建议对不同角色的IAM用户仅设置最小权限，避免权限过大导致数据泄露
+使用云监控服务对重点审计事件进行实时监控告警
+使用最新版本的SDK获得更好的操作体验和更强的安全能力
+通过云日志服务LTS存储和查询审计事件
+使用云审计服务监控“创建IAM用户”操作
+使用云审计服务监控AccessKey的使用
+使用云审计服务监控华为云账号的使用
+下载云审计服务记录的操作事件
+通过云审计服务监控DEW密钥的使用
+将云审计记录的事件持续投递到指定服务
+CTS安全配置建议
+API参考
+使用前必读
+API概览
+API版本选择建议
+如何调用API
+构造请求
+认证鉴权
+返回结果
+快速入门
+应用示例
+示例1：创建管理类追踪器
+示例2：查询追踪器列表
+示例3：查询管理类事件
+API V3（推荐使用）
+事件管理
+查询事件列表 - ListTraces
+追踪器管理
+创建追踪器 - CreateTracker
+修改追踪器 - UpdateTracker
+查询追踪器 - ListTrackers
+删除追踪器 - DeleteTracker
+关键操作通知管理
+创建关键操作通知 - CreateNotification
+修改关键操作通知 - UpdateNotification
+删除关键操作通知 - DeleteNotification
+查询关键操作通知 - ListNotifications
+其它接口
+查询租户追踪器配额信息 - ListQuotas
+查询云服务的全量操作列表 - ListOperations
+查询审计日志的操作用户列表 - ListUserResources
+检查已经配置OBS桶是否可以成功转储 - CheckObsBuckets
+查询事件的资源类型列表 - ListTraceResources
+标签管理
+批量添加CTS资源标签 - BatchCreateResourceTags
+批量删除CTS资源标签 - BatchDeleteResourceTags
+根据标签过滤资源 - ListFilterResources
+资源数量统计 - ListCountResources
+查询资源标签列表 - ListResourcesTag
+查询项目标签列表 - ListProjectsTag
+添加资源标签 - AddResourceTag
+删除资源标签 - DeleteResourceTag
+配置中心
+修改CTS服务的配置 - UpdateConfiguration
+查询CTS服务的配置 - ShowConfiguration
+历史API
+API版本号管理
+查询API所有版本号
+查询API指定版本号
+事件管理（废弃）
+查询事件列表(v1.0)（废弃）
+查询事件列表(v2.0)（废弃）
+追踪器管理（废弃）
+创建追踪器（废弃）
+查询追踪器（废弃）
+删除追踪器（废弃）
+修改追踪器（废弃）
+权限和授权项
+权限及授权项说明
+策略授权参考
+身份策略授权参考
+附录
+状态码
+错误码
+获取账号ID和项目ID
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考
+场景代码示例
+常见问题
+产品咨询
+哪些用户应该开通云审计服务？
+使用IAM用户无法开通CTS怎么办？
+cts_admin_trust委托是否包含OBS授权？
+云审计服务是否支持事件文件的完整性校验？
+云审计功能申请打开之后是否可以自助关闭？
+用户公有云账户欠费给云审计服务带来的影响？
+为什么按需和包周期创建虚拟机的时候会有两个deleteMetadata事件？
+审计事件
+查询不到事件怎么办？
+可以接收重复的事件吗？
+事件列表用于记录哪些信息？
+如何查询IAM用户登录的IP地址
+CTS会记录云服务器创建失败的事件吗？
+如何通过云审计服务确认ECS的创建用户
+为什么事件列表中的某些操作被记录了两次？
+为什么查看事件窗口中的有些事件的字段为空？
+为什么有些trace_type为systemAction的事件，存在user和source_ip为空的情况？
+追踪器
+在CTS控制台无法创建追踪器
+如果用户已开通云审计服务，但OBS桶未配置正确的策略，会出现什么情况？
+事件转储
+如何配置CTS审计日志存储180天？
+跨租户密钥授权OBS桶转储失败怎么办？
+CTS如何长期保存事件文件——转储至OBS桶
+如何通过Organizations服务的服务控制策略，限制OBS桶的转储范围？
+使用IAM用户（子账号）在CTS配置转储，操作OBS桶也必须是IAM用户么？
+关键操作通知
+如何给云硬盘添加告警通知？
+关键操作通知服务支持哪些服务？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+展开导读
+0/0
+文档首页 / 云审计服务 CTS / 产品介绍 / 计费说明
+链接复制成功！
+计费说明
+更新时间： 2025-10-17 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+云审计服务核心功能完全免费，涵盖服务开通全流程与基础事件管理，具体包括：
+免费开通追踪器，无需额外成本即可启用服务；
+免费提供事件实时跟踪能力，精准捕捉云资源操作动态；
+免费存储7天内的审计事件，并支持检索，满足短期事件查询与合规核查需求。
+此外，云审计服务可与其他云服务灵活组合，拓展事件文件转储、关键操作通知等增值能力。此类增值服务的费用，由对应的关联云服务根据其计费规则收取，建议您根据实际需要搭配使用。
+云审计服务的增值能力以及关联云服务如下：
+事件转储：需要使用对象存储服务（OBS），管理类追踪器配置的转储事件文件将永久保存，数据类追踪器配置的转储事件按照转储的时间保存。OBS的计费详情请参考 计费概述 。
+事件文件加密存储：在开通事件转储的基础上，需要使用密码安全中心（DEW）对存储在OBS桶中的事件文件进行加密。DEW的计费详情请参考 计费概述 。
+日志转储：CTS提供将审计日志转储至LTS的功能，但依赖云日志服务（LTS）的日志存储功能收费。LTS的计费详情请参考 计费概述 。
+关键操作通知：CTS提供关键操作通知功能，可在发生特定操作时向用户手机、邮箱发送消息，但发送消息需要使用消息通知服务（SMN）订阅主题。SMN的计费详情请参考 计费概述 。
+上一篇：Organizations可信服务
+下一篇：权限管理
+相关文档
+最新动态
+图解云审计服务
+什么是云审计服务
+工作原理
+使用场景
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

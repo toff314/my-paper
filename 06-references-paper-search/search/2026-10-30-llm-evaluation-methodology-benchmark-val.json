@@ -1,0 +1,450 @@
+{
+  "query": "LLM evaluation methodology benchmark validity",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7164184580",
+      "title": "SEAL: A Novel Methodology for Evaluating the Security of Agentic LLMs",
+      "authors": [
+        "Irene Gosálvez-White",
+        "Pedro García‐Teodoro",
+        "Roberto Magán Carrión"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.6915109",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1584,
+      "titleHits": [
+        "methodology"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166567207",
+      "title": "Mapping the Contemporary LLM Landscape: A Descriptive Analysis of Benchmark Performance and Capability Stratification",
+      "authors": [
+        "Pit Pichappan"
+      ],
+      "abstract": "The rapid proliferation of Large Language Models (LLMs) has established benchmark evaluations as the primary mechanism for assessing model capability and technological progress.However, growing concerns regarding benchmark validity, data contamination, and the interpretability of aggregate scores highlight a critical gap in understanding how these metrics reflect the broader LLM ecosystem.This study addresses this gap by conducting a comprehensive descriptive analysis of benchmark performance and capability stratification across contemporary LLMs.Utilizing the Comprehensive LLM Benchmark Dataset, comprising 390 model-benchmark observations from 2022 to 2024, we employ descriptive statistics, density estimation, and performance-tier categorization to map the performance landscape.Our findings reveal a negatively skewed distribution with a high median but substantial variability, indicating that while baseline competencies are standardizing, significant capability gaps persist.Furthermore, the analysis identifies distinct capability strata, with Strong and Top Tier models accounting for over 56 per cent of observations, yet a substantial proportion of Weak and Moderate performers remain.These results demonstrate that the contemporary LLM landscape is highly stratified rather than homogeneous.This stratification highlights the need for delicate evaluation.Ultimately, this research underscores that aggregate benchmark scores often obscure underlying heterogeneity in capabilities.We conclude that future evaluation frameworks must evolve toward multidimensional, capability-oriented methodologies to accurately capture model maturity and real-world utility, providing a foundational baseline for subsequent research on scaling laws and architectural effectiveness.",
+      "venue": "Journal of Information Technology Review",
+      "publishedAt": "2026-06-29",
+      "url": "https://doi.org/10.6025/jitr/2026/17/3/105-119",
+      "pdfUrl": "https://doi.org/10.6025/jitr/2026/17/3/105-119",
+      "citations": 0,
+      "score": 0.1439,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403662613",
+      "title": "Do These LLM Benchmarks Agree? Fixing Benchmark Evaluation with BenchBench",
+      "authors": [
+        "Yotam Perlitz",
+        "Ariel Gera",
+        "Ofir Arviv",
+        "Asaf Yehudai",
+        "Elron Bandel",
+        "Eyal Shnarch",
+        "Michal Shmueli-Scheuer",
+        "Leshem Choshen"
+      ],
+      "abstract": "Recent advancements in Language Models (LMs) have catalyzed the creation of multiple benchmarks, designed to assess these models' general capabilities. A crucial task, however, is assessing the validity of the benchmarks themselves. This is most commonly done via Benchmark Agreement Testing (BAT), where new benchmarks are validated against established ones using some agreement metric (e.g., rank correlation). Despite the crucial role of BAT for benchmark builders and consumers, there are no standardized procedures for such agreement testing. This deficiency can lead to invalid conclusions, fostering mistrust in benchmarks and upending the ability to properly choose the appropriate benchmark to use. By analyzing over 40 prominent benchmarks, we demonstrate how some overlooked methodological choices can significantly influence BAT results, potentially undermining the validity of conclusions. To address these inconsistencies, we propose a set of best practices for BAT and demonstrate how utilizing these methodologies greatly improves BAT robustness and validity. To foster adoption and facilitate future research,, we introduce BenchBench, a python package for BAT, and release the BenchBench-leaderboard, a meta-benchmark designed to evaluate benchmarks using their peers. Our findings underscore the necessity for standardized BAT, ensuring the robustness and validity of benchmark evaluations in the evolving landscape of language model research. BenchBench Package: github.com/IBM/BenchBench Leaderboard: hf.co/spaces/IBM/BenchBench",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-07-18",
+      "url": "https://doi.org/10.48550/arxiv.2407.13696",
+      "pdfUrl": "https://arxiv.org/pdf/2407.13696",
+      "citations": 1,
+      "score": 0.1428,
+      "titleHits": [
+        "llm",
+        "evaluation",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172274967",
+      "title": "Benchmarks Are Not Monolithic: Sample-Level Auditing and Orchestration for LLM Evaluation",
+      "authors": [
+        "Philipp Dominic Siedler",
+        "Jordan Sassoon"
+      ],
+      "abstract": "Benchmark datasets are central to evaluating Large Language Models (LLMs), yet they are typically conceived as monolithic tasks, obscuring substantial variation in the demands of individual samples. We introduce a dataset-centric meta-evaluation framework that audits benchmark datasets at the sample level along five latent dimensions: 1. Cognitive and Knowledge Demands, 2. Language and Content Quality, 3. Task Properties, 4. Context, and 5. Ethics, Safety, and Fairness. Applying this framework, we annotate five influential benchmarks -- MMLU, ARC, WinoGrande, HellaSwag, and TruthfulQA -- revealing pronounced internal heterogeneity that is not captured by aggregate accuracy scores. We show how these annotations enable criterion-driven orchestration of composite benchmark subsets across datasets, supporting targeted evaluation of model capabilities such as Reasoning Depth or Ethical Sensitivity. This approach reframes benchmark evaluation as dataset introspection, providing a principled methodology for analyzing and re-composing existing benchmarks to better reflect diverse evaluation needs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-30",
+      "url": "https://doi.org/10.48550/arxiv.2607.28801",
+      "pdfUrl": "https://arxiv.org/pdf/2607.28801",
+      "citations": 0,
+      "score": 0.1424,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117315043",
+      "title": "LLM Personas as a Substitute for Field Experiments in Method Benchmarking",
+      "authors": [
+        "Enoch Hyunwook Kang"
+      ],
+      "abstract": "Field experiments (A/B tests) are often the most credible benchmark for methods (algorithms) in societal systems, but their cost and latency bottleneck rapid methodological progress. LLM-based persona simulation offers a cheap synthetic alternative, yet it is unclear whether replacing humans with personas preserves the benchmark interface that adaptive methods optimize against. We prove an if-and-only-if characterization: when (i) methods observe only the aggregate outcome (aggregate-only observation) and (ii) evaluation depends only on the submitted artifact and not on the method's identity or provenance (method-blind evaluation), swapping humans for personas is just panel change from the method's point of view, indistinguishable from changing the evaluation population (e.g., New York to Jakarta). Furthermore, we move from validity to usefulness: we define an information-theoretic discriminability of the induced aggregate channel and show that making persona benchmarking as decision-relevant as a field experiment is fundamentally a sample-size question, yielding explicit bounds on the number of independent persona evaluations required to reliably distinguish meaningfully different methods at a chosen resolution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-24",
+      "url": "https://doi.org/10.48550/arxiv.2512.21080",
+      "pdfUrl": "https://arxiv.org/pdf/2512.21080",
+      "citations": 0,
+      "score": 0.094,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412877164",
+      "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+      "authors": [
+        "Mahmoud Mohammadi",
+        "Yipeng Li",
+        "Jane Lo",
+        "Wendy Yip"
+      ],
+      "abstract": "The rise of LLM-based agents has opened new frontiers in AI applications, yet evaluating these agents remains a complex and underdeveloped area.This survey provides an in-depth overview of the emerging field of LLM agent evaluation, introducing a twodimensional taxonomy that organizes existing work along (1) evaluation objectives-what to evaluate, such as agent behavior, capabilities, reliability, and safety-and (2) evaluation process-how to evaluate, including interaction modes, datasets and benchmarks, metric computation methods, and tooling.In addition to taxonomy, we highlight enterprise-specific challenges, such as role-based access to data, the need for reliability guarantees, dynamic and longhorizon interactions, and compliance, which are often overlooked in current research.We also identify the future research directions, including holistic, more realistic, and scalable evaluation.This work aims to bring clarity to the fragmented landscape of agent evaluation and provide a framework for systematic assessment, enabling researchers and practitioners to evaluate LLM agents for real-world deployment.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2025-08-03",
+      "url": "https://doi.org/10.1145/3711896.3736570",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3711896.3736570",
+      "citations": 73,
+      "score": 0.0924,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415310958",
+      "title": "Safe-Child-LLM: A Developmental Benchmark for Evaluating LLM Safety in Child-LLM Interactions",
+      "authors": [
+        "Junfeng Jiao",
+        "Saleh Afroogh",
+        "Chen, Kevin",
+        "Murali, Abhejay",
+        "Atkinson, David",
+        "Amit Dhurandhar"
+      ],
+      "abstract": "As Large Language Models (LLMs) increasingly power applications used by children and adolescents, ensuring safe and age-appropriate interactions has become an urgent ethical imperative. Despite progress in AI safety, current evaluations predominantly focus on adults, neglecting the unique vulnerabilities of minors engaging with generative AI. We introduce Safe-Child-LLM, a comprehensive benchmark and dataset for systematically assessing LLM safety across two developmental stages: children (7-12) and adolescents (13-17). Our framework includes a novel multi-part dataset of 200 adversarial prompts, curated from red-teaming corpora (e.g., SG-Bench, HarmBench), with human-annotated labels for jailbreak success and a standardized 0-5 ethical refusal scale. Evaluating leading LLMs -- including ChatGPT, Claude, Gemini, LLaMA, DeepSeek, Grok, Vicuna, and Mistral -- we uncover critical safety deficiencies in child-facing scenarios. This work highlights the need for community-driven benchmarks to protect young users in LLM interactions. To promote transparency and collaborative advancement in ethical AI development, we are publicly releasing both our benchmark datasets and evaluation codebase at https://github.com/The-Responsible-AI-Initiative/Safe_Child_LLM_Benchmark.git",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-16",
+      "url": "https://doi.org/10.48550/arxiv.2506.13510",
+      "pdfUrl": "https://arxiv.org/pdf/2506.13510",
+      "citations": 1,
+      "score": 0.0889,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404390896",
+      "title": "LLM-GLOBE: A Benchmark Evaluating the Cultural Values Embedded in LLM Output",
+      "authors": [
+        "Elise Karinshak",
+        "Amanda Hu",
+        "Kewen Kong",
+        "Vishwanatha Mitnala Rao",
+        "Jingren Wang",
+        "Jindong Wang",
+        "Yi Zeng"
+      ],
+      "abstract": "Immense effort has been dedicated to minimizing the presence of harmful or biased generative content and better aligning AI output to human intention; however, research investigating the cultural values of LLMs is still in very early stages. Cultural values underpin how societies operate, providing profound insights into the norms, priorities, and decision making of their members. In recognition of this need for further research, we draw upon cultural psychology theory and the empirically-validated GLOBE framework to propose the LLM-GLOBE benchmark for evaluating the cultural value systems of LLMs, and we then leverage the benchmark to compare the values of Chinese and US LLMs. Our methodology includes a novel \"LLMs-as-a-Jury\" pipeline which automates the evaluation of open-ended content to enable large-scale analysis at a conceptual level. Results clarify similarities and differences that exist between Eastern and Western cultural value systems and suggest that open-generation tasks represent a more promising direction for evaluation of cultural values. We interpret the implications of this research for subsequent model development, evaluation, and deployment efforts as they relate to LLMs, AI cultural alignment more broadly, and the influence of AI cultural value systems on human-AI collaboration outcomes.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-09",
+      "url": "https://doi.org/10.48550/arxiv.2411.06032",
+      "pdfUrl": "https://arxiv.org/pdf/2411.06032",
+      "citations": 4,
+      "score": 0.08,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202288916",
+      "title": "Toward Human Rights Benchmarking for LLMs: A Pilot Methodology",
+      "authors": [
+        "S. J. Thais",
+        "Wm. Matthew Kennedy",
+        "Abhigyan Acherjee",
+        "Matilda Wysocki",
+        "Malcolm Langford",
+        "Caitlin Kraft Buchman"
+      ],
+      "abstract": "Large language models (LLMs) increasingly mediate legal determinations over what human rights are realized, and how. Yet, no evaluation benchmark exists to assess whether they can reason correctly about human rights law. To this end, we report our efforts to develop a robust and scalable methodology for creating HumRightsBench: the first expert-validated, scenario-based benchmark for evaluating reasoning grounded in the obligation structure of international human rights law. We adapt the IRAC framework for legal reasoning to better suit the unique reasoning patterns of human rights work (substituting P, \"proposing remedies,\" for C, \"legal conclusion,\" yielding IRAP) to structure our evaluation heuristics. We also produce a pilot series of authentic scenarios designed to implicate the many dimensions of real-world human rights issues and annotated by human rights lawyers and professionals across the world. Ultimately, we find that model accuracy scores range considerably across legal reasoning tasks (overall model performance ranges from 0.339 to 0.577, task min-max ranges from 0.025 to 0.774), which strongly implies that HumRightsBench is a capable instrument for advancing this emerging subfield of AI evaluations science at a critical moment in its evolution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-10",
+      "url": "https://doi.org/10.48550/arxiv.2608.10268",
+      "pdfUrl": "https://arxiv.org/pdf/2608.10268",
+      "citations": 0,
+      "score": 0.0764,
+      "titleHits": [
+        "methodology"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163343622",
+      "title": "Gate AI: LLM Security Benchmark Evaluation Methodology and Results",
+      "authors": [
+        "Ryle Goehausen",
+        "Marcus Sousa"
+      ],
+      "abstract": "Published evaluations of prompt-injection and jailbreak detectors for Large Language Models often suffer from two systematic weaknesses: per-dataset threshold tuning and undisclosed operating points. We describe an evaluation harness that addresses both. The detector under evaluation is scored across 16 public benchmarks (12,111 samples) using 5-fold cross-validation. StratifiedKFold (by row) is the headline pass; a parallel StratifiedGroupKFold pass over a composite key (parent-prompt id plus MinHash + LSH near-duplicate clusters at Jaccard $\\gtrsim 0.8$) runs alongside it as a leakage-premium diagnostic. A single global operating point is selected on the held-out folds (max F1 subject to FPR $\\leq 1\\%$) and applied uniformly to every dataset, so per-dataset results reflect one threshold rather than per-benchmark optimisation. Generalisation is examined through a battery of diagnostics (leave-one-dataset-out cross-validation, a random-label control, adversarial validation, permutation feature importance, length-bias correlation, classifier-head agreement, cross-source near-duplicate detection, threshold transferability, train-vs-OOF agreement, and a paraphrase-invariance probe), most with a quantitative pass threshold and the remainder with a stated failure mode. For every external comparison, the detector's threshold is re-tuned to the competitor's published false-positive rate so head-to-head values are evaluated at matched operating points.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-01",
+      "url": "https://doi.org/10.48550/arxiv.2606.02959",
+      "pdfUrl": "https://arxiv.org/pdf/2606.02959",
+      "citations": 0,
+      "score": 0.0675,
+      "titleHits": [
+        "llm",
+        "evaluation",
+        "methodology",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167263040",
+      "title": "Meta-Benchmarks for Financial-Services LLM Evaluation",
+      "authors": [
+        "Blair Hudson"
+      ],
+      "abstract": "Public LLM leaderboards optimise for global average performance and do not capture the specific cognitive demands of financial-services work: a model that leads on MMLU-Pro may underperform on document-grounded compliance reasoning, and a coding leader may handle multi-turn customer interactions poorly. We present a meta-benchmarking framework that organises 452 publicly reported benchmarks into 41 O*NET Generalized Work Activities and aggregates those into 38 BIAN banking business domains spanning sales, operations, risk, and support work. A multiplicative weighting scheme (discrimination x coverage x recency), computed over a rolling model window, rewards benchmarks that still separate the best models, are widely reported, and remain in active use, suppressing saturated legacy tests automatically. These weights scale the K-factor in a pairwise Elo tournament, producing cross-benchmark-comparable work-activity scores without raw score normalisation; business-domain scores are weighted averages of the constituent work-activity Elos. We demonstrate the framework on a point-in-time public snapshot covering 288 models across 25 organisations as of June 2026, and describe the methodology, full taxonomy, design decisions, and limitations with the aim of making the approach reproducible for institutions facing similar selection and governance challenges.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-02",
+      "url": "https://doi.org/10.48550/arxiv.2607.01740",
+      "pdfUrl": "https://arxiv.org/pdf/2607.01740",
+      "citations": 0,
+      "score": 0.0631,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391212670",
+      "title": "Benchmarking LLMs via Uncertainty Quantification",
+      "authors": [
+        "Fanghua Ye",
+        "Mingming Yang",
+        "Jianhui Pang",
+        "Longyue Wang",
+        "Derek F. Wong",
+        "Emine Yılmaz",
+        "Shuming Shi",
+        "Zhaopeng Tu"
+      ],
+      "abstract": "The proliferation of open-source Large Language Models (LLMs) from various institutions has highlighted the urgent need for comprehensive evaluation methods. However, current evaluation platforms, such as the widely recognized HuggingFace open LLM leaderboard, neglect a crucial aspect -- uncertainty, which is vital for thoroughly assessing LLMs. To bridge this gap, we introduce a new benchmarking approach for LLMs that integrates uncertainty quantification. Our examination involves nine LLMs (LLM series) spanning five representative natural language processing tasks. Our findings reveal that: I) LLMs with higher accuracy may exhibit lower certainty; II) Larger-scale LLMs may display greater uncertainty compared to their smaller counterparts; and III) Instruction-finetuning tends to increase the uncertainty of LLMs. These results underscore the significance of incorporating uncertainty in the evaluation of LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-01-23",
+      "url": "https://doi.org/10.48550/arxiv.2401.12794",
+      "pdfUrl": "https://arxiv.org/pdf/2401.12794",
+      "citations": 9,
+      "score": 0.0588,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036262",
+      "title": "Benchmark Profiling: Mechanistic Diagnosis of LLM Benchmarks",
+      "authors": [
+        "Dongjun Kim",
+        "Gyuho Shim",
+        "Yongchan Chun",
+        "Min-Hyuk Kim",
+        "Chanjun Park",
+        "Heuiseok Lim"
+      ],
+      "abstract": "Large Language Models are commonly judged by their scores on standard benchmarks, yet such scores often overstate real capability since they mask the mix of skills a task actually demands.For example, ARC is assumed to test reasoning, while HellaSwag is designed to evaluate commonsense.However, we lack a systematic way to verify if these benchmarks actually measure these labels.We introduce BENCHMARK PROFILING, a diagnostic framework that decomposes benchmark performance into ten cognitively grounded abilities.The method combines gradient-based importance scoring with targeted parameter ablation to compute an Ability Impact Score (AIS) that quantifies how much each ability contributes to a model's success on a given benchmark.Profiling three instruction-tuned models across ten widely used benchmarks yields four key findings: (i) most benchmarks draw on several abilities rather than one, (ii) datasets with similar labels rely on distinct ability mixtures, (iii) code-generation benchmarks reward broad, multi-skill improvement and thus show only modest gains from narrow domain-specific fine-tuning, and (iv) abilities irrelevant to the task could negatively affect performance.BENCHMARK PROFILING therefore explains why performance gains do not always translate into user-perceived competence and offers a transparent tool for benchmark audit and model interpretability.The code is available on https://github.com/ junkim100/Benchmark-Profiling Leonard Bereska and Efstratios Gavves.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.789",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.789.pdf",
+      "citations": 0,
+      "score": 0.0569,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164686933",
+      "title": "CDBench: Benchmarking the mutation testing capabilities of LLMs with code defenders",
+      "authors": [
+        "Artur Romazanov",
+        "Gordon Fraser",
+        "Steffen Herbold"
+      ],
+      "abstract": "Abstract Most traditional benchmarks for evaluating Large Language Models (LLMs) in software development suffer from a narrow focus, high risks of data contamination, and static difficulty levels that fail to keep pace with rapid model evolution. To address these limitations, we introduce CDBench, a novel zero-sum benchmark based on the Code Defenders mutation testing game. By pitting models against each other in a competitive environment—where “attackers” introduce code mutations and “defenders” create tests to detect them—CDBench establishes a dynamic difficulty curve that scales naturally without human intervention. Our experiments reveal that while LLMs can generate diverse mutations, they often struggle with code validity; nevertheless, the framework effectively distinguishes model capabilities, highlighting the superior test generation of models like Gemini 2.5 Pro while exposing the instruction-following limitations of reasoning models. These findings demonstrate that zero-sum games offer a viable, contamination-resistant solution to the stagnation of current evaluation methodologies.",
+      "venue": "Empirical Software Engineering",
+      "publishedAt": "2026-06-13",
+      "url": "https://doi.org/10.1007/s10664-026-10901-8",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10664-026-10901-8.pdf",
+      "citations": 0,
+      "score": 0.0565,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412945166",
+      "title": "HalluLens: LLM Hallucination Benchmark",
+      "authors": [
+        "Yejin Bang",
+        "Ziwei Ji",
+        "Alan Schelten",
+        "Anthony Hartshorn",
+        "Tara Fowler",
+        "Cheng Zhang",
+        "Nicola Cancedda",
+        "Pascale Fung"
+      ],
+      "abstract": "Yejin Bang, Ziwei Ji, Alan Schelten, Anthony Hartshorn, Tara Fowler, Cheng Zhang, Nicola Cancedda, Pascale Fung. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1176",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.1176.pdf",
+      "citations": 41,
+      "score": 0.0554,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7139145266",
+      "title": "Who Benchmarks the Benchmarks? A Case Study of LLM Evaluation in Icelandic",
+      "authors": [
+        "Finnur Ágúst Ingimundarson",
+        "Steinunn Rut Friðriksdóttir",
+        "Bjarki Ármannsson",
+        "Iris Edda Nowenstein",
+        "Steinþór Steingrímsson"
+      ],
+      "abstract": "This paper evaluates current Large Language Model (LLM) benchmarking for Icelandic, identifies problems, and calls for improved evaluation methods in low/medium-resource languages in particular. We show that benchmarks that include synthetic or machine-translated data that have not been verified in any way, commonly contain severely flawed test examples that are likely to skew the results and undermine the tests' validity. We warn against the use of such methods without verification in low/medium-resource settings as the translation quality can, at best, only be as good as MT quality for a given language at any given time. Indeed, the results of our quantitative error analysis on existing benchmarks for Icelandic show clear differences between human-authored/-translated benchmarks vs. synthetic or machine-translated benchmarks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-17",
+      "url": "http://arxiv.org/abs/2603.16406",
+      "pdfUrl": "https://arxiv.org/pdf/2603.16406",
+      "citations": 0,
+      "score": 0.0542,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164036413",
+      "title": "Benchmarking the Benchmarks for Quantum Code Generation with LLMs",
+      "authors": [
+        "Yunhe Feng",
+        "Xiaokun Yang",
+        "Kewei Sha",
+        "Junhua Ding"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly deployed as quantum coding copilots, assisting researchers by generating complex programs for frameworks such as Qiskit, PennyLane, and OpenQASM. However, accurately evaluating the practical utility of these models remains a significant challenge. Existing benchmarks are highly fragmented, ranging from syntax-centric unit tests to simulator- and hardware-aware metrics, making results difficult to compare across different languages and hardware targets. To address this fragmentation, this paper systematically reviews recent evaluation suites and post-training methodologies for quantum code generation. We distill current evaluation criteria into four practical dimensions: syntax and API validity, semantic and physical correctness, resource and hardware feasibility, and execution-based feedback. Building upon these dimensions, we present a unified taxonomy that maps current benchmarks to emerging model adaptation techniques, specifically retrieval-augmented generation (RAG), fine-tuning, multi-agent workflows, and reinforcement learning (RL). Our analysis highlights a clear shift: moving away from prompt-only baselines and toward agentic workflows driven by quantum-verifiable rewards. This shift directly targets the semantic gap between superficially compilable code and physically executable quantum programs. In addition, we identify key research opportunities-such as standardized semantic metrics and integration with quantum error correction-aimed at fostering a more reproducible, verifiable, and hardware-grounded ecosystem for automated quantum software development.",
+      "venue": "IEEE Dallas Circuits and Systems Conference (DCAS)",
+      "publishedAt": "2026-04-10",
+      "url": "https://doi.org/10.1109/dcas69364.2026.11545019",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0439,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214712400",
+      "title": "Pass or Fail? Evaluating LLMs on Two Greek Examination Benchmarks",
+      "authors": [
+        "Panagiota Kyriazi",
+        "Eleni Kasoura",
+        "Prokopis Prokopidis"
+      ],
+      "abstract": "The rapid advancement of Large Language Models (LLMs) imposes a thorough evaluation of their linguistic and analytical capabilities as well as constraints, particularly for a language with limited benchmark coverage such as Greek. To address the limited availability of comprehensive benchmarks in this domain, we introduce Prot-Ex and Pan-Ex, two benchmarks consisting of questions from entrance exams for Greek Model and Experimental schools as well as the Panhellenic exams (the Greek national university entrance examinations). These benchmarks are employed to assess the performance of text-only LLMs-including the Greek-adapted KriKri-8B-Instruct, Llama-3.1-8B, Gemma-4-26B, and Qwen-3-32B-across diverse academic disciplines (Modern Greek, Mathematics, Physics, etc.) and task formats (closed, structured, and open-ended), including textualized visual context (i.e., image descriptions). Our findings indicate the localized KriKri-8B significantly outperforms its base model, successfully rivalling much larger LLMs in linguistically demanding humanities tasks. By leveraging an LLM-as-a-Judge methodology, we expose the inadequacy of traditional lexical metrics for evaluating complex reasoning. Crucially, we uncover a few-shot prompting paradox: while synthetic examples improve accuracy in closed-ended questions, they severely overload the context window of 8B models in structured tasks, causing significant performance degradation. Ultimately, this study suggests targeted linguistic adaptation offsets lower parameter counts in specialized domains, despite the fragility of smaller models to prompt verbosity.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2609.34800",
+      "pdfUrl": "https://arxiv.org/pdf/2609.34800",
+      "citations": 0,
+      "score": 0.0432,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7134968946",
+      "title": "AthenaBench: A Dynamic Benchmark for Evaluating LLMs in Cyber Threat Intelligence",
+      "authors": [
+        "Md Tanvirul Alam",
+        "Dipkamal Bhusal",
+        "Salman Ahmad",
+        "Nidhi Rastogi",
+        "Peter J. Worth"
+      ],
+      "abstract": "Large Language Models (LLMs) have demonstrated strong capabilities in natural language reasoning, yet their application to Cyber Threat Intelligence (CTI) remains limited. CTI analysis involves distilling large volumes of unstructured reports into actionable knowledge, a process where LLMs could substantially reduce analyst workload. CTIBench introduced a comprehensive benchmark for evaluating LLMs across multiple CTI tasks. In this work, we extend CTIBench by developing AthenaBench, an enhanced benchmark that includes an improved dataset creation pipeline, duplicate removal, refined evaluation metrics, and a new task focused on risk mitigation strategies. We evaluate twelve LLMs, including state-of-the-art proprietary models such as GPT-5 and Gemini-2.5 Pro, alongside seven open-source models from the LLaMA and Qwen families. While proprietary LLMs achieve stronger results overall, their performance remains subpar on reasoning-intensive tasks, such as threat actor attribution and risk mitigation, with open-source models trailing even further behind. These findings highlight fundamental limitations in the reasoning capabilities of current LLMs and underscore the need for models explicitly tailored to CTI workflows and automation.",
+      "venue": "Annual Computer Security Applications Conference Workshops (ACSAC Workshops)",
+      "publishedAt": "2025-12-08",
+      "url": "https://doi.org/10.1109/acsacw69556.2025.00072",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0423,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140101052",
+      "title": "When Can We Trust LLMs in Mental Health? Large-Scale Benchmarks for Reliable LLM Evaluation",
+      "authors": [
+        "Abeer A. Badawi",
+        "Elahe Rahimi",
+        "Md Tahmid Rahman Laskar",
+        "Sheri Grach",
+        "Lindsay Bertrand",
+        "Lames Danok",
+        "Prathiba Dhanesh",
+        "Jimmy Huang",
+        "Frank Rudzicz",
+        "Elham Dolatabadi"
+      ],
+      "abstract": "Abeer Badawi, Elahe Rahimi, Md Tahmid Rahman Laskar, Sheri Grach, Lindsay Bertrand, Lames Danok, Prathiba Dhanesh, Jimmy Huang, Frank Rudzicz, Elham Dolatabadi. Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.eacl-long.180",
+      "pdfUrl": "https://aclanthology.org/2026.eacl-long.180.pdf",
+      "citations": 5,
+      "score": 0.0411,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    }
+  ]
+}

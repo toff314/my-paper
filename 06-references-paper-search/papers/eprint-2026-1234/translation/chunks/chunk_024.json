@@ -1,0 +1,137 @@
+{
+  "chunk_id": 24,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t32",
+      "type": "term",
+      "text": "Fast and Efficient Consensus for Every Eventuality. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 26:1–26:22.",
+      "zh": "Fast and Efficient Consensus for Every Eventuality. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 26:1–26:22.",
+      "explain": "Cordial Miners 论文，文献 [23]，面向所有情形的高效共识协议，属于异步无领导者协议类别。"
+    },
+    {
+      "id": "p13_t33",
+      "type": "note",
+      "text": "[24] Mahimna Kelkar, Fan Zhang, Steven Goldfeder, and Ari Juels. 2020. Order-",
+      "zh": "[24] Mahimna Kelkar, Fan Zhang, Steven Goldfeder, and Ari Juels. 2020. Order-"
+    },
+    {
+      "id": "p13_t34",
+      "type": "term",
+      "text": "Fairness for Byzantine Consensus. In CRYPTO. 451–480.",
+      "zh": "Fairness for Byzantine Consensus. In CRYPTO. 451–480.",
+      "explain": "文献 [24]，Kelkar 等人 2020 年关于拜占庭共识公平性的论文，发表于 CRYPTO，第 451–480 页。"
+    },
+    {
+      "id": "p13_t35",
+      "type": "note",
+      "text": "[25] Quentin Kniep, Jakub Sliwinski, and Roger Wattenhofer. 2025. Solana",
+      "zh": "[25] Quentin Kniep, Jakub Sliwinski, and Roger Wattenhofer. 2025. Solana"
+    },
+    {
+      "id": "p13_t36",
+      "type": "term",
+      "text": "Alpenglow Consensus. https://drive.google.com/file/d/1Rlr3PdHsBmPahOInP6-Pl0bMzdayltdV/view",
+      "zh": "Alpenglow Consensus. https://drive.google.com/file/d/1Rlr3PdHsBmPahOInP6-Pl0bMzdayltdV/view",
+      "explain": "文献 [25]，Kniep 等人 2025 年提出的 Solana Alpenglow 共识协议文档，附在线链接。"
+    },
+    {
+      "id": "p13_t37",
+      "type": "note",
+      "text": "[26] Jason Milionis, Ciamac C. Moallemi, and Tim Roughgarden. 2024. Automated",
+      "zh": "[26] Jason Milionis, Ciamac C. Moallemi, and Tim Roughgarden. 2024. Automated"
+    },
+    {
+      "id": "p13_t38",
+      "type": "term",
+      "text": "Market Making and Arbitrage Profits in the Presence of Fees. In FC (1) (Lecture Notes in Computer Science). Springer, 159–171.",
+      "zh": "Market Making and Arbitrage Profits in the Presence of Fees. In FC (1) (Lecture Notes in Computer Science). Springer, 159–171.",
+      "explain": "文献 [26]，Milionis 等人 2024 年关于手续费环境下做市与套利利润的论文。"
+    },
+    {
+      "id": "p13_t39",
+      "type": "note",
+      "text": "[27] Andrew Miller, Ahmed E. Kosba, Jonathan Katz, and Elaine Shi. 2015. Nonoutsourceable Scratch-Off Puzzles to Discourage Bitcoin Mining Coalitions. In CCS.",
+      "zh": "[27] Andrew Miller, Ahmed E. Kosba, Jonathan Katz, and Elaine Shi. 2015. Nonoutsourceable Scratch-Off Puzzles to Discourage Bitcoin Mining Coalitions. In CCS."
+    },
+    {
+      "id": "p13_t40",
+      "type": "term",
+      "text": "ACM, 680–691.",
+      "zh": "ACM, 680–691.",
+      "explain": "文献 [27] 的出版信息：ACM 出版，第 680–691 页（CCS 2015）。"
+    },
+    {
+      "id": "p13_t41",
+      "type": "note",
+      "text": "[28] Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song. 2016. The",
+      "zh": "[28] Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song. 2016. The"
+    },
+    {
+      "id": "p13_t42",
+      "type": "term",
+      "text": "Honey Badger of BFT Protocols. In CCS. 31–42.",
+      "zh": "Honey Badger of BFT Protocols. In CCS. 31–42.",
+      "explain": "文献 [28]，Miller 等人 2016 年提出的 Honey Badger BFT 协议，发表于 CCS。"
+    },
+    {
+      "id": "p13_t43",
+      "type": "note",
+      "text": "[29] Burak Öz, Benjamin Kraner, Nicolò Vallarano, Bingle Stegmann Kruger, Florian",
+      "zh": "[29] Burak Öz, Benjamin Kraner, Nicolò Vallarano, Bingle Stegmann Kruger, Florian"
+    },
+    {
+      "id": "p13_t44",
+      "type": "term",
+      "text": "Matthes, and Claudio Juan Tessone. 2023. Time Moves Faster When There is Nothing You Anticipate: The Role of Time in MEV Rewards. In DeFi@CCS. ACM, 1–8.",
+      "zh": "Matthes, and Claudio Juan Tessone. 2023. Time Moves Faster When There is Nothing You Anticipate: The Role of Time in MEV Rewards. In DeFi@CCS. ACM, 1–8.",
+      "explain": "文献 [29]，Öz 等人 2023 年关于时间因素在 MEV 收益中作用的研究，发表于 DeFi@CCS。"
+    },
+    {
+      "id": "p13_t45",
+      "type": "note",
+      "text": "[30] Rafael Pass and Elaine Shi. 2017. Hybrid Consensus: Efficient Consensus in the",
+      "zh": "[30] Rafael Pass and Elaine Shi. 2017. Hybrid Consensus: Efficient Consensus in the"
+    },
+    {
+      "id": "p13_t46",
+      "type": "term",
+      "text": "Permissionless Model. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 39:1–39:16.",
+      "zh": "Permissionless Model. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 39:1–39:16.",
+      "explain": "文献 [30]，Pass 与 Shi 2017 年混合共识（Hybrid Consensus）论文的出处信息。"
+    },
+    {
+      "id": "p13_t47",
+      "type": "note",
+      "text": "[31] Rafael Pass and Elaine Shi. 2018. Thunderella: Blockchains with Optimistic",
+      "zh": "[31] Rafael Pass and Elaine Shi. 2018. Thunderella: Blockchains with Optimistic"
+    },
+    {
+      "id": "p13_t48",
+      "type": "term",
+      "text": "Instant Confirmation. In EUROCRYPT (2) (Lecture Notes in Computer Science).",
+      "zh": "Instant Confirmation. In EUROCRYPT (2) (Lecture Notes in Computer Science).",
+      "explain": "文献 [31]，Pass 与 Shi 2018 年 Thunderella 论文的出处信息，发表于 EUROCRYPT。"
+    },
+    {
+      "id": "p13_t49",
+      "type": "note",
+      "text": "[32] Kaihua Qin, Liyi Zhou, and Arthur Gervais. 2022. Quantifying Blockchain Extractable Value: How dark is the forest?. In IEEE S&P. 198–214.",
+      "zh": "[32] Kaihua Qin, Liyi Zhou, and Arthur Gervais. 2022. Quantifying Blockchain Extractable Value: How dark is the forest?. In IEEE S&P. 198–214."
+    },
+    {
+      "id": "p13_t50",
+      "type": "note",
+      "text": "[33] Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar. 2016. Optimal Selfish",
+      "zh": "[33] Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar. 2016. Optimal Selfish"
+    },
+    {
+      "id": "p13_t51",
+      "type": "note",
+      "text": "Mining Strategies in Bitcoin. In Financial Cryptography (Lecture Notes in Computer Science). Springer, 515–532.",
+      "zh": "[33] Ayelet Sapirshtein, Yonatan Sompolinsky, and Aviv Zohar. 2016. Optimal Selfish Mining Strategies in Bitcoin. In Financial Cryptography (Lecture Notes in Computer Science). Springer, 515–532."
+    }
+  ]
+}

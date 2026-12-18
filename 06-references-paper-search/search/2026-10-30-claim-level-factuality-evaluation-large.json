@@ -1,0 +1,560 @@
+{
+  "query": "claim level factuality evaluation large language models",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4391136507",
+      "title": "A Survey on Evaluation of Large Language Models",
+      "authors": [
+        "Yupeng Chang",
+        "Xu Wang",
+        "Jindong Wang",
+        "Yuan Wu",
+        "Linyi Yang",
+        "Kaijie Zhu",
+        "Hao Chen",
+        "Xiaoyuan Yi",
+        "Cunxiang Wang",
+        "Yidong Wang",
+        "Wei Ye",
+        "Yue Zhang",
+        "Yi Chang",
+        "Philip S. Yu",
+        "Qiang Yang",
+        "Xing Xie"
+      ],
+      "abstract": "Large language models (LLMs) are gaining increasing popularity in both academia and industry, owing to their unprecedented performance in various applications. As LLMs continue to play a vital role in both research and daily use, their evaluation becomes increasingly critical, not only at the task level, but also at the society level for better understanding of their potential risks. Over the past years, significant efforts have been made to examine LLMs from various perspectives. This paper presents a comprehensive review of these evaluation methods for LLMs, focusing on three key dimensions: what to evaluate , where to evaluate , and how to evaluate . Firstly, we provide an overview from the perspective of evaluation tasks, encompassing general natural language processing tasks, reasoning, medical usage, ethics, education, natural and social sciences, agent applications, and other areas. Secondly, we answer the ‘where’ and ‘how’ questions by diving into the evaluation methods and benchmarks, which serve as crucial components in assessing the performance of LLMs. Then, we summarize the success and failure cases of LLMs in different tasks. Finally, we shed light on several future challenges that lie ahead in LLMs evaluation. Our aim is to offer invaluable insights to researchers in the realm of LLMs evaluation, thereby aiding the development of more proficient LLMs. Our key point is that evaluation should be treated as an essential discipline to better assist the development of LLMs. We consistently maintain the related open-source materials at: https://github.com/MLGroupJLU/LLM-eval-survey",
+      "venue": "ACM Transactions on Intelligent Systems and Technology",
+      "publishedAt": "2024-01-23",
+      "url": "https://doi.org/10.1145/3641289",
+      "pdfUrl": "",
+      "citations": 3138,
+      "score": 0.2093,
+      "titleHits": [
+        "evaluation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401815218",
+      "title": "Factuality challenges in the era of large language models and opportunities for fact-checking",
+      "authors": [
+        "Isabelle Augenstein",
+        "Timothy Baldwin",
+        "Meeyoung Cha",
+        "Tanmoy Chakraborty",
+        "Giovanni Luca Ciampaglia",
+        "David P. A. Corney",
+        "Renée DiResta",
+        "Emilio Ferrara",
+        "Scott A. Hale",
+        "Alon Y. Halevy",
+        "Eduard H. Hovy",
+        "Heng Ji",
+        "Filippo Menczer",
+        "Rubén Míguez",
+        "Preslav Nakov",
+        "Dietram A. Scheufele",
+        "Shivam Sharma",
+        "Giovanni Zagni"
+      ],
+      "abstract": "",
+      "venue": "Nature Machine Intelligence",
+      "publishedAt": "2024-08-22",
+      "url": "https://doi.org/10.1038/s42256-024-00881-z",
+      "pdfUrl": "",
+      "citations": 187,
+      "score": 0.1734,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204191336",
+      "title": "Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models",
+      "authors": [
+        "Toghrul Abbasli",
+        "Kentaroh Toyoda",
+        "Yuan Wang",
+        "Li Chen"
+      ],
+      "abstract": "Large Language Models (LLMs) increasingly support decision-making in high-stakes domains, but they often hallucinate and express confidence that is misaligned with factual correctness. Response-level confidence is a coarse signal: a single generation can mix correct and incorrect statements, so a single number is not actionable for users that must accept, reject, or verify individual pieces of information. We study claim-level confidence calibration as a decision-relevant uncertainty signal: each response is decomposed into atomic, verifiable claims, and each claim is assigned a calibrated confidence using inference-time signals from consistency across samples and self-verification. Our framework operates in closed-box settings (no logits, no fine-tuning) and applies post-hoc calibration directly at the claim level, enabling selective intervention such as evidence retrieval or human review for low-confidence claims. Across TriviaQA and TruthfulQA we evaluate seven baselines on six recent models (Llama-3.1, Mistral, Qwen2.5, DeepSeek-R1, GPT-4, GPT-4o), and show that claim-level decomposition combined with post-hoc calibration reduces expected calibration error on factual questions while exposing failure modes on adversarial false-premise questions where decision-makers most need reliable uncertainty estimates.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-23",
+      "url": "https://doi.org/10.48550/arxiv.2608.22483",
+      "pdfUrl": "https://arxiv.org/pdf/2608.22483",
+      "citations": 0,
+      "score": 0.1314,
+      "titleHits": [
+        "claim",
+        "level",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202356699",
+      "title": "A Comparative Survey of Large Language Models for Clinical Trial Summarization and Claim Factuality",
+      "authors": [
+        "Muhammad Zaheer Khan"
+      ],
+      "abstract": "Large language models (LLMs) have made automatic summarization of clinical-trial evidence practical, but a trustworthy trial summary must satisfy two demands that the literature usually studies apart: it must reach its intended audience - plain enough for a patient, precise enough for a clinician - and it must be factually faithful, since a fluent summary that misstates a dose or an outcome is a safety risk. This survey reviews twenty representative studies (2020-2026) across three threads: clinical-trial and medical summarization, audience-adaptive (plain-language) summarization, and claim factuality and hallucination evaluation. We compare them along six shared dimensions - model, dataset, audience, evaluation metric, headline result, and reported limitation. We find a consistent pattern: surface-level metrics fail in both directions, with overlap scores such as ROUGE not tracking faithfulness and readability formulas not tracking genuine understanding. Two concrete findings anchor this: even GPT-4 with chain-of-thought reaches only about 75% balanced accuracy in judging factual consistency, and no study in our set jointly targets audience-appropriateness and claim-level factuality for trial summarization. We name this three-way gap and outline the benchmarks and guardrails needed to close it, including clinically validated faithfulness metrics, comprehension-based evaluation, joint audience-and-factuality datasets, and audience-conditioned generation with a factuality guardrail. The survey offers a unified map of a fragmented field and a concrete agenda for trustworthy clinical-trial summarization.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-13",
+      "url": "https://doi.org/10.5281/zenodo.21923412",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1314,
+      "titleHits": [
+        "claim",
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223505344",
+      "title": "Research on Factual Hallucination Detection and Mitigation in Large Language Models Based on Retrieval-Augmented",
+      "authors": [
+        "Zehua Zhou"
+      ],
+      "abstract": "Large language models (LLMs) can generate fluent, persuasive responses that nevertheless contain unsupported, outdated, or contradictory factual claims. Retrieval-augmented generation (RAG) reduces dependence on model parameters by supplying external evidence, but retrieval alone does not guarantee factuality: the evidence may be incomplete, irrelevant, conflicting, poorly ranked, or ignored during generation. This paper develops a transparent, evidence-grounded framework for detecting and mitigating factual hallucinations in RAG-based LLM applications. The framework treats factuality as a claim-level decision problem rather than a single response-level label. It combines query decomposition, hybrid retrieval, evidence quality assessment, atomic-claim extraction, claim-to-evidence verification, uncertainty calibration, source-linked generation, and risk-sensitive response control. A proposed evaluation protocol connects claim precision, evidence coverage, retrieval recall, citation correctness, abstention quality, latency, and human review. Existing methods—including SelfCheckGPT, FActScore, RAGAS, and Chain-of-Verification—are mapped to complementary parts of the pipeline rather than treated as interchangeable solutions. The paper is a framework and evaluation-design study; it does not report new model experiments or claim measured performance improvements. Its main contribution is a reproducible blueprint for testing whether an integrated system can reduce unsupported factual claims while preserving answer usefulness, traceability, and computational efficiency.",
+      "venue": "International Journal of Advanced AI Applications",
+      "publishedAt": "2026-10-22",
+      "url": "http://www.dawnclarity.press/index.php/ijaaa/article/view/200",
+      "pdfUrl": "http://www.dawnclarity.press/index.php/ijaaa/article/download/200/125",
+      "citations": 0,
+      "score": 0.1254,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223304185",
+      "title": "Research on Factual Hallucination Detection and Mitigation in Large Language Models Based on Retrieval-Augmented Generation",
+      "authors": [
+        "Zehua Zhou"
+      ],
+      "abstract": "Large language models (LLMs) can generate fluent, persuasive responses that nevertheless contain unsupported, outdated, or contradictory factual claims. Retrieval-augmented generation (RAG) reduces dependence on model parameters by supplying external evidence, but retrieval alone does not guarantee factuality: the evidence may be incomplete, irrelevant, conflicting, poorly ranked, or ignored during generation. This paper develops a transparent, evidence-grounded framework for detecting and mitigating factual hallucinations in RAG-based LLM applications. The framework treats factuality as a claim-level decision problem rather than a single response-level label. It combines query decomposition, hybrid retrieval, evidence quality assessment, atomic-claim extraction, claim-to-evidence verification, uncertainty calibration, source-linked generation, and risk-sensitive response control. A proposed evaluation protocol connects claim precision, evidence coverage, retrieval recall, citation correctness, abstention quality, latency, and human review. Existing methods—including SelfCheckGPT, FActScore, RAGAS, and Chain-of-Verification—are mapped to complementary parts of the pipeline rather than treated as interchangeable solutions. The paper is a framework and evaluation-design study; it does not report new model experiments or claim measured performance improvements. Its main contribution is a reproducible blueprint for testing whether an integrated system can reduce unsupported factual claims while preserving answer usefulness, traceability, and computational efficiency.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-23",
+      "url": "https://doi.org/10.5281/zenodo.23588151",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1244,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138968291",
+      "title": "Evaluating the Factuality of Large Language Models Using Multiple Plug-and-Play Fact Sources",
+      "authors": [
+        "Zhaoheng Huang",
+        "Yutao Zhu",
+        "Jirong Wen",
+        "Zhicheng Dou"
+      ],
+      "abstract": "Large language models (LLMs) often produce factually inaccurate content, or hallucinations, which undermines their reliability. Existing factuality evaluation systems usually rely on a single predefined fact source, making them task-specific and hard to extend. We present UFO, a unified framework for factuality evaluation that supports multiple plug-and-play fact sources. UFO integrates human-written evidence, web search results, and LLM knowledge within a single evaluation pipeline, and allows users to flexibly select, reorder, and even define customized sources. The system is accessible through both a Python interface and a web-based demo, offering interactive claim-level verification and visualization. Experiments show that UFO system achieves moderate consistency with human annotations. Overall, UFO serves as a transparent and extensible platform for benchmarking fact sources, comparing LLMs, and enabling real-world fact-checking applications across diverse domains.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.1609/aaai.v40i48.42355",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/42355/46316",
+      "citations": 0,
+      "score": 0.1234,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389524463",
+      "title": "Beyond Factuality: A Comprehensive Evaluation of Large Language Models as Knowledge Generators",
+      "authors": [
+        "Chen Liang",
+        "Yang Deng",
+        "Yatao Bian",
+        "Zeyu Qin",
+        "Bingzhe Wu",
+        "Tat‐Seng Chua",
+        "Kam‐Fai Wong"
+      ],
+      "abstract": "Large language models (LLMs) outperform information retrieval techniques for downstream knowledge-intensive tasks when being prompted to generate world knowledge.Yet, community concerns abound regarding the factuality and potential implications of using this uncensored knowledge.In light of this, we introduce CONNER, a COmpreheNsive kNowledge Evaluation fRamework, designed to systematically and automatically evaluate generated knowledge from six important perspectives -Factuality, Relevance, Coherence, Informativeness, Helpfulness and Validity.We conduct an extensive empirical analysis of the generated knowledge from three different types of LLMs on two widely-studied knowledge-intensive tasks, i.e., open-domain question answering and knowledge-grounded dialogue.Surprisingly, our study reveals that the factuality of generated knowledge, even if lower, does not significantly hinder downstream tasks.Instead, the relevance and coherence of the outputs are more important than small factual mistakes.Further, we show how to use CONNER to improve knowledge-intensive tasks by designing two strategies: Prompt Engineering and Knowledge Selection.Our evaluation code and LLMgenerated knowledge with human annotations will be released 1 to facilitate future research.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.390",
+      "pdfUrl": "https://aclanthology.org/2023.emnlp-main.390.pdf",
+      "citations": 27,
+      "score": 0.1115,
+      "titleHits": [
+        "factuality",
+        "evaluation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410964376",
+      "title": "Survey on Factuality in Large Language Models",
+      "authors": [
+        "Cunxiang Wang",
+        "Xiaoze Liu",
+        "Yuanhao Yue",
+        "Qipeng Guo",
+        "Xiangkun Hu",
+        "Xiangru Tang",
+        "Tianhang Zhang",
+        "Jiayang Cheng",
+        "Yunzhi Yao",
+        "Xuming Hu",
+        "Zehan Qi",
+        "Wenyang Gao",
+        "Yidong Wang",
+        "Linyi Yang",
+        "Jindong Wang",
+        "Xing Xie",
+        "Zheng Zhang",
+        "Yue Zhang"
+      ],
+      "abstract": "This survey addresses the crucial issue of factuality in Large Language Models (LLMs). As LLMs find applications across diverse domains, the reliability and accuracy of their outputs become vital. We define the “factuality issue” as the probability of LLMs to produce content inconsistent with established facts. We first delve into the implications of these inaccuracies. Subsequently, we analyze the mechanisms through which LLMs store and process facts, seeking the primary causes of factual errors. Our discussion then transitions to methodologies for evaluating LLM factuality, emphasizing key metrics, benchmarks, and studies. We further explore strategies for enhancing LLM factuality. Our survey offers a structured guide for researchers aiming to fortify the factual reliability of LLMs. We consistently maintain and update the related open-source materials at https://github.com/wangcunxiang/LLM-Factuality-Survey .",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2025-06-02",
+      "url": "https://doi.org/10.1145/3742420",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3742420",
+      "citations": 33,
+      "score": 0.1077,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203928042",
+      "title": "Towards Factual and Verifiable Large Language Models",
+      "authors": [
+        "David Wan"
+      ],
+      "abstract": "Large language models can generate fluent text across a wide range of tasks, yet they routinely produce content that is factually incorrect or difficult for users to verify independently. Factual correctness without verifiability cannot be trusted; verifiability without correctness propagates errors with false confidence. This dissertation presents a unified framework for mitigating both, organized in three parts. Because the two share a common primitive, i.e., a generated claim paired with a supporting source, methods developed for factuality extend to both attribution evaluation and generation-time attribution. First, this work improves factual correctness throughout the LLM generation pipeline: factuality-aware pre-training and fine-tuning, inference-time reranking with faithfulness lookahead, and post-hoc multi-agent refinement. It also improves evaluation, which is critical for reliable measurement: atomic decomposition enables precise error detection, and per-claim attribution to the best-supporting source resolves source-level confounds in multi-source faithfulness evaluation. Next, this work builds verifiability into generation: step-by-step programs produce citations as execution byproducts; surfaced provenance turns factual generation into verifiable generation, enabling users to trace each claim back to its source. Finally, this work extends both properties to multimodal settings: visual grounding improves factuality by aligning generation to image regions, and fact-level attribution extends verifiability by tracing claims to visual sources, surfacing critical multimodal failure modes. Validated across benchmarks spanning summarization, question answering, and multimodal reasoning, this work shows that treating factuality and verifiability as sharing a common primitive yields complementary methods that together strengthen both, providing a framework for LLM-based generation whose outputs are not only accurate but verifiably grounded.",
+      "venue": "UNC Libraries",
+      "publishedAt": "2026-08-20",
+      "url": "https://doi.org/10.17615/r42j-6s09",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.106,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4387596421",
+      "title": "Survey on Factuality in Large Language Models: Knowledge, Retrieval and Domain-Specificity",
+      "authors": [
+        "Cunxiang Wang",
+        "Xiaoze Liu",
+        "Yuanhao Yue",
+        "Tang, Xiangru",
+        "Tianhang Zhang",
+        "Jiayang, Cheng",
+        "Yunzhi Yao",
+        "Wen‐Yang Gao",
+        "Xuming Hu",
+        "Zehan Qi",
+        "Yidong Wang",
+        "Linyi Yang",
+        "Jindong Wang",
+        "Xing Xie",
+        "Zheng Zhang",
+        "Yue Zhang"
+      ],
+      "abstract": "This survey addresses the crucial issue of factuality in Large Language Models (LLMs). As LLMs find applications across diverse domains, the reliability and accuracy of their outputs become vital. We define the Factuality Issue as the probability of LLMs to produce content inconsistent with established facts. We first delve into the implications of these inaccuracies, highlighting the potential consequences and challenges posed by factual errors in LLM outputs. Subsequently, we analyze the mechanisms through which LLMs store and process facts, seeking the primary causes of factual errors. Our discussion then transitions to methodologies for evaluating LLM factuality, emphasizing key metrics, benchmarks, and studies. We further explore strategies for enhancing LLM factuality, including approaches tailored for specific domains. We focus two primary LLM configurations standalone LLMs and Retrieval-Augmented LLMs that utilizes external data, we detail their unique challenges and potential enhancements. Our survey offers a structured guide for researchers aiming to fortify the factual reliability of LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-10-11",
+      "url": "https://doi.org/10.48550/arxiv.2310.07521",
+      "pdfUrl": "https://arxiv.org/pdf/2310.07521",
+      "citations": 61,
+      "score": 0.1021,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202188715",
+      "title": "Social news factuality verification using large language models",
+      "authors": [
+        "Duong Tuan Duc",
+        "Hai Hoan Do"
+      ],
+      "abstract": "Social media platforms have greatly accelerated the spread of news, but this rapid information flow also amplifies the risk of misinformation. Traditional automatic detection methods that rely solely on textual features often struggle with nuanced, emerging content. This paper present a novel pipeline that verifies the factuality of social news by clustering related articles into events and using large language models (LLMs) to extract and verify claims against trusted news sources. The approach groups social-media posts and mainstream reports on the same event, extracts atomic claims with a model like GPT-4, and checks each claim’s truthfulness by comparing it to the cluster’s reliable news. This pipeline was evaluated on a newly constructed Vietnamese news dataset of 1,765 articles (including 723 social-media items), manually annotating claims as true or false. The LLM-based method achieved high accuracy (≈88.9% F1-score on claim verification and 92.1% F1-score on overall news verification). These results demonstrate that carefully prompted LLMs, combined with event-level clustering of evidence, can outperform traditional methods (e.g., bidirectional encoder representations from transformers (BERT)-based classifiers) in verifying news. The paper discusses advantages of clustering over simple retrieval, scalability considerations for LLMs, and prospects for multilingual and knowledge-enhanced verification.",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publishedAt": "2026-08-01",
+      "url": "https://doi.org/10.11591/ijai.v15.i4.pp3144-3153",
+      "pdfUrl": "https://ijai.iaescore.com/index.php/IJAI/article/download/29606/15280",
+      "citations": 0,
+      "score": 0.0948,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392121077",
+      "title": "UFO: a Unified and Flexible Framework for Evaluating Factuality of Large Language Models",
+      "authors": [
+        "Zhaoheng Huang",
+        "Zhicheng Dou",
+        "Yutao Zhu",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Large language models (LLMs) may generate text that lacks consistency with human knowledge, leading to factual inaccuracies or \\textit{hallucination}. Existing research for evaluating the factuality of LLMs involves extracting fact claims using an LLM and verifying them against a predefined fact source. However, these evaluation metrics are task-specific, and not scalable, and the substitutability of fact sources in different tasks is under-explored. To address these challenges, we categorize four available fact sources: human-written evidence, reference documents, search engine results, and LLM knowledge, along with five text generation tasks containing six representative datasets. Then, we propose \\texttt{UFO}, an LLM-based unified and flexible evaluation framework to verify facts against plug-and-play fact sources. We implement five evaluation scenarios based on this framework. Experimental results show that for most QA tasks, human-written evidence and reference documents are crucial, and they can substitute for each other in retrieval-augmented QA tasks. In news fact generation tasks, search engine results and LLM knowledge are essential. Our dataset and code are available at \\url{https://github.com/WaldenRUC/UFO}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-22",
+      "url": "https://doi.org/10.48550/arxiv.2402.14690",
+      "pdfUrl": "https://arxiv.org/pdf/2402.14690",
+      "citations": 0,
+      "score": 0.0917,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399489935",
+      "title": "Factual consistency evaluation of summarization in the Era of large language models",
+      "authors": [
+        "Zheheng Luo",
+        "Qianqian Xie",
+        "Sophia Ananiadou"
+      ],
+      "abstract": "Factual inconsistency with source documents in automatically generated summaries can lead to misinformation or pose risks. Existing factual consistency (FC) metrics are constrained by their performance, efficiency, and explainability. Recent advances in Large language models (LLMs) have demonstrated remarkable potential in text evaluation but their effectiveness in assessing FC in summarization remains underexplored. Prior research has mostly focused on proprietary LLMs, leaving essential factors that affect their assessment capabilities unexplored. Additionally, current FC evaluation benchmarks are restricted to news articles, casting doubt on the generality of the FC methods tested on them. In this paper, we first address the gap by introducing TreatFact—a dataset of LLM-generated summaries of clinical texts, annotated for FC by domain experts. Moreover, we benchmark 11 LLMs for FC evaluation across news and clinical domains and analyse the impact of model size, prompts, pre-training and fine-tuning data. Our findings reveal that despite proprietary models prevailing on the task, open-source LLMs lag behind. Nevertheless, there is potential for enhancing the performance of open-source LLMs through increasing model size, expanding pre-training data, and developing well-curated fine-tuning data. Experiments on TreatFact suggest that both previous methods and LLM-based evaluators are unable to capture factual inconsistencies in clinical summaries, posing a new challenge for FC evaluation.",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2024-06-10",
+      "url": "https://doi.org/10.1016/j.eswa.2024.124456",
+      "pdfUrl": "",
+      "citations": 42,
+      "score": 0.0798,
+      "titleHits": [
+        "evaluation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404782463",
+      "title": "Factuality of Large Language Models: A Survey",
+      "authors": [
+        "Yuxia Wang",
+        "Minghan Wang",
+        "Muhammad Arslan Manzoor",
+        "Fei Liu",
+        "Georgi Nenkov Georgiev",
+        "Rocktim Jyoti Das",
+        "Preslav Nakov"
+      ],
+      "abstract": "Yuxia Wang, Minghan Wang, Muhammad Arslan Manzoor, Fei Liu, Georgi Nenkov Georgiev, Rocktim Jyoti Das, Preslav Nakov. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing. 2024.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1088",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-main.1088.pdf",
+      "citations": 41,
+      "score": 0.0725,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415797127",
+      "title": "Long-form factuality in large language models",
+      "authors": [
+        "Jerry Wei",
+        "Chengrun Yang",
+        "Xinying Song",
+        "Yifeng Lu",
+        "Nathan Hu",
+        "Jie Huang",
+        "Dustin Tran",
+        "Daiyi Peng",
+        "Ruibo Liu",
+        "Da Yu Huang",
+        "Cosmo Du",
+        "Quoc Viet Le"
+      ],
+      "abstract": "Large language models (LLMs) often generate content that contains factual errors when responding to fact-seeking prompts on open-ended topics. To benchmark a model's long-form factuality in open domains, we first use GPT-4 to generate LongFact, a prompt set comprising thousands of questions spanning 38 topics. We then propose that LLM agents can be used as automated evaluators for long-form factuality through a method which we call Search-Augmented Factuality Evaluator (SAFE). SAFE utilizes an LLM to break down a long-form response into a set of individual facts and to evaluate the accuracy of each fact using a multi-step reasoning process comprising sending search queries to Google Search and determining whether a fact is supported by the search results. Furthermore, we propose extending F1 score as an aggregated metric for long-form factuality. To do so, we balance the percentage of supported facts in a response (precision) with the percentage of provided facts relative to a hyperparameter representing a user's preferred response length (recall). Empirically, we demonstrate that LLM agents can outperform crowdsourced human annotators - on a set of ~16k individual facts, SAFE agrees with crowdsourced human annotators 72% of the time, and on a random subset of 100 disagreement cases, SAFE wins 76% of the time. At the same time, SAFE is more than 20 times cheaper than human annotators. We also benchmark thirteen language models on LongFact across four model families (Gemini, GPT, Claude, and PaLM-2), finding that larger language models generally achieve better long-form factuality. LongFact, SAFE, and all experimental code are available at https://github.com/google-deepmind/long-form-factuality.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-2567",
+      "pdfUrl": "",
+      "citations": 36,
+      "score": 0.0686,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411630296",
+      "title": "Generating Benchmarks for Factuality Evaluation of Language Models",
+      "authors": [
+        "Dor Muhlgay",
+        "Ori Ram",
+        "Inbal Magar",
+        "Yoav Levine",
+        "Nir Ratner",
+        "Yonatan Belinkov",
+        "Omri Abend",
+        "Kevin Leyton‐Brown",
+        "Amnon Shashua",
+        "Yoav Shoham"
+      ],
+      "abstract": "Dor Muhlgay, Ori Ram, Inbal Magar, Yoav Levine, Nir Ratner, Yonatan Belinkov, Omri Abend, Kevin Leyton-Brown, Amnon Shashua, Yoav Shoham. Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). 2024.",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.eacl-long.4",
+      "pdfUrl": "https://aclanthology.org/2024.eacl-long.4.pdf",
+      "citations": 25,
+      "score": 0.0672,
+      "titleHits": [
+        "factuality",
+        "evaluation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412887791",
+      "title": "LLMTaxo: Leveraging Large Language Models for Constructing Taxonomy of Factual Claims from Social Media",
+      "authors": [
+        "Haiqi Zhang",
+        "Zhengyuan Zhu",
+        "Zeyu Zhang",
+        "Chengkai Li"
+      ],
+      "abstract": "With the rapid expansion of content on social media platforms, analyzing and comprehending online discourse has become increasingly complex.This paper introduces LLMTaxo, a novel framework leveraging large language models for the automated construction of taxonomies of factual claims from social media by generating topics at multiple levels of granularity.The resulting hierarchical structure significantly reduces redundancy and improves information accessibility.We also propose dedicated taxonomy evaluation metrics to enable comprehensive assessment.Evaluations conducted on three diverse datasets demonstrate LLMTaxo's effectiveness in producing clear, coherent, and comprehensive taxonomies.Among the evaluated models, GPT-4o mini consistently outperforms others across most metrics.The framework's flexibility and low reliance on manual intervention underscore its potential for broad applicability.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1007",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.1007.pdf",
+      "citations": 2,
+      "score": 0.0632,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169114196",
+      "title": "FactSearch: An Interactive Fact Search and Claim-Level Verification System for Large Language Models",
+      "authors": [
+        "Association for Computational Linguistics 2026",
+        "Harry Mackenzie",
+        "Ling.Chen@uts.edu.au Meng Fang"
+      ],
+      "abstract": "Large language models (LLMs) frequently generate factually incorrect or unverifiable statements, motivating tool-augmented verification systems that combine model reasoning with external evidence retrieval. For factuality evaluation to be scientifically reliable, verification pipelines must be controllable and reproducible: retrieval configuration and reasoning behavior should be explicitly configurable and stable across runs. In practice, many existing systems depend on commercial search APIs whose ranking policies and retrieval behaviors are opaque and externally controlled, introducing uncontrolled variability into evaluation. This makes it difficult to disentangle reasoning errors from retrieval effects. We present FactSearch, a reproducible, claim-level factuality verification system built on locally aggregated open-source search infrastructure. FactSearch decomposes model outputs into atomic factual claims, retrieves supporting evidence via a self-hosted meta-search engine, and performs modular verification within a fully configurable pipeline. By treating retrieval infrastructure as a first-class component, the system enables deterministic configurations and systematic analysis of retrieval–reasoning interactions. An interactive web interface supports transparent inspection and practical deployment. A demo video is available at: \\href{https://youtu.be/qbfA2vIxsiI}{https://youtu.be/qbfA2vIxsiI}. Code is at \\href{https://github.com/aialt/factsearch}{https://github.com/aialt/factsearch}.",
+      "venue": "Underline Science Inc.",
+      "publishedAt": "2026-06-03",
+      "url": "https://doi.org/10.48448/hy92-s041",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0576,
+      "titleHits": [
+        "claim",
+        "level",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4387559778",
+      "title": "Factuality Challenges in the Era of Large Language Models",
+      "authors": [
+        "Isabelle Augenstein",
+        "Timothy Baldwin",
+        "Meeyoung Cha",
+        "Tanmoy Chakraborty",
+        "Giovanni Luca Ciampaglia",
+        "David P. A. Corney",
+        "Renée DiResta",
+        "Emilio Ferrara",
+        "Scott A. Hale",
+        "Alon Y. Halevy",
+        "Eduard H. Hovy",
+        "Heng Ji",
+        "Filippo Menczer",
+        "Rubén Míguez",
+        "Preslav Nakov",
+        "Dietram A. Scheufele",
+        "Shivam Sharma",
+        "Giovanni Zagni"
+      ],
+      "abstract": "The emergence of tools based on Large Language Models (LLMs), such as OpenAI's ChatGPT, Microsoft's Bing Chat, and Google's Bard, has garnered immense public attention. These incredibly useful, natural-sounding tools mark significant advances in natural language generation, yet they exhibit a propensity to generate false, erroneous, or misleading content -- commonly referred to as \"hallucinations.\" Moreover, LLMs can be exploited for malicious applications, such as generating false but credible-sounding content and profiles at scale. This poses a significant challenge to society in terms of the potential deception of users and the increasing dissemination of inaccurate information. In light of these risks, we explore the kinds of technological innovations, regulatory reforms, and AI literacy initiatives needed from fact-checkers, news organizations, and the broader research and policy communities. By identifying the risks, the imminent threats, and some viable solutions, we seek to shed light on navigating various aspects of veracity in the era of generative AI.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-10-08",
+      "url": "https://doi.org/10.48550/arxiv.2310.05189",
+      "pdfUrl": "https://arxiv.org/pdf/2310.05189",
+      "citations": 32,
+      "score": 0.0562,
+      "titleHits": [
+        "factuality",
+        "large",
+        "language",
+        "models"
+      ]
+    }
+  ]
+}

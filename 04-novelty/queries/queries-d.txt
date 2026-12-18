@@ -1,0 +1,6 @@
+# VECD 定向复核检索（第四批）
+# 目的：确认数据集/基准层面是否已有「多云安全问答」同类贡献
+cloud security llm benchmark evaluation
+distillation evidence verification claim student teacher
+multi cloud documentation conflict benchmark
+commercial assistant answer aggregation reliability

@@ -1,0 +1,130 @@
+{
+  "chunk_id": 15,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p9_t2",
+      "type": "paragraph",
+      "text": "While, we keep the model as general as possible, for our feasibility results, it will be helpful to make certain assumptions, motivated by practice, on the model parameters. Decaying 𝑝(Δ). We assume that the probability of block acceptance 𝑝(Δ) is non-increasing in Δ and that limΔ→∞𝑝(Δ) = 0. This models the realistic situation that a leader’s block is usually less likely to be accepted the longer it waits. Further, without loss of generality, we can set 𝑝(0) = 1, i.e., a leader who immediately proposes will always have its block accepted. Of course, 𝑝(·) may remain at 1 until some Δ′ before it starts to decrease.",
+      "zh": "尽管我们尽可能保持模型的通用性，但为了得到可行性结果，基于实践对模型参数作出某些假设会有所帮助。衰减的 𝑝(Δ)。我们假设区块被接受的概率 𝑝(Δ) 关于 Δ 非递增，且 limΔ→∞𝑝(Δ) = 0。这刻画了一种现实情形：领导者的区块等待时间越长，被接受的可能性通常越低。此外，不失一般性，我们可以令 𝑝(0) = 1，即立即提出区块的领导者其区块总会被接受。当然，𝑝(·) 可能在某个 Δ′ 之前一直保持为 1，之后才开始下降。"
+    },
+    {
+      "id": "p9_t3",
+      "type": "paragraph",
+      "text": "Importantly, we do not assume that our mechanism has knowledge of 𝑝(·). This is equivalent to considering Γ that includes worlds with all possible 𝑝consistent with the above properties.",
+      "zh": "重要的是，我们并不假设我们的机制知道 𝑝(·)。这等价于考虑这样的 Γ：它包含所有与上述性质相符的可能的 𝑝 所对应的世界。"
+    },
+    {
+      "id": "p9_t4",
+      "type": "paragraph",
+      "text": "Bounded MEV. While we allow specific realizations M of MEV to be unbounded, we will need to assume that the expected MEV taking block acceptance into account is bounded. In particular, for each world 𝑤= (T, M, {𝜒Δ}, 𝑝(·)), define the function:",
+      "zh": "有界 MEV。虽然我们允许 MEV 的具体实现 M 无界，但我们需要假设在考虑区块接受概率之后的期望 MEV 是有界的。具体而言，对每个世界 𝑤= (T, M, {𝜒Δ}, 𝑝(·))，定义函数："
+    },
+    {
+      "id": "p9_t5",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) = 𝑝(Δ) · eM(Δ)",
+      "zh": "𝑚∗_𝑤(Δ) = 𝑝(Δ) · eM(Δ)（公式保留原文）"
+    },
+    {
+      "id": "p9_t6",
+      "type": "paragraph",
+      "text": "and consider its maximum over all worlds as:",
+      "zh": "并将其在所有世界上的最大值定义为："
+    },
+    {
+      "id": "p9_t7",
+      "type": "paragraph",
+      "text": "𝑚∗ Γ(Δ) = sup 𝑚∗ 𝑤(Δ).",
+      "zh": "𝑚∗ Γ(Δ) = sup 𝑚∗ 𝑤(Δ)（公式保留原文）"
+    },
+    {
+      "id": "p9_t8",
+      "type": "term",
+      "text": "𝑤∈Γ",
+      "zh": "𝑤∈Γ（公式碎片，保留原文）",
+      "explain": "公式片段，表示世界 𝑤 取自世界集合 Γ，用作上确界 sup 的取值域。"
+    },
+    {
+      "id": "p9_t9",
+      "type": "paragraph",
+      "text": "We assume that 𝑚∗ Γ(Δ) is upper-bounded for all Δ. We use 𝑀∗ Γ =supΔ 𝑚∗ Γ(Δ) to denote the bound. This could be satisfied in several ways—either each M is bounded, or M is unbounded but the expectation eM is bounded, or both are unbounded but 𝑝· eM is bounded.",
+      "zh": "我们假设对所有 Δ，𝑚∗_Γ(Δ) 都有上界。我们用 𝑀∗_Γ = supΔ 𝑚∗_Γ(Δ) 表示该上界。这一条件可以通过多种方式满足——或者每个 M 都有界，或者 M 无界但期望 eM 有界，或者两者都无界但 𝑝· eM 有界。"
+    },
+    {
+      "id": "p9_t10",
+      "type": "paragraph",
+      "text": "This is a necessary condition for incentivizing responsiveness in our single-leader model (see Lemma A.2 in Appendix A.2). Later, in Section 5, we show how multi-leader designs get around this.",
+      "zh": "这是在我们的单领导者模型中激励响应性的必要条件（见附录 A.2 中的引理 A.2）。后文第 5 节我们将展示多领导者设计如何绕开这一限制。"
+    },
+    {
+      "id": "p9_t11",
+      "type": "paragraph",
+      "text": "We note that the function 𝑚∗captures a more general framing of MEV-boundedness and so results will typically relate to it instead of eM. As a result, going forward, we often refer to 𝑚∗as the MEV.",
+      "zh": "我们注意到，函数 𝑚∗ 刻画了 MEV 有界性的一种更一般表述，因此结论通常与它相关，而不是与 eM 相关。因此，在下文中我们常常把 𝑚∗ 直接称为 MEV。"
+    },
+    {
+      "id": "p9_t12",
+      "type": "heading",
+      "level": 2,
+      "text": "4.2 Settings Reducing to the Two-Choice Model",
+      "zh": "4.2 可化归为二选一模型的场景"
+    },
+    {
+      "id": "p9_t13",
+      "type": "paragraph",
+      "text": "We first identify settings that, either in their model or their results, effectively reduce to the two-choice model from Section 3.",
+      "zh": "我们首先识别出这样一些场景：它们无论在模型上还是在结果上，实际上都化归为第 3 节的二选一模型。"
+    },
+    {
+      "id": "p9_t14",
+      "type": "paragraph",
+      "text": "Perfect detection. First, define a perfectly detectable setting Γ in the general model to be one where 𝜒Δ = Δ is a constant—in other words, the mechanism can perfectly observe the delay Δ chosen by the leader. A result analogous to Theorem 3.4 from the two-choice model will apply here. The theorem below shows exactly when an R with budget 𝐵exists. The intuition is simple: when the difference between the MEV from choosing a “large” delay and the MEV from choosing a “small” delay is less than 𝐵, an R with budget 𝐵can incentivize the leader to choose the smaller delay. Theorem 4.2. Consider a perfectly detectable setting Γ, and define",
+      "zh": "完美检测。首先，将一般模型中的完美可检测场景 Γ 定义为 𝜒Δ = Δ 为常数的场景——换言之，机制能够完美观测到领导者所选择的时延 Δ。与二选一模型中定理 3.4 类似的结果在此同样适用。下面的定理精确给出了预算为 𝐵 的 R 存在的条件。直觉很简单：当选择「大」时延所得的 MEV 与选择「小」时延所得的 MEV 之差小于 𝐵 时，预算为 𝐵 的 R 就能激励领导者选择较小的时延。定理 4.2。考虑一个完美可检测场景 Γ，并定义"
+    },
+    {
+      "id": "p9_t15",
+      "type": "paragraph",
+      "text": "\u001a \u001b",
+      "zh": "（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t16",
+      "type": "paragraph",
+      "text": "𝑏𝛿= sup (𝑚∗ 𝑤(𝛿′)) −sup (𝑚∗ 𝑤(𝛿∗))",
+      "zh": "𝑏𝛿 = sup(𝑚∗ 𝑤(𝛿′)) − sup(𝑚∗ 𝑤(𝛿∗))（公式保留原文）"
+    },
+    {
+      "id": "p9_t17",
+      "type": "paragraph",
+      "text": "sup .",
+      "zh": "sup（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t18",
+      "type": "paragraph",
+      "text": "There exists a 𝛿-responsive reward R with budget 𝐵≥0 if 𝑏𝛿< 𝐵.",
+      "zh": "若 𝑏𝛿 < 𝐵，则存在一个预算为 𝐵 ≥ 0 的 𝛿-响应式奖励 R。"
+    },
+    {
+      "id": "p9_t19",
+      "type": "paragraph",
+      "text": "be hard to determine, it is easy to distinguish between a “small”delay (Δ ≤𝛿) and a “large” delay (Δ > 𝛿+ 𝜙) for some slack",
+      "zh": "难以确定，但很容易区分「小」时延（Δ ≤ 𝛿）与「大」时延（Δ > 𝛿 + 𝜙），其中松弛"
+    },
+    {
+      "id": "p9_t20",
+      "type": "paragraph",
+      "text": "parameter 𝜙. This is because, intuitively, in most practical networks,",
+      "zh": "参数为 𝜙。这是因为，直观上，在大多数实际网络中，"
+    },
+    {
+      "id": "p9_t21",
+      "type": "paragraph",
+      "text": "a message sent sufficiently after another will almost never arrive",
+      "zh": "一条消息若在另一条之后足够久才发出，几乎永远不会到达"
+    }
+  ]
+}

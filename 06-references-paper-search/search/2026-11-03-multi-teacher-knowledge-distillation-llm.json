@@ -1,0 +1,322 @@
+{
+  "query": "multi-teacher knowledge distillation LLM fusion",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7221772999",
+      "title": "DeKoR: Decomposed Knowledge Routing for Efficient GNN--LLM Fusion",
+      "authors": [
+        "Peiyuan Li",
+        "Yongqi Huang",
+        "Jitao Zhao",
+        "Di Jin",
+        "Dongxiao He"
+      ],
+      "abstract": "Large Language Models (LLMs) have shown strong potential for text-attributed graph learning by leveraging rich pre-trained knowledge and language understanding capabilities. Combining LLMs with Graph Neural Networks (GNNs) offers a promising paradigm for expanding the modeling capabilities of graph learning. However, LLMs and GNNs follow distinct learning paradigms, leading to a pronounced mismatch between their knowledge spaces. Such discrepancies make effective knowledge fusion nontrivial. Moreover, existing methods often incur substantial additional computation for only limited performance gains. To address these challenges, we propose DeKoR, an efficient framework for GNN and LLM knowledge fusion. To enable efficient knowledge transfer, DeKoR decomposes LLM knowledge into complementary local and global views and uses the LLM as an offline teacher to distill them into lightweight experts. To enable selective knowledge fusion, an adaptive router learns how much each node should rely on each expert. Extensive experiments on multiple benchmarks demonstrate that DeKoR outperforms existing baselines on both node and subgraph classification, achieving superior effectiveness and efficiency.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-10",
+      "url": "https://doi.org/10.48550/arxiv.2610.14710",
+      "pdfUrl": "https://arxiv.org/pdf/2610.14710",
+      "citations": 0,
+      "score": 0.2181,
+      "titleHits": [
+        "knowledge",
+        "llm",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203789975",
+      "title": "Multimodal multi-teacher knowledge distillation with Keyword Attention for Health Mention Classification",
+      "authors": [
+        "Vishal Krishna Singh",
+        "Niharika Anand",
+        "Abhijit Mahendra Bhalekar",
+        "Rajkumar Singh Rathore"
+      ],
+      "abstract": "",
+      "venue": "Pattern Recognition",
+      "publishedAt": "2026-08-19",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114679",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.188,
+      "titleHits": [
+        "multi-teacher",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128511977",
+      "title": "CoDi-ABEM: An efficient LLM-based prompt compression and knowledge distillation fusion strategy for automated multi-zone building energy modeling",
+      "authors": [
+        "Ying’an Wei",
+        "Yang Yang",
+        "Qinglong Meng",
+        "Fukang Wang",
+        "Dengjia Wang",
+        "Yaowen Chen"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.6158790",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1709,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "llm",
+        "fusion"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2512.20157",
+      "title": "SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models",
+      "authors": [
+        "Sofian Chaybouti",
+        "Sanath Narayan",
+        "Yasser Dahou",
+        "Phúc H. Lê Khac",
+        "Ankit Singh",
+        "Ngoc Dung Huynh",
+        "Wamiq Reyaz Para",
+        "Hilde Kuehne",
+        "Hakim Hacid"
+      ],
+      "abstract": "Vision foundation models trained via multi-teacher distillation offer a promising path toward unified visual representations, yet the learning dynamics and data efficiency of such approaches remain underexplored. In this paper, we systematically study multi-teacher distillation for vision foundation models and identify key factors that enable training at lower computational cost. We introduce SigLino, an efficient family of agglomerative vision foundation models that distill knowledge from SigLIP2 and DINOv3 simultaneously into Dense and Mixture-of-Experts students. We show that (1) our Asymmetric Relation-Knowledge Distillation loss preserves the geometric properties of each teacher while enabling effective knowledge transfer, (2) token-balanced batching that packs varying-resolution images into sequences with uniform token budgets stabilizes representation learning across resolutions without sacrificing performance, (3) hierarchical clustering and sampling of training data, typically reserved for self-supervised learning, substantially improves sample efficiency over random sampling for multi-teacher distillation, and (4) the resulting representations transfer effectively to early-fusion Grounding-VLMs, outperforming models trained from scratch. By combining these findings, we curate OpenLVD200M, a 200M-image corpus that demonstrates superior efficiency for multi-teacher distillation. Instantiated in a Mixture-of-Experts, our SigLino-MoE initializes an early-fusion Grounding-VLM that replaces the conventional ViT->LLM stack, demonstrating improved performance compared to a model trained from scratch. We release OpenLVD200M and five distilled checkpoints comprising MoE and dense variants.",
+      "venue": "cs.CV",
+      "publishedAt": "2025-12-23",
+      "url": "http://arxiv.org/abs/2512.20157v2",
+      "pdfUrl": "https://arxiv.org/pdf/2512.20157",
+      "citations": 0,
+      "score": 0.1685,
+      "titleHits": [
+        "multi-teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2504.07029",
+      "title": "Distilling Textual Priors from LLM to Efficient Image Fusion",
+      "authors": [
+        "Ran Zhang",
+        "Xuanhua He",
+        "Ke Cao",
+        "Liu Liu",
+        "Li Zhang",
+        "Man Zhou",
+        "Jie Zhang"
+      ],
+      "abstract": "Multi-modality image fusion aims to synthesize a single, comprehensive image from multiple source inputs. Traditional approaches, such as CNNs and GANs, offer efficiency but struggle to handle low-quality or complex inputs. Recent advances in text-guided methods leverage large model priors to overcome these limitations, but at the cost of significant computational overhead, both in memory and inference time. To address this challenge, we propose a novel framework for distilling large model priors, eliminating the need for text guidance during inference while dramatically reducing model size. Our framework utilizes a teacher-student architecture, where the teacher network incorporates large model priors and transfers this knowledge to a smaller student network via a tailored distillation process. Additionally, we introduce spatial-channel cross-fusion module to enhance the model's ability to leverage textual priors across both spatial and channel dimensions. Our method achieves a favorable trade-off between computational efficiency and fusion quality. The distilled network, requiring only 10% of the parameters and inference time of the teacher network, retains 90% of its performance and outperforms existing SOTA methods. Extensive experiments demonstrate the effectiveness of our approach. The implementation will be made publicly available as an open-source resource.",
+      "venue": "cs.CV",
+      "publishedAt": "2025-04-09",
+      "url": "http://arxiv.org/abs/2504.07029v3",
+      "pdfUrl": "https://arxiv.org/pdf/2504.07029",
+      "citations": 0,
+      "score": 0.1178,
+      "titleHits": [
+        "llm",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220430871",
+      "title": "Latent-MOPD: Latent Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Zhengyu Fang",
+        "Seoyeon Hong",
+        "Jie Yang",
+        "Muyang Li",
+        "Koyoshi Shindo",
+        "Brandon Joseph Lwowski",
+        "Jing Li"
+      ],
+      "abstract": "On-policy distillation (OPD) trains a student on the responses it generates. Existing LLM multi-teacher OPD transfers what specialists predict through their output distributions. We introduce Latent-MOPD, to our knowledge the first representation-level multi-teacher OPD method for LLMs. It integrates existing specialists through both their predictions and the hidden states used to compute them, without additional teacher training. To coordinate representation supervision from multiple specialists, we select late-layer targets according to the teacher-student relationship, bridge unequal hidden widths with a shared projection, and group updates by domain. Each teacher's supervision gradually shifts from hidden states to token predictions, with both channels using the same routed specialist. In our main same-family setting, Latent-MOPD outperforms the token-only, representation-only and uniform-averaging baselines on all nine benchmarks across math, code and logic. With the same parameter count as each teacher, the student also surpasses the per-benchmark best teacher on a majority of these benchmarks. With larger, separately developed cross-family teachers, Latent-MOPD outperforms both single-channel baselines on all benchmarks. A same-family all-layer representation-only control remains stable with domain-pure updates but collapses when teacher domains are interleaved within an update. Our results show that a single student can integrate capabilities from several specialists through both their output distributions and internal representations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.48550/arxiv.2610.02381",
+      "pdfUrl": "https://arxiv.org/pdf/2610.02381",
+      "citations": 0,
+      "score": 0.0957,
+      "titleHits": [
+        "multi-teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392019320",
+      "title": "Towards Cross-Tokenizer Distillation: the Universal Logit Distillation Loss for LLMs",
+      "authors": [
+        "Nicolas Boizard",
+        "Kevin El Haddad",
+        "Céline Hudelot",
+        "Pierre Colombo"
+      ],
+      "abstract": "Deploying large language models (LLMs) of several billion parameters can be impractical in most industrial use cases due to constraints such as cost, latency limitations, and hardware accessibility. Knowledge distillation (KD) offers a solution by compressing knowledge from resource-intensive large models to smaller ones. Various strategies exist, some relying on the text generated by the teacher model and optionally utilizing his logits to enhance learning. However, these methods based on logits often require both teacher and student models to share the same tokenizer, limiting their applicability across different LLM families. In this paper, we introduce Universal Logit Distillation (ULD) loss, grounded in optimal transport, to address this limitation. Our experimental results demonstrate the effectiveness of ULD loss in enabling distillation across models with different architectures and tokenizers, paving the way to a more widespread use of distillation techniques.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-19",
+      "url": "https://doi.org/10.48550/arxiv.2402.12030",
+      "pdfUrl": "https://arxiv.org/pdf/2402.12030",
+      "citations": 0,
+      "score": 0.0926,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407318154",
+      "title": "Self-Evolution Knowledge Distillation for LLM-based Machine Translation",
+      "authors": [
+        "Yuncheng Song",
+        "Liang Ding",
+        "Changtong Zan",
+        "Shujian Huang"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.2139/ssrn.5065427",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0889,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416383678",
+      "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+      "authors": [
+        "Luyang Fang",
+        "Xiaowei Yu",
+        "Jiazhang Cai",
+        "Yongkai Chen",
+        "Shushan Wu",
+        "Zhengliang Liu",
+        "Zhenyuan Yang",
+        "Haoran Lu",
+        "Xilin Gong",
+        "Yufang Liu",
+        "Terry Ma",
+        "Wei Ruan",
+        "Ali Abbasi",
+        "Jing Zhang",
+        "Tao Wang",
+        "Ehsan Latif",
+        "Wei Liu",
+        "Wei Zhang",
+        "Soheil Kolouri",
+        "Xiaoming Zhaı",
+        "Dajiang Zhu",
+        "Wenxuan Zhong",
+        "Tianming Liu",
+        "Ping Ma"
+      ],
+      "abstract": "The exponential growth of Large Language Models (LLMs) continues to highlight the need for efficient strategies to meet ever-expanding computational and data demands. This survey provides a comprehensive analysis of two complementary paradigms: Knowledge Distillation (KD) and Dataset Distillation (DD), both aimed at compressing LLMs while preserving their advanced reasoning capabilities and linguistic diversity. We first examine key methodologies in KD, such as task-specific alignment, rationale-based training, and multi-teacher frameworks, alongside DD techniques that synthesize compact, high-impact datasets through optimization-based gradient matching, latent space regularization, and generative synthesis. Building on these foundations, we explore how integrating KD and DD can produce more effective and scalable compression strategies. Together, these approaches address persistent challenges in model scalability, architectural heterogeneity, and the preservation of emergent LLM abilities. We further highlight applications across domains such as healthcare and education, where distillation enables efficient deployment without sacrificing performance. Despite substantial progress, open challenges remain in preserving emergent reasoning and linguistic diversity, enabling efficient adaptation to continually evolving teacher models and datasets, and establishing comprehensive evaluation protocols. By synthesizing methodological innovations, theoretical foundations, and practical insights, our survey charts a path toward sustainable, resource-efficient LLMs through the tighter integration of KD and DD principles.",
+      "venue": "Artificial Intelligence Review",
+      "publishedAt": "2025-11-20",
+      "url": "https://doi.org/10.1007/s10462-025-11423-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10462-025-11423-3.pdf",
+      "citations": 52,
+      "score": 0.0851,
+      "titleHits": [
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399009725",
+      "title": "Reducing LLM Hallucination Using Knowledge Distillation: A Case Study with Mistral Large and MMLU Benchmark",
+      "authors": [
+        "Daniel McDonald",
+        "Rachael Papadopoulos",
+        "Leslie Benningfield"
+      ],
+      "abstract": "The application of knowledge distillation to reduce hallucination in large language models represents a novel and significant advancement in enhancing the reliability and accuracy of AI-generated content. The research presented demonstrates the efficacy of transferring knowledge from a high-capacity teacher model to a more compact student model, leading to substantial improvements in exact match accuracy and notable reductions in hallucination rates. The methodology involved the use of temperature scaling, intermediate layer matching, and a comprehensive evaluation using the MMLU benchmark, which assessed the model's performance across a diverse set of tasks. Experimental results indicated that the distilled model outperformed the baseline in generating accurate and contextually appropriate responses while maintaining computational efficiency. The findings underscore the potential of knowledge distillation as a scalable solution for improving the robustness of large language models, making them more applicable to real-world scenarios that demand high factual accuracy. Future research directions include exploring multilingual and multi-modal distillation, integrating reinforcement learning, and developing more refined evaluation metrics to further enhance model performance.",
+      "venue": "Benchmark (surveying) Distillation",
+      "publishedAt": "2024-05-25",
+      "url": "https://doi.org/10.36227/techrxiv.171665607.76504195/v1",
+      "pdfUrl": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.171665607.76504195",
+      "citations": 32,
+      "score": 0.0849,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166701728",
+      "title": "MOPD: Multi-Teacher On-Policy Distillation for Capability Integration in LLM Post-Training",
+      "authors": [
+        "Wenhan Ma",
+        "Jianyu Wei",
+        "L Zhao",
+        "Hailin Zhang",
+        "Bangjun Xiao",
+        "Lei Li",
+        "Qibin Yang",
+        "Bofei Gao",
+        "Yudong Wang",
+        "R K Li",
+        "Jinhao Dong",
+        "Zhifang Sui",
+        "Fuli Luo"
+      ],
+      "abstract": "Modern large language models (LLMs) rely on reinforcement learning during post-training to push specific capabilities, yet integrating multiple capabilities into one model remains hard. Existing methods, such as Off-Policy Finetune and Mix-RL, are either inefficient or lose performance. In this work, we propose Multi-teacher On-Policy Distillation (MOPD), a post-training paradigm for combining the capabilities of multiple domain RL teachers: we first run per-domain specialised RL to obtain a set of domain teachers, then distill these teachers into the student on its own rollouts. This eliminates exposure bias and provides a dense optimization signal. On Qwen3-30B-A3B, MOPD outperforms Mix-RL, Cascade RL, Off-Policy Finetune, and Param-Merge baselines, inheriting nearly all of each teacher's capability. MOPD also enables parallel, independent development of domain teachers, removing the cross-domain coupling typical of multi-domain post-training. MOPD has been deployed in the post-training of MiMo-V2-Flash, an industrial-scale frontier model, demonstrating its practical value for capability integration in frontier-scale LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-29",
+      "url": "https://doi.org/10.48550/arxiv.2606.30406",
+      "pdfUrl": "https://arxiv.org/pdf/2606.30406",
+      "citations": 0,
+      "score": 0.0765,
+      "titleHits": [
+        "multi-teacher",
+        "distillation",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160266135",
+      "title": "LLM-Driven Multi-Modal Biological Spectrum Analysis via Contribution-Aware Dynamic Fusion and Flow-Based Distillation",
+      "authors": [
+        "Kentaro Yamada",
+        "Nicholas Campbell"
+      ],
+      "abstract": "The integration of mass spectrometry (MS) and nuclear magnetic resonance (NMR) spectroscopy holds great promise for comprehensive biomolecular profiling, yet existing computational approaches are limited to single modality analysis, employ static fusion strategies, and incur prohibitive inference costs. We propose SpectraLLM, a unified large language model-driven framework for multi-modal biological spectrum analysis. SpectraLLM introduces a modality-agnostic spectral encoder that projects both MS and NMR spectra into a shared token space, a contribution-aware dynamic multi-modal balance mechanism that adaptively weights each modality per sample, a flow-based knowledge distillation strategy that compresses the teacher model to a compact student with 4.3× lower latency, and parameter-efficient transfer learning via lightweight adapters for rapid domain adaptation. Evaluated on three large-scale benchmarks—MetaboSpectrum-10K, ProteinSpectra-5K, and CellNMR-3K—SpectraLLM achieves state-of-the-art performance, including an AUC of 0.947 for biomarker identification and 96.1% teacher performance retention after distillation. In a clinical case study on early-stage pancreatic cancer detection, SpectraLLM achieves an AUC of 0.961, substantially outperforming both the clinical standard CA 19-9 and existing computational methods, demonstrating the potential of LLM-driven multi-modal spectral analysis for precision medicine.",
+      "venue": "Preprints.org",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.20944/preprints202604.2069.v1",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0739,
+      "titleHits": [
+        "distillation",
+        "llm",
+        "fusion"
+      ]
+    }
+  ]
+}

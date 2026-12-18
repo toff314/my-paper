@@ -1,0 +1,100 @@
+{
+  "chunk_id": 26,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p9_t31",
+      "type": "paragraph",
+      "text": "We note that the function 𝑚∗captures a more general framing of vs Δ2. Since there is a strong impossibility result even in the two-MEV-boundedness and so results will typically relate to it instead choice model, and the framing here does not provide any additional of eM. As a result, going forward, we often refer to 𝑚∗as the MEV. insights—we choose to omit the formal results for brevity.",
+      "zh": "我们注意到函数 𝑚∗ 刻画了 MEV 有界性的一种更一般的表述，因此结果通常与它相关而非与 eM 相关。因此，下文我们经常将 𝑚∗ 称为 MEV。与 Δ2（的区分）。由于即使在二选一模型中已有很强的不可行性结果，且这里的表述没有提供任何额外洞见——为简洁起见，我们选择略去正式结果。"
+    },
+    {
+      "id": "p9_t32",
+      "type": "paragraph",
+      "text": "Our focus for the rest of the section will therefore be on partially",
+      "zh": "因此，本节其余部分的焦点将是"
+    },
+    {
+      "id": "p9_t33",
+      "type": "heading",
+      "level": 2,
+      "text": "4.2 Settings Reducing to the Two-Choice Model",
+      "zh": "4.2 可化归为二选一模型的场景"
+    },
+    {
+      "id": "p9_t34",
+      "type": "paragraph",
+      "text": "detectable settings. In essence, the goal is to identify the kinds of",
+      "zh": "部分可检测的场景。本质上，目标是识别出"
+    },
+    {
+      "id": "p9_t35",
+      "type": "paragraph",
+      "text": "We first identify settings that, either in their model or their results, detection that are sufficient to incentivize early proposal.",
+      "zh": "我们首先识别出那些在模型或结果上可有效化归为第 3 节二选一模型的场景，足以激励尽早提议的检测类型。"
+    },
+    {
+      "id": "p9_t36",
+      "type": "paragraph",
+      "text": "effectively reduce to the two-choice model from Section 3.",
+      "zh": "（承上）可有效化归为二选一模型。"
+    },
+    {
+      "id": "p9_t37",
+      "type": "heading",
+      "level": 2,
+      "text": "4.3 Partially Detectable Settings",
+      "zh": "4.3 部分可检测场景"
+    },
+    {
+      "id": "p9_t38",
+      "type": "paragraph",
+      "text": "Perfect detection. First, define a perfectly detectable setting Γ in the general model to be one where 𝜒Δ = Δ is a constant—in other We now investigate settings where the family {𝜒Δ}, from which the words, the mechanism can perfectly observe the delay Δ chosen by",
+      "zh": "完美检测。首先，在一般模型中定义完美可检测场景 Γ：其中 𝜒Δ = Δ 为常数——换言之，机制可以完美观察领导者选择的延迟 Δ。我们现在考察从中抽取检测 𝑑 的分布族 {𝜒Δ} 对领导者实际延迟 Δ 提供部分信息的情形。我们的总体目标是找到 {𝜒Δ} 上的条件，使其既允许设计响应式机制 R，又能刻画 R 的预算要求如何受其影响。与二选一模型中定理 3.4 类似的结果将适用于这里。下面的定理精确地表明：预算为 𝐵 的 R 何时存在。其直觉很简单：当选择「大」延迟的 MEV 与选择「小」延迟的 MEV 之差小于 𝐵 时，预算为 𝐵 的 R 就能激励领导者选择较小的延迟。定理 4.2。考虑一个完美可检测场景 Γ，并定义。注意这自动刻画了可行性——当预算下界"
+    },
+    {
+      "id": "p9_t39",
+      "type": "paragraph",
+      "text": "detection 𝑑is sampled, provides partial information on the leader’s",
+      "zh": "（同上，检测提供关于领导者实际延迟 Δ 的部分信息）"
+    },
+    {
+      "id": "p9_t40",
+      "type": "paragraph",
+      "text": "the leader. A result analogous to Theorem 3.4 from the two-choice actual delay Δ. Our broad goal is to find the conditions on {𝜒Δ} model will apply here. The theorem below shows exactly when an that will allow for designing a responsive mechanism R, and how R with budget 𝐵exists. The intuition is simple: when the difference they affect the budget requirements of R. between the MEV from choosing a “large” delay and the MEV from Our main result in this section is a general lower bound on the choosing a “small” delay is less than 𝐵, an R with budget 𝐵can budget required for a responsive R that depends on properties of incentivize the leader to choose the smaller delay. {𝜒Δ}—namely, its total variation distance (TVD). Note that this Theorem 4.2. Consider a perfectly detectable setting Γ, and define automatically captures feasibility—when the budget lower bound",
+      "zh": "（同上）实际延迟 Δ。本节的主要结果是关于响应式 R 所需预算的一般下界，它依赖于 {𝜒Δ} 的性质——即其全变差距离（TVD）。"
+    },
+    {
+      "id": "p9_t41",
+      "type": "paragraph",
+      "text": "is infinite, no responsive R exists.",
+      "zh": "是无限的时，不存在响应式 R。"
+    },
+    {
+      "id": "p9_t42",
+      "type": "paragraph",
+      "text": "\u001a \u001b",
+      "zh": "（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t43",
+      "type": "paragraph",
+      "text": "𝑏𝛿= sup (𝑚∗ 𝑤(𝛿′)) −sup (𝑚∗ 𝑤(𝛿∗)) As alluded to earlier, properties on {𝜒Δ} are directly influenced",
+      "zh": "𝑏𝛿 = sup(𝑚∗_𝑤(𝛿′)) − sup(𝑚∗_𝑤(𝛿*))（公式保留原文）。如前所述，{𝜒Δ} 的性质直接受"
+    },
+    {
+      "id": "p9_t44",
+      "type": "paragraph",
+      "text": "sup .",
+      "zh": "sup（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t45",
+      "type": "paragraph",
+      "text": "by what is known about the distribution of network latency. In Sec-",
+      "zh": "关于网络延迟分布已知信息的（影响）。"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "chunk_id": 19,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p10_t31",
+      "type": "paragraph",
+      "text": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 )",
+      "zh": "（公式片段）TVD(𝜒𝑤 Δ , 𝜒𝑤 0 )"
+    },
+    {
+      "id": "p10_t32",
+      "type": "paragraph",
+      "text": "Since R needs to be 0-responsive over all of Γ, taking the supremum over all Δ > 0 and all worlds 𝑤gives us the desired result. □_10",
+      "zh": "由于 R 需要对整个 Γ 都是 0-响应的，对所有 Δ > 0 和所有世界 𝑤 取上确界，便得到所需结果。□_10"
+    },
+    {
+      "id": "p10_t33",
+      "type": "paragraph",
+      "text": "We now discuss how to interpret our lower-bound result in practice and also show concrete mechanisms to achieve responsiveness.",
+      "zh": "下面我们讨论如何在实践中解释这一下界结果，并给出实现响应性的具体机制。"
+    },
+    {
+      "id": "p10_t34",
+      "type": "paragraph",
+      "text": "In particular, we show what kinds of {𝜒Δ} will arise in practice given specific information about the distribution of network latency, and how this affects both the feasibility of responsiveness and the budget required by our mechanism. We further show that our lower bound is tight when the exact network distribution is known.",
+      "zh": "特别地，我们展示在给定关于网络时延分布的特定信息时，实践中会出现何种 {𝜒Δ}，以及这如何同时影响响应性的可行性与我们机制所需的预算。我们进一步证明，当网络的精确分布已知时，我们的下界是紧的。"
+    },
+    {
+      "id": "p10_t35",
+      "type": "paragraph",
+      "text": "The core idea is to have observers (e.g., other consensus nodes) report on when the leader’s proposal was received so that the mechanism can appropriately apply penalties. Section 4.4.1 considers a single honest observer, while Section 4.4.2 shows how to simulate an honest observer using multiple maliciously colluding or rational utility-seeking observers. 4.4.1 A single observer. Suppose that an observer in the system(e.g., another consensus node) receives the leader’s block proposal and reports on the time. Assume for now that the observer is honest or at least weakly rational (i.e., reports honestly if it receives no benefit from dishonest reporting). Intuitively, our mechanism can use this report for its “detection” of the leader’s delay Δ.",
+      "zh": "核心思想是让观察者（例如其他共识节点）报告其收到领导者提议的时间，以便机制能够恰当地施加惩罚。第 4.4.1 节考虑单个诚实观察者，第 4.4.2 节则展示如何用多个恶意串通或追求效用的理性观察者来模拟一个诚实观察者。4.4.1 单个观察者。假设系统中的某个观察者（例如另一个共识节点）收到领导者的区块提议并报告该时间。暂且假设该观察者是诚实的，或至少是弱理性的（即，如果不诚实报告不能带来任何收益，它就诚实报告）。直观上，我们的机制可以利用这一报告来“检测”领导者的延迟 Δ。"
+    },
+    {
+      "id": "p10_t36",
+      "type": "paragraph",
+      "text": "Formally, let Ψ denote the unknown distribution of network latency. While this could be different for different leaders, we can consider only the one corresponding to the current leader. Then, the observer receives the block at time 𝑜= Δ +𝜓where 𝜓∼Ψ.",
+      "zh": "形式化地，令 Ψ 表示未知的网络时延分布。虽然不同领导者对应的分布可能不同，我们可以只考虑当前领导者所对应的那一个。于是，观察者在时刻 𝑜= Δ +𝜓 收到区块，其中 𝜓∼Ψ。"
+    },
+    {
+      "id": "p10_t37",
+      "type": "paragraph",
+      "text": "E[𝜓] is known. When the mean of Ψ is known, the observer effectively learns an unbiased estimator of Δ as 𝑜−E[𝜓]. This will serve as the observation 𝑑used by the mechanism. Note here that𝑑∼Δ + 𝜀where 𝜀is a “noise term” with mean 0. Note that 𝜀is allowed to be negative here. We find that only knowing the mean of the network latency is not sufficient to incentivize responsiveness. Theorem 4.4 states a stronger version of this impossibility result. Theorem 4.4. Consider any 𝜏(Δ) : R≥0 →R≥0 and let Γ be any setting that includes all {𝜒Δ} satisfying 𝜏(Δ) = E[𝜒Δ] for all Δ. Then, there is no reward R with finite budget that is 0-responsive.",
+      "zh": "E[𝜓] 是已知的。当 Ψ 的均值已知时，观察者实际上得到了 Δ 的一个无偏估计量，即 𝑜−E[𝜓]。它将作为机制所使用的观测值 𝑑。注意此处 𝑑∼Δ + 𝜀，其中 𝜀 是均值为 0 的“噪声项”。注意这里允许 𝜀 为负。我们发现，仅知道网络时延的均值不足以激励响应性。定理 4.4 给出了这一不可能性结果的更强版本。定理 4.4。考虑任意 𝜏(Δ) : R≥0 →R≥0，并令 Γ 为任意包含所有满足 𝜏(Δ) = E[𝜒Δ]（对所有 Δ）的 {𝜒Δ} 的设定。那么，不存在具有有限预算且为 0-响应的奖励 R。"
+    },
+    {
+      "id": "p10_t38",
+      "type": "paragraph",
+      "text": "Known mean and bounded variance. Suppose now that for the network latency distribution Ψ, both its mean and an upper-bound𝜎2 on its variance are known. Again, subtracting E[𝜓] from the observed time results in an unbiased estimator 𝑑for Δ but now one with bounded variance. In other words, 𝑑∼Δ + 𝜀where the noise𝜀is such that E[𝜀] = 0 and Var(𝜀) ≤𝜎2. In such a case, we construct an explicit 0-responsive mechanism R given extremely mild conditions on the MEV. Concretely, we",
+      "zh": "已知均值与有界方差。现在假设对于网络时延分布 Ψ，其均值和方差的一个上界 𝜎2 均已知。同样地，从观测时间中减去 E[𝜓] 可得到 Δ 的无偏估计量 𝑑，但此时它具有有界方差。换言之，𝑑∼Δ + 𝜀，其中噪声 𝜀 满足 E[𝜀] = 0 且 Var(𝜀) ≤𝜎2。在这种情况下，只要对 MEV 施加极其温和的条件，我们就能构造出一个显式的 0-响应机制 R。具体而言，我们"
+    },
+    {
+      "id": "p10_t39",
+      "type": "paragraph",
+      "text": "𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 to be finite.",
+      "zh": "要求 𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 有限。"
+    },
+    {
+      "id": "p10_t40",
+      "type": "note",
+      "text": "𝜕",
+      "zh": "𝜕（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t41",
+      "type": "paragraph",
+      "text": "require the derivative of MEV at 0, i.e., Theorem 4.5. Let Γ be any setting such that each world 𝑤with{𝜒𝑤 Δ } is such that 𝜒𝑤 Δ = Δ + 𝜀where 𝜀∈R satisfies E[𝜀] = 0 and Var(𝜀) ≤𝜎2. Further, 𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 is finite.",
+      "zh": "要求 MEV 在 0 处的导数，即 定理 4.5。令 Γ 为任意设定，使得每个带有 {𝜒𝑤 Δ } 的世界 𝑤 都满足 𝜒𝑤 Δ = Δ + 𝜀，其中 𝜀∈R 满足 E[𝜀] = 0 且 Var(𝜀) ≤𝜎2。此外，𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 有限。"
+    },
+    {
+      "id": "p10_t42",
+      "type": "note",
+      "text": "𝜕",
+      "zh": "𝜕（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t43",
+      "type": "paragraph",
+      "text": "Then, there exists a 0-responsive R with budget 𝐵= max{16𝜎𝛾, 8𝑀∗ Γ} where 𝑀∗ Γ = supΔ 𝑚∗ Γ(Δ) and",
+      "zh": "那么，存在一个 0-响应机制 R，其预算为 𝐵= max{16𝜎𝛾, 8𝑀∗ Γ}，其中 𝑀∗ Γ = supΔ 𝑚∗ Γ(Δ)，且"
+    },
+    {
+      "id": "p10_t44",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0)",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t45",
+      "type": "paragraph",
+      "text": "𝛾= sup sup .",
+      "zh": "𝛾= sup sup 。（公式片段）"
+    },
+    {
+      "id": "p10_t46",
+      "type": "paragraph",
+      "text": "Δ",
+      "zh": "Δ（公式片段）"
+    },
+    {
+      "id": "p10_t47",
+      "type": "note",
+      "text": "𝑤∈Γ Δ>0",
+      "zh": "𝑤∈Γ, Δ>0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t48",
+      "type": "paragraph",
+      "text": "The proof is deferred to Section A.2.5.",
+      "zh": "证明推迟至第 A.2.5 节。"
+    },
+    {
+      "id": "p11_t0",
+      "type": "paragraph",
+      "text": "distribution is perfectly known, we achieve can responsiveness with budget that matches the TV distance lower bound from Theorem 4.3.",
+      "zh": "当分布完全已知时，我们可以实现响应性，且预算与定理 4.3 中 TV 距离下界相匹配。"
+    },
+    {
+      "id": "p11_t1",
+      "type": "paragraph",
+      "text": "Let 𝑓Ψ be the known density of Ψ. The idea now is to penalize the leader if it is more likely that the observation 𝑑could have come from Δ > 0 compared to Δ = 0. For simplicity, consider Γ with a single world with 𝜒Δ = Δ + Ψ.",
+      "zh": "令 𝑓Ψ 为 Ψ 的已知密度。现在的思路是：如果观测值 𝑑 来自 Δ > 0 的可能性高于来自 Δ = 0 的可能性，就对领导者施加惩罚。为简单起见，考虑只含一个世界且 𝜒Δ = Δ + Ψ 的 Γ。"
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "query": "cloud security posture management question answering",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 26,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4248495484",
+      "title": "CSPM- Cloud Security Posture Management (Comprehensive Security for Cloud Environment)",
+      "authors": [
+        "Jyoti Bolannavar"
+      ],
+      "abstract": "As enterprises place more services in public cloud and as the public cloud providers introduce more infrastructure and platform services directly into the hands of developers, it is becoming increasingly complex and time-consuming to answer the seemingly straightforward question “Are we using these services securely?” and “Does the configuration of my cloud services represent excessive risk?” For example, manually assessing the secure setup and configuration in cloud environments across different services, each with varying granularities of authorization policies, is extremely difficult, if not impossible. Simple misconfiguration issues (such as open storage buckets) represent significant risk (see “Open File Shares Are Your Biggest Cloud Security Problem”) and occur often, as evidenced by continuing publicized data disclosures from publicly exposed storage buckets.",
+      "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+      "publishedAt": "2020-04-01",
+      "url": "https://doi.org/10.32628/cseit206268",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1453,
+      "titleHits": [
+        "cloud",
+        "security",
+        "posture",
+        "management"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W86366910",
+      "title": "Optimizing Security of Cloud Computing within the DoD",
+      "authors": [
+        "Noemi Antedomenico"
+      ],
+      "abstract": "What countermeasures best strengthen the confidentiality, integrity and availability (CIA) of the implementation of cloud computing within the DoD? This question will be answered by analyzing threats and countermeasures within the context of the ten domains comprising the Certified Information System Security Professional (CISSP) Common Body of Knowledge (CBK). The ten domains that will be used in this analysis include access control; telecommunications and network security; information security governance and risk management; application security; cryptography; security architecture and design; operations security; business continuity planning and disaster planning; legal regulations, compliance, and investigation; and physical security. The results of this research provide a comprehensive guide for any DoD entity attempting to secure its cloud solution.",
+      "venue": "Calhoun: The Naval Postgraduate School Institutional Archive (Naval Postgraduate School)",
+      "publishedAt": "2010-11-30",
+      "url": "http://hdl.handle.net/10945/5024",
+      "pdfUrl": "http://hdl.handle.net/10945/5024",
+      "citations": 5,
+      "score": 0.1254,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2122433763",
+      "title": "Security Analysis in the Migration to Cloud Environments",
+      "authors": [
+        "David G. Rosado",
+        "Rafael Gómez",
+        "Daniel Mellado",
+        "Eduardo Fernández‐Medina"
+      ],
+      "abstract": "Cloud computing is a new paradigm that combines several computing concepts and technologies of the Internet creating a platform for more agile and cost-effective business applications and IT infrastructure. The adoption of Cloud computing has been increasing for some time and the maturity of the market is steadily growing. Security is the question most consistently raised as consumers look to move their data and applications to the cloud. We justify the importance and motivation of security in the migration of legacy systems and we carry out an analysis of different approaches related to security in migration processes to cloud with the aim of finding the needs, concerns, requirements, aspects, opportunities and benefits of security in the migration process of legacy systems.",
+      "venue": "Future Internet",
+      "publishedAt": "2012-05-08",
+      "url": "https://doi.org/10.3390/fi4020469",
+      "pdfUrl": "https://www.mdpi.com/1999-5903/4/2/469/pdf?version=1336480507",
+      "citations": 73,
+      "score": 0.1177,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406396500",
+      "title": "Security and compliance in hybrid cloud models",
+      "authors": [
+        "Ravi Kumar Vankayalapati"
+      ],
+      "abstract": "Security and compliance are critical considerations in hybrid cloud models, where organizations must safeguard sensitive data across both public and private cloud environments. This abstract explores the challenges of ensuring data protection, regulatory compliance, and secure integration between cloud platforms. Key strategies include encryption, access controls, and identity management to protect data at rest and in transit. It also discusses the importance of continuous monitoring, compliance auditing, and maintaining clear governance frameworks to meet industry-specific regulations. By addressing these security and compliance needs, businesses can confidently leverage hybrid clouds while minimizing risks and ensuring regulatory adherence. Keywords Security, Compliance, Hybrid Cloud, Data Protection, Regulatory Compliance, Cloud Integration, Data Encryption, Access Control, Identity Management, Continuous Monitoring, Compliance Auditing, Governance Frameworks, Risk Management, Data Privacy, Cloud Security, Hybrid Cloud Models. 8.1. Introduction Cloud computing is revolutionising IT economics and service models. Organisations are working towards a hybrid (private/public) cloud model that involves the transfer of data and workloads between such environments. The anticipated benefits are greater flexibility and the ability to reduce costs by offloading non-critical workloads to the public cloud. However, there are barriers to entry imposed by security and compliance risks. It would appear that these hybrid workloads are significantly more susceptible to security incidents than anticipated. Moreover, in such environments, achieving or indeed demonstrating security and compliance can be difficult and expensive. Existing solutions to these issues are often narrowly focused or consider the problems in isolation (Danda, 2024). Fig 8.1: Compliance and Security in Hybrid Cloud Environments 8.2. Understanding Hybrid Cloud Models It is obvious that cloud computing is a noticeable technology in today's world information society. As hardware, software, data maintenance and networking are delivered to user devices on-demand as utilities it is strategic and ambitious. Security is a major element in high quality of service delivery in the cloud environment and is one of the most dynamic areas of technology development and of the major interest in the cloud computing field. Hybrid cloud computing is a symbiosis of varied technical and financial service models and deployment implementation where some form of IT resources are made available to integrate the application services within the cloud. In the other case, the end-user can utilize the on-premises software that accesses applications on cloud computing outside the organization firewall (Syed, 2023). 8.2.1. Definition and Characteristics With the rise and increasing acceptance of business processes being uploaded onto remote, public Clouds, security and regulatory actions are still around to prevent the common threats such as Data loss, spread of malware, physical break ins, denial of service, and can also malfunction of the systems. They are also complicating the way of a rapid acceptance of a widespread usage of public Cloud for a traditional financial data, health reporting system, or legal tribunal case data mart, owing to the feared possibility of regulatory noncompliance. One possible approach to alleviate these fears is to deploy private cloud and virtual private cloud security controls. However, in recent times another increasingly popular interest is in public Cloud ensures the most cost effective and easily manageable computational assets, especially if they are placed in entirely external service provider’s Cloud, farther away from the user site. And their viewpoint they are unable to either design or force any other parties to adopt and be subjected compliantly to, such security controls that could mitigate risks of the current regulatory framework violation (Nampalli, 2023). Equation 1: Cost of Reserved Instances vs. On-Demand Pricing Fig : Optimize and refine your hybrid cloud strategy 8.2.2. Benefits and Challenges Since the very beginning of the cloud computing era, one of the most significant and difficult barriers was the trust in the cloud. Certain issues like security and on a larger scale compliance were naturally becoming the dominant discussion points in the prospect of enterprise interests. The promise of the cloud was, and still is, abstracting the crust of IT operations while opening up the possibility to use practically unlimited computing power. Despite having some initial biases against cloud, a lot of cloud adoption and success stories were occurring - but they were mostly at mundane, generic services, eventually resulting in mega cloud providers’ locked-in potentially jeopardizing the future adaptability. Also, the initial promises of completely moving to the cloud turned out to be erroneous. In a direct consequence, enterprises started moving towards a middle ground: hybrid clouds. Hybrid cloud is a composition of two or more distinct cloud infrastructures that remain unique entities, but are bound together by standardized technology that enables data and application portability (Ramanakar et al., 2024). 8.3. Importance of Security and Compliance in Hybrid Clouds Cloud computing has rapidly emerged as the major technology within information technology (IT) for both users and commercial providers. Businesses or users can appeal to varied cloud service models such as infrastructure as a service (IaaS), platform as a service (PaaS), or software as a service (SaaS), for provisioning storage, networking interfaces and computational resources. Data and software are stored and executed in a large number of different shared data centers, which are often located at dispersed global sites. This distributed feature of services puts increased pressure on achieving and maintaining proper governance of security and regulatory compliance in cloudy architectures. The academic domain has been overwhelmed by a vast amount of new theoretical and technological works to evolve service-oriented systems. These service architectures are designed to function seamlessly over multiple domains and expand the communication capabilities to a global scale in a loosely coupled network. Such systems are generally large-scale, communication-based, network-connection computing entities. Each entity is operated by dissimilar units through the cooperation and competition across cables, optical fibers, air space, and digital networks, embodying social and business interests and implementations. Governance of security and compliance issues is an important requirement for the endorsement of commercial platforms and exchange of data-sensitive applications. Increasingly large and significant efforts have been made within both industry and academia to stabilize cloud service level agreements (SLAs) based on satisfactory quality of service (QoS) guarantees. However, the QoS is not able to guarantee the trade priceoff between indemnity levels and the several regulatory factors. Furthermore, from the analysis of the business viewpoint, the guarantees of QoS on cloud services could not directly interpret the regulatory and execution model of the cloud technologies. It is significant to close the gap between such diverse stakeholders concerning the exchange of data-sensitive computations on distributed cloudy systems (Syed, 2022). Fig 8.2: Importance of Security and Compliance in Hybrid Clouds 8.4. Security Measures in Hybrid Cloud Models Security and compliance are two important topics that all cloud service providers, regardless of model type, must address. But what security measures must be implemented by cloud service providers to ensure that infrastructure and data are secure? How can consumers of cloud feel confident that the provider will not employ their data or service illegally? In addition, widespread adoption of public cloud services is further prevented by the inability of systems in domains subject to regulation and international legal agreements to de-risk ensuring that a cloud's provision of data processing or storage resources does not cause liabilities of non-compliance with the regulation of domains. This section addresses these issues through the analysis of cloud security requirements and the methods for the compliant design and use of Cloud services (Tulasi et al., 2022). Physical threats are frequently noted as the greatest dangers to the cloud. Most CSPs are aware of threats to their IT infrastructure from natural disasters, terrorist threats, fire, sabotage, and other extreme phenomena. Nevertheless, a distributed denial-of-service attack on a DNS provider paralyzed large parts of the Internet in 2016. As fallout of the shut down, many popular Cloud services were non-available mainly in the North American and West European regions. This event brought public attention to the risks of cyber-attacks to the Cloud. However, the risks do not concentrate exclusively on public clouds; they grow proportionally to the increase in providers of data and service processing. Consequently, third parties are targeted during contract negotiation, as abuse of customer accounts can bring criminal gains. Thus, hacking operations try at large to steal credit card numbers, or run commands for fulfillments of a useful but possibly illicit task. Equation 2: Cost of Data Transfer between On-premises and Cloud 8.4.1. Data Encryption Within a hybrid cloud model, organizations adopt a combination of private and public cloud. All or a portion of the data, applications, and services reside in both. This configuration supports organizations in shifting workloads to and from the cloud, addressing privacy concerns, reducing costs, and meeting a variety of business and technical needs. At the same time, hybrid cloud presents complex, unique challenges in maintaining privacy, security, and compliance (Venkata et al., 2022). These chiefly arise from the distributed and mixed nature of the cloud resources, from the potentially different cloud providers whose services must be used, and from the different levels of control the organization has over these services. Fig: State of the Cloud Report 8.4.2. Network Security This section will discuss four different pillars that are essential in ensuring the runtime security & compliance in the hybrid cloud models. They are discussed under separate sections comprising their current solutions followed by the targeted policy changes. This chapter is the positioning of a secure cloud posture in a hybrid cloud infrastructure composed of the different alternatives for data center instances. It extends and generalizes the security posture for the new data center instances to the entire big data platform and is applied to a commercial case study of securing a commercial petabyte-scale Hadoop as a Service offering. It shows why exporting the data center model to the big data platform fails, and it discusses alternative modeling methods and the associated trade-offs. 8.5. Compliance Requirements in Hybrid Cloud Models For years now, cloud computing has been proven to be the go-to-market strategy for enterprises to reduce capital expenditures and make enterprise-level applications accessible to every user, regardless of their location. Studies state that in 2022, more than 91% of enterprises worldwide will adopt cloud computing as the medium of their businesses. However, as of today, it's observed that only about 20% of the enterprise's mission-critical workloads and sensitive data are deployed in clouds, with the rest being on-premises. This remaining 80% of the applications are expected to move to the cloud in the future, and among those applications, 30% will be hybrid or multi-cloud. However, one of the significant challenges for enterprises to adopt public cloud is the need to constantly comply with the changing regulations. In order to stay in business, enterprises engaged in financial, health-care, defense, etc., industries must meet stringent compliance requirements (Pandugula et al., 2024). To further elaborate, banks must be compliant with the Payment Card Industry Data Security Standard; health-care companies must meet the Health Insurance Portability and Accountability Act; data handling companies must comply with the General Data Protection Regulation. However, the shared responsibility model that cloud providers follow has a wide array of security compliance checks by default, whereas only a narrow set of them can be manually tailored by the tenant. 8.5.1. Regulatory Frameworks and Standards The mostly cost-cutting benefits of Cloud computing and the accelerated time-to-market of Cloud-based services have been realized for retail and commercial sectors. However, the productive non-technical benefits of this fast-evolving technology, particularly those in sectors as conservative as the water industry, have yet to be significantly explored. Current Cloud providers have not paid special attention to security and compliance needs of the water domain, which involves protecting critical SCADA data from breaches and ensuring strict adherence to national and EU data protection laws. Since Clouds-particularly public ones-are usually deployed across wide geographical/frontier domains, they introduce a multitude of further regulatory obligations and challenges (Kalisetty et al., 2023). Thus, to tackle a proper regulatory control strategy towards meeting security/compliance obligations within a chosen Cloud infrastructure, one needs to answer a number of questions the water companies would pose. Automated Compliance Design for Cloud Computing is a solution that, when given inputs including a list of security & compliance requirements (S&C), a Cloud service model reference and a detailed low-level specification of the Cloud infrastructure, can generate the Cloud infrastructure deployment blueprint that satisfies the security & compliance requirements as well as the Cloud service model reference. Common cloud configurations include hybrid clouds, where companies employ cloud-based applications to perform ensemble-based analytics that interact with on-premise resources. A set of control tactics are presented that aim to move a cross-platform workflow from on-premise, to Tier 3 (medium-/low-usage, non-HSE) to Tier 2 – the former 2 exploiting cloud-based services while the latter constitutes a fully cloud-based one. The tactics are detailed in the context of a chronic lymphocytic leukaemia (CLL) radiomics study, with ensemble models built through a previously developed security and performance benchmarked analytic engine. The cloud performance, security approach, the security of patient data transmission from local NHS Trusts is simulated over a high-bandwidth, secure pipeline (Sondinti et al., 2023). Fig 8.3: Compliance and Regulatory in Cloud Computing 8.5.2. Auditing and Reporting The migration of data and services has brought various advantages to an entity through the use of cloud computing. The prominent gains are measured in terms of the time and resources saved from acquiring the dedicated infrastructure and propelled particular services. These resources or services may be allocated later on, allowing the user’s system to become scalable. The purpose of an organization’s activities in the cloud may be to increase profits or earn money in some online business, while on the other hand, a governmental organization may expand its services institutions. Due to the use of different services or computing resources in the cloud, security properties associated with the services or virtual instances and compliance may become concerns. Intentionally or unintentionally, the services are running in the cloud limitations that could lead to security breaches or regulatory non-compliance. An entity’s activities in the cloud may bring conformance requirements arising by law, rules, contracts, policies, or a combination of these sources. 8.6. Case Studies and Best Practices Investigations are mainly focused on Security and Compliance in the hybrid cloud models, their case studies and best practices. Table 1, below, summarizes the tools utilized in case studies and the best practices. These metrics are intended to showcase the current state of Hybrid cloud models, the security risks they present, and the tool or technique that could be used to eliminate that risk along with the benefits of doing so. There is widespread agreement that Cloud computing has proven cost cutting and agility benefits. However, security and regulatory compliance issues are continuing to challenge the wide acceptance of such technology. Clouds, and Public Clouds in particular, are operated and owned by various entities and often involve physical infrastructure deployed within different legal domains. In the Cloud environment, applications and data are distributed across different legal environments around the globe. The exchange of data is generally regulated and governed by laws and organizational policies, describing the parties allowed to share the data, modes of exchange, access conditions, etc. 8.7. Conclusion Since global data privacy rules such as GDPR, information loss and information security have become paramount for public and commercial enterprises and are a major necessity when operating in the cloud. To address and solve these constraints, commercial organizations migrate to construct their own private clouds. However, operational cloud-based architectures and applications can extend elegantly out-of-the-box and on-premises private cloud deployments. Consequently, in concert or by design, combinations of on-premises and cloud-hosted infrastructures are used. This paper suggests an engineered approach to comprehending, evaluating, and perhaps fixing the combined security and conformity difficulties in these composite deployment configurations. 8.7.1. Future Trends As Cloud systems are a shared infrastructure where enterprises rent, borrow, and even own services, there is (yet another) shared pool of responsibility between the user of the Cloud and the provider of the Cloud. The provider commits to protect access to its infrastructure and the physical systems. The user promises to secure the virtual machines and applications they run on the shared infrastructure. Solutions are designed to solve current and future security threats. Today, many of these solutions can be purchased as an appliance from your favorite vendor partner or as a managed service. To properly protect the rapidly changing threat landscape, solutions ought to be erected on an extensible platform with a programmatic API consumption capability such as the JavaScript Object Notation (JSON), Representational State Transfer (REST), and Python. There will always be some security that can never be addressed; thus, it is important to pick the threats that can have the most impact and figure out what the appropriate response should be. Broadly, the types of threats that enterprises face for an IT security environment are influenced from the state of the Cloud industry and the provider, and from the kind of threats common in a data center network environment. In this context, a focus has been placed on and the and securing the security Common methods to control and secure access to have been for in A to Health of and & to A of and Risk In of and Data 1, in and In and & for and & The of and in & Cloud and Computing for Future In for and The of with In of and Data 1, through Data and In to And To And from & In For from",
+      "venue": "Compliance (psychology) Cloud computing",
+      "publishedAt": "2025-01-10",
+      "url": "https://doi.org/10.70593/978-81-984306-5-6_8",
+      "pdfUrl": "https://deepscienceresearch.com/index.php/dsr/catalog/download/42/153/521",
+      "citations": 0,
+      "score": 0.1072,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2028121791",
+      "title": "The role of the cloud provider to providing security in cloud computing",
+      "authors": [
+        "Ailar Rahimli"
+      ],
+      "abstract": "Cloud Computing is a service that delivers different application via the internet to the different users and also reachable from everywhere.Cloud computing same as others technology has challenges, security is main and important challenge for cloud computing.For providing the security in cloud computing can use many mechanisms but cloud provider and cloud user are playing significant role in providing the security in cloud.So, the objective of this paper found the role of the cloud provider for providing the cloud computing.",
+      "venue": "International Journal of Research Studies in Computing",
+      "publishedAt": "2013-03-09",
+      "url": "https://doi.org/10.5861/ijrsc.2013.275",
+      "pdfUrl": "https://consortiacademia.org/wp-content/uploads/IJRSC/IJRSC_v2i1/275-1361-1-PB.pdf",
+      "citations": 1,
+      "score": 0.1043,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415313757",
+      "title": "THE ROLE OF AI-DRIVEN CYBER RISK ANALYTICS ON CLOUD SECURITY POSTURE MANAGEMENT IN ENTERPRISE SYSTEMS",
+      "authors": [
+        "Anisur Rahman"
+      ],
+      "abstract": "This study examines whether AI-driven cyber risk analytics improve Cloud Security Posture Management (CSPM) in enterprise systems and through which organizational mechanisms. We reviewed 47 prior studies to ground constructs and hypotheses, then executed a quantitative, cross-sectional, multi-case design across 220 cloud or security-team cases drawn from medium-to-large enterprises, with 512 survey responses synchronized to a ninety-day export of objective CSPM metrics. The problem addressed is persistent misconfiguration and alert overload in elastic, multi-tenant clouds that blunt security performance; the purpose is to quantify how analytics capability relates to measurable posture and to test the roles of triage efficiency and governed automation. Key variables include AI analytics capability, alert-triage efficiency, automation level, and CSPM outcomes such as misconfigurations per 100 resources, percent of critical findings remediated within policy windows, compliance score, mean time to detect, and mean time to remediate, with firm size, cloud tenure, provider mix, regulatory intensity, and account topology as controls. The analysis plan comprised reliability and validity checks, descriptive statistics, correlation matrices, hierarchical multiple regression with heteroskedasticity-robust inference, non-parametric bootstrapped mediation, and interaction-term moderation tests, plus robustness diagnostics. Headline findings show analytics capability is positively associated with stronger posture after controls, part of this relationship is mediated by improved alert triage, and the association is amplified at higher automation levels, indicating that explainable analytics plus governed automation yield the largest posture gains. Implications for practice are to invest in coverage-rich, explainable analytics, set explicit triage throughput objectives, and codify safe policy-as-code and auto-remediation so prioritized insights reliably become timely fixes; for scholarship, the work advances a capability to process to outcome model of CSPM conditioned by automation.",
+      "venue": "Cloud computing Analytics",
+      "publishedAt": "2025-09-01",
+      "url": "https://doi.org/10.63125/fcgjv566",
+      "pdfUrl": "https://ijbei-journal.org/index.php/ijbei/article/download/40/40",
+      "citations": 1,
+      "score": 0.0986,
+      "titleHits": [
+        "cloud",
+        "security",
+        "posture",
+        "management"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2005013836",
+      "title": "Security in cloud computing: A mapping study",
+      "authors": [
+        "Zapata Cruz",
+        "José Luis Fernández‐Alemán",
+        "Ambrosio Toval"
+      ],
+      "abstract": "A number of cloud applications are currently widely used. However, one of the main reasons for the slowing down in the growth of cloud computing is that of security. Even though some research has been done in the security field, it is necessary to assess the current state of research and practice. This paper aims for the study of the existing research about security in cloud computing to analyze the state of art and to identify future directions. The method selected to investigate the security in cloud computing is a systematic mapping study. A total of 344 papers were selected and classified by security goal, research type and contribution type. The main security specific issues extracted are data protection (30.29%), access management (20.14%), software isolation (16.7%), availability (16%), trust (13.6%) and governance (3.27%). Our results demonstrate that cloud computing seems to be a promising area for security research and evaluation.",
+      "venue": "Computer Science and Information Systems",
+      "publishedAt": "2014-12-16",
+      "url": "https://doi.org/10.2298/csis140205086c",
+      "pdfUrl": "http://www.doiserbia.nb.rs/ft.aspx?id=1820-02141400086C",
+      "citations": 28,
+      "score": 0.0958,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386714698",
+      "title": "An Analysis of Cloud Security Frameworks, Problems and Proposed Solutions",
+      "authors": [
+        "Milan Chauhan",
+        "Stavros N. Shiaeles"
+      ],
+      "abstract": "The rapidly growing use of cloud computing raises security concerns. This study paper seeks to examine cloud security frameworks, addressing cloud-associated issues and suggesting solutions. This research provides greater knowledge of the various frameworks, assisting in making educated decisions about selecting and implementing suitable security measures for cloud-based systems. The study begins with introducing cloud technology, its issues and frameworks to secure infrastructure, and an examination of the various cloud security frameworks available in the industry. A full comparison is performed to assess the framework’s focus, scope, approach, strength, limitations, implementation steps and tools required in the implementation process. The frameworks focused on in the paper are COBIT5, NIST (National Institute of Standards and Technology), ISO (International Organization for Standardization), CSA (Cloud Security Alliance) STAR and AWS (Amazon Web Services) well-architected framework. Later, the study digs into identifying and analyzing prevalent cloud security issues. This contains attack vectors that are inherent in cloud settings. Plus, this part includes the risk factor of top cloud security threats and their effect on cloud platforms. Also, it presents ideas and countermeasures to reduce the observed difficulties.",
+      "venue": "Network",
+      "publishedAt": "2023-09-12",
+      "url": "https://doi.org/10.3390/network3030018",
+      "pdfUrl": "https://www.mdpi.com/2673-8732/3/3/18/pdf?version=1694590654",
+      "citations": 98,
+      "score": 0.0922,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4367163324",
+      "title": "Information Security Posture to Organize and Communicate the Information Security Governance Program",
+      "authors": [
+        "Dinh Uy Tran",
+        "Audun Jøsang"
+      ],
+      "abstract": "Information security practice has evolved greatly from being mostly a technical concern to also becoming a concern of executive management. As a result, there are many different frameworks, guidelines and certification programs for information security governance (ISG) and management. The purpose of these standards and certification programs is to help an organization develop a structured approach for governing and managing information security. However, these standards and guidelines are generic and not tailored for any specific organization. These frameworks usually specify “what” should be implemented but not “how”. Additionally, these frameworks do not specify “how” to communicate the information security posture (ISP) to the executive management in a simplistic manner. This paper first defines and conceptualizes the term information security posture, and then proposes a framework on “how” to communicate and organize the ISP. Our contribution complements ISG programs adopted by organizations to give executive management a better understanding and oversight. We argue that describing the ISP of an organization will support well-informed decision-making while ensuring alignment with business objectives.",
+      "venue": "Proceedings of the ... European conference on management, leadership and governance",
+      "publishedAt": "2022-11-04",
+      "url": "https://doi.org/10.34190/ecmlg.18.1.729",
+      "pdfUrl": "https://papers.academic-conferences.org/index.php/ecmlg/article/download/729/882",
+      "citations": 2,
+      "score": 0.0919,
+      "titleHits": [
+        "security",
+        "posture"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385213748",
+      "title": "Insights on Cloud Security Management",
+      "authors": [
+        "Rachel John Robinson"
+      ],
+      "abstract": "The technology known as cloud computing makes it possible to provide computing services over the Internet. Because it allows users to access and manage information and applications through a network of remote servers, this service model has been quickly adopted due to its numerous benefits, including cost savings, scalability, and accessibility. The global market for cloud computing is expected to reach $732 billion by 2023, according to a report from International Data Corporation (IDC). A first-hand survey of approximately sixty (60) cloud companies will be used to provide an overview of cloud computing technology, its architecture, and security, privacy, and trust (SPT) concerns. Privacy concerns for users, data theft, unauthenticated access, and hacker attacks are just a few of the cloud computing problems. These perplexing security issues of validation protection, information assurance and information check are the primary impediment to cloud transformation for future turns of events, which is getting addressed to recognize the sufficiency and adequacy of cloud security through subjective review relaxed near techniques.",
+      "venue": "Cloud Computing and Data Science",
+      "publishedAt": "2023-07-25",
+      "url": "https://doi.org/10.37256/ccds.4220233292",
+      "pdfUrl": "https://ojs.wiserpub.com/index.php/CCDS/article/download/3292/1519",
+      "citations": 14,
+      "score": 0.0844,
+      "titleHits": [
+        "cloud",
+        "security",
+        "management"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2601.07880",
+      "title": "Sola-Visibility-ISPM: Benchmarking Agentic AI for Identity Security Posture Management Visibility",
+      "authors": [
+        "Gal Engelberg",
+        "Konstantin Koutsyi",
+        "Leon Goldberg",
+        "Reuven Elezra",
+        "Idan Pinto",
+        "Tal Moalem",
+        "Shmuel Cohen",
+        "Yoni Weintrob"
+      ],
+      "abstract": "Identity Security Posture Management (ISPM) is a core challenge for modern enterprises operating across cloud and SaaS environments. Answering basic ISPM visibility questions, such as understanding identity inventory and configuration hygiene, requires interpreting complex identity data, motivating growing interest in agentic AI systems. Despite this interest, there is currently no standardized way to evaluate how well such systems perform ISPM visibility tasks on real enterprise data. We introduce the Sola Visibility ISPM Benchmark, the first benchmark designed to evaluate agentic AI systems on foundational ISPM visibility tasks using a live, production-grade identity environment spanning AWS, Okta, and Google Workspace. The benchmark focuses on identity inventory and hygiene questions and is accompanied by the Sola AI Agent, a tool-using agent that translates natural-language queries into executable data exploration steps and produces verifiable, evidence-backed answers. Across 77 benchmark questions, the agent achieves strong overall performance, with an expert accuracy of 0.84 and a strict success rate of 0.77. Performance is highest on AWS hygiene tasks, where expert accuracy reaches 0.94, while results on Google Workspace and Okta hygiene tasks are more moderate, yet competitive. Overall, this work provides a practical and reproducible benchmark for evaluating agentic AI systems in identity security and establishes a foundation for future ISPM benchmarks covering more advanced identity analysis and governance tasks.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-01-11",
+      "url": "http://arxiv.org/abs/2601.07880v1",
+      "pdfUrl": "https://arxiv.org/pdf/2601.07880",
+      "citations": 0,
+      "score": 0.0807,
+      "titleHits": [
+        "security",
+        "posture",
+        "management"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2508395672",
+      "title": "Cloud Security Threats and Techniques to Strengthen Cloud Computing Adoption Framework",
+      "authors": [
+        "Nabeel Khan",
+        "Adil Al-Yasiri"
+      ],
+      "abstract": "Cloud Computing allows firms to outsource their entire information technology (IT) process, allowing them to concentrate more on their core business to enhance their productivity and innovation in offering services to customers. It allows businesses to cut down heavy cost incurred over IT infrastructure without losing focus on customer needs. However, to a certain limit adopting Cloud computing has struggled to grow among many established and growing organizations due to several security and privacy related issues. Throughout the course of this study several interviews were conducted, with cloud developers and security experts, and the literature was reviewed. This study enabled us to understand, current and future, security and privacy challenges with cloud computing by providing suitable solutions to identified challenges. The outcome of this study led to identification of total 18, current and future, security issues affecting several attributes of cloud computing. In this process of identification, the author also found mitigation techniques to avert these security issues. A security guide is formulated which enables organizations to be aware of security challenges, vulnerabilities and techniques to evade them.",
+      "venue": "International Journal of Information Technology and Web Engineering",
+      "publishedAt": "2016-07-01",
+      "url": "https://doi.org/10.4018/ijitwe.2016070104",
+      "pdfUrl": "https://www.igi-global.com/ViewTitle.aspx?TitleId=164471&isxn=9781466689589",
+      "citations": 31,
+      "score": 0.079,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400255675",
+      "title": "SECURITY IN CLOUD COMPUTING",
+      "authors": [
+        "KAPISH KUMAR"
+      ],
+      "abstract": "By offering scalable and easily available computer resources over the internet, cloud computing has radically changed IT infrastructures all around. Ensuring the security of cloud systems remains a major difficulty even if they are used widely in many different fields. This abstract explores the intricate elements of cloud computing security including technical advancement, challenges, and methods. Data breaches, insider threats, and compliance complexities are among the main challenges; strong protections like authentication, authorization, and encryption will help to maintain data integrity and security. By redefining trust models and access restrictions in cloud systems, blockchain and zero-trust architecture are absolutely essential in increasing security. Emphasizing the importance of tying security measures with legal obligations, regulatory compliance systems such GDPR, HIPAA, and ISO/IEC 27001 set rigorous demands on cloud providers and users. Service level agreements (SLAs) help to define and explain providers' and customers' security obligations. They list procedures for problem resolution and service guarantees. This abstract ends with stressing the always shifting nature of challenges in cloud security and the pressing need of adaptive security solutions to effectively lower developing hazards. It offers a whole view that is absolutely essential for comprehending and controlling the complexity of protecting cloud computing systems.",
+      "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "publishedAt": "2024-06-30",
+      "url": "https://doi.org/10.55041/ijsrem36235",
+      "pdfUrl": "https://ijsrem.com/download/security-in-cloud-computing/?wpdmdl=36744&refresh=694e437129cb31766736753",
+      "citations": 1,
+      "score": 0.0762,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2319371343",
+      "title": "Review in Cloud Computing Security",
+      "authors": [
+        "Anchal Pokharana",
+        "Shweta Meena"
+      ],
+      "abstract": "The cloud Computing provides an undemanding and Non ineffectual Solution for Daily Computing.The prevalent Problem Associated with Cloud Computing is the Cloud security and the appropriate Implementation of Cloud over the Network.Cloud computing moves the application software and databases to the large data centers, where the management of the data and services may not be fully trustworthy.Problem is that Clouds typically have single security architecture but have many customers with different demands and we attempt to solve this problem.In this we need to provide availability of data by overcoming many existing problems like Data Leakage , Data Integrity and Privacy Protection.To learn about cloud computing security, a review process involving 2 stage approaches has been undertaken for 20 research papers which were published in the period of year 2010 to year 2013.After an exhaustive review process, four key issue were found \"Security and privacy, Data Leakage and weakness, Data integrity problem and Data Hiding in cloud Computing.\"which is mostly need to enhance of Cloud Security aspects to get better Data accessibility over network.Several solution approaches have been found in the 20 papers.The outcome of the review was in the form of various findings, found under various key issues.The findings included algorithms and methodologies used to solve particular research problem, along with their strengths and weaknesses and the scope for the future work in the area.",
+      "venue": "IOSR Journal of Computer Engineering",
+      "publishedAt": "2014-01-01",
+      "url": "https://doi.org/10.9790/0661-1628106111",
+      "pdfUrl": "https://doi.org/10.9790/0661-1628106111",
+      "citations": 14,
+      "score": 0.074,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2913101554",
+      "title": "Cloud Security and Privacy Management",
+      "authors": [
+        "Patrick Kamongi"
+      ],
+      "abstract": "Cloud Software as a Service (SaaS) based applications have become ubiquitous, but its delivery model faces real security and privacy threats posing a high risk to consumers and providers. In this chapter, we present the state of the art of Cloud-based solutions for assessing and mitigating real and perceived SaaS-based application risk. We start by presenting a framework for assessing the vulnerability of a cloud computing system, an automated architecture for threat modeling and risk assessment for Cloud environments, and an approach to privacy threats analysis. At every step of the way, we highlight the applicability of considered solutions to the Cloud SaaS layer from the provider and consumer point of view.",
+      "venue": "Cloud computing Software as a service",
+      "publishedAt": "2019-02-08",
+      "url": "https://doi.org/10.1002/9781119053385.ch5",
+      "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781119053385.ch5",
+      "citations": 0,
+      "score": 0.0727,
+      "titleHits": [
+        "cloud",
+        "security",
+        "management"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2607.27288",
+      "title": "Open Security Benchmark: Towards Autonomous Enterprise Cyber Defense",
+      "authors": [
+        "Gal Engelberg",
+        "Michael Arenzon",
+        "Leon Goldberg"
+      ],
+      "abstract": "Enterprises are moving toward autonomous cyber defense: agentic AI that builds situational awareness of an organization's security state and reasons from it to assessments, decisions, and actions. This rests on a holistic view of the enterprise's security state, the continuous, cross-vendor picture of identities, cloud and infrastructure, data, applications, and their configurations that security posture management assembles. As agents take on this work, what matters is not whether an agent can produce an answer but whether it should be trusted to. The field cannot yet answer this question. Real enterprise environments are private, cross-vendor, and deeply correlated, and none is exposed publicly as a shared, queryable target for evaluating such agents end to end. We call this the environment data gap. We present Open Security Benchmark (OSB), a framework that benchmarks agentic AI on this work. OSB surfaces a curated enterprise environment - a frozen, holistic view of the security state - and evaluates posture investigation across two modalities: text-to-SQL over a relational snapshot and each vendor's native API over a served instance of the same environment. Freezing the environment pins the target state as an immutable snapshot and anchors answers to a closed-form ground truth. OSB is built from five components: a data layer, a task and evaluation-set layer, a multi-dimensional scoring layer, a minimal auditable harness, and a bring-your-own path that serves public comparison and private tenant evaluation from one substrate. We instantiate the framework with two identity-security packs and a family of synthetic-organization environment datasets spanning multiple scales, and chart its extension to further posture subdomains, investigation modalities, and defense stages from assessment toward remediation.",
+      "venue": "cs.CR",
+      "publishedAt": "2026-07-29",
+      "url": "http://arxiv.org/abs/2607.27288v1",
+      "pdfUrl": "https://arxiv.org/pdf/2607.27288",
+      "citations": 0,
+      "score": 0.0724,
+      "titleHits": [
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4313492016",
+      "title": "Towards Automated Assessment of Organizational Cybersecurity Posture in Cloud",
+      "authors": [
+        "Roy Bar-Haim",
+        "Lilach Eden",
+        "Yoav Kantor",
+        "Vikas Agarwal",
+        "Mark Devereux",
+        "Nisha Gupta",
+        "Arun Kumar",
+        "Matan Orbach",
+        "Michael Zan"
+      ],
+      "abstract": "In a world where reliance on digital services becomes more critical every year with billions of dollars in penalties being levied annually by regulators and the impacts from security control failures growing, the potential consequence of organizations being unable to determine the completeness of their cybersecurity strategy and control environment are worsening. Established standards such as NIST 800-53, Cloud Security Alliance Cloud Controls Matrix (CSA-CCM) and CIS 20 Security Controls offer baselines against which organizations can mandate compliance, in the support of managing their security control environment and meeting risk and regulatory expectations. While there is increased security and compliance automation, it is hampered by the fact that control requirements are expressed in natural language text. With large organizations often needing to comply with several thousand security requirements across their IT enterprise, it becomes humanly impossible to assess coverage and identify potential gaps.",
+      "venue": "Joint International Conference on Data Science & Management of Data (CODS-COMAD)",
+      "publishedAt": "2023-01-04",
+      "url": "https://doi.org/10.1145/3570991.3571008",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3570991.3571008",
+      "citations": 8,
+      "score": 0.0692,
+      "titleHits": [
+        "cloud",
+        "posture"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3155559132",
+      "title": "A Systematic Literature Review on Cloud Computing Security: Threats and Mitigation Strategies",
+      "authors": [
+        "Bader Alouffi",
+        "Muhammad Ali Hasnain",
+        "Abdullah Alharbi",
+        "Wael Ali Alosaimi",
+        "Hashem Alyami",
+        "Muhammad Ayaz"
+      ],
+      "abstract": "Cloud computing has become a widely exploited research area in academia and industry. Cloud computing benefits both cloud services providers (CSPs) and consumers. The security challenges associated with cloud computing have been widely studied in the literature. This systematic literature review (SLR) is aimed to review the existing research studies on cloud computing security, threats, and challenges. This SLR examined the research studies published between 2010 and 2020 within the popular digital libraries. We selected 80 papers after a meticulous screening of published works to answer the proposed research questions. The outcomes of this SLR reported seven major security threats to cloud computing services. The results showed that data tampering and leakage were among the highly discussed topics in the chosen literature. Other identified security risks were associated with the data intrusion and data storage in the cloud computing environment. This SLR’s results also indicated that consumers’ data outsourcing remains a challenge for both CSPs and cloud users. Our survey paper identified the blockchain as a partnering technology to alleviate security concerns. The SLR findings reveal some suggestions to be carried out in future works to bring data confidentiality, data integrity, and availability.",
+      "venue": "IEEE Access",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.1109/access.2021.3073203",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09404177.pdf",
+      "citations": 355,
+      "score": 0.0687,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2285082374",
+      "title": "A Framework for Security Transparency in Cloud Computing",
+      "authors": [
+        "Umar Mukhtar Ismail",
+        "Shareeful Islam",
+        "Moussa Ouedraogo",
+        "Edgar R. Weippl"
+      ],
+      "abstract": "Individuals and corporate users are persistently considering cloud adoption due to its significant benefits compared to traditional computing environments. The data and applications in the cloud are stored in an environment that is separated, managed and maintained externally to the organisation. Therefore, it is essential for cloud providers to demonstrate and implement adequate security practices to protect the data and processes put under their stewardship. Security transparency in the cloud is likely to become the core theme that underpins the systematic disclosure of security designs and practices that enhance customer confidence in using cloud service and deployment models. In this paper, we present a framework that enables a detailed analysis of security transparency for cloud based systems. In particular, we consider security transparency from three different levels of abstraction, i.e., conceptual, organisation and technical levels, and identify the relevant concepts within these levels. This allows us to provide an elaboration of the essential concepts at the core of transparency and analyse the means for implementing them from a technical perspective. Finally, an example from a real world migration context is given to provide a solid discussion on the applicability of the proposed framework.",
+      "venue": "Future Internet",
+      "publishedAt": "2016-02-17",
+      "url": "https://doi.org/10.3390/fi8010005",
+      "pdfUrl": "https://www.mdpi.com/1999-5903/8/1/5/pdf?version=1455681711",
+      "citations": 24,
+      "score": 0.0683,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165091317",
+      "title": "Hybrid Cloud Security Auditing: Enhancing Posture through Integrated Use of Native and Open-Source CSPM Tools",
+      "authors": [
+        "Jacklyne Wamaitha Mbuthia"
+      ],
+      "abstract": "As cloud adoption accelerates, organizations increasingly adopt multi-cloud models, facing pressure to maintain strong security postures under constrained budgets. Cloud Security Posture Management (CSPM) tools play a critical role in identifying missing configurations, misconfigurations and compliance violations. However, many security teams cannot afford premium commercial CSPM solutions or paid tiers of cloud-native tools. The potential of hybrid CSPM approaches strategically combining open-source tools like Prowler with free tier of Microsoft Defender for Cloud (MDC) remains largely unexplored. This thesis investigates the feasibility, effectiveness and strategic implications of a unified hybrid CSPM framework integrating Prowler with MDC’s free tier. A Python-based deployment framework was developed to enable deployment and automation. The research evaluates complementary detection capabilities, operational overlaps and the scalability of hybrid CSPM across multi-cloud environments. This study employs a mixed method approach combining systematic literature review, practical implementation and industry validation. Results show that hybrid CSPM architectures outperform single-platform solutions across several metrics. The unified framework demonstrates that Prowler and MDC’s free tier offer significantly complementary capabilities, enhancing overall visibility and security coverage. This research advances the development of unified CSPM models, leveraging the multi-cloud capabilities of both Prowler and Microsoft Defender for Cloud. It offers actionable insights for practitioners including tool section criteria, integration architectures and implementation roadmap. The proposed collaboration framework helps organizations optimize cloud security investments while ensuring broad protection across multi-cloud environments.",
+      "venue": "NORMA",
+      "publishedAt": "2025-01-01",
+      "url": "https://norma.ncirl.ie/9360/1/jacklynewamaithambuthia.pdf",
+      "pdfUrl": "https://norma.ncirl.ie/9360/1/jacklynewamaithambuthia.pdf",
+      "citations": 0,
+      "score": 0.0674,
+      "titleHits": [
+        "cloud",
+        "security",
+        "posture"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221179918",
+      "title": "Identity Centric Cloud Security",
+      "authors": [
+        "Sonam Priya",
+        "Subarna Shakya"
+      ],
+      "abstract": "Cloud computing’s inherent scalability and flexibility necessitate robust Identity and Access Management (IAM) systems to ensuresecure access to resources. This paper focuses on developing an identity-centric cloud security framework, with the primarygoal of streamlining user authentication and access control. The project involved integrating Zendesk with the AWS console andimplementing Single Sign-On (SSO) based on Role-Based Access Control (RBAC). AWS Cognito was employed to manage useridentities, enabling secure authentication and authorization, while distinct roles (admin and basic) were defined to enforce granularaccess permissions. The implemented system successfully demonstrates secure user authentication and the effective use of RBACto control resource access. By leveraging AWS services, the architecture provides scalability and facilitates real-time monitoringthrough CloudWatch, enhancing the ability to detect and respond to security incidents. The findings underscore the importance ofan identity-centric security model in cloud environments and highlight the benefits of centralized identity management. The paperemphasizes the necessity of robust authentication and authorization mechanisms to secure cloud-based applications. The studyadvocates for the adoption of Identity Providers (IdPs) like AWS Cognito, which offer scalable and secure solutions for managinguser identities. Furthermore, it recommends the careful definition of roles and permissions aligned with organizational securitypolicies and continuous monitoring to maintain a strong security posture in the cloud.",
+      "venue": "Journal of Himalaya College of Engineering",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.3126/jhcoe.v3i1.101082",
+      "pdfUrl": "https://www.nepjol.info/index.php/jhcoe/article/download/101082/76173",
+      "citations": 0,
+      "score": 0.0664,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3185178898",
+      "title": "Security Limitations with Cloud Computing: Well-defined Security Measures Using Cloud Computing",
+      "authors": [
+        "Alberta Amanda Pratt-Sensie",
+        "Gail Miles"
+      ],
+      "abstract": "Due to the ever-growing threat of security breaches that information technology (IT) organizations continually face, protecting customer information stored in the cloud is critical to ensure data integrity. Research shows that new categories of data breaches frequently emerge; thus, security strategies that build trust in consumers and improve system performance are crucial. The purpose of this qualitative multiple case study was to explore and analyze the strategies used by database administrators (DBAs) to secure data in a private infrastructure as a service (IaaS) cloud environment. The participants comprised of six DBAs from two IT companies in Baltimore, Maryland, with experience and knowledge of security strategies to secure data in private IaaS clouds. The disruptive innovation theory was the foundational framework for this study. Data were collected using semistructured interviews and a review of seven organizational documents. A thematic analysis was used to analyze the data. Two key themes are addressed in this article: importance of well-defined security measures in cloud computing and limitations of existing security controls in cloud computing. The findings of well-defined security strategies may benefit DBAs and IT organizations by providing strategies that may prevent future data breaches. Well-defined security strategies may protect an individual’s data which, in turn, may promote individual well-being and build strong communities. Keywords: cloud computing, security strategies, data breaches DOI: 10.7176/JIEA/11-2-05 Publication date: June 30 th 2021",
+      "venue": "Journal of information engineering and applications",
+      "publishedAt": "2021-06-01",
+      "url": "https://doi.org/10.7176/jiea/11-2-05",
+      "pdfUrl": "https://iiste.org/Journals/index.php/JIEA/article/download/56638/58484",
+      "citations": 1,
+      "score": 0.0654,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4210713267",
+      "title": "A Survey of Security in Cloud, Edge, and Fog Computing",
+      "authors": [
+        "Aleksandr Ometov",
+        "Oliver Molua",
+        "Mikhail Mikhailovich Komarov",
+        "Jari Nurmi"
+      ],
+      "abstract": "The field of information security and privacy is currently attracting a lot of research interest. Simultaneously, different computing paradigms from Cloud computing to Edge computing are already forming a unique ecosystem with different architectures, storage, and processing capabilities. The heterogeneity of this ecosystem comes with certain limitations, particularly security and privacy challenges. This systematic literature review aims to identify similarities, differences, main attacks, and countermeasures in the various paradigms mentioned. The main determining outcome points out the essential security and privacy threats. The presented results also outline important similarities and differences in Cloud, Edge, and Fog computing paradigms. Finally, the work identified that the heterogeneity of such an ecosystem does have issues and poses a great setback in the deployment of security and privacy mechanisms to counter security attacks and privacy leakages. Different deployment techniques were found in the review studies as ways to mitigate and enhance security and privacy shortcomings.",
+      "venue": "Sensors",
+      "publishedAt": "2022-01-25",
+      "url": "https://doi.org/10.3390/s22030927",
+      "pdfUrl": "https://www.mdpi.com/1424-8220/22/3/927/pdf?version=1643114960",
+      "citations": 215,
+      "score": 0.0513,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163995865",
+      "title": "Demand-Driven Vulnerability Detection for Cloud Security Posture Management: Removing Human Rule Authoring from the Disclosure-to-Protection Critical Path",
+      "authors": [
+        "Prashant Kumar Pathak"
+      ],
+      "abstract": "Cloud Security Posture Management (CSPM) systems detect known vulnerabilities by maintaining a rule set, distributing it to customers, and evaluating it against periodically-collected asset inventories. To our knowledge, in publicly documented architectures the rule set is environment-agnostic and curated centrally by the vendor; updates are batched into release cycles and shipped on a cadence ranging from hours to days depending on detection severity. The disclosure-to-protection window -- from a CVE being published to the customer's system being capable of detecting affected assets -- is therefore bounded by the vendor's release cadence for version-match detections, and by additional human authoring time for richer detections incorporating configuration predicates beyond the affected-software string. We propose an architecture in which the rule set is not vendor-distributed but continuously derived, within the customer's tenant, from the intersection of public catalogue feeds and the live asset graph. A rule comes into existence when a catalogue entry and an applicable asset are simultaneously present, and goes out of existence when either input ceases to support it. Derivation is bidirectional: new catalogue entries and new assets both trigger it. It incorporates the full structured-field content of catalogue entries, not only the affected-software predicate. The live rule set is bounded by environment diversity rather than catalogue breadth. Prior systems incrementally evaluate a static rule set; we incrementally derive the rule set itself. We present the threat model, the architecture, formal semantics with an equivalence theorem, complexity analysis, a worked example, and an evaluation methodology. The contribution is the architectural shift and its latency and resource consequences; rule correctness and alert prioritization are out of scope.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-06",
+      "url": "https://doi.org/10.48550/arxiv.2606.07957",
+      "pdfUrl": "https://arxiv.org/pdf/2606.07957",
+      "citations": 0,
+      "score": 0.0483,
+      "titleHits": [
+        "cloud",
+        "security",
+        "posture",
+        "management"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392747064",
+      "title": "Container Security in Cloud Environments",
+      "authors": [
+        "Michael Sanya Oluyede",
+        "Joseph Mart",
+        "Akinbusola Olusola",
+        "Gabriel Olatuja"
+      ],
+      "abstract": "A bstract: The widespread adoption of containers in modern software applications has introduced new challenges to security and integrity. Containers, known for their lightweight and portable nature, facilitate agile deployment across diverse environments. However, this popularity has led to security risks such as vulnerabilities in container images, misconfigurations, and insecure runtime environments. This paper addresses these challenges by proposing automated and robust security techniques integrated into continuous integration and continuous development pipelines. The work emphasizes the importance of a solid security policy, container image scanning, orchestration security, and runtime monitoring. The study also identifies specific issues faced by the DevSecOps community and proposes initial fixes to fortify container security. In the cloud environment, containers play a pivotal role in application deployment by sharing the same OS kernel, reducing resource requirements, and minimizing start-up times. Despite their advantages, weak container isolation poses security challenges, including privilege escalation and information leaks. To mitigate these concerns, the paper conducts an in-depth analysis of existing access control mechanisms for container security. It discusses challenges in architecture modeling and presents use cases for fulfilling security requirements, encompassing container, inter-container, and host protection. The work emphasizes the need for both software and hardware solutions to enhance container security. Containers have emerged as a lightweight alternative to virtual machines, supporting microservices architecture. The container market is growing rapidly, but security concerns remain a significant barrier to adoption. This paper surveys existing literature on container security, categorizing it into four use cases: protecting containers from internal applications, inter-container protection, safeguarding the host from containers, and defending containers froma malicious or semi-honest host. The analysis reveals that software-based solutions, leveraging Linux kernel features and security modules, address the first three use cases, while the last use case relies on hardware-based solutions. The paper concludes with highlighting open research problems and future directions to guide further exploration in container security.",
+      "venue": "Cloud computing Container (type theory)",
+      "publishedAt": "2024-02-28",
+      "url": "https://doi.org/10.14293/pr2199.000730.v1",
+      "pdfUrl": "https://www.scienceopen.com/document_file/25ec5a25-ad6c-4acf-b35f-ec11841b2460/ScienceOpenPreprint/Container%20Security%20in%20Cloud%20Environments.pdf",
+      "citations": 3,
+      "score": 0.0369,
+      "titleHits": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4306317967",
+      "title": "CLOUD COMPUTING SECURITIES ISSUE",
+      "authors": [],
+      "abstract": "As the demand for cloud computing grows, so does the requirement for cloud computing security.The cloud platform's security was the focus of several researchers, but no one has yet proven it.Similar to the same focus, this work first examines a variety of methods, including encryption, authentication, and many others.Then, based on recent analysis, some of these methods were chosen to suggest a novel approach.This work is carried out in three distinct phases: a) Cryptography-based Frameworks; b) A Proposed Fragmentation Framework; and c) A Proposed Biometric-Based Framework.Five distinct datasets consisting of a mixture of various types of data files, including audio, video, and image, are created in order to conduct an evaluation of the effectiveness of each of these phases.This has data sizes ranging from 100 to 300 files, with a maximum of 289810KB.Based on various phase-specific parameters, the performance is analyzed for each phase.",
+      "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+      "publishedAt": "2022-10-15",
+      "url": "https://doi.org/10.56726/irjmets30659",
+      "pdfUrl": "https://doi.org/10.56726/irjmets30659",
+      "citations": 0,
+      "score": 0.0314,
+      "titleHits": [
+        "cloud"
+      ]
+    }
+  ]
+}

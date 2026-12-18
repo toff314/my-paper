@@ -1,0 +1,142 @@
+{
+ "chunk_id": 4,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p3_t16",
+   "type": "paragraph",
+   "text": "Here, the leader will only have two choices for its action: (1) It can propose the block early (the honest action); or (2) It can propose the block late to potentially obtain additional utility. Concretely, the mechanism designer) is to incentivize early proposal.",
+   "zh": "在这里，领导者对其行动只有两个选择：（1）它可以提前提出区块（诚实行动）；（2）它可以推迟提出区块，以可能获得额外效用。具体而言，机制设计者的目标是激励提前提出。"
+  },
+  {
+   "id": "p4_t1",
+   "type": "paragraph",
+   "text": "Our purpose with this simple two-choice model is to develop intuition for our general results. Looking ahead, we find realistic cases in the general model that effectively reduce to the two-choice model. Further, we emphasize that even this simple model serves as a useful proxy for guiding practical protocol incentive design.",
+   "zh": "我们使用这个简单的二选一模型，是为了对一般性结果建立直觉。往后看，我们会发现一般模型中的现实情形实际上可归结为二选一模型。此外，我们强调，即便这个简单模型，也可作为指导实际协议激励设计的有用代理。"
+  },
+  {
+   "id": "p4_t2",
+   "type": "paragraph",
+   "text": "This section investigates the conditions under which it is possible to incentivize the leader to propose early. Further, even in this simple model, we demonstrate our powerful observation of the benefit of having multiple competing leaders—we show feasibility even under conditions where it is impossible with a single leader.",
+   "zh": "本节研究在何种条件下能够激励领导者提前提出。此外，即便在这个简单模型中，我们也展示了关于多个相互竞争的领导者之益处的有力观察——我们证明，在单个领导者不可能实现的条件下，该目标依然可行。"
+  },
+  {
+   "id": "p4_t3",
+   "type": "paragraph",
+   "text": "As alluded to earlier, the intuition here is that we can make multiple leaders compete with each other instead of needing to design a mechanism that itself has to compete with a single leader.",
+   "zh": "如前所述，这里的直觉是：我们可以让多个领导者相互竞争，而不必设计一个自身必须与单个领导者竞争的机制。"
+  },
+  {
+   "id": "p4_t4",
+   "type": "heading",
+   "level": 2,
+   "text": "3.1 Model Preliminaries",
+   "zh": "3.1 模型预备知识"
+  },
+  {
+   "id": "p4_t5",
+   "type": "paragraph",
+   "text": "Sources of utility. We find it useful to separate the different sources of utility received by the leader as a result of its action a.",
+   "zh": "效用来源。我们认为，将领导者因其行动 a 而获得的不同效用来源加以区分是有用的。"
+  },
+  {
+   "id": "p4_t6",
+   "type": "paragraph",
+   "text": "Informally, we model the total utility Uleader as the sum",
+   "zh": "非正式地，我们将总效用 Uleader 建模为如下求和"
+  },
+  {
+   "id": "p4_t7",
+   "type": "paragraph",
+   "text": "Uleader(a) = T(a) + M(a) + R",
+   "zh": "Uleader(a) = T(a) + M(a) + R"
+  },
+  {
+   "id": "p4_t8",
+   "type": "paragraph",
+   "text": "where the components are as follows:",
+   "zh": "各分量如下："
+  },
+  {
+   "id": "p4_t9",
+   "type": "list",
+   "items": [
+    "Observable exogenous utility T(a). The canonical example of this is transaction fees. In general, T(a) models any utility arising from factors outside the system (i.e., exogenous) that are still observable within the system (e.g., as part of the block description)."
+   ],
+   "zh_items": [
+    "可观测的外生效用 T(a)。其典型例子是交易费。一般地，T(a) 建模由系统之外的因素（即外生）产生、但仍可在系统内观测到（例如作为区块描述的一部分）的任何效用。"
+   ]
+  },
+  {
+   "id": "p4_t10",
+   "type": "paragraph",
+   "text": "The function T will be chosen by nature.",
+   "zh": "函数 T 将由自然选择。"
+  },
+  {
+   "id": "p4_t11",
+   "type": "list",
+   "items": [
+    "Unknown exogenous utility M(a). M captures utility from exogenous sources that are unknown within the system. Typical examples of this are miner/maximal extractable value (MEV) [7, 12], side payments, or other external factors that may not appear within the block itself. M is also chosen by nature. In this paper, we often use MEV as a proxy when discussing the utility M."
+   ],
+   "zh_items": [
+    "未知的外生效用 M(a)。M 刻画来自系统内未知的外生来源的效用。典型例子是矿工/最大可提取价值（MEV）[7, 12]、侧支付，或其他可能不出现在区块本身中的外部因素。M 同样由自然选择。在本文中，讨论效用 M 时我们常以 MEV 作为代理。"
+   ]
+  },
+  {
+   "id": "p4_t12",
+   "type": "list",
+   "items": [
+    "Endogenous reward mechanism R. The function R(·) models the reward given by the system for producing a block and is the only component of the leader’s utility that can be set by the mechanism designer. More details on how R can be chosen and what it can depend on are given later in this subsection. Distributions for T and M. We denote the distributions from which the functions T and M are sampled, by T and M respectively."
+   ],
+   "zh_items": [
+    "内生奖励机制 R。函数 R(·) 建模系统为产出区块而给予的奖励，是领导者效用中唯一可由机制设计者设定的分量。关于 R 如何选取以及可依赖哪些因素，更多细节见本小节后文。T 与 M 的分布。我们分别用 T 和 M 表示函数 T 与 M 的采样分布。"
+   ]
+  },
+  {
+   "id": "p4_t13",
+   "type": "paragraph",
+   "text": "We further use the notation T := (𝑡0,𝑡1) ∼T where 𝑡0 = T(early) and 𝑡1 = T(late); we use (𝑚0,𝑚1) similarly as the notation for M := (M(early), M(late)). eT and eM denote their respective expected values. To capture the intuition that proposing late will result in more fees and MEV in isolation, we model 𝑡1 ≥𝑡0 and 𝑚1 ≥𝑚0. Formally, let G+ be the set of tuples (𝑥0,𝑥1) ∈R2 with 0 ≤𝑥0 ≤𝑥11. Then, T and M can be defined as distributions over G+. An important point is that in general, these distributions will not be known to the mechanism designer or the leader. This captures the typical folklore understanding that modeling the exact distribution of MEV is both challenging and fickle. Instead, looking ahead, for",
+   "zh": "我们进一步使用记号 T := (𝑡0,𝑡1) ∼T，其中 𝑡0 = T(early)，𝑡1 = T(late)；对 M 类似地用 (𝑚0,𝑚1) 表示 M := (M(early), M(late))。eT 与 eM 分别表示它们的期望值。为刻画「推迟提出在孤立情形下会带来更多费用与 MEV」这一直觉，我们建模 𝑡1 ≥𝑡0 且 𝑚1 ≥𝑚0。形式上，令 G+ 为满足 0 ≤𝑥0 ≤𝑥1¹ 的元组 (𝑥0,𝑥1) ∈R2 的集合。那么，T 与 M 可定义为 G+ 上的分布。一个重要之处在于：一般而言，这些分布对机制设计者或领导者都是未知的。这反映了通常的民间理解——对 MEV 精确分布建模既困难又易变。相反，展望后文，对于"
+  },
+  {
+   "id": "p4_t14",
+   "type": "term",
+   "text": "1To prevent the degenerate case where the leader has no additional utility for proposing late, and therefore can only be weakly incentivized to propose early, we will only consider tuples (𝑡0,𝑚0) ≠(𝑡1,𝑚1).",
+   "zh": "为避免出现领导者推迟提出并无额外效用、从而只能被弱激励提前提出的退化情形，我们只考虑满足 (𝑡0,𝑚0) ≠(𝑡1,𝑚1) 的元组。",
+   "explain": "该脚注说明：为避免退化情形，只考虑早提与迟提收益不完全相同的元组。"
+  },
+  {
+   "id": "p4_t15",
+   "type": "paragraph",
+   "text": "(e.g., set of tuples (T, M)) that will be known to all parties. Nature",
+   "zh": "（例如元组 (T, M) 的集合）将为各方所知。自然"
+  },
+  {
+   "id": "p4_t16",
+   "type": "paragraph",
+   "text": "will choose any world among these.",
+   "zh": "将在这些世界中选择任意一个。"
+  },
+  {
+   "id": "p4_t17",
+   "type": "paragraph",
+   "text": "Detectability of the leader’s action. We model the possibility that the mechanism can detect whether the leader played early or late and execute R accordingly. We call these detectable settings, where the leader’s action a can be fully detected—here, R is allowed to depend on a. On the other hand, for undetectable settings, R will get no information about a.",
+   "zh": "领导者行动的可检测性。我们建模这种可能性：机制能够检测领导者是提前还是推迟行动，并据此执行 R。我们称这类情形为可检测设定，其中领导者的行动 a 可被完全检测——此时 R 允许依赖 a。另一方面，在不可检测设定中，R 不会获得关于 a 的任何信息。"
+  },
+  {
+   "id": "p4_t18",
+   "type": "paragraph",
+   "text": "For simplicity, we only consider these two types here and leave",
+   "zh": "为简便起见，我们这里只考虑这两种类型，并留待"
+  },
+  {
+   "id": "p4_t19",
+   "type": "paragraph",
+   "text": "open exactly how detection takes place within the protocol. Later,",
+   "zh": "后续再讨论协议内检测究竟如何发生。后文，"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+######## 新建安全组的入站规则默认策略
+URL: https://cloud.tencent.com/document/product/213/112626
+Q  : 腾讯云新建安全组的入站规则默认策略是什么？
+QUOTE: 为了数据安全，安全组的入站规则为拒绝策略，禁止外部网络的远程访问。
+FILE: gold-200.jsonl
+
+######## 新建安全组的出站规则默认
+URL: https://cloud.tencent.com/document/product/213/112626
+Q  : 腾讯云创建云服务器时选择“自定义”安全组规则，新建安全组的出站规则默认是什么？
+QUOTE: 如果您选择自定义安全组规则，出站规则默认为全部拒绝，您需要放通相应端口的出站规则来访问外部网络资源。
+FILE: gold-200.jsonl
+
+######## 默认安全组创建后的初始规则
+URL: https://cloud.tencent.com/document/product/215/43280
+Q  : 腾讯云默认安全组创建后的初始规则是什么？
+QUOTE: 默认安全组会放通所有IPv4规则，在创建后通常您需要再调用CreateSecurityGroupPolicies将安全组的规则设置为需要的规则。
+FILE: gold-200.jsonl
+
+######## 企业级安全组默认
+URL: https://help.aliyun.com/zh/ecs/user-guide/security-groups-for-different-use-cases
+Q  : 阿里云普通安全组默认的出入方向策略和组内互通性是什么？
+QUOTE: 普通安全组默认拒绝所有入方向访问。普通安全组默认允许所有出方向访问；企业级安全组默认拒绝所有出方向访问。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/ecs/user-guide/security-groups-for-different-use-cases
+Q  : 阿里云企业级安全组默认的出入方向策略和组内互通性是什么？
+QUOTE: 普通安全组和企业级安全组默认拒绝所有入方向访问。企业级安全组默认拒绝所有出方向访问；普通安全组默认允许所有出方向访问。普通安全组默认组内内网互通；企业级安全组默认组内内网隔离。
+FILE: gold-200.jsonl
+
+######## OBS 支持哪几种服务端加密方式
+URL: https://support.huaweicloud.com/usermanual-obs/obs_03_0088.html
+Q  : 华为云 OBS 支持哪几种服务端加密方式？
+QUOTE: OBS支持SSE-KMS、SSE-OBS、SSE-C三种加密方式：
+FILE: gold-200.jsonl
+
+######## CTS 默认保留多久
+URL: https://support.huaweicloud.com/usermanual-cts/cts_03_5105.html
+Q  : 华为云 CTS 默认保留多久以内的操作事件可供查询？
+QUOTE: CTS仅记录最近7天内的操作事件，您需要配置追踪器转储至OBS或LTS服务来保存更长时间的事件，否则将无法追溯7天前的操作事件。
+FILE: gold-200.jsonl
+
+######## 根密钥开启密钥轮换后
+URL: https://cloud.tencent.com/document/product/573/38399
+Q  : 腾讯云 KMS 根密钥开启密钥轮换后，多久自动轮换一次？
+QUOTE: 默认情况下，密钥轮换处于关闭状态。您可设置是否打开。开启后， CMK 将一年轮换一次。
+FILE: gold-200.jsonl
+
+######## 直接加密敏感信息的大小限制
+URL: https://cloud.tencent.com/document/product/573/8780
+Q  : 腾讯云 KMS 直接加密敏感信息的大小限制是多少？
+QUOTE: 敏感数据加密：直接加密小于4KB 的敏感信息（如API 密钥、证书），确保数据明文不落盘。
+FILE: gold-200.jsonl
+
+######## 是否支持用户导入自有密钥材料
+URL: https://cloud.tencent.com/document/product/573/8780
+Q  : 腾讯云 KMS 是否支持用户导入自有密钥材料？
+QUOTE: 自主控制：允许用户导入自有密钥材料生成外部密钥 CMK，实现对密钥的完全自主管理。
+FILE: gold-200.jsonl
+
+######## 新存储桶的默认访问权限
+URL: https://cloud.tencent.com/document/product/436/13312
+Q  : 腾讯云 COS 新存储桶的默认访问权限是什么？
+QUOTE: 私有读写 只有该存储桶的创建者及有授权的账号才对该存储桶中的对象有读写权限，其他任何人对该存储桶中的对象都没有读写权限。存储桶访问权限默认为私有读写，推荐使用。
+FILE: gold-200.jsonl
+

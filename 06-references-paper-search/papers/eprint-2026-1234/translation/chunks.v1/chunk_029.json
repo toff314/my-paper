@@ -1,0 +1,98 @@
+{
+  "chunk_id": 29,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p10_t29",
+      "type": "paragraph",
+      "text": "∫ setting that includes all {𝜒Δ} satisfying 𝜏(Δ) = E[𝜒Δ] for all Δ. Then,= 𝑃(𝑦) \u0002 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦) \u0003 𝑑𝑦",
+      "zh": "∫（积分号）= ∫ 𝑃(𝑦)(𝑓𝑤_Δ(𝑦) − 𝑓𝑤_0(𝑦)) d𝑦（公式保留原文）。包含所有满足 𝜏(Δ) = E[𝜒Δ]（对所有 Δ）的 {𝜒Δ} 的场景。于是，"
+    },
+    {
+      "id": "p10_t30",
+      "type": "paragraph",
+      "text": "there is no reward R with finite budget that is 0-responsive.",
+      "zh": "不存在任何预算有限且 0-响应式的奖励 R。"
+    },
+    {
+      "id": "p10_t31",
+      "type": "paragraph",
+      "text": "where 𝑓𝑤 𝐷denotes the p.d.f. for 𝜒𝑤 𝐷. Define ℎ(𝑦) = 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦). Known mean and bounded variance. Suppose now that for the For an upper-bound, it is sufficient to restrict to only the positive network latency distribution Ψ, both its mean and an upper-bound part of the integral, i.e., in the region 𝐻+ where ℎ(𝑦) > 0. In this 𝜎2 on its variance are known. Again, subtracting E[𝜓] from the case, since 𝑃(𝑦) ≤𝐵, we get: observed time results in an unbiased estimator 𝑑for Δ but now one",
+      "zh": "其中 𝑓𝑤_𝐷 表示 𝜒𝑤_𝐷 的概率密度函数。定义 ℎ(𝑦) = 𝑓𝑤_Δ(𝑦) − 𝑓𝑤_0(𝑦)。已知均值与有界方差。现在假设对网络延迟分布 Ψ，其均值与方差的上界 𝜎² 均已知。同样地，从观测时间中减去 E[𝜓] 得到 Δ 的无偏估计量 𝑑，但现在（它有）有界方差。为得到一个上界，只需把积分限制在正部，即 ℎ(𝑦) > 0 的区域 𝐻+。在这种情形下，由于 𝑃(𝑦) ≤ 𝐵，我们得到："
+    },
+    {
+      "id": "p10_t32",
+      "type": "paragraph",
+      "text": "∫ ∫ with bounded variance. In other words, 𝑑∼Δ + 𝜀where the noise𝑃(𝑦) · ℎ(𝑦) 𝑑𝑦≤ 𝐻+ 𝐵· ℎ(𝑦) 𝑑𝑦 𝜀is such that E[𝜀] = 0 and Var(𝜀) ≤𝜎2.",
+      "zh": "∫ 𝑃(𝑦)·ℎ(𝑦) d𝑦 ≤ ∫ 𝐵·ℎ(𝑦) d𝑦（𝑦∈𝐻+，公式保留原文），其中噪声 𝜀 满足 E[𝜀] = 0 且 Var(𝜀) ≤ 𝜎²。换言之，𝑑 ∼ Δ + 𝜀。"
+    },
+    {
+      "id": "p10_t33",
+      "type": "paragraph",
+      "text": "In such a case, we construct an explicit 0-responsive mechanism",
+      "zh": "在这种情形下，我们构造一个显式的 0-响应式机制"
+    },
+    {
+      "id": "p10_t34",
+      "type": "paragraph",
+      "text": "Observe that the definition of total variation distance directly gives: R given extremely mild conditions on the MEV. Concretely, we",
+      "zh": "可以观察到，全变差距离的定义直接给出：在 MEV 上极其温和的条件下给定 R。具体地，我们"
+    },
+    {
+      "id": "p10_t35",
+      "type": "paragraph",
+      "text": "∫ 𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 to be finite.",
+      "zh": "要求 MEV 在 0 处的导数，即 ∂Δ𝑚∗_𝑤(Δ)|Δ=0（公式碎片，保留原文）为有限。"
+    },
+    {
+      "id": "p10_t36",
+      "type": "note",
+      "text": "𝜕",
+      "zh": "𝜕（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t37",
+      "type": "paragraph",
+      "text": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 ) = 𝐻+ ℎ(𝑦)𝑑𝑦 require the derivative of MEV at 0, i.e.,",
+      "zh": "TVD(𝜒𝑤_Δ, 𝜒𝑤_0) = ∫_{𝐻+} ℎ(𝑦) d𝑦（公式保留原文）"
+    },
+    {
+      "id": "p10_t38",
+      "type": "paragraph",
+      "text": "Theorem 4.5. Let Γ be any setting such that each world 𝑤with",
+      "zh": "定理 4.5。令 Γ 为任意场景，使得每个世界 𝑤（满足）"
+    },
+    {
+      "id": "p10_t39",
+      "type": "paragraph",
+      "text": "since ℎ(𝑦) is the difference between the density functions of 𝜒𝑤 Δ and {𝜒𝑤 Δ } is such that 𝜒𝑤 Δ = Δ + 𝜀where 𝜀∈R satisfies E[𝜀] = 0 and𝜒𝑤 0 . Note that 𝐻+ is non-empty when 𝜒𝑤 Δ ≠𝜒𝑤 Var(𝜀) ≤𝜎2. Further, 𝜕Δ𝑚∗ 𝑤(Δ)|Δ=0 is finite.",
+      "zh": "因为 ℎ(𝑦) 是 𝜒𝑤_Δ 与 𝜒𝑤_0 的概率密度函数之差。注意当 𝜒𝑤_Δ ≠ 𝜒𝑤_0 时 𝐻+ 非空。{𝜒𝑤_Δ} 满足 𝜒𝑤_Δ = Δ + 𝜀，其中 𝜀 ∈ R 满足 E[𝜀] = 0 且 Var(𝜀) ≤ 𝜎²。此外，∂Δ𝑚∗_𝑤(Δ)|Δ=0 是有限的。"
+    },
+    {
+      "id": "p10_t40",
+      "type": "note",
+      "text": "𝜕",
+      "zh": "𝜕（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t41",
+      "type": "paragraph",
+      "text": "0 which is without",
+      "zh": "0，这（不失一般性地假设 Γ 不是不可检测的）"
+    },
+    {
+      "id": "p10_t42",
+      "type": "paragraph",
+      "text": "loss of generality assuming Γ is not undetectable. Then, there exists a 0-responsive R with budget 𝐵= max{16𝜎𝛾, 8𝑀∗ Γ} Putting it together, we have where 𝑀∗ Γ = supΔ 𝑚∗ Γ(Δ) and",
+      "zh": "成立。于是，存在一个预算为 𝐵 = max{16𝜎𝛾, 8𝑀∗_Γ} 的 0-响应式 R，其中 𝑀∗_Γ = sup_Δ 𝑚∗_Γ(Δ)。把它们合在一起，我们有"
+    },
+    {
+      "id": "p10_t43",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0) 𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0)",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)（公式碎片，保留原文）"
+    }
+  ]
+}

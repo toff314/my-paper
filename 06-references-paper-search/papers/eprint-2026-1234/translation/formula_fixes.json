@@ -1,0 +1,376 @@
+[
+ {
+  "page": 3,
+  "id": "p3_t7",
+  "latex": "\\mathrm{TVD}(D_1, D_2) = \\int_{f_1 > f_2} \\left( f_1(x) - f_2(x) \\right) dx.",
+  "text": "TVD(D1, D2) = ∫_{f1>f2} (f1(x) − f2(x)) dx."
+ },
+ {
+  "page": 5,
+  "id": "p5_t17",
+  "zh": "当领导者可能比机制掌握更多关于世界的信息时，始终响应式的 R 尤其有用。"
+ },
+ {
+  "page": 5,
+  "id": "p5_t18",
+  "drop": true
+ },
+ {
+  "page": 5,
+  "id": "p5_t31",
+  "zh": "定义 3.3（预算）。设 c≥0 为最小值，使得由 R*_a(t)=R_a(t)+c 定义的 R* 对所有 a、w 都满足 EUleader_w(a) ≥ 0。"
+ },
+ {
+  "page": 5,
+  "id": "p5_t32",
+  "drop": true
+ },
+ {
+  "page": 5,
+  "id": "p5_t33",
+  "latex": "\\mathrm{budget}(R) = \\sup_{a,t} R^*_a(t).",
+  "text": "budget(R) = sup_{a,t} R*_a(t).",
+  "zh": "于是 budget(R) = sup_{a,t} R*_a(t)。"
+ },
+ {
+  "page": 9,
+  "id": "p9_t14",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t15",
+  "latex": "b_\\delta = \\sup_{w \\in \\Gamma} \\left[ \\sup_{\\delta' > \\delta}\\left( m^*_w(\\delta') \\right) - \\sup_{\\delta^* \\le \\delta}\\left( m^*_w(\\delta^*) \\right) \\right]",
+  "text": "b_δ = sup_{w∈Γ}[sup_{δ'>δ}(m*_w(δ')) − sup_{δ*≤δ}(m*_w(δ*))]"
+ },
+ {
+  "page": 9,
+  "id": "p9_t16",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t17",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t34",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t35",
+  "latex": "B = \\sup_{w \\in \\Gamma} \\sup_{\\Delta > \\delta} \\frac{m^*_w(\\Delta) - m^*_w(\\delta)}{\\Pr_{d \\sim \\chi_\\Delta}[d = L]}",
+  "text": "B = sup_{w∈Γ} sup_{Δ>δ} (m*_w(Δ) − m*_w(δ)) / Pr_{d∼χ_Δ}[d = L]"
+ },
+ {
+  "page": 9,
+  "id": "p9_t36",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t37",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t12",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t13",
+  "latex": "\\mathrm{budget}(R) \\ge \\sup_{w \\in \\Gamma} \\sup_{\\Delta > 0} \\frac{m^*_w(\\Delta) - m^*_w(0)}{\\mathrm{TVD}(\\chi^w_\\Delta, \\chi^w_0)}",
+  "text": "budget(R) ≥ sup_{w∈Γ} sup_{Δ>0} (m*_w(Δ) − m*_w(0)) / TVD(χ^w_Δ, χ^w_0)"
+ },
+ {
+  "page": 10,
+  "id": "p10_t14",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t15",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t20",
+  "latex": "m^*_w(\\Delta) - m^*_w(0) \\le \\mathbb{E}_{y \\sim \\chi^w_\\Delta}[P(y)] - \\mathbb{E}_{y \\sim \\chi^w_0}[P(y)] = \\int P(y) \\left( f^w_\\Delta(y) - f^w_0(y) \\right) dy",
+  "text": "m*_w(Δ) − m*_w(0) ≤ E_{y∼χ^w_Δ}[P(y)] − E_{y∼χ^w_0}[P(y)] = ∫ P(y)(f^w_Δ(y) − f^w_0(y))dy"
+ },
+ {
+  "page": 10,
+  "id": "p10_t23",
+  "latex": "\\int P(y) \\cdot h(y) dy \\le \\int_{H^+} B \\cdot h(y) dy",
+  "text": "∫ P(y)·h(y) dy ≤ ∫_{H+} B·h(y) dy"
+ },
+ {
+  "page": 10,
+  "id": "p10_t25",
+  "latex": "\\mathrm{TVD}(\\chi^w_\\Delta, \\chi^w_0) = \\int_{H^+} h(y) dy",
+  "text": "TVD(χ^w_Δ, χ^w_0) = ∫_{H+} h(y) dy"
+ },
+ {
+  "page": 10,
+  "id": "p10_t28",
+  "latex": "\\frac{m^*_w(\\Delta) - m^*_w(0)}{\\mathrm{TVD}(\\chi^w_\\Delta, \\chi^w_0)} \\le B",
+  "text": "(m*_w(Δ) − m*_w(0)) / TVD(χ^w_Δ, χ^w_0) ≤ B"
+ },
+ {
+  "page": 10,
+  "id": "p10_t29",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t30",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t39",
+  "latex": "\\partial_\\Delta m^*_w(\\Delta)\\big|_{\\Delta=0}",
+  "text": "∂_Δ m*_w(Δ)|_{Δ=0}"
+ },
+ {
+  "page": 10,
+  "id": "p10_t40",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t44",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t45",
+  "latex": "\\gamma = \\sup_{w \\in \\Gamma} \\sup_{\\Delta > 0} \\frac{m^*_w(\\Delta) - m^*_w(0)}{\\Delta}",
+  "text": "γ = sup_{w∈Γ} sup_{Δ>0} (m*_w(Δ) − m*_w(0)) / Δ"
+ },
+ {
+  "page": 10,
+  "id": "p10_t46",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t47",
+  "drop": true
+ },
+ {
+  "page": 14,
+  "id": "p14_t14",
+  "drop": true
+ },
+ {
+  "page": 14,
+  "id": "p14_t15",
+  "latex": "R(t,d) = \\begin{cases} -t + \\epsilon & d \\le \\delta \\\\ -t - b_\\delta & d > \\delta \\end{cases}",
+  "text": "R(t,d) = { −t + ε  (d ≤ δ);  −t − b_δ  (d > δ)"
+ },
+ {
+  "page": 14,
+  "id": "p14_t16",
+  "drop": true
+ },
+ {
+  "page": 14,
+  "id": "p14_t24",
+  "drop": true
+ },
+ {
+  "page": 14,
+  "id": "p14_t25",
+  "latex": "B = \\sup_{w \\in \\Gamma} \\sup_{\\Delta > \\delta} \\frac{m^*_w(\\Delta) - m^*_w(\\delta)}{\\Pr_{d \\sim \\chi_\\Delta}[d = L]}",
+  "text": "B = sup_{w∈Γ} sup_{Δ>δ} (m*_w(Δ) − m*_w(δ)) / Pr_{d∼χ_Δ}[d = L]"
+ },
+ {
+  "page": 14,
+  "id": "p14_t26",
+  "drop": true
+ },
+ {
+  "page": 14,
+  "id": "p14_t27",
+  "drop": true
+ },
+ {
+  "page": 15,
+  "id": "p15_t2",
+  "latex": "\\Pr[\\varepsilon < -4\\sigma] \\le \\Pr[|\\varepsilon| > 4\\sigma] \\le \\frac{\\sigma^2}{(4\\sigma)^2} = \\frac{1}{16}",
+  "text": "Pr[ε < −4σ] ≤ Pr[|ε| > 4σ] ≤ σ²/(4σ)² = 1/16."
+ },
+ {
+  "page": 15,
+  "id": "p15_t4",
+  "latex": "\\Pr[\\varepsilon > 4\\sigma - \\Delta] \\le \\Pr[\\varepsilon > 2\\sigma] \\le \\Pr[|\\varepsilon| > 2\\sigma] \\le \\frac{\\sigma^2}{(2\\sigma)^2} = \\frac{1}{4}",
+  "text": "Pr[ε > 4σ − Δ] ≤ Pr[ε > 2σ] ≤ Pr[|ε| > 2σ] ≤ σ²/(2σ)² = 1/4."
+ },
+ {
+  "page": 15,
+  "id": "p15_t15",
+  "text": "which is ≥ (α·2σ)/2 = ασ from the analysis in case (1).",
+  "zh": "由情形（1）的分析可知，该式 ≥ (α·2σ)/2 = ασ。"
+ },
+ {
+  "page": 15,
+  "id": "p15_t38",
+  "latex": "P(\\Delta) = \\int_0^\\infty f(x) \\cdot F(x+\\Delta)^{K-1} dx",
+  "text": "P(Δ) = ∫_0^∞ f(x)·F(x+Δ)^{K−1} dx"
+ },
+ {
+  "page": 15,
+  "id": "p15_t39",
+  "latex": "P(0) = 1/K",
+  "text": "P(0) = 1/K",
+  "zh": "且 P(0) = 1/K。"
+ },
+ {
+  "page": 15,
+  "id": "p15_t41",
+  "latex": "Q(\\Delta) = F(\\Delta) + \\int_0^\\infty f(x+\\Delta) \\cdot F(x)^{K-1} dx",
+  "text": "Q(Δ) = F(Δ) + ∫_0^∞ f(x+Δ)·F(x)^{K−1} dx"
+ },
+ {
+  "page": 15,
+  "id": "p15_t44",
+  "latex": "F(x+\\Delta) = F(x) \\cdot \\exp\\left( -\\int_x^{x+\\Delta} h(y) dy \\right)",
+  "text": "F(x+Δ) = F(x)·exp(−∫_x^{x+Δ} h(y) dy)"
+ },
+ {
+  "page": 15,
+  "id": "p15_t48",
+  "latex": "P(\\Delta) \\le e^{-(K-1)c_\\Psi \\Delta} \\int_0^\\infty f_0(x) \\cdot F(x)^{K-1} dx = e^{-(K-1)c_\\Psi \\Delta} \\cdot P(0) = \\frac{e^{-(K-1)c_\\Psi \\Delta}}{K}",
+  "text": "P(Δ) ≤ e^{−(K−1)cΨΔ} ∫_0^∞ f_0(x)·F(x)^{K−1} dx = e^{−(K−1)cΨΔ}·P(0) = e^{−(K−1)cΨΔ}/K"
+ },
+ {
+  "page": 15,
+  "id": "p15_t49",
+  "drop": true
+ },
+ {
+  "page": 15,
+  "id": "p15_t50",
+  "drop": true
+ },
+ {
+  "page": 15,
+  "id": "p15_t53",
+  "latex": "Q(\\Delta) = \\Pr[\\psi_1 < \\Delta + Z] = 1 - \\mathbb{E}[F(\\Delta + Z)] \\ge 1 - e^{-c_\\Psi \\Delta} \\cdot \\mathbb{E}[F(Z)]",
+  "text": "Q(Δ) = Pr[ψ1 < Δ + Z] = 1 − E[F(Δ + Z)] ≥ 1 − e^{−cΨΔ}·E[F(Z)]"
+ },
+ {
+  "page": 15,
+  "id": "p15_t55",
+  "latex": "Q(\\Delta) \\ge 1 - \\frac{K-1}{K} e^{-c_\\Psi \\Delta}",
+  "text": "Q(Δ) ≥ 1 − (K−1)/K·e^{−cΨΔ}"
+ },
+ {
+  "page": 15,
+  "id": "p15_t56",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t27",
+  "text_only": true,
+  "text": "The protocol provides partial detection—one example is a linear decay represented by Pr_{χ_Δ}[d = 0] = 1 − (Δ−δ)/φ and Pr_{χ_Δ}[d = L] = (Δ−δ)/φ",
+  "zh": "协议提供部分检测——一个例子是由 Pr_{χ_Δ}[d = 0] = 1 − (Δ−δ)/φ 与 Pr_{χ_Δ}[d = L] = (Δ−δ)/φ 表示的线性衰减"
+ },
+ {
+  "page": 9,
+  "id": "p9_t28",
+  "drop": true
+ },
+ {
+  "page": 9,
+  "id": "p9_t29",
+  "drop": true
+ },
+ {
+  "page": 10,
+  "id": "p10_t45",
+  "zh": "γ = sup_{w∈Γ} sup_{Δ>0} (m*_w(Δ) − m*_w(0)) / Δ"
+ },
+ {
+  "page": 16,
+  "id": "p16_t4",
+  "text_only": true,
+  "text": "M̃(Δ)/M̃(0) ≤ e^{(K−1)cΨΔ}   (4)",
+  "zh": "M̃(Δ)/M̃(0) ≤ e^{(K−1)cΨΔ}   (4)"
+ },
+ {
+  "page": 16,
+  "id": "p16_t6",
+  "text_only": true,
+  "text": "M̃(Δ)/M̃(0) ≤ K − (K−1)e^{−cΨΔ}   (5)",
+  "zh": "M̃(Δ)/M̃(0) ≤ K − (K−1)e^{−cΨΔ}   (5)"
+ },
+ {
+  "page": 16,
+  "id": "p16_t29",
+  "drop": true
+ },
+ {
+  "page": 16,
+  "id": "p16_t30",
+  "text_only": true,
+  "text": "P(Δ1)·M̃(Δ1) < M̃(0)/K",
+  "zh": "P(Δ1)·M̃(Δ1) < M̃(0)/K"
+ },
+ {
+  "page": 16,
+  "id": "p16_t31",
+  "drop": true
+ },
+ {
+  "page": 16,
+  "id": "p16_t33",
+  "text_only": true,
+  "text": "M̃(Δ1)/M̃(0)·K < e^{−(K−1)cΨΔ1}·P(Δ1)·e^{cΨ(K−1)Δ1}·K = 1",
+  "zh": "M̃(Δ1)/M̃(0)·K < e^{−(K−1)cΨΔ1}·P(Δ1)·e^{cΨ(K−1)Δ1}·K = 1"
+ },
+ {
+  "page": 16,
+  "id": "p16_t39",
+  "drop": true
+ },
+ {
+  "page": 16,
+  "id": "p16_t40",
+  "text_only": true,
+  "text": "M̃(0)·Q(Δ*) > M̃(Δ*)/K",
+  "zh": "M̃(0)·Q(Δ*) > M̃(Δ*)/K"
+ },
+ {
+  "page": 16,
+  "id": "p16_t41",
+  "drop": true
+ },
+ {
+  "page": 16,
+  "id": "p16_t43",
+  "text_only": true,
+  "text": "M̃(0)·Q(Δ*)·K/M̃(Δ*) > [1/(K−(K−1)e^{−cΨΔ})]·(K−(K−1)e^{−cΨΔ})·K = 1",
+  "zh": "M̃(0)·Q(Δ*)·K/M̃(Δ*) > [1/(K−(K−1)e^{−cΨΔ})]·(K−(K−1)e^{−cΨΔ})·K = 1"
+ },
+ {
+  "page": 16,
+  "id": "p16_t44",
+  "drop": true
+ },
+ {
+  "page": 16,
+  "id": "p16_t2",
+  "zh": "在给定 MEV 条件下重写"
+ },
+ {
+  "page": 16,
+  "id": "p16_t23",
+  "zh": "存在性："
+ }
+]

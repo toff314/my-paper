@@ -1,0 +1,98 @@
+{
+  "chunk_id": 47,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p15_t39",
+      "type": "paragraph",
+      "text": "𝐾",
+      "zh": "𝐾（公式碎片，保留原文）"
+    },
+    {
+      "id": "p15_t40",
+      "type": "paragraph",
+      "text": "𝑅(𝑡,𝑑) = −𝑡−I𝑑· 𝐵∗ For 𝑄(Δ), we proceed as follows: let 𝑍be the minimum of 𝜓𝑗≠1.",
+      "zh": "𝑅(𝑡, 𝑑) = −𝑡 − I𝑑 · 𝐵*。对 𝑄(Δ)，我们如下进行：令 𝑍 为 𝜓𝑗（𝑗 ≠ 1）的最小值。"
+    },
+    {
+      "id": "p15_t41",
+      "type": "paragraph",
+      "text": "Then, 𝑅(𝑡,𝑑) is 0-responsive. Then, using the bound on 𝐹, we get",
+      "zh": "那么，𝑅(𝑡, 𝑑) 是 0-响应式的。然后，利用 𝐹 的上界，我们得到"
+    },
+    {
+      "id": "p15_t42",
+      "type": "paragraph",
+      "text": "𝑄(Δ) = Pr[𝜓1 < Δ + 𝑍] = 1 −E[𝐹(Δ + 𝑍)]",
+      "zh": "𝑄(Δ) = Pr[𝜓1 < Δ + 𝑍] = 1 − E[𝐹(Δ + 𝑍)]（公式保留原文）"
+    },
+    {
+      "id": "p15_t43",
+      "type": "paragraph",
+      "text": "Proof. Fix any Δ◦> 0 and define the region",
+      "zh": "证明。固定任意 Δ◦ > 0 并定义区域"
+    },
+    {
+      "id": "p15_t44",
+      "type": "paragraph",
+      "text": "≥1 −𝑒−𝑐ΨΔ · E[𝐹(𝑍)]",
+      "zh": "≥ 1 − 𝑒^{−𝑐ΨΔ} · E[𝐹(𝑍)]（公式保留原文）"
+    },
+    {
+      "id": "p15_t45",
+      "type": "paragraph",
+      "text": "𝐻Δ◦= {𝑑: 𝑓Ψ(𝑑−Δ◦) > 𝑓Ψ(𝑑)}.",
+      "zh": "𝐻Δ◦ = {𝑑 : 𝑓Ψ(𝑑 − Δ◦) > 𝑓Ψ(𝑑)}。（公式保留原文）"
+    },
+    {
+      "id": "p15_t46",
+      "type": "paragraph",
+      "text": "Observe that each 𝐹(𝜓𝑗) is a probability integral transform and",
+      "zh": "注意每个 𝐹(𝜓𝑗) 都是概率积分变换，"
+    },
+    {
+      "id": "p15_t47",
+      "type": "paragraph",
+      "text": "Now, therefore uniform on [0, 1]. Further, since 𝐹is non-increasing, we",
+      "zh": "因此服从 [0, 1] 上的均匀分布。进一步，由于 𝐹 非递增，我们"
+    },
+    {
+      "id": "p15_t48",
+      "type": "paragraph",
+      "text": "E𝑑∼𝜒◦ Δ [𝑃(𝑑)] −E𝑑∼𝜒0 [𝑃(𝑑)] have 𝐹(𝑍) = 𝐹(min𝑗≠1𝜓𝑗) = max𝑗≠1 𝐹(𝜓𝑗) (i.e., the maximum of",
+      "zh": "有 E_{𝑑∼𝜒◦_Δ}[𝑃(𝑑)] − E_{𝑑∼𝜒0}[𝑃(𝑑)]：𝐹(𝑍) = 𝐹(min_{𝑗≠1} 𝜓𝑗) = max_{𝑗≠1} 𝐹(𝜓𝑗)（即 𝐾 − 1 个独立同分布均匀随机变量的最大值）。"
+    },
+    {
+      "id": "p15_t49",
+      "type": "paragraph",
+      "text": "= 𝐵∗· (Pr[𝜓+ Δ◦∈𝐻Δ◦] −Pr[𝜓∈𝐻Δ◦]) 𝐾−1 i.i.d uniform random variables). In other words, we have= 𝐵∗· TVD(𝜒0, 𝜒Δ◦) E[𝐹(𝑍)] = (𝐾−1)/𝐾allowing us to bound",
+      "zh": "= 𝐵* · (Pr[𝜓 + Δ◦ ∈ 𝐻Δ◦] − Pr[𝜓 ∈ 𝐻Δ◦]) = 𝐵* · TVD(𝜒0, 𝜒Δ◦)。换言之，我们有 E[𝐹(𝑍)] = (𝐾−1)/𝐾，从而可以界定"
+    },
+    {
+      "id": "p15_t50",
+      "type": "paragraph",
+      "text": "𝑄(Δ) ≥1 −𝐾−1 𝑒−𝑐ΨΔ",
+      "zh": "𝑄(Δ) ≥ 1 − ((𝐾−1)/𝐾) 𝑒^{−𝑐ΨΔ}（公式保留原文）"
+    },
+    {
+      "id": "p15_t51",
+      "type": "paragraph",
+      "text": "> 𝑚∗ 𝑤(Δ◦) −𝑚∗(0). (3)",
+      "zh": "> 𝑚∗_𝑤(Δ◦) − 𝑚∗(0)。（式 3）"
+    },
+    {
+      "id": "p15_t52",
+      "type": "paragraph",
+      "text": "𝐾",
+      "zh": "𝐾（公式碎片，保留原文）"
+    },
+    {
+      "id": "p15_t53",
+      "type": "paragraph",
+      "text": "where the second step is because 𝐻Δ◦is the maximal positive region With this setup, we are now ready to proceed with showing exactly the same way as the proof of Theorem 4.3. This implies that responsiveness under specific constraints on 𝑃(Δ) and 𝑄(Δ). We EU(0) > EU(Δ◦) and since this holds for any Δ◦> 0, we conclude will use the reward function R(𝑡) such that it gives −𝑡+ 𝜀to the",
+      "zh": "其中第二步是因为 𝐻Δ◦ 是最大正区域。有了这些准备，我们现在可以开始证明，在 𝑃(Δ) 与 𝑄(Δ) 的特定约束下，完全按照定理 4.3 证明的同样方式，EU(0) > EU(Δ◦)。由于这对任意 Δ◦ > 0 都成立，我们得出结论。我们将使用奖励函数 R(𝑡)，使其给予获胜者 −𝑡 + 𝜀。"
+    }
+  ]
+}

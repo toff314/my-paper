@@ -1,0 +1,101 @@
+{
+  "chunk_id": 40,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t59",
+      "type": "paragraph",
+      "text": "for R to be responsive.",
+      "zh": "（才能使）R 是响应式的。"
+    },
+    {
+      "id": "p13_t60",
+      "type": "paragraph",
+      "text": "Now, consider the previously mentioned reward Rearly(𝑡) = −𝑡+𝜀",
+      "zh": "现在，考虑前面提到的奖励 Rearly(𝑡) = −𝑡 + 𝜀"
+    },
+    {
+      "id": "p13_t61",
+      "type": "paragraph",
+      "text": "and Rlate(𝑡) = −𝑡−𝑚+",
+      "zh": "以及 Rlate(𝑡) = −𝑡 − 𝑚+"
+    },
+    {
+      "id": "p13_t62",
+      "type": "paragraph",
+      "text": "Γ for any 𝜀> 0. Observe that this has budget",
+      "zh": "Γ，对任意 𝜀 > 0。注意该机制的预算为"
+    },
+    {
+      "id": "p13_t63",
+      "type": "paragraph",
+      "text": "𝑚+ Γ + 𝜀, i.e., the infimum of any R of this form is 𝑚+",
+      "zh": "𝑚+Γ + 𝜀，即任何形式如上的 R 的下确界为 𝑚+"
+    },
+    {
+      "id": "p13_t64",
+      "type": "paragraph",
+      "text": "Γ.",
+      "zh": "Γ。"
+    },
+    {
+      "id": "p13_t65",
+      "type": "paragraph",
+      "text": "We now show that any reward with smaller budget than 𝑚+",
+      "zh": "我们现在证明：任何预算小于 𝑚+"
+    },
+    {
+      "id": "p13_t66",
+      "type": "term",
+      "text": "[28] Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song. 2016. The Honey Badger of BFT Protocols. In CCS. 31–42.",
+      "zh": "[28] Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song. 2016. The Honey Badger of BFT Protocols. In CCS. 31–42.",
+      "explain": "Honey Badger BFT 论文，文献 [28]，实用的异步 BFT 协议代表作，属于异步「无领导者」协议类别。"
+    },
+    {
+      "id": "p13_t67",
+      "type": "paragraph",
+      "text": "Γ cannot be responsive. Consider any responsive R′. Then, observe that",
+      "zh": "Γ 的奖励都不可能是响应式的。考虑任意响应式 R′。那么注意，"
+    },
+    {
+      "id": "p13_t68",
+      "type": "term",
+      "text": "[29] Burak Öz, Benjamin Kraner, Nicolò Vallarano, Bingle Stegmann Kruger, Florian Matthes, and Claudio Juan Tessone. 2023. Time Moves Faster When There is Nothing You Anticipate: The Role of Time in MEV Rewards. In DeFi@CCS. ACM, 1–8.",
+      "zh": "[29] Burak Öz, Benjamin Kraner, Nicolò Vallarano, Bingle Stegmann Kruger, Florian Matthes, and Claudio Juan Tessone. 2023. Time Moves Faster When There is Nothing You Anticipate: The Role of Time in MEV Rewards. In DeFi@CCS. ACM, 1–8.",
+      "explain": "Öz 等关于 MEV 奖励中时间作用的实证研究，文献 [29]，测量 MEV 随时间增长的现象，是本文时机博弈动机的核心引用。"
+    },
+    {
+      "id": "p13_t69",
+      "type": "paragraph",
+      "text": "putting the two properties from the theorem statement together,",
+      "zh": "将定理陈述中的两条性质合起来，"
+    },
+    {
+      "id": "p13_t70",
+      "type": "paragraph",
+      "text": "we know Rlate(𝑡1) < −𝑡1 −𝑚+",
+      "zh": "我们知道 Rlate(𝑡1) < −𝑡1 − 𝑚+"
+    },
+    {
+      "id": "p13_t71",
+      "type": "paragraph",
+      "text": "Γ and consequently,",
+      "zh": "Γ，从而，"
+    },
+    {
+      "id": "p13_t72",
+      "type": "term",
+      "text": "[30] Rafael Pass and Elaine Shi. 2017. Hybrid Consensus: Efficient Consensus in the",
+      "zh": "[30] Rafael Pass and Elaine Shi. 2017. Hybrid Consensus: Efficient Consensus in the",
+      "explain": "Pass 与 Shi 的混合共识论文，文献 [30]，无许可模型中高效共识的代表工作，其响应性是本文讨论的一阶性质。"
+    },
+    {
+      "id": "p13_t73",
+      "type": "paragraph",
+      "text": "Uleader (T,M) (late) < 𝑚1 −𝑚+",
+      "zh": "Uleader_{(T,M)}(late) < 𝑚1 − 𝑚+（公式保留原文）"
+    }
+  ]
+}

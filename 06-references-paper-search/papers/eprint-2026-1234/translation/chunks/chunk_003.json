@@ -1,0 +1,88 @@
+{
+ "chunk_id": 3,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p3_t3",
+   "type": "paragraph",
+   "text": "Responsive consensus. Responsiveness has been explored since the early days of consensus design [5], leading to a plethora of BFT protocols that target it as a first-order property [30, 31, 41]. Most modern consensus protocols are responsive, including those underlying popular blockchains—like Solana’s Alpenglow [25] and Sui’s Mysticeti [6]. Despite this, minimal work exists on understanding the incentives behind responsiveness. Incentives and blockchain. Since blockchain applications often involves significant monetary aspects, aligning incentives with honest behavior is a major part of practical protocol design. This has been an active area of research for several years, with analysis on e.g., selfish-mining in Bitcoin [15, 33], manipulation of randomness beacons and block timestamps [3, 40], centralization [27], and rational BFT [4, 9, 20] to name a few. In the past few years, the emergence of MEV as a major source of revenue has introduced new tensions in aligning validator incentives to the honest action required for protocol security and performance [16, 29]. Timing games are a prime example of this, and we design mechanisms to deter them in this work. Mitigations for timing games. A common theme among proposed mitigation techniques is to detect a block proposal’s “timeliness,” that is, by how long it was delayed by the leader. Typically, this is done through a quorum of committee members reporting the time they received the leader’s block [2, 34, 38]. Reports are then aggregated by the protocol into a single timeliness measure. [34] and [38] propose to decrease the leader’s share of transaction fees(for the current block, and potentially also in the future), but neither makes formal incentive-based arguments. Moreover, as we show, MEV rather than observable transaction fees is ultimately responsible for timing games. A different strategy, albeit without formal analysis, considered by [22] is to elect leaders for a fixed time interval rather than a fixed number of blocks. The intuition is to incentivize them to propose as many blocks as possible during their allotted window. However, in practice, protocol-level block rewards are usually smaller than MEV revenue (e.g., in 59% of Ethereum blocks [29]). Further, as identified by [2], such a mitigation strategy does not work for prominent MEV sources like CEX-DEX arbitrage which scale super-linearly with time [26, 39]. In other words, there are still strong incentives for a leader to delay its block proposals. Comparison with [2]. Recent work by Alpturer et al. [2] is the one closest to ours. [2] uses a timeliness measure of the leader’s block to set a dynamic reward that decays with time. Abstractly, the block reward R is a function of the timeliness measure that decreases faster than the growth of MEV (with time). Their work formally analyzes incentives to show that the leader will play honestly since any delay hurts its revenue.",
+   "zh": "响应式共识。自共识设计的早期阶段起，响应性就已被研究[5]，并由此产生了大量将响应性作为一阶属性的 BFT 协议[30, 31, 41]。大多数现代共识协议都是响应式的，包括那些流行区块链底层的协议——例如 Solana 的 Alpenglow [25] 和 Sui 的 Mysticeti [6]。尽管如此，理解响应性背后激励机制的工作却少之又少。激励与区块链。由于区块链应用往往涉及大量金钱因素，使激励与诚实行为保持一致是实用协议设计的主要组成部分。多年来这一直是活跃的研究领域，例如对比特币中自私挖矿[15, 33]、随机性信标与区块时间戳操纵[3, 40]、中心化[27]以及理性 BFT [4, 9, 20] 等的分析，仅举几例。在过去几年中，MEV 作为主要收入来源的出现，为使验证者激励与协议安全性和性能所需的诚实行为保持一致带来了新的张力[16, 29]。时序游戏正是其中的典型例子，本文设计机制来阻止它们。时序游戏的缓解措施。已提出的缓解技术有一个共同主题，即检测区块提议的“及时性”，也就是领导者将其延迟了多久。通常，这是通过委员会成员的法定人数报告他们收到领导者区块的时间来完成的[2, 34, 38]。随后协议将这些报告聚合为单一的及时性度量。[34] 和 [38] 提议降低领导者在交易费中的份额（针对当前区块，未来也可能如此），但二者都没有给出正式的基于激励的论证。此外，正如我们所展示的，最终造成时序游戏的是 MEV，而非可观测的交易费。[22] 考虑了一种不同的策略（尽管没有形式化分析）：按固定时间间隔而非固定区块数量选举领导者。其直觉是激励领导者在分配给他们的窗口内尽可能多地提议区块。然而在实践中，协议层面的区块奖励通常小于 MEV 收入（例如在 59% 的以太坊区块中[29]）。此外，正如 [2] 所指出的，这种缓解策略对于像 CEX-DEX 套利这样随时间超线性增长的重要 MEV 来源并不奏效[26, 39]。换言之，领导者仍有强烈动机延迟其区块提议。与 [2] 的比较。Alpturer 等人最近的工作[2]与我们的工作最为接近。[2] 使用领导者区块的及时性度量来设定随时间衰减的动态奖励。抽象地说，区块奖励 R 是及时性度量的函数，其下降速度快于 MEV（随时间）的增长。他们的工作对激励进行了形式化分析，表明领导者会诚实行动，因为任何延迟都会损害其收入。"
+  },
+  {
+   "id": "p3_t4",
+   "type": "paragraph",
+   "text": "damentally different and offers substantial advantages over the single-leader design in [2]. By making leaders compete with each other, we forgo any requirement for detection through timeliness, as well as the need to dynamically set block rewards. This not only makes our mechanism simpler but also means that we require no additional budget to reward or penalize leaders. In contrast, we show that for any single-leader design such as [2], it is necessary for the mechanism’s budget to be larger than the MEV. Further, even within a single-leader setting, we provide new analysis with more general results. Some examples of this are: (i) we model MEV as coming from an unknown distribution (within a given class) instead of a fixed known function; (ii) we do not restrict the leader’s delay to a known Δmax, allowing us to cleanly capture partially synchronous and asynchronous consensus; (iii) we provide a generic lower-bound on the budget required to incentivize responsiveness; (iv) we do not require complete knowledge of the network latency distribution, and instead construct responsive mechanisms as a function of the available distributional information (e.g., only bounds on the mean and variance).",
+   "zh": "……（与 [2] 的单领导者设计）根本不同，并且相较 [2] 中的单领导者设计具有显著优势。通过让领导者相互竞争，我们不再需要通过及时性进行检测，也无需动态设定区块奖励。这不仅使我们的机制更简单，也意味着我们不需要额外预算来奖励或惩罚领导者。相反，我们表明，对于任何诸如 [2] 的单领导者设计，机制的预算必须大于 MEV。此外，即使在单领导者设定下，我们也提供了结果更一般的新分析。一些例子包括：(i) 我们将 MEV 建模为来自未知分布（在给定类别内），而非固定的已知函数；(ii) 我们不将领导者的延迟限制在已知的 Δmax 内，从而使我们能够干净地刻画部分同步和异步共识；(iii) 我们给出了激励响应性所需预算的通用下界；(iv) 我们不要求完全了解网络时延分布，而是根据可用的分布信息（例如仅均值和方差的界）构造响应式机制。"
+  },
+  {
+   "id": "p3_t5",
+   "type": "heading",
+   "level": 2,
+   "text": "2 Preliminaries",
+   "zh": "2 预备知识"
+  },
+  {
+   "id": "p3_t6",
+   "type": "paragraph",
+   "text": "Notation. For 𝐾∈N, let [𝐾] := {1, . . . , 𝐾}. For a random variable 𝑋, e𝑋denotes its expectation whenever it is well-defined, and supp(𝑋) its support. Vectors are denoted as ®𝑥= (𝑥1, . . . ,𝑥𝐾), and for 𝑖∈[𝐾], ®𝑥−𝑖denotes the vector obtained by removing the 𝑖-th coordinate, whereas ®0 denotes the all-zero vector of the appropriate dimension. Unless stated otherwise, expectations are taken over all exogenous randomness and any randomization in the protocol or in players’ strategies. For probability distributions D1 and D2 with pdfs 𝑓1 and 𝑓2, we use the following definition of total variation distance:",
+   "zh": "记号。对 𝐾∈N，令 [𝐾] := {1, . . . , 𝐾}。对随机变量 𝑋，e𝑋 表示其期望（在其良定义时），supp(𝑋) 表示其支撑集。向量记为 ®𝑥= (𝑥1, . . . ,𝑥𝐾)，对 𝑖∈[𝐾]，®𝑥−𝑖 表示去掉第 𝑖 个坐标后得到的向量，而 ®0 表示相应维度的全零向量。除另有说明外，期望是对所有外生随机性以及协议或参与者策略中的任何随机化取的。对于概率分布 D1 和 D2（其 pdf 分别为 𝑓1 和 𝑓2），我们使用如下总变差距离定义："
+  },
+  {
+   "id": "p3_t7",
+   "type": "paragraph",
+   "text": "∫",
+   "zh": "∫（积分号，公式碎片，保留原文）"
+  },
+  {
+   "id": "p3_t8",
+   "type": "paragraph",
+   "text": "TVD(D1, D2) = 𝑓1(𝑥) −𝑓2(𝑥) 𝑑𝑥.",
+   "zh": "TVD(D1, D2) = 𝑓1(𝑥) −𝑓2(𝑥) 𝑑𝑥（总变差距离公式，保留原文符号）"
+  },
+  {
+   "id": "p3_t9",
+   "type": "note",
+   "text": "𝑓1>𝑓2",
+   "zh": "积分区域为 𝑓1 > 𝑓2（公式注记，保留原文）"
+  },
+  {
+   "id": "p3_t10",
+   "type": "paragraph",
+   "text": "Game-theoretic notions. Actions are denoted by a. Strategy s𝑖of a player 𝑖is a distribution over the support of its actions.",
+   "zh": "博弈论概念。动作记为 a。参与者 𝑖 的策略 s𝑖 是其动作支撑集上的一个分布。"
+  },
+  {
+   "id": "p3_t11",
+   "type": "paragraph",
+   "text": "Pure strategies are identified with the actions they place unit mass on. A strategy profile ®s is a vector of strategies (s1, . . . , s𝑛) of 𝑛players. Utility of a player 𝑖given a strategy profile ®s is denoted by𝑈𝑖(®s). A strategy profile ®s is a Nash equilibrium if E [𝑈𝑖(s𝑖, ®s−𝑖)] ≥\u0002 𝑈𝑖(s′ 𝑖, ®s−𝑖) \u0003 for every 𝑖∈[𝑛] and every alternative strategy s′E 𝑖. A strategy s𝑖is strictly dominant if E [𝑈𝑖(s𝑖, ®s−𝑖)] > E \u0002 𝑈𝑖(s′ 𝑖, ®s−𝑖) \u0003for every s′ 𝑖≠s𝑖and every ®s−𝑖; weak dominance is defined by replacing > with ≥and requiring strict inequality for some ®s−𝑖. We say that s𝑖is (strictly) dominated by s′ 𝑖when s′",
+   "zh": "纯策略与其赋予单位质量的动作等同。策略组合 ®s 是 𝑛 个参与者的策略向量 (s1, . . . , s𝑛)。给定策略组合 ®s 时参与者 𝑖 的效用记为 𝑈𝑖(®s)。若对每个 𝑖∈[𝑛] 和每个备选策略 s′𝑖 都有 E[𝑈𝑖(s𝑖, ®s−𝑖)] ≥ E[𝑈𝑖(s′𝑖, ®s−𝑖)]，则策略组合 ®s 是纳什均衡。若对每个 s′𝑖≠s𝑖 和每个 ®s−𝑖 都有 E[𝑈𝑖(s𝑖, ®s−𝑖)] > E[𝑈𝑖(s′𝑖, ®s−𝑖)]，则策略 s𝑖 是严格占优的；弱占优的定义是将 > 替换为 ≥，并要求对某些 ®s−𝑖 成立严格不等式。当 s′𝑖（严格）占优 s𝑖 时，我们说 s𝑖 被 s′𝑖（严格）占优。"
+  },
+  {
+   "id": "p3_t12",
+   "type": "paragraph",
+   "text": "𝑖(strictly) dominates",
+   "zh": "𝑖（严格）占优"
+  },
+  {
+   "id": "p3_t13",
+   "type": "paragraph",
+   "text": "s𝑖. For strategy profiles, we say that ®s dominates ®s′ if E [𝑈𝑖(®s)] ≥\u0002 𝑈𝑖(®s′) \u0003E for all 𝑖, with strict inequality for at least one 𝑖.",
+   "zh": "s𝑖。对于策略组合，若对所有 𝑖 都有 E[𝑈𝑖(®s)] ≥ E[𝑈𝑖(®s′)]，且至少有一个 𝑖 取严格不等式，则我们说 ®s 占优 ®s′。"
+  },
+  {
+   "id": "p3_t14",
+   "type": "heading",
+   "level": 2,
+   "text": "3 The Basic Two-Choice Model",
+   "zh": "3 基本二选一模型"
+  },
+  {
+   "id": "p3_t15",
+   "type": "paragraph",
+   "text": "We start by considering a leader-based setting where a single leader(or block proposer) is in charge of proposing the current block.",
+   "zh": "我们首先考虑基于领导者的设定，其中单个领导者（或区块提议者）负责提议当前区块。"
+  }
+ ]
+}

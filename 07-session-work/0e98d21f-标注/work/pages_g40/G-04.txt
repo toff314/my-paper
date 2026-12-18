@@ -1,0 +1,1089 @@
+URL: https://support.huaweicloud.com/usermanual-vpc/FlowLog_0002.html
+
+VPC流日志概述_VPC流日志_用户指南_虚拟私有云 VPC-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+虚拟私有云 VPC
+虚拟私有云 VPC
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+产品介绍
+图解虚拟私有云
+什么是虚拟私有云
+产品优势
+应用场景
+产品功能
+安全
+身份认证与访问控制
+审计与日志
+监控安全风险
+约束与限制
+VPC与其他服务的关系
+计费说明
+权限管理
+基本概念
+子网
+路由表
+虚拟IP地址
+弹性网卡
+辅助弹性网卡
+安全组
+网络ACL
+IP地址组
+对等连接
+弹性公网IP
+区域和可用区
+快速入门
+通过VPC快速搭建IPv4网络
+通过VPC快速搭建IPv4/IPv6双栈网络
+入门实践
+用户指南
+通过IAM授予使用VPC的权限
+通过IAM角色或策略授予使用VPC的权限
+通过IAM身份策略授予使用VPC的权限
+VPC支持的资源类型
+虚拟私有云和子网
+VPC网络规划建议
+虚拟私有云网络连接方案
+VPC网络连接方案概述
+连通VPC和其他VPC的网络（私网网络）
+连通VPC和公网的网络（公网网络）
+连通VPC和云下数据中心的网络（混合云网络）
+虚拟私有云
+创建虚拟私有云和子网
+通过IPv4扩展网段扩充VPC网段
+获取虚拟私有云的ID信息
+修改虚拟私有云信息
+查看虚拟私有云拓扑图
+导出虚拟私有云列表
+管理虚拟私有云标签
+删除虚拟私有云
+子网
+为虚拟私有云创建新的子网
+修改子网信息
+导出子网列表
+查看子网内可用IP地址数量
+查看并删除子网内的云服务资源
+查看子网内IP地址的用途
+管理子网预留网段
+管理子网标签
+删除子网
+路由表和路由
+路由表和路由概述
+管理路由表
+创建自定义路由表
+将路由表关联至子网
+更换子网关联的路由表
+查看子网关联的路由表
+查看路由表信息
+删除路由表
+管理路由
+在路由表中添加路由
+修改路由
+将其他路由表中的路由复制到当前路由表
+删除路由
+路由配置示例
+基于ECS自建SNAT服务器实现多个ECS共享EIP访问公网
+虚拟IP地址
+虚拟IP地址概述
+申请虚拟IP地址
+将虚拟IP绑定至实例或者EIP
+将虚拟IP从实例或者EIP上解绑定
+删除虚拟IP地址
+虚拟IP配置示例
+使用虚拟IP和Keepalived搭建高可用Web集群
+弹性网卡和辅助弹性网卡
+弹性网卡
+弹性网卡概述
+创建弹性网卡
+管理弹性网卡
+删除弹性网卡
+辅助弹性网卡
+辅助弹性网卡概述
+创建辅助弹性网卡
+查看辅助弹性网卡基本信息
+将辅助弹性网卡和弹性公网IP绑定/解绑定
+更改辅助弹性网卡所属的安全组
+导出辅助弹性网卡列表
+删除辅助弹性网卡
+弹性网卡配置示例
+为ECS的扩展网卡绑定EIP并实现公网通信
+为多网卡ECS配置策略路由
+方案概述
+收集云服务器网络信息
+自动为多网卡Linux云服务器配置IPv4和IPv6策略路由（HCE 2.0/CentOS 8.0及以上）
+自动为多网卡Linux云服务器配置IPv4策略路由（Ubuntu）
+手动为多网卡Linux云服务器配置IPv4和IPv6策略路由（CentOS）
+手动为多网卡Linux云服务器配置IPv4和IPv6策略路由（Ubuntu）
+手动为多网卡Linux云服务器配置IPv4和IPv6策略路由（HCE）
+手动为多网卡Linux云服务器配置IPv4和IPv6策略路由（SUSE）
+手动为多网卡Linux云服务器配置IPv4和IPv6策略路由（Debian）
+手动为多网卡Windows云服务器配置IPv4和IPv6策略路由
+访问控制
+VPC访问控制概述
+安全组
+安全组和安全组规则概述
+默认安全组概述
+安全组配置示例
+ECS常用端口
+管理安全组
+创建安全组
+克隆安全组
+修改安全组基本信息
+查看安全组
+管理安全组标签
+删除安全组
+导出安全组列表
+管理安全组规则
+添加安全组规则
+修改安全组规则
+复制安全组规则
+启用/停用安全组规则
+导入/导出安全组规则
+删除安全组规则
+查询安全组规则的变更记录
+管理安全组关联的实例
+在安全组中添加或移出实例
+更改ECS的安全组
+安全组迁移示例
+将ECS从多业务实例共用安全组迁移至独立安全组
+跨区域及跨账号迁移安全组
+网络ACL
+网络ACL概述
+网络ACL配置示例
+管理网络ACL
+创建网络ACL
+修改网络ACL基本信息
+开启/关闭网络ACL
+查看网络ACL
+管理网络ACL标签
+删除网络ACL
+导出网络ACL列表
+管理网络ACL规则
+添加网络ACL规则
+修改网络ACL规则
+启用/停用网络ACL规则
+导出/导入网络ACL规则
+删除网络ACL规则
+管理网络ACL关联的子网
+将子网关联至网络ACL
+将子网和网络ACL解除关联
+IP地址组
+IP地址组概述
+管理IP地址组
+创建IP地址组
+将IP地址组关联至安全组/网络ACL
+将IP地址组和安全组/网络ACL解除关联
+修改IP地址组基本信息
+导出IP地址组详情
+查看IP地址组详情
+删除IP地址组
+管理IP地址组内的IP地址条目
+在IP地址组内添加IP地址条目
+在IP地址组内修改IP地址条目
+在IP地址组内批量导入IP地址条目
+删除IP地址组内的IP地址条目
+IP地址组配置示例
+使用IP地址组提升安全组规则管理效率
+对等连接
+对等连接概述
+对等连接配置示例
+对等连接配置建议
+连通整个VPC网络的对等连接配置示例
+连通VPC子网网络的对等连接配置示例
+连通VPC内ECS网络的对等连接配置示例
+无效的VPC对等连接配置示例
+创建对等连接连通同账户下的两个VPC网络
+创建对等连接连通不同账户下的两个VPC网络
+获取对等连接的对端项目ID
+修改对等连接
+查看对等连接
+删除对等连接
+修改对等连接路由
+查看对等连接路由
+删除对等连接路由
+共享VPC
+共享VPC概述
+将VPC子网共享给其他账号
+查看VPC共享子网详情
+停止VPC子网共享
+边缘网关
+边缘网关概述
+创建边缘网关
+在边缘网关中关联/解除关联VPC
+管理边缘网关
+管理边缘网关的标签
+创建边缘连接
+为边缘连接绑定/解绑全域互联带宽
+管理边缘连接
+IPv4/IPv6双栈网络
+VPC流日志
+VPC流日志概述
+创建VPC流日志
+查看VPC流日志
+开启/关闭VPC流日志
+删除VPC流日志
+VPC流日志配置示例
+查看同一个VPC内ECS的流量
+查看不同VPC之间的互访流量（对等连接连通VPC）
+查看不同VPC之间的互访流量（ER连通VPC）
+查看ECS通过EIP访问公网的流量
+查看ECS通过NAT网关访问公网的流量
+流量镜像
+流量镜像概述
+筛选条件
+创建筛选条件
+添加筛选条件入/出方向规则
+修改筛选条件入/出方向规则
+删除筛选条件入/出方向规则
+修改筛选条件基本信息
+查看筛选条件
+删除筛选条件
+镜像会话
+创建镜像会话
+开启/关闭镜像会话
+将镜像源关联至镜像会话
+将镜像源和镜像会话解除关联
+更换镜像会话的筛选条件
+更换镜像会话的镜像目的
+修改镜像会话基本信息
+查看镜像会话
+删除镜像会话
+流量镜像配置示例
+将源弹性网卡的入方向TCP流量镜像到单个目的弹性网卡
+将源弹性网卡的入方向TCP/UDP流量镜像到不同的目的弹性网卡
+将源弹性网卡的出/入方向TCP流量镜像到其他VPC内的目的弹性网卡
+将源弹性网卡的出/入方向TCP流量镜像到目的ELB
+监控与审计
+使用CES服务监控VPC网络指标
+VPC支持的监控指标
+VPC支持事件监控的事件说明
+查看VPC的监控指标
+创建告警规则
+使用CTS服务审计VPC关键操作
+VPC支持审计的关键操作
+查询VPC审计事件
+管理VPC配额
+附录
+NAT64 TOA插件配置
+最佳实践
+Solution as Code一键式部署类最佳实践
+节约公网成本
+VPC网络安全
+通过对等连接和第三方防火墙实现多VPC互访流量清洗
+通过第三方防火墙实现VPC和云下数据中心互访流量清洗
+通过EIP和第三方防火墙实现公网访问流量清洗
+基于华为云弹性云服务器自建容器并实现通信
+API参考
+使用前必读
+API概览
+如何调用API
+构造请求
+认证鉴权
+返回结果
+API V1/V2
+VPC
+创建VPC - CreateVpc
+查询VPC - ShowVpc
+查询VPC列表 - ListVpcs
+更新VPC - UpdateVpc
+删除VPC - DeleteVpc
+子网
+创建子网 - CreateSubnet
+查询子网 - ShowSubnet
+查询子网列表 - ListSubnets
+更新子网 - UpdateSubnet
+删除子网 - DeleteSubnet
+配额
+查询配额 - ShowQuota
+私有IP
+申请私有IP - CreatePrivateip
+查询私有IP - ShowPrivateip
+查询私有IP列表 - ListPrivateips
+删除私有IP - DeletePrivateip
+安全组
+创建安全组 - CreateSecurityGroup
+查询安全组 - ShowSecurityGroup
+查询安全组列表 - ListSecurityGroups
+删除安全组 - DeleteSecurityGroup
+创建安全组规则 - CreateSecurityGroupRule
+查询安全组规则 - ShowSecurityGroupRule
+查询安全组规则列表 - ListSecurityGroupRules
+删除安全组规则 - DeleteSecurityGroupRule
+端口
+创建端口 - CreatePort
+查询端口 - ShowPort
+查询端口列表 - ListPorts
+更新端口 - UpdatePort
+删除端口 - DeletePort
+对等连接
+查询对等连接列表 - ListVpcPeerings
+查询对等连接信息列表 - ListVpcPeeringInfos
+查询对等连接 - ShowVpcPeering
+创建对等连接 - CreateVpcPeering
+接受对等连接请求 - AcceptVpcPeering
+拒绝对等连接请求 - RejectVpcPeering
+更新对等连接 - UpdateVpcPeering
+删除对等连接 - DeleteVpcPeering
+VPC路由
+查询VPC路由列表 - ListVpcRoutes
+查询VPC路由 - ShowVpcRoute
+创建VPC路由 - CreateVpcRoute
+删除VPC路由 - DeleteVpcRoute
+路由表
+查询路由表列表 - ListRouteTables
+查询路由表 - ShowRouteTable
+创建路由表 - CreateRouteTable
+更新路由表 - UpdateRouteTable
+关联路由表与子网 - AssociateRouteTable
+解关联路由表与子网 - DisassociateRouteTable
+删除路由表 - DeleteRouteTable
+VPC资源标签管理
+创建VPC资源标签 - CreateVpcTag
+查询VPC资源标签 - ShowVpcTags
+删除VPC资源标签 - DeleteVpcTag
+批量创建和删除VPC资源标签 - BatchCreateDeleteVpcTags
+查询VPC资源实例 - ListVpcsByTags
+查询VPC项目标签 - ListVpcTags
+子网资源标签管理
+创建子网资源标签 - CreateSubnetTag
+查询子网资源标签 - ShowSubnetTags
+删除子网资源标签 - DeleteSubnetTag
+批量创建和删除子网资源标签 - BatchCreateDeleteSubnetTags
+查询子网资源实例 - ListSubnetsByTags
+查询子网项目标签 - ListSubnetTags
+安全组资源标签管理
+创建安全组资源标签 - CreateSecurityGroupTag
+查询安全组资源标签 - ShowSecurityGroupTags
+删除安全组资源标签 - DeleteSecurityGroupTag
+批量创建和删除安全组资源标签 - BatchCreateDeleteSecurityGroupTags
+查询安全组资源实例 - ListSecurityGroupsByTags
+查询安全组项目标签 - ListSecurityGroupTags
+查询网络IP使用情况
+查询网络IP使用情况 - ShowNetworkIpAvailabilities
+流日志
+创建流日志 - CreateFlowLog
+查询流日志列表 - ListFlowLogs
+查询流日志 - ShowFlowLog
+更新流日志 - UpdateFlowLog
+删除流日志 - DeleteFlowLog
+API V3
+VPC
+查询VPC列表 - ListVpcs
+查询VPC详情 - ShowVpc
+添加VPC扩展网段 - AddVpcExtendCidr
+移除VPC扩展网段 - RemoveVpcExtendCidr
+安全组
+创建安全组 - CreateSecurityGroup
+查询安全组列表 - ListSecurityGroups
+查询安全组 - ShowSecurityGroup
+更新安全组 - UpdateSecurityGroup
+删除安全组 - DeleteSecurityGroup
+安全组规则
+创建安全组规则 - CreateSecurityGroupRule
+查询安全组规则 - ShowSecurityGroupRule
+查询安全组规则列表 - ListSecurityGroupRules
+删除安全组规则 - DeleteSecurityGroupRule
+批量创建安全组规则 - BatchCreateSecurityGroupRules
+IP地址组
+创建IP地址组 - CreateAddressGroup
+查询IP地址组列表 - ListAddressGroup
+查询IP地址组 - ShowAddressGroup
+更新IP地址组 - UpdateAddressGroup
+删除IP地址组 - DeleteAddressGroup
+强制删除IP地址组 - DeleteIpAddressGroupForce
+查询IP地址组的关联资源 - ListAddressGroupsDependency
+辅助弹性网卡
+创建辅助弹性网卡 - CreateSubNetworkInterface
+批量创建辅助弹性网卡 - BatchCreateSubNetworkInterface
+查询租户下辅助弹性网卡列表 - ListSubNetworkInterfaces
+查询租户下辅助弹性网卡详情 - ShowSubNetworkInterface
+查询租户下辅助弹性网卡数目 - ShowSubNetworkInterfacesQuantity
+更新辅助弹性网卡 - UpdateSubNetworkInterface
+删除辅助弹性网卡 - DeleteSubNetworkInterface
+挂载辅助弹性网卡 - AttachSubNetworkInterface
+卸载辅助弹性网卡 - DetachSubNetworkInterface
+辅助弹性网卡资源标签管理
+查询辅助弹性网卡资源实例列表 - ListSubNetworkInterfacesByTags
+查询辅助弹性网卡资源实例数量 - CountSubNetworkInterfacesByTags
+添加辅助弹性网卡资源标签 - CreateSubNetworkInterfaceTag
+删除辅助弹性网卡资源标签 - DeleteSubNetworkInterfaceTag
+查询辅助弹性网卡资源标签 - ShowSubNetworkInterfaceTags
+批量添加辅助弹性网卡资源标签 - BatchCreateSubNetworkInterfaceTags
+批量删除辅助弹性网卡资源标签 - BatchDeleteSubNetworkInterfaceTags
+查询辅助弹性网卡项目标签 - ListSubNetworkInterfaceTags
+流量镜像会话
+查询流量镜像会话列表 - ListTrafficMirrorSessions
+查询流量镜像会话详情 - ShowTrafficMirrorSession
+创建流量镜像会话 - CreateTrafficMirrorSession
+更新流量镜像会话 - UpdateTrafficMirrorSession
+删除流量镜像会话 - DeleteTrafficMirrorSession
+移除流量镜像会话的镜像源 - RemoveSourcesFromTrafficMirrorSession
+添加流量镜像会话的镜像源 - AddSourcesToTrafficMirrorSession
+流量镜像筛选条件
+查询流量镜像筛选条件列表 - ListTrafficMirrorFilters
+创建流量镜像筛选条件 - CreateTrafficMirrorFilter
+查询流量镜像筛选条件详情 - ShowTrafficMirrorFilter
+更新流量镜像筛选条件 - UpdateTrafficMirrorFilter
+删除流量镜像筛选条件 - DeleteTrafficMirrorFilter
+流量镜像筛选规则
+查询流量镜像筛选规则详情 - ShowTrafficMirrorFilterRule
+查询流量镜像筛选规则列表 - ListTrafficMirrorFilterRules
+创建流量镜像筛选规则 - CreateTrafficMirrorFilterRule
+批量创建流量镜像筛选规则 - BatchCreateTrafficMirrorFilterRules
+更新流量镜像筛选规则 - UpdateTrafficMirrorFilterRule
+删除流量镜像筛选规则 - DeleteTrafficMirrorFilterRule
+网络ACL
+创建网络ACL - CreateFirewall
+查询网络ACL列表 - ListFirewall
+查询网络ACL详情 - ShowFirewall
+更新网络ACL - UpdateFirewall
+删除网络ACL - DeleteFirewall
+网络ACL更新规则 - UpdateFirewallRules
+网络ACL插入规则 - AddFirewallRules
+网络ACL移除规则 - RemoveFirewallRules
+网络ACL绑定子网 - AssociateSubnetFirewall
+网络ACL解绑子网 - DisassociateSubnetFirewall
+网络ACL资源标签管理
+查询网络ACL资源实例数量 - CountFirewallsByTags
+查询网络ACL资源实例列表 - ListFirewallsByTags
+添加网络ACL资源标签 - CreateFirewallTag
+删除网络ACL资源标签 - DeleteFirewallTag
+查询网络ACL资源标签 - ShowFirewallTags
+批量添加网络ACL资源标签 - BatchCreateFirewallTags
+批量删除网络ACL资源标签 - BatchDeleteFirewallTags
+查询网络ACL项目标签 - ListFirewallTags
+端口
+查询端口列表 - ListPorts
+查询端口详情 - ShowPort
+端口插入安全组 - AddSecurityGroups
+端口移除安全组 - RemoveSecurityGroups
+端口资源标签管理
+查询端口资源实例数量 - CountPortsByTags
+查询端口资源实例列表 - ListPortsByTags
+添加端口资源标签 - CreatePortTag
+删除端口资源标签 - DeletePortTag
+查询端口资源标签 - ShowPortTags
+批量添加端口资源标签 - BatchCreatePortTags
+批量删除端口资源标签 - BatchDeletePortTags
+查询端口项目标签 - ListPortTags
+子网预留网段
+创建子网预留网段 - CreateVirsubnetCidrReservation
+查询子网预留网段列表 - ListVirsubnetCidrReservations
+查询子网预留网段 - ShowVirsubnetCidrReservation
+更新子网预留网段 - UpdateVirsubnetCidrReservation
+删除子网预留网段 - DeleteVirsubnetCidrReservation
+虚拟子网
+查询虚拟子网列表 - ListVirsubnets
+查询虚拟子网详情 - ShowVirsubnet
+资源关联实例
+查询资源关联的实例信息列表 - ListResourceAssociations
+配额
+查询配额 - ShowQuota
+应用示例
+示例一：创建云服务器所需要的VPC和子网
+示例二：配置云服务器的访问策略
+示例三：配置云服务器高可用的虚拟IP功能
+示例四：配置云服务器高可用的IPv6虚拟IP功能
+示例五：通过子网ID或IP地址查询端口
+示例六：配置VPC资源标签
+权限和授权项
+权限及授权项说明
+策略授权参考
+身份策略授权参考
+API V1/V2的权限和授权项
+VPC
+子网
+端口
+对等连接
+VPC路由
+路由表
+配额
+私有IP
+安全组
+安全组规则
+VPC标签
+子网标签
+VPC流日志
+API V3的权限和授权项
+VPC（API V3）
+安全组（API V3）
+安全组规则（API V3）
+IP地址组（API V3）
+辅助弹性网卡（API V3）
+辅助弹性网卡资源标签（API V3）
+流量镜像会话（API V3）
+流量镜像筛选条件（API V3）
+流量镜像筛选规则（API V3）
+网络ACL（API V3）
+网络ACL标签（API V3）
+端口（API V3）
+端口标签（API V3）
+虚拟子网（API V3）
+配额（API V3）
+API OpenStack Neutron V2.0 原生的权限和授权项
+端口（Openstack Neutron API）
+网络（Openstack Neutron API）
+子网（Openstack Neutron API）
+路由器（Openstack Neutron API）
+网络ACL（Openstack Neutron API）
+安全组（Openstack Neutron API）
+API授权项注意事项
+常见问题
+VPC子网接口与OpenStack Neutron子网接口的区别是什么？
+网络ACL组、网络ACL策略、网络ACL规则之间的关系是什么？
+历史API
+端口（废弃）
+创建端口（废弃）
+查询端口（废弃）
+查询端口列表（废弃）
+更新端口（废弃）
+删除端口（废弃）
+API（OpenStack Neutron V2.0 原生）（废弃）
+API版本信息（废弃）
+查询API版本信息列表
+分页查询
+端口（废弃）
+查询端口列表
+查询端口
+创建端口
+更新端口
+删除端口
+网络（废弃）
+查询网络列表
+查询网络
+创建网络
+更新网络
+删除网络
+子网（废弃）
+查询子网列表
+查询子网
+创建子网
+更新子网
+删除子网
+路由器（废弃）
+查询路由器列表
+查询路由器
+创建路由器
+更新路由器
+删除路由器
+路由器添加接口
+路由器删除接口
+网络ACL（废弃）
+查询所有网络ACL规则
+查询特定网络ACL规则
+创建网络ACL规则
+更新网络ACL规则
+删除网络ACL规则
+查询所有网络ACL策略
+查询特定网络ACL策略详情
+创建网络ACL策略
+更新网络ACL策略
+删除网络ACL策略
+插入网络ACL规则
+移除网络ACL规则
+查询所有网络ACL组
+查询特定网络ACL组详情
+创建网络ACL组
+更新网络ACL组
+删除网络ACL组
+安全组（废弃）
+查询安全组列表
+查询安全组
+创建安全组
+更新安全组
+删除安全组
+查询安全组规则列表
+查询安全组规则
+创建安全组规则
+删除安全组规则
+附录
+安全组规则icmp协议名称对应关系表
+虚拟私有云监控指标说明
+状态码
+错误码
+获取项目ID
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考（V3）
+CLI命令参考（V2）
+场景代码示例
+常见问题
+计费类
+VPC是否收费？
+为什么虚拟私有云VPC删除之后，仍在继续计费？
+如何查看虚拟私有云VPC的费用账单？
+弹性公网IP如何计费？
+如何切换EIP计费方式中的“按需计费”和“包年/包月计费”？
+如何切换EIP计费方式中的“按需计费（按带宽计费）”和“按需计费（按流量计费）”？
+什么是增强型95计费？
+虚拟私有云与子网类
+什么是虚拟私有云？
+VPC中可以使用哪些网段（CIDR）？
+一个用户可以创建多少个VPC？
+VPC的子网间是否可以通信？
+子网可以使用的网段是什么？
+子网的网段是否可以修改？
+一个用户可以创建多少个子网？
+修改子网的DHCP租约时间如何立即生效？
+修改子网内的域名后，如何立即生效？
+修改子网内的DNS服务器地址对云服务器配置有什么影响？
+虚拟私有云和子网无法删除，如何处理？
+ECS是否支持切换虚拟私有云？
+修改ECS的系统时间后，IP地址丢失怎么办？
+怎样修改云服务器的DNS服务器地址？
+弹性公网IP类
+如何创建或找回指定的弹性公网IP？
+弹性公网IP、私有IP和虚拟IP之间有何区别？
+弹性公网IP使用独享带宽进行限速过后能否变更为使用共享带宽进行限速？
+一个EIP可以绑定至几个ECS使用？
+如何通过外部网络访问绑定EIP的ECS？
+弹性公网IP的分配策略是什么？
+弹性公网IP是否支持变更绑定的弹性云服务器？
+购买弹性公网IP时，是否可以指定IP地址？
+如何查询EIP归属地？
+EIP是否支持跨区域绑定？
+弹性公网IP是否支持切换区域？
+对等连接类
+一个账户可以创建多少个对等连接？
+对等连接是否可以连通不同区域的VPC？
+为什么对等连接创建完成后不能互通？
+虚拟IP类
+弹性云服务器的网卡绑定虚拟IP地址后，该虚拟IP地址无法ping通时，如何排查？
+华为云上的虚拟IP如何绑定IDC内的主机？
+虚拟IP搭建的高可用集群执行服务器主备倒换后网络不通，如何处理？
+带宽类
+什么是入云带宽和出云带宽？
+静态BGP、全动态BGP、精品动态BGP之间有何区别？
+如何排查带宽超过限制？
+EIP带宽与内网带宽有何差异？
+带宽的类型有哪些？
+独享带宽与共享带宽有何区别？能否互转？
+一个共享带宽最多能对多少个EIP进行集中限速？
+包年/包月模式的带宽支持升配后再降配吗？
+带宽加油包是否支持在有效期内叠加？
+带宽与上传下载速率是什么关系？
+网络连接类
+VPN支持将两个VPC互连吗？
+ECS有多个网卡时，为何无法通过域名访问公网网站及云中的内部域名？
+同时拥有自定义路由和EIP的ECS访问外网的优先级是什么？
+本地主机访问使用弹性云服务器搭建的网站出现间歇性中断怎么办？
+同一个子网下的弹性云服务器只能通过内网IP地址单向通信怎么办？
+同一个VPC内的两台弹性云服务器无法互通或者出现丢包等现象时，如何排查？
+Cloud-init连接出现问题时，如何排查？
+EIP连接出现问题时，如何排查？
+二三层通信出现问题时，如何排查？
+裸机网络出现问题时，如何排查？
+弹性云服务器IP获取不到时，如何排查？
+VPN及专线网络连接出现问题时，如何排查？
+外网能访问服务器，但是服务器无法访问外网时，如何排查？
+配置了IPv6双栈，为什么无法访问IPv6网站？
+弹性云服务器防火墙配置完成后，为什么网络不通？
+路由类
+如何配置多网卡弹性云服务器的策略路由？
+路由表可以跨VPC存在吗？
+路由表有什么限制？
+安全类
+变更安全组规则和网络ACL规则时，是否对原有流量实时生效？
+TCP 25端口出方向无法访问时怎么办？
+如何查看安全组关联了哪些实例？
+为什么无法删除安全组？
+ECS加入安全组过后能否变更安全组？
+多通道协议相关的安全组配置方式是什么？
+无法访问华为云ECS的某些端口时怎么办？
+为什么网络ACL添加了拒绝特定IP地址访问的规则，但仍可以访问？
+为什么配置的安全组规则不生效？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+VPC流日志
+VPC流日志数据说明
+VPC流日志的使用限制
+展开导读
+0/0
+文档首页 / 虚拟私有云 VPC / 用户指南 / VPC流日志 / VPC流日志概述
+链接复制成功！
+VPC流日志概述
+更新时间： 2026-09-15 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+VPC流日志
+使用VPC流日志功能，可以帮您采集指定VPC内网络实例的流量信息，包括入方向和出方向的流量。创建流日志后，您可以在配置的日志组中查看流日志记录。
+通过流日志功能，可以满足以下业务场景的需求：
+监控安全组和 网络ACL 的流量，帮您优化安全组和 网络ACL 的控制规则。
+监控网络实例的流量情况，可以进行网络攻击分析等。
+用于判断网络接口上出入流量的方向。
+系统采集流日志数据不会影响您实际网络的吞吐量或者时延等，您可以根据需求创建或者删除流日志，不会对实际运行的网络造成任何风险。
+流日志支持采集网卡、子网、虚拟私有云粒度的流量信息，如 图1 所示，系统会在每个捕获窗口内先将流日志聚合为流日志条目，再上报至云日志服务LTS。
+图1 流日志架构图
+说明：
+VPC流日志功能目前部分区域支持，具体区域以控制台实际情况为准。
+VPC流日志本身是免费的，您只需要为使用过程中用到的其他云资源付费。 例如，数据存储在云日志服务中，将按日志服务的标准收费，详情请参见 《云日志服务用户指南》 。
+VPC流日志数据说明
+您可以为网卡、子网、虚拟私有云创建流日志。如果流日志的采集对象是子网或者虚拟私有云，则会监控子网或者虚拟私有云内的每个网络接口。
+被监控的网络接口的流量将会被采集，生成流日志数据，流日志数据中包括流量的网卡ID，源地址、目的地址、源端口、目标端口以及数据包大小等字段。
+当前VPC支持v1和v2两个版本的流日志，您可以在创建流日志时，指定流日志版本，不同版本的流日志支持的字段不同，具体请参见 表1 。
+表1 流日志字段说明
+字段
+说明
+示例
+支持该字段的流日志版本
+version
+VPC流日志版本。支持如下版本：
+1：表示v1版本
+2：表示v2版本
+1
+v1/v2
+project-id
+流日志采集对象所在的项目ID。
+5f67944957444bd6bb4fe3b367de8f3d
+v1/v2
+interface-id
+流日志数据所属的网卡ID。
+1d515d18-1b36-47dc-a983-bd6512aed4bd
+v1/v2
+srcaddr
+源地址。
+192.168.0.154
+v1/v2
+dstaddr
+目的地址。
+192.168.3.25
+v1/v2
+srcport
+源端口。
+38929
+v1/v2
+dstport
+目标端口。
+53
+v1/v2
+protocol
+IANA协议编号。有关更多信息，请参阅 Internet协议编号 。
+17
+v1/v2
+packets
+数据包的数量。
+1
+v1/v2
+bytes
+数据包的大小。
+96
+v1/v2
+start
+捕获窗口启动的时间，采用Unix秒的格式。
+1548752136
+v1/v2
+end
+捕获窗口结束的时间，采用Unix秒的格式。
+1548752736
+v1/v2
+action
+与流量关联的操作：
+ACCEPT：安全组或 网络ACL 允许通过的流量。
+REJECT：安全组或者 网络ACL 拒绝通过的流量。
+ACCEPT
+v1/v2
+log-status
+流日志的日志记录状态：
+OK：数据正常记录到选定目标。
+NODATA：捕获窗口中没有传入或传出符合“采集类型”的网卡的网络流量。
+SKIPDATA：捕获窗口中跳过了一些流日志记录。这可能是由于内部容量限制或内部错误。
+示例：
+如果您创建VPC流日志时设置“采集类型”为“接受”，当有接受流量时，“log-status”将显示为“OK”。当没有接受的流量时，不管是否有拒绝的流量，“log-status”都将显示为“NODATA”。当有一些接受流量异常跳过时，“log-status”将显示为“SKIPDATA”。
+OK
+v1/v2
+direction
+进出网络接口流量方向。
+ingress：表示流量传入网络接口。
+egress：表示流量传出网络接口。
+ingress
+v2
+tcp-flag
+TCP连接的状态，具体如下：
+syn_sent：表示TCP连接正在建立中，由于TCP连接状态的建立耗时很短，该状态一般不易观察到。
+established：表示TCP连接已成功建立。
+time-wait：表示TCP连接正在关闭中。
+established
+v2
+region-id
+流日志采集对象所在的区域。
+ab-cdef-3
+v2
+az-id
+流日志采集对象所在的可用区。
+ab-cdef-3a
+v2
+vpc-id
+流日志数据所属的VPC ID。
+80ee2ed7-605d-49b4-ac6b-6e581acd35a3
+v2
+network-id
+流日志数据所属的VPC子网 ID。
+93f4cb2d-0e0e-4e2d-a705-e3817bd7ca45
+v2
+VPC流日志的使用限制
+目前支持采集流日志的云服务器规格类型为kAi1s、X1e、Ai1、Ai1s、kC1、kM1、kI1 、X1、P2s、P2v、P2vs、Pi2、kC2、kM2、X2e、C3、H3、M3、C3ne、M3ne、S3、I3、Ir3、D3、E3、Sn3、G5、E6、C6、S6、T6、C6s、D6、G6、M6、C6sne、aC7、aI7、aM7、C7、M7、C7n、D7、E7、I7、I7n、Ir7、Ir7n、M7n、S7、S7n、C7e、C7h、C7t、D7i、aC8、aM8、C9、M9、aC9、I9。
+弹性云服务器类型具体信息请参见 实例类型 。
+一个用户在单个区域内，最多可创建10个VPC流日志。
+默认情况下，一张网卡在一个采集周期内（10分钟），最大支持40万条流日志记录，超过数量限制的流日志记录将会被丢弃。
+父主题： VPC流日志
+上一篇：VPC流日志
+下一篇：创建VPC流日志
+相关文档
+最新动态
+图解虚拟私有云
+什么是虚拟私有云
+产品优势
+应用场景
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+云宝助手
+用云指引、问题咨询、运维闭环，云宝助您轻松用云！
+秒懂你的诉求，文档查找更高效~
+文档看不懂？云宝帮你解答~
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+* 您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+* 您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+* 请针对您所遇到的问题给出具体的反馈
+0 /200
+提交 取消
+联系销售
+950808 转1
+950808 转1
+云宝助手
+产品问题咨询，做懂您的AI助手
+智能客服（已升级为云宝助手）
+点击右侧
+，直达AI助手
+建议反馈
+您的每一条建议声音，我们都认真对待
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

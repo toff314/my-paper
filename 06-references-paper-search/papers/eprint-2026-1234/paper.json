@@ -1,0 +1,41 @@
+{
+  "source": "eprint",
+  "externalId": "2026/1234",
+  "title": "Designing Incentives for Responsive Consensus Protocols",
+  "authors": [
+    "Mahimna Kelkar",
+    "Ertem Nusret Tas",
+    "Maryam Bahrani",
+    "Tim Roughgarden"
+  ],
+  "abstract": "The core goal of this work is to formally understand the incentives underlying the property of responsiveness. Modern consensus protocols often aspire to be responsive—that is, to confirm transactions in time proportional to the actual network delays as opposed to a (typically much larger) worst-case bound on network delays. Responsiveness can yield substantial practical improvements in both protocol latency and throughput. In blockchain settings, however, block proposers commonly have economic incentives (most notably MEV) to delay their blocks, a phenomenon repeatedly observed in practice, e.g., in the block production supply chains for Ethereum and Solana. Such incentives clash with responsiveness in existing protocol designs. This paper develops a rigorous framework for designing incentive-compatible responsive consensus protocols. We first consider the canonical case of single-leader protocols and establish feasibility results characterizing the conditions on the distribution of network latency under which responsiveness can be incentivized through a suitable reward function. We further quantify the amount of stake required from the leader to deter dishonest delays. We then show strong positive results for protocols with multiple leaders, demonstrating that the multi-leader approach is fundamentally superior to single-leader designs for resolving the tension between responsiveness and incentive-compatibility: by forcing leaders to compete for rewards, much of the burden of resolving the tension is shifted from the protocol designer to the market. We complement our theoretical results with an empirical evaluation on Ethereum and Solana data.",
+  "url": "https://eprint.iacr.org/2026/1234",
+  "categories": [
+    "cryptology"
+  ],
+  "links": [],
+  "upvotes": 0,
+  "signalScore": 70.0,
+  "signals": {
+    "sourceWeight": 1.0,
+    "hasCode": false,
+    "upvotes": 0,
+    "heat": 0.0
+  },
+  "matchedKeywords": [
+    "网络安全与数据安全/confidential computing"
+  ],
+  "publishedAt": "2026-10-21",
+  "slug": "eprint-2026-1234",
+  "notes": null,
+  "translation": {
+    "status": "partial-source",
+    "reason": "Only bibliographic record and abstract were available locally; full-text PDF was not retrievable.",
+    "pdf": "translation/paper-zh.pdf",
+    "pdf_bilingual": "translation/paper-zh-dual.pdf",
+    "markdown": "translation/translation-zh.md",
+    "markdown_bilingual": "translation/translation-zh.dual.md",
+    "coverage": "9/9 translatable blocks"
+  },
+  "highlightThreshold": 70
+}

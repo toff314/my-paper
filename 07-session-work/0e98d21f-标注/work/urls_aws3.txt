@@ -1,0 +1,2 @@
+R20 https://docs.aws.amazon.com/vpc/latest/APIReference/API_CreateFlowLogs.html
+R21 https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html

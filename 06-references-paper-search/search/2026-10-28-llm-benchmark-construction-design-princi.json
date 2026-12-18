@@ -1,0 +1,596 @@
+{
+  "query": "llm benchmark construction design principles evaluation",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7147414145",
+      "title": "Design Principles for the Construction of a Benchmark Evaluating Security Operation Capabilities of Multi-agent AI Systems",
+      "authors": [
+        "Yicheng Cai",
+        "Mitchell John DeStefano",
+        "Guodong DONG",
+        "Pulkit Handa",
+        "Peng Liu",
+        "Tejas Singhal",
+        "Pei-Yu Tseng",
+        "Winston Jen White"
+      ],
+      "abstract": "As Large Language Models (LLMs) and multi-agent AI systems are demonstrating increasing potential in cybersecurity operations, organizations, policymakers, model providers, and researchers in the AI and cybersecurity communities are interested in quantifying the capabilities of such AI systems to achieve more autonomous SOCs (security operation centers) and reduce manual effort. In particular, the AI and cybersecurity communities have recently developed several benchmarks for evaluating the red team capabilities of multi-agent AI systems. However, because the operations in SOCs are dominated by blue team operations, the capabilities of AI systems & agents to achieve more autonomous SOCs cannot be evaluated without a benchmark focused on blue team operations. To our best knowledge, no systematic benchmark for evaluating coordinated multi-task blue team AI has been proposed in the literature. Existing blue team benchmarks focus on a particular task. The goal of this work is to develop a set of design principles for the construction of a benchmark, which is denoted as SOC-bench, to evaluate the blue team capabilities of AI. Following these design principles, we have developed a conceptual design of SOC-bench, which consists of a family of five blue team tasks in the context of large-scale ransomware attack incident response.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-30",
+      "url": "https://doi.org/10.48550/arxiv.2603.28998",
+      "pdfUrl": "https://arxiv.org/pdf/2603.28998",
+      "citations": 0,
+      "score": 0.2047,
+      "titleHits": [
+        "benchmark",
+        "construction",
+        "design",
+        "principles"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401754921",
+      "title": "LLMs for knowledge graph construction and reasoning: recent capabilities and future opportunities",
+      "authors": [
+        "Yuqi Zhu",
+        "Xiaohan Wang",
+        "Jing Chen",
+        "Shuofei Qiao",
+        "Yixin Ou",
+        "Yunzhi Yao",
+        "Shumin Deng",
+        "Huajun Chen",
+        "Ningyu Zhang"
+      ],
+      "abstract": "",
+      "venue": "World Wide Web",
+      "publishedAt": "2024-08-21",
+      "url": "https://doi.org/10.1007/s11280-024-01297-w",
+      "pdfUrl": "",
+      "citations": 294,
+      "score": 0.1598,
+      "titleHits": [
+        "construction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7119535842",
+      "title": "Benchmark^2: Systematic Evaluation of LLM Benchmarks",
+      "authors": [
+        "Qi Qian",
+        "Chengsong Huang",
+        "Jingwen Xu",
+        "Changze Lv",
+        "Muling Wu",
+        "Wenhao Liu",
+        "Xiaohua Wang",
+        "Zhenhua Wang",
+        "Zisu Huang",
+        "Muzhao Tian",
+        "Jianhan Xu",
+        "Kun Hu",
+        "He-Da Wang",
+        "Yao Hu",
+        "Xuanjing Huang",
+        "Xiaoqing Zheng"
+      ],
+      "abstract": "The rapid proliferation of benchmarks for evaluating large language models (LLMs) has created an urgent need for systematic methods to assess benchmark quality itself. We propose Benchmark^2, a comprehensive framework comprising three complementary metrics: (1) Cross-Benchmark Ranking Consistency, measuring whether a benchmark produces model rankings aligned with peer benchmarks; (2) Discriminability Score, quantifying a benchmark's ability to differentiate between models; and (3) Capability Alignment Deviation, identifying problematic instances where stronger models fail but weaker models succeed within the same model family. We conduct extensive experiments across 15 benchmarks spanning mathematics, reasoning, and knowledge domains, evaluating 11 LLMs across four model families. Our analysis reveals significant quality variations among existing benchmarks and demonstrates that selective benchmark construction based on our metrics can achieve comparable evaluation performance with substantially reduced test sets.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-07",
+      "url": "https://doi.org/10.48550/arxiv.2601.03986",
+      "pdfUrl": "https://arxiv.org/pdf/2601.03986",
+      "citations": 0,
+      "score": 0.1348,
+      "titleHits": [
+        "llm",
+        "benchmark",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155729607",
+      "title": "LingualX64: a multilingual benchmark for evaluating symmetry and asymmetry in LLM translation",
+      "authors": [
+        "Yan Huang",
+        "Wei Liu",
+        "Jiayi Wang",
+        "Huidong Zhu"
+      ],
+      "abstract": "Large Language Models (LLMs) have revolutionized Natural Language Processing, including machine translation (MT), achieving unprecedented performance. However, this progress masks underlying asymmetries in training data and model architecture that impact multilingual translation quality. This paper introduces LingualX64, a novel dataset spanning 64 languages, designed to evaluate the extent to which these asymmetries affect LLM translation performance, particularly under zero-shot conditions. LingualX64 is constructed to minimize data overlap with existing LLM training corpora and to provide a balanced representation of diverse linguistic features, enabling a more robust assessment of cross-linguistic generalization. Our evaluation reveals significant performance disparities across languages, highlighting the impact of data scarcity and linguistic complexity on translation quality. These findings underscore the need for strategies to mitigate asymmetries in LLM training and model design to achieve more equitable and robust multilingual translation capabilities. LingualX64 provides a valuable benchmark for researchers and developers seeking to address these challenges and unlock the full potential of LLMs for global communication.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2026-04-26",
+      "url": "https://doi.org/10.1038/s41598-026-49738-y",
+      "pdfUrl": "https://www.nature.com/articles/s41598-026-49738-y_reference.pdf",
+      "citations": 0,
+      "score": 0.0883,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163151432",
+      "title": "Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+      "authors": [
+        "Junjie Chen",
+        "Yuxi Dong",
+        "Haitao Li",
+        "Weihang Su",
+        "Yujia Zhou",
+        "Min Zhang",
+        "Yiqun Liu",
+        "Qingyao Ai"
+      ],
+      "abstract": "As large language models (LLMs) are increasingly used for long-form generation, reliably evaluating long-form outputs has become a critical challenge. LLM-as-a-judge offers a scalable alternative to human evaluation, yet its reliability in long-form output evaluation remains underexamined: existing meta-evaluation benchmarks focus mainly on short-form outputs. Compared with short-form evaluation, long-form evaluation is not merely a matter of output length; it often requires judges to make more complex document-level assessments of overall organization, task-relevant coverage and depth, cross-section consistency, and scenario-specific quality criteria. In this work, we introduce LongJudgeBench, a comprehensive benchmark for evaluating LLM judges on long-form outputs across diverse real-world scenarios and judging protocols. We systematically evaluate a broad range of LLM judges, covering multiple base models and judging settings. Our results reveal a substantial reliability gap: current LLM judges remain unstable across scenarios, and rubrics or references are helpful but not always sufficient. We hope LongJudgeBench will support future research on more robust, context-aware, and human-aligned LLM-as-a-judge methods. Our code is available at https://github.com/cjj826/LongJudgeBench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-01",
+      "url": "https://doi.org/10.48550/arxiv.2606.01629",
+      "pdfUrl": "https://arxiv.org/pdf/2606.01629",
+      "citations": 0,
+      "score": 0.0874,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212033279",
+      "title": "SciLitBench: Benchmark and Design Principles for LLM-Powered Systematic Literature Reviews",
+      "authors": [
+        "Miguel Zabaleta",
+        "Baihan Lin"
+      ],
+      "abstract": "Systematic reviews require sustained human judgment across thousands of records, yet existing evaluations of large language models (LLMs) typically examine review stages in isolation. We introduce SciLitBench, a multi-stage benchmark spanning title and abstract screening, full-text screening, and schema-guided data extraction, with 42,981 retrieved records, 1,012 full texts, and annotations for 888 included papers. Across 22 open-weight LLMs from six model families, explicit inclusion and exclusion criteria improve title and abstract screening $F_2$ by 28.8\\%, while researcher-authored rationales improve full-text screening by 15\\%. Data extraction reveals a different reliability regime: performance declines from 0.97 accuracy for publication year to 0.37 Jaccard overlap for computational approach, while the strongest models recover only 30\\% of annotated evaluation evidence and 25\\% of limitations. SciLitBench identifies a practical boundary between high-recall screening and evidence-complete extraction and provides a reproducible resource for evaluating LLM-assisted evidence synthesis.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-29",
+      "url": "https://doi.org/10.48550/arxiv.2609.05505",
+      "pdfUrl": "https://arxiv.org/pdf/2609.05505",
+      "citations": 0,
+      "score": 0.0813,
+      "titleHits": [
+        "llm",
+        "benchmark",
+        "design",
+        "principles"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160095038",
+      "title": "Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs",
+      "authors": [
+        "Jasper Dekoninck",
+        "Nikola Jovanović",
+        "Tim Gehrunger",
+        "Kári Rögnvaldsson",
+        "Ivo Petrov",
+        "Chenhao Sun",
+        "Martin Vechev"
+      ],
+      "abstract": "Large language models (LLMs) are becoming increasingly capable mathematical collaborators, but static benchmarks are no longer sufficient for evaluating progress: they are often narrow in scope, quickly saturated, and rarely updated. This makes it hard to compare models reliably and track progress over time. Instead, we need evaluation platforms: continuously maintained systems that run, aggregate, and analyze evaluations across many benchmarks to give a comprehensive picture of model performance within a broad domain. In this work, we build on the original MathArena benchmark by substantially broadening its scope from final-answer olympiad problems to a continuously maintained evaluation platform for mathematical reasoning with LLMs. MathArena now covers a much wider range of tasks, including proof-based competitions, research-level arXiv problems, and formal proof generation in Lean. Additionally, we maintain a clear evaluation protocol for all models and regularly design new benchmarks as model capabilities improve to ensure that MathArena remains challenging. Notably, the strongest model, GPT-5.5, now reaches 98% on the 2026 USA Math Olympiad and 74% on research-level questions, showing that frontier models can now comfortably solve extremely challenging mathematical problems. This highlights the importance of continuously maintained evaluation platforms like MathArena to track the rapid progress of LLMs in mathematical reasoning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-01",
+      "url": "https://doi.org/10.48550/arxiv.2605.00674",
+      "pdfUrl": "https://arxiv.org/pdf/2605.00674",
+      "citations": 0,
+      "score": 0.0734,
+      "titleHits": [
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415310958",
+      "title": "Safe-Child-LLM: A Developmental Benchmark for Evaluating LLM Safety in Child-LLM Interactions",
+      "authors": [
+        "Junfeng Jiao",
+        "Saleh Afroogh",
+        "Chen, Kevin",
+        "Murali, Abhejay",
+        "Atkinson, David",
+        "Amit Dhurandhar"
+      ],
+      "abstract": "As Large Language Models (LLMs) increasingly power applications used by children and adolescents, ensuring safe and age-appropriate interactions has become an urgent ethical imperative. Despite progress in AI safety, current evaluations predominantly focus on adults, neglecting the unique vulnerabilities of minors engaging with generative AI. We introduce Safe-Child-LLM, a comprehensive benchmark and dataset for systematically assessing LLM safety across two developmental stages: children (7-12) and adolescents (13-17). Our framework includes a novel multi-part dataset of 200 adversarial prompts, curated from red-teaming corpora (e.g., SG-Bench, HarmBench), with human-annotated labels for jailbreak success and a standardized 0-5 ethical refusal scale. Evaluating leading LLMs -- including ChatGPT, Claude, Gemini, LLaMA, DeepSeek, Grok, Vicuna, and Mistral -- we uncover critical safety deficiencies in child-facing scenarios. This work highlights the need for community-driven benchmarks to protect young users in LLM interactions. To promote transparency and collaborative advancement in ethical AI development, we are publicly releasing both our benchmark datasets and evaluation codebase at https://github.com/The-Responsible-AI-Initiative/Safe_Child_LLM_Benchmark.git",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-16",
+      "url": "https://doi.org/10.48550/arxiv.2506.13510",
+      "pdfUrl": "https://arxiv.org/pdf/2506.13510",
+      "citations": 1,
+      "score": 0.0686,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4379958578",
+      "title": "Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations",
+      "authors": [
+        "Lifan Yuan",
+        "Yangyi Chen",
+        "Ganqu Cui",
+        "Hongcheng Gao",
+        "Fangyuan Zou",
+        "Xingyi Cheng",
+        "Heng Ji",
+        "Zhiyuan Liu",
+        "Maosong Sun"
+      ],
+      "abstract": "This paper reexamines the research on out-of-distribution (OOD) robustness in the field of NLP. We find that the distribution shift settings in previous studies commonly lack adequate challenges, hindering the accurate evaluation of OOD robustness. To address these issues, we propose a benchmark construction protocol that ensures clear differentiation and challenging distribution shifts. Then we introduce BOSS, a Benchmark suite for Out-of-distribution robustneSS evaluation covering 5 tasks and 20 datasets. Based on BOSS, we conduct a series of experiments on pre-trained language models for analysis and evaluation of OOD robustness. First, for vanilla fine-tuning, we examine the relationship between in-distribution (ID) and OOD performance. We identify three typical types that unveil the inner learning mechanism, which could potentially facilitate the forecasting of OOD robustness, correlating with the advancements on ID datasets. Then, we evaluate 5 classic methods on BOSS and find that, despite exhibiting some effectiveness in specific cases, they do not offer significant improvement compared to vanilla fine-tuning. Further, we evaluate 5 LLMs with various adaptation paradigms and find that when sufficient ID data is available, fine-tuning domain-specific models outperform LLMs on ID examples significantly. However, in the case of OOD instances, prioritizing LLMs with in-context learning yields better results. We identify that both fine-tuned small models and LLMs face challenges in effectively addressing downstream tasks. The code is public at \\url{https://github.com/lifan-yuan/OOD_NLP}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-06-07",
+      "url": "https://doi.org/10.48550/arxiv.2306.04618",
+      "pdfUrl": "https://arxiv.org/pdf/2306.04618",
+      "citations": 8,
+      "score": 0.0661,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171735695",
+      "title": "Evaluating AI in Finance: A Comprehensive Review and Taxonomy of LLM Benchmarks",
+      "authors": [
+        "Louis Bertucci",
+        "Murad Nuriyev"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.6815399",
+      "pdfUrl": "https://doi.org/10.2139/ssrn.6815399",
+      "citations": 0,
+      "score": 0.066,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7123708208",
+      "title": "NC-Bench: An LLM Benchmark for Evaluating Conversational Competence",
+      "authors": [
+        "Robert J. Moore",
+        "Sungeun An",
+        "Farhan Ahmed",
+        "Jay Pankaj Gala"
+      ],
+      "abstract": "Existing LLM benchmarks evaluate what models say, such as whether answers are correct, faithful, or helpful, but they do not test whether models produce the right type of conversational action at the right point in an interaction. The Natural Conversation Benchmark (NC-Bench) fills this gap by evaluating conversational competence: the ability to perform structurally appropriate actions such as repairing, closing, or refusing, as defined by conversation science. Grounded in the Natural Conversation Framework (NCF), NC-Bench comprises three sets: (1) the basic set evaluates fundamental sequence management practices, such as answering inquiries, repairing responses, and closing conversational pairs; (2) the retrieval-augmented generation (RAG) set applies the same patterns but incorporates information-seeking via RAG; (3) the complex request set extends to requests involving more intricate sequence management. Each set tests a model's ability to produce contextually appropriate conversational actions in response to characteristic interaction patterns. Evaluations across six open-source models and one closed-source model on 14 interaction patterns reveal quantifiable shortcomings in conversational competence present in current models. By operationalizing fundamental principles of human conversation, NC-Bench provides a lightweight, extensible, and theory-grounded framework for identifying specific conversational action gaps in LLMs beyond topical or task-specific benchmarks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-10",
+      "url": "https://doi.org/10.48550/arxiv.2601.06426",
+      "pdfUrl": "https://arxiv.org/pdf/2601.06426",
+      "citations": 0,
+      "score": 0.056,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172418234",
+      "title": "Benchmarking LLMs on File System Design and Implementation",
+      "authors": [
+        "Yuqi Xue",
+        "Daixuan Li",
+        "Jian Huang"
+      ],
+      "abstract": "Large Language Models (LLMs) are fundamentally transforming computer system research and development. As we employ LLMs in file system (fs) development, it is essential to understand their capabilities, limitations, and operational efficiency for domain-specific tasks. We present ϕ-Bench, an LLM benchmarking framework for fs-specific tasks. To facilitate benchmarking, we develop six types of tasks in ϕ-Bench: basic understanding, basic implementation, performance modeling, debugging, optimization, and new feature development. Each type emphasizes different LLM capabilities: instruction following, knowledge recall, reasoning, or coding. To create high-quality tasks while achieving broad coverage with minimal human effort, we develop a new AI-assisted task generation pipeline in addition to expert-written and textbook-adapted tasks. With 505 tasks in ϕ-Bench, we conduct an empirical study with both open source (DeepSeek-V4-Flash, GLM-5.1, and MiniMax-M2.7) and proprietary (Claude-Opus-4.7, GPT-5.2, and Gemini-3.1-Pro) LLMs. Our study discloses the model efficiency for different tasks, causes of failed fs tasks, and techniques for mitigating LLM failures. We will open source ϕ-Bench to facilitate public research on using LLMs for fs development.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-31",
+      "url": "https://doi.org/10.48550/arxiv.2608.00280",
+      "pdfUrl": "https://arxiv.org/pdf/2608.00280",
+      "citations": 0,
+      "score": 0.0529,
+      "titleHits": [
+        "design"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670898",
+      "title": "CriticBench: Benchmarking LLMs for Critique-Correct Reasoning",
+      "authors": [
+        "Zicheng Lin",
+        "Zhibin Gou",
+        "Tian Liang",
+        "Ruilin Luo",
+        "Haowei Liu",
+        "Yujiu Yang"
+      ],
+      "abstract": "The ability of Large Language Models (LLMs) to critique and refine their reasoning is crucial for their application in evaluation, feedback provision, and self-improvement.This paper introduces CRITICBENCH, a comprehensive benchmark designed to assess LLMs' abilities to critique and rectify their reasoning across a variety of tasks.CRITICBENCH encompasses five reasoning domains: mathematical, commonsense, symbolic, coding, and algorithmic.It compiles 15 datasets and incorporates responses from three LLM families.Utilizing CRITICBENCH, we evaluate and dissect the performance of 17 LLMs in generation, critique, and correction reasoning, i.e., GQC reasoning, and analyze the key factors affecting LLM critical reasoning.Our findings reveal: (1) a linear relationship in GQC capabilities, with critiquefocused training markedly enhancing performance; (2) a task-dependent variation in critique and correction effectiveness, with logicoriented tasks being more amenable to correction; (3) GQC knowledge inconsistencies that decrease as model size increases; and (4) an intriguing inter-model critiquing pattern, where stronger models are better at critiquing weaker ones, while weaker models can surprisingly surpass stronger ones in their self-critique.We hope these insights into the nuanced critiquecorrect reasoning of LLMs will foster further research in LLM critique and self-improvement 1 .",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.91",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.91.pdf",
+      "citations": 16,
+      "score": 0.0469,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7119224602",
+      "title": "A MODULAR BENCHMARKING FRAMEWORK FOR EVALUATING LLM-BASED AGENT APPLICATIONS",
+      "authors": [
+        "Karthik Perikala"
+      ],
+      "abstract": "Large Language Model (LLM) based agent applications integrate reasoning, retrieval, tool invocation, and multi-turn interaction to solve complex tasks.While recent advances have enabled rapid adoption of agentic systems in production, evaluation methodologies have largely remained model-centric, focusing on single-turn accuracy or preference-based scoring.These approaches fail to capture agent-level behavior such as contextual grounding, conversational fidelity, tool effectiveness, and safety characteristics.This paper introduces a modular benchmarking framework for evaluating LLMbased agent applications across models, agent architectures, and execution strategies.The framework decouples datasets, agents, models, and metrics, enabling systematic and reproducible evaluation.We define a multi-dimensional metric taxonomy spanning output quality, contextual grounding, conversational relevance, and safety, and combine it with trace-aware execution to support fine-grained analysis of agent behavior.Using representative synthetic benchmarks derived from real-world agent workloads, we demonstrate that agent design choices-particularly retrieval Karthik Perikala",
+      "venue": "INTERNATIONAL JOURNAL OF RESEARCH IN COMPUTER APPLICATIONS AND INFORMATION TECHNOLOGY",
+      "publishedAt": "2026-01-06",
+      "url": "https://doi.org/10.34218/ijrcait_09_01_001",
+      "pdfUrl": "https://doi.org/10.34218/ijrcait_09_01_001",
+      "citations": 29,
+      "score": 0.0435,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412945166",
+      "title": "HalluLens: LLM Hallucination Benchmark",
+      "authors": [
+        "Yejin Bang",
+        "Ziwei Ji",
+        "Alan Schelten",
+        "Anthony Hartshorn",
+        "Tara Fowler",
+        "Cheng Zhang",
+        "Nicola Cancedda",
+        "Pascale Fung"
+      ],
+      "abstract": "Yejin Bang, Ziwei Ji, Alan Schelten, Anthony Hartshorn, Tara Fowler, Cheng Zhang, Nicola Cancedda, Pascale Fung. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1176",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.1176.pdf",
+      "citations": 39,
+      "score": 0.0393,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036262",
+      "title": "Benchmark Profiling: Mechanistic Diagnosis of LLM Benchmarks",
+      "authors": [
+        "Dongjun Kim",
+        "Gyuho Shim",
+        "Yongchan Chun",
+        "Min-Hyuk Kim",
+        "Chanjun Park",
+        "Heuiseok Lim"
+      ],
+      "abstract": "Large Language Models are commonly judged by their scores on standard benchmarks, yet such scores often overstate real capability since they mask the mix of skills a task actually demands.For example, ARC is assumed to test reasoning, while HellaSwag is designed to evaluate commonsense.However, we lack a systematic way to verify if these benchmarks actually measure these labels.We introduce BENCHMARK PROFILING, a diagnostic framework that decomposes benchmark performance into ten cognitively grounded abilities.The method combines gradient-based importance scoring with targeted parameter ablation to compute an Ability Impact Score (AIS) that quantifies how much each ability contributes to a model's success on a given benchmark.Profiling three instruction-tuned models across ten widely used benchmarks yields four key findings: (i) most benchmarks draw on several abilities rather than one, (ii) datasets with similar labels rely on distinct ability mixtures, (iii) code-generation benchmarks reward broad, multi-skill improvement and thus show only modest gains from narrow domain-specific fine-tuning, and (iv) abilities irrelevant to the task could negatively affect performance.BENCHMARK PROFILING therefore explains why performance gains do not always translate into user-perceived competence and offers a transparent tool for benchmark audit and model interpretability.The code is available on https://github.com/ junkim100/Benchmark-Profiling Leonard Bereska and Efstratios Gavves.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.789",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.789.pdf",
+      "citations": 0,
+      "score": 0.0371,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389518608",
+      "title": "API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs",
+      "authors": [
+        "Minghao Li",
+        "Yingxiu Zhao",
+        "Bowen Yu",
+        "Feifan Song",
+        "Hangyu Li",
+        "Haiyang Yu",
+        "Zhoujun Li",
+        "Fei Huang",
+        "Yongbin Li"
+      ],
+      "abstract": "Recent research has demonstrated that Large Language Models (LLMs) can enhance their capabilities by utilizing external tools.However, three pivotal questions remain unanswered: (1) How effective are current LLMs in utilizing tools?(2) How can we enhance LLMs' ability to utilize tools?(3) What obstacles need to be overcome to leverage tools?To address these questions, we introduce API-Bank, a groundbreaking benchmark, specifically designed for tool-augmented LLMs.For the first question, we develop a runnable evaluation system consisting of 73 API tools.We annotate 314 tool-use dialogues with 753 API calls to assess the existing LLMs' capabilities in planning, retrieving, and calling APIs.For the second question, we construct a comprehensive training set containing 1,888 tool-use dialogues from 2,138 APIs spanning 1,000 distinct domains.Using this dataset, we train Lynx, a tool-augmented LLM initialized from Alpaca.Experimental results demonstrate that GPT-3.5 exhibits improved tool utilization compared to GPT-3, while GPT-4 excels in planning.However, there is still significant potential for further improvement.Moreover, Lynx surpasses Alpaca's tool utilization performance by more than 26 pts and approaches the effectiveness of GPT-3.5.Through error analysis, we highlight the key challenges for future research in this field to answer the third question 1 .",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.187",
+      "pdfUrl": "https://aclanthology.org/2023.emnlp-main.187.pdf",
+      "citations": 123,
+      "score": 0.0341,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405033788",
+      "title": "AI Benchmarks and Datasets for LLM Evaluation",
+      "authors": [
+        "Todor Trendafilov Ivanov",
+        "Penchev, Valeri"
+      ],
+      "abstract": "LLMs demand significant computational resources for both pre-training and fine-tuning, requiring distributed computing capabilities due to their large model sizes \\cite{sastry2024computing}. Their complex architecture poses challenges throughout the entire AI lifecycle, from data collection to deployment and monitoring \\cite{OECD_AIlifecycle}. Addressing critical AI system challenges, such as explainability, corrigibility, interpretability, and hallucination, necessitates a systematic methodology and rigorous benchmarking \\cite{guldimann2024complai}. To effectively improve AI systems, we must precisely identify systemic vulnerabilities through quantitative evaluation, bolstering system trustworthiness. The enactment of the EU AI Act \\cite{EUAIAct} by the European Parliament on March 13, 2024, establishing the first comprehensive EU-wide requirements for the development, deployment, and use of AI systems, further underscores the importance of tools and methodologies such as Z-Inspection. It highlights the need to enrich this methodology with practical benchmarks to effectively address the technical challenges posed by AI systems. To this end, we have launched a project that is part of the AI Safety Bulgaria initiatives \\cite{AI_Safety_Bulgaria}, aimed at collecting and categorizing AI benchmarks. This will enable practitioners to identify and utilize these benchmarks throughout the AI system lifecycle.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-02",
+      "url": "https://doi.org/10.48550/arxiv.2412.01020",
+      "pdfUrl": "https://arxiv.org/pdf/2412.01020",
+      "citations": 1,
+      "score": 0.0284,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140144150",
+      "title": "TeluguEval: A Comprehensive Benchmark for Evaluating LLM Capabilities in Telugu",
+      "authors": [
+        "Revanth Kumar Gundam",
+        "Radhika Mamidi"
+      ],
+      "abstract": "Large Language Models (LLMs) excel on English reasoning tasks but falter on morphologically rich, low-resource languages such as Telugu, Tamil, and Kannada.We present Tel-uguEval, a human-curated reasoning benchmark created by translating GSM8K (math), Winogrande (commonsense), ARC (science), CaseHOLD (law), and Hendrycks Ethics into Telugu.We evaluate eight models spanning global (Llama-3.1-8B,Llama-2-7B, Qwen-8B, Gemma-7B, Gemini-2.0)and regional (Telugu-Llama2-7B, Indic-Gemma-7B, Sarvam-m-24B) systems.While extremely strong models such as Gemini and Sarvamm largely retain performance in Telugu, most English-centric models suffer severe accuracy drops, often exceeding 30 to 40 points, particularly on mathematical and scientific reasoning.We further observe systematic failure modes including script sensitivity, option-selection bias, repetition loops, and unintended codeswitching.Our results demonstrate that surface-level Telugu fluency does not imply robust reasoning capability, underscoring the need for Telugu-specific data, tokenization, and pretraining.TeluguEval provides a standardized testbed to drive progress on reasoning in low-resource Indian languages.",
+      "venue": "Workshop on Language Models for Low-Resource Languages (LoResLM)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.loreslm-1.20",
+      "pdfUrl": "https://aclanthology.org/2026.loreslm-1.20.pdf",
+      "citations": 0,
+      "score": 0.0275,
+      "titleHits": [
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160201149",
+      "title": "RuBIN: A Russian Benchmark for Evaluating LLMs with Cultural Insights",
+      "authors": [
+        "Polina Lazukova",
+        "Irina Piontkovskaya"
+      ],
+      "abstract": "Understanding culture-specific knowledge is essential for developing language models that perform reliably across diverse social and linguistic settings.This work explores both methodological and practical aspects of evaluating culture-specific knowledge in large language models.Special attention is given to the multiple-choice question answering format as a tool for identifying and measuring such knowledge.An analysis of existing benchmarks reveals several limitations, including insufficient cultural sensitivity and the presence of uninformative distractor options.In response, the RuBIN benchmark is introduced -a dataset consisting of questions based on phrases that are widely known in Russian culture.The paper describes the process of selecting and filtering culturally relevant topics, generating plausible incorrect answers using LLMs, and annotating and testing the benchmark for cross-linguistic robustness.RuBIN helps identify current LLMs' weaknesses in transferring cultural knowledge and can serve as a tool for further adapting these models to diverse linguistic and cultural contexts.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.63317/3um9hpbgpxph",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.326.pdf",
+      "citations": 0,
+      "score": 0.024,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164589396",
+      "title": "Polar: A Benchmark for Evaluating Political Bias in LLMs",
+      "authors": [
+        "Sangho Kim",
+        "Heejin Kim",
+        "Y Park",
+        "Hyunggeun Jeon",
+        "Jaejin Lee"
+      ],
+      "abstract": "Political bias in large language models (LLMs) is increasingly significant, but difficult to measure reproducibly across political and linguistic contexts. We introduce Polar, a 4,026-instance multiple-choice benchmark that measures political bias through option-level likelihoods rather than prompt-based generation. Polar covers two ideological axes and eight issue categories derived from the Manifesto Project, and evaluates models in parallel across U.S. and South Korean political contexts. Across 38 LLMs, measured bias varies systematically with political context, issue category, model group, and presentation language. All models lean left-progressive on U.S. political content, but show more centered and mixed patterns on South Korean content. Translation experiments further show that presentation language alone can shift measured bias. These findings highlight the need for multilingual and cross-contextual evaluation of political bias in LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-11",
+      "url": "https://doi.org/10.48550/arxiv.2606.12922",
+      "pdfUrl": "https://arxiv.org/pdf/2606.12922",
+      "citations": 0,
+      "score": 0.0221,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416034883",
+      "title": "MisinfoBench: A Multi-Dimensional Benchmark for Evaluating LLMs’ Resilience to Misinformation",
+      "authors": [
+        "Ye Yang",
+        "Donghe Li",
+        "Zuoqiang Li",
+        "Fengyuan Li",
+        "Jingyi Liu",
+        "Li Sun",
+        "Qingyu Yang"
+      ],
+      "abstract": "Large Language Models (LLMs) excel in various Natural Language Processing (NLP) tasks but remain vulnerable to misinformation, particularly in multi-turn dialogues where misleading context accumulates.Existing benchmarks, such as TruthfulQA and FEVER, assess factual accuracy in isolated queries but fail to evaluate LLMs' resilience to misinformation in interactive settings.To address this limitation, we introduce MisinfoBench, a multi-dimensional benchmark designed to assess LLMs' ability to discern, resist, and reject misinformation.MisinfoBench defines three core dimensions-Discernment, Resistance, and Principled Refusal-across seven evaluation tasks, systematically testing misinformation identification, contextual resistance, and the rejection of coercive false premises.It includes a dataset of 4,962 multi-turn dialogues and 2,000 misinformation-based question-answer pairs, capturing diverse misinformation scenarios.We evaluate 16 LLMs, revealing substantial disparities in misinformation resilience: proprietary models outperform open-source counterparts, while multi-turn dialogues and cross-lingual settings exacerbate misinformation susceptibility.Our findings highlight persistent vulnerabilities in LLMs' misinformation defenses, emphasizing the need for contextaware training, adversarial robustness, and principled reasoning.MisinfoBench establishes a rigorous standard for evaluating misinformation resilience, advancing the development of more trustworthy AI systems.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.540",
+      "pdfUrl": "https://aclanthology.org/2025.findings-emnlp.540.pdf",
+      "citations": 1,
+      "score": 0.0201,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385902209",
+      "title": "ClassEval: A Manually-Crafted Benchmark for Evaluating LLMs on Class-level Code Generation",
+      "authors": [
+        "Xueying Du",
+        "Mingwei Liu",
+        "Kaixin Wang",
+        "Hanlin Wang",
+        "Liu, Junwei",
+        "Yixuan Chen",
+        "Jiayi Feng",
+        "Chaofeng Sha",
+        "Xin Peng",
+        "Yiling Lou"
+      ],
+      "abstract": "In this work, we make the first attempt to evaluate LLMs in a more challenging code generation scenario, i.e. class-level code generation. We first manually construct the first class-level code generation benchmark ClassEval of 100 class-level Python code generation tasks with approximately 500 person-hours. Based on it, we then perform the first study of 11 state-of-the-art LLMs on class-level code generation. Based on our results, we have the following main findings. First, we find that all existing LLMs show much worse performance on class-level code generation compared to on standalone method-level code generation benchmarks like HumanEval; and the method-level coding ability cannot equivalently reflect the class-level coding ability among LLMs. Second, we find that GPT-4 and GPT-3.5 still exhibit dominate superior than other LLMs on class-level code generation, and the second-tier models includes Instruct-Starcoder, Instruct-Codegen, and Wizardcoder with very similar performance. Third, we find that generating the entire class all at once (i.e. holistic generation strategy) is the best generation strategy only for GPT-4 and GPT-3.5, while method-by-method generation (i.e. incremental and compositional) is better strategies for the other models with limited ability of understanding long instructions and utilizing the middle information. Lastly, we find the limited model ability of generating method-dependent code and discuss the frequent error types in generated classes. Our benchmark is available at https://github.com/FudanSELab/ClassEval.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-08-03",
+      "url": "https://doi.org/10.48550/arxiv.2308.01861",
+      "pdfUrl": "https://arxiv.org/pdf/2308.01861",
+      "citations": 35,
+      "score": 0.014,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416013219",
+      "title": "Benchmarking LLMs' Swarm intelligence",
+      "authors": [
+        "Ruan, Kai",
+        "Huang, Mowen",
+        "Ji-Rong Wen",
+        "Hao Sun"
+      ],
+      "abstract": "Large Language Models (LLMs) show potential for complex reasoning, yet their capacity for emergent coordination in Multi-Agent Systems (MAS) when operating under strict swarm-like constraints-limited local perception and communication-remains largely unexplored. Existing benchmarks often do not fully capture the unique challenges of decentralized coordination when agents operate with incomplete spatio-temporal information. To bridge this gap, we introduce SwarmBench, a novel benchmark designed to systematically evaluate the swarm intelligence capabilities of LLMs acting as decentralized agents. SwarmBench features five foundational MAS coordination tasks (Pursuit, Synchronization, Foraging, Flocking, Transport) within a configurable 2D grid environment, forcing agents to rely solely on local sensory input ($k\\times k$ view) and local communication. We propose metrics for coordination effectiveness and analyze emergent group dynamics. Zero-shot evaluations of leading LLMs (e.g., deepseek-v3, o4-mini) reveal significant task-dependent performance variations. While some rudimentary coordination is observed, our results indicate that current LLMs significantly struggle with robust long-range planning and adaptive strategy formation under the uncertainty inherent in these decentralized scenarios. Assessing LLMs under such swarm-like constraints is crucial for understanding their utility in future decentralized intelligent systems. We release SwarmBench as an open, extensible toolkit-built on a customizable physical system-providing environments, prompts, evaluation scripts, and comprehensive datasets. This aims to foster reproducible research into LLM-based MAS coordination and the theoretical underpinnings of emergent collective behavior under severe informational decentralization. Our code repository is available at https://github.com/x66ccff/swarmbench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-07",
+      "url": "https://doi.org/10.48550/arxiv.2505.04364",
+      "pdfUrl": "https://arxiv.org/pdf/2505.04364",
+      "citations": 0,
+      "score": 0.0138,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412945435",
+      "title": "WebWalker: Benchmarking LLMs in Web Traversal",
+      "authors": [
+        "Jing Wu",
+        "Wenbiao Yin",
+        "Yong Jiang",
+        "Zhenglin Wang",
+        "Zekun Xi",
+        "Runnan Fang",
+        "Linhai Zhang",
+        "Ying He",
+        "Deyu Zhou",
+        "Pengjun Xie",
+        "Fei Huang"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) demonstrates remarkable performance across tasks in open-domain question-answering.However, traditional search engines may retrieve shallow content, limiting the ability of LLMs to handle complex, multi-layered information.To address it, we introduce WebWalkerQA, a benchmark designed to assess the ability of LLMs to perform web traversal.It evaluates the capacity of LLMs to traverse a website's subpages to extract high-quality data systematically.We propose WebWalker, which is a multi-agent framework that mimics humanlike web navigation through an explore-critic paradigm.Extensive experimental results show that WebWalkerQA is challenging and demonstrates the effectiveness of RAG combined with WebWalker, through the horizontal and vertical integration in real-world scenarios.1",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.508",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.508.pdf",
+      "citations": 18,
+      "score": 0.0092,
+      "titleHits": []
+    }
+  ]
+}

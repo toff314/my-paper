@@ -1,0 +1,463 @@
+{
+  "query": "ensemble aggregation error bound decomposition",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4410536703",
+      "title": "The Effect of Ensemble Size on the Mean Squared Error and Spread–Error Relationship",
+      "authors": [
+        "Arlan Dirkson",
+        "Mark Buehner"
+      ],
+      "abstract": "Abstract Most ensemble verification diagnostics are sensitive to ensemble size, complicating the evaluation of a system’s underlying quality and the comparison of different ensemble systems. This study examines how the mean squared error (MSE) of the ensemble mean, and the spread–error relationship used to evaluate ensemble consistency, vary as a function of ensemble size. As the MSE of the ensemble mean (“error” in spread–error) is affected by ensemble size, but the average sample ensemble variance (“spread” in spread–error) is not, these effects must be removed from the MSE for a robust assessment of ensemble consistency. Although the dependence of these diagnostics on ensemble size has been sparsely addressed over several decades, gaps remain concerning the assumptions necessary for quantification. Evidence also suggests these effects are not widely known or fully understood. The impact of ensemble size is examined by assuming exchangeability between ensemble members, allowing us to derive the MSE and spread–error relationship (expressed as a difference) that would be obtained with an infinite-sized ensemble. Ensemble-size effects are removed from both scores by subtracting the average ensemble variance divided by the ensemble size. The unbiased MSE can be used to estimate the error reduction achievable by increasing ensemble size and allows for an “apples-to-apples” comparison of forecast error across systems. The unbiased spread–error relationship eliminates the effects of ensemble size on the original diagnostic, which, when ignored, make ensembles appear too underdispersive.",
+      "venue": "Monthly Weather Review",
+      "publishedAt": "2025-05-20",
+      "url": "https://doi.org/10.1175/mwr-d-24-0189.1",
+      "pdfUrl": "https://journals.ametsoc.org/downloadpdf/view/journals/mwre/aop/MWR-D-24-0189.1/MWR-D-24-0189.1.pdf",
+      "citations": 5,
+      "score": 0.2503,
+      "titleHits": [
+        "ensemble",
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2507792507",
+      "title": "Evaluation and error apportionment of an ensemble of atmospheric chemistry transport modeling systems: multivariable temporal and spatial breakdown",
+      "authors": [
+        "Efisio Solazzo",
+        "Roberto Bianconi",
+        "Christian Hogrefe",
+        "Gabriele Curci",
+        "Paolo Tuccella",
+        "Ummugulsum Alyuz-Ozdemir",
+        "Alessandra Balzarini",
+        "Rocío Baró",
+        "Roberto Bellasio",
+        "Johannes Bieser",
+        "Jørgen Gustava Brandt",
+        "Jesper Heile Christensen",
+        "Augustin Colette",
+        "Xavier Francis",
+        "Andrea Fraser",
+        "Marta G. Vivanco",
+        "Pedro Jiménez‐Guerrero",
+        "Ulaş İm",
+        "Astrid Manders",
+        "Uarporn Nopmongcol",
+        "Nutthida Kitwiroon",
+        "Guido Pirovano",
+        "Luca Pozzoli",
+        "Marje Prank",
+        "Ranjeet S. Sokhi",
+        "Alper Ünal",
+        "Greg Yarwood",
+        "Stefano Galmarini"
+      ],
+      "abstract": "Abstract. Through the comparison of several regional-scale chemistry transport modelling systems that simulate meteorology and air quality over the European and American continents, this study aims at i) apportioning the error to the responsible processes using time-scale analysis, ii) helping to detect causes of models error, and iii) identifying the processes and scales most urgently requiring dedicated investigations. The analysis is conducted within the framework of the third phase of the Air Quality Model Evaluation International Initiative (AQMEII) and tackles model performance gauging through measurement-to-model comparison, error decomposition and time series analysis of the models biases for several fields (ozone, CO, SO2, NO, NO2, PM10, PM2.5, wind speed, and temperature). The operational metrics (magnitude of the error, sign of the bias, associativity) provide an overall sense of model strengths and deficiencies, while apportioning the error to its constituent parts (bias, variance and covariance) can help to assess the nature and quality of the error. Each of the error components is analysed independently and apportioned to specific processes based on the corresponding timescale (long scale, synoptic, diurnal, and intra-day) using the error apportionment technique devised in the former phases of AQMEII. The application of the error apportionment method to the AQMEII Phase 3 simulations provides several key insights. In addition to reaffirming the strong impact of model inputs (emissions and boundary conditions) and poor representation of the stable boundary layer on model bias, results also highlighted the high inter-dependencies among meteorological and chemical variables, as well as among their errors. This indicates that the evaluation of air quality model performance for individual pollutants needs to be supported by complementary analysis of meteorological fields and chemical precursors to provide results that are more insightful from a model development perspective. The error embedded in the emissions is dominant for primary species (CO, PM, NO) and largely outweighs the error from any other source. The uncertainty in meteorological fields is most relevant to ozone. Some further aspects emerged whose interpretation requires additional consideration, such as, among others, the uniformity of the synoptic error being region and model-independent, observed for several pollutants; the source of unexplained variance for the diurnal component; and the type of error caused by deposition and at which scale.",
+      "venue": "Atmospheric chemistry and physics",
+      "publishedAt": "2017-02-28",
+      "url": "https://doi.org/10.5194/acp-17-3001-2017",
+      "pdfUrl": "https://www.atmos-chem-phys.net/17/3001/2017/acp-17-3001-2017.pdf",
+      "citations": 81,
+      "score": 0.21,
+      "titleHits": [
+        "ensemble",
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404652568",
+      "title": "Distributional regression: CRPS-error bounds for model fitting, model selection and convex aggregation",
+      "authors": [
+        "Clément Dombry",
+        "Ahmed Zaoui"
+      ],
+      "abstract": "Distributional regression aims at estimating the conditional distribution of a targetvariable given explanatory co-variates. It is a crucial tool for forecasting whena precise uncertainty quantification is required. A popular methodology consistsin fitting a parametric model via empirical risk minimization where the risk ismeasured by the Continuous Rank Probability Score (CRPS). For independentand identically distributed observations, we provide a concentration result for theestimation error and an upper bound for its expectation. Furthermore, we considermodel selection performed by minimization of the validation error and provide aconcentration bound for the regret. A similar result is proved for convex aggregationof models. Finally, we show that our results may be applied to various models suchas Ensemble Model Output Statistics (EMOS), distributional regression networks,distributional nearest neighbors or distributional random forests and we illustrateour findings on two data sets (QSAR aquatic toxicity and Airfoil self-noise).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-21",
+      "url": "https://doi.org/10.48550/arxiv.2411.13974",
+      "pdfUrl": "https://arxiv.org/pdf/2411.13974",
+      "citations": 0,
+      "score": 0.1688,
+      "titleHits": [
+        "aggregation",
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2604868979",
+      "title": "Generalized Ambiguity Decompositions for Classification with Applications in Active Learning and Unsupervised Ensemble Pruning",
+      "authors": [
+        "Zhengshen Jiang",
+        "Hongzhi Liu",
+        "Bin Fu",
+        "Zhonghai Wu"
+      ],
+      "abstract": "Error decomposition analysis is a key problem for ensemble learning. Two commonly used error decomposition schemes, the classic Ambiguity Decomposition and Bias-Variance-Covariance decomposition, are only suitable for regression tasks with square loss. We generalized the classic Ambiguity Decomposition from regression problems with square loss to classification problems with any loss functions that are twice differentiable, including the logistic loss in Logistic Regression, the exponential loss in Boosting methods, and the 0-1 loss in many other classification tasks. We further proved several important properties of the Ambiguity term, armed with which the Ambiguity terms of logistic loss, exponential loss and 0-1 loss can be explicitly computed and optimized. We further discussed the relationship between margin theory, \"good'' and \"bad'' diversity theory and our theoretical results, and provided some new insights for ensemble learning. We demonstrated the applications of our theoretical results in active learning and unsupervised ensemble pruning, and the experimental results confirmed the effectiveness of our methods.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2017-02-13",
+      "url": "https://doi.org/10.1609/aaai.v31i1.10834",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.1487,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7124290505",
+      "title": "Multi-Teacher Ensemble Distillation: A Mathematical Framework for Probability-Domain Knowledge Aggregation",
+      "authors": [
+        "Aaron Flouro",
+        "Shawn P. Chadwick"
+      ],
+      "abstract": "Building on the probability-domain distillation framework of Sparse-KD, we develop an axiomatic, operator-theoretic framework for multi-teacher ensemble knowledge distillation. Rather than prescribing a specific aggregation formula, we define five core axioms governing valid knowledge aggregation operators, encompassing convexity, positivity, continuity, weight monotonicity, and temperature coherence. We prove the existence and non-uniqueness of operator families satisfying these axioms, establishing that multiple distinct aggregation mechanisms conform to the same foundational principles. Within this framework, we establish operator-agnostic guarantees showing that multi-teacher aggregation reduces both stochastic variance and systematic supervisory bias under heterogeneous teachers, while providing Jensen-type bounds, log-loss guarantees, and safety attenuation properties. For aggregation operators linear in teacher weights, we further establish classical ensemble variance-reduction results under standard independence assumptions, with extensions to correlated-error regimes. The framework provides theoretical grounding for multi-teacher distillation from diverse frontier models while admitting multiple valid implementation strategies.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-14",
+      "url": "https://doi.org/10.48550/arxiv.2601.09165",
+      "pdfUrl": "https://arxiv.org/pdf/2601.09165",
+      "citations": 0,
+      "score": 0.1146,
+      "titleHits": [
+        "ensemble",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414920967",
+      "title": "Adaptive Ensemble Aggregation for Actor-Critics",
+      "authors": [
+        "Nicklas Werge",
+        "Yi-Shan Wu",
+        "Haussmann, Manuel",
+        "Bahareh Tasdighi",
+        "Melih Kandemir"
+      ],
+      "abstract": "Ensembles are ubiquitous in off-policy actor-critic learning, yet their efficacy depends critically on how they are aggregated. Current methods typically rely on static rules or task-specific hyperparameters to balance overestimation bias and variance, leaving the challenge of a truly adaptive approach open. We introduce Adaptive Ensemble Aggregation (AEA), an algorithm that dynamically constructs ensemble-based targets for both critic and actor updates directly from training dynamics. We prove that AEA converges to a unique equilibrium where the aggregation parameter minimizes value estimation error within a defined stability region. Theoretically, we establish that AEA achieves a shrinkage property where the estimation bias vanishes as the total ensemble size grows. Unlike subset-based methods like REDQ, which hit an information bottleneck determined by a fixed variance floor regardless of the ensemble size, AEA exploits the full ensemble to achieve optimal variance reduction-scaling inversely with the total number of models-and maximal Fisher information. Furthermore, we provide a formal guarantee for monotonic policy improvement under this adaptive regime. Extensive evaluations on various continuous control tasks demonstrate that AEA outperforms, on the majority of tasks, state-of-the-art baselines, providing a robust and self-calibrating framework for ensemble-based reinforcement learning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-07-31",
+      "url": "https://doi.org/10.48550/arxiv.2507.23501",
+      "pdfUrl": "https://arxiv.org/pdf/2507.23501",
+      "citations": 0,
+      "score": 0.0997,
+      "titleHits": [
+        "ensemble",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3023265437",
+      "title": "Deep Neural Network Ensembles Against Deception: Ensemble Diversity, Accuracy and Robustness",
+      "authors": [
+        "Ling Liu",
+        "Wenqi Wei",
+        "Ka-Ho Chow",
+        "Margaret L. Loper",
+        "Emre Gürsoy",
+        "Stacey Truex",
+        "Yanzhao Wu"
+      ],
+      "abstract": "Ensemble learning is a methodology that integrates multiple DNN learners for improving prediction performance of individual learners. Diversity is greater when the errors of the ensemble prediction is more uniformly distributed. Greater diversity is highly correlated with the increase in ensemble accuracy. Another attractive property of diversity optimized ensemble learning is its robustness against deception: an adversarial perturbation attack can mislead one DNN model to misclassify but may not fool other ensemble DNN members consistently. In this paper we first give an overview of the concept of ensemble diversity and examine the three types of ensemble diversity in the context of DNN classifiers. We then describe a set of ensemble diversity measures, a suite of algorithms for creating diversity ensembles and for performing ensemble consensus (voted or learned) for generating high accuracy ensemble output by strategically combining outputs of individual members. This paper concludes with a discussion on a set of open issues in quantifying ensemble diversity for robust deep learning.",
+      "venue": "IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)",
+      "publishedAt": "2019-11-01",
+      "url": "https://doi.org/10.1109/mass.2019.00040",
+      "pdfUrl": "",
+      "citations": 73,
+      "score": 0.0754,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1980526554",
+      "title": "Complexities of convex combinations and bounding the generalization error in classification",
+      "authors": [
+        "Vladimir I. Koltchinskii",
+        "Dmitry Panchenko"
+      ],
+      "abstract": "We introduce and study several measures of complexity of functions from the convex hull of a given base class. These complexity measures take into account the sparsity of the weights of a convex combination as well as certain clustering properties of the base functions involved in it. We prove new upper confidence bounds on the generalization error of ensemble (voting) classification algorithms that utilize the new complexity measures along with the empirical distributions of classification margins, providing a better explanation of generalization performance of large margin classification methods.",
+      "venue": "The Annals of Statistics",
+      "publishedAt": "2005-08-01",
+      "url": "https://doi.org/10.1214/009053605000000228",
+      "pdfUrl": "https://projecteuclid.org/journals/annals-of-statistics/volume-33/issue-4/Complexities-of-convex-combinations-and-bounding-the-generalization-error-in/10.1214/009053605000000228.pdf",
+      "citations": 49,
+      "score": 0.0754,
+      "titleHits": [
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4388650952",
+      "title": "Aggregation Weighting of Federated Learning via Generalization Bound Estimation",
+      "authors": [
+        "Mingwei Xu",
+        "Xiaofeng Cao",
+        "Ivor Wai-Hung Tsang",
+        "James Tin-Yau Kwok"
+      ],
+      "abstract": "Federated Learning (FL) typically aggregates client model parameters using a weighting approach determined by sample proportions. However, this naive weighting method may lead to unfairness and degradation in model performance due to statistical heterogeneity and the inclusion of noisy data among clients. Theoretically, distributional robustness analysis has shown that the generalization performance of a learning model with respect to any shifted distribution is bounded. This motivates us to reconsider the weighting approach in federated learning. In this paper, we replace the aforementioned weighting method with a new strategy that considers the generalization bounds of each local model. Specifically, we estimate the upper and lower bounds of the second-order origin moment of the shifted distribution for the current local model, and then use these bounds disagreements as the aggregation proportions for weightings in each communication round. Experiments demonstrate that the proposed weighting strategy significantly improves the performance of several representative FL algorithms on benchmark datasets.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-11-10",
+      "url": "https://doi.org/10.48550/arxiv.2311.05936",
+      "pdfUrl": "https://arxiv.org/pdf/2311.05936",
+      "citations": 0,
+      "score": 0.073,
+      "titleHits": [
+        "aggregation",
+        "bound"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2146504107",
+      "title": "Synthesis of optimal ensemble controls for linear systems using the singular value decomposition",
+      "authors": [
+        "Anatoly V. Zlotnik",
+        "Jr-Shin Li"
+      ],
+      "abstract": "An emerging and challenging area in mathematical control theory called Ensemble Control encompasses a class of problems that involves the guidance of an uncountably infinite collection of structurally identical dynamical systems, which are indexed by a parameter set, by applying the same open-loop control. The subject originates from the study of complex spin dynamics in Nuclear Magnetic Resonance (NMR) spectroscopy and imaging (MRI). A fundamental question concerns ensemble controllability, which determines the existence of controls that transfer the system between desired initial and target states. For ensembles of finite-dimensional time-varying linear systems, the necessary and sufficient controllability conditions and analytical optimal control laws have been shown to depend on the singular system of the operator characterizing the system dynamics. Because analytical solutions are available only in the simplest cases, there is a need to develop numerical methods for synthesizing these controls. We introduce a direct, accurate, and computationally efficient algorithm based on the singular value decomposition (SVD) that approximates ensemble controls of minimum norm for such systems. This method enables the application of ensemble control to engineering problems involving complex, time-varying, and high-dimensional linear dynamic systems.",
+      "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+      "publishedAt": "2012-06-01",
+      "url": "https://doi.org/10.1109/acc.2012.6315297",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.0688,
+      "titleHits": [
+        "ensemble",
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3089489220",
+      "title": "Electricity Price Forecasting Based on Self-Adaptive Decomposition and Heterogeneous Ensemble Learning",
+      "authors": [
+        "Matheus Henrique Dal Molin Ribeiro",
+        "Stéfano Frizzo Stefenon",
+        "José Donizetti de Lima",
+        "Ademir Nied",
+        "Viviana Cocco Mariani",
+        "Leandro dos Santos Coelho"
+      ],
+      "abstract": "Electricity price forecasting plays a vital role in the financial markets. This paper proposes a self-adaptive, decomposed, heterogeneous, and ensemble learning model for short-term electricity price forecasting one, two, and three-months-ahead in the Brazilian market. Exogenous variables, such as supply, lagged prices and demand are considered as inputs signals of the forecasting model. Firstly, the coyote optimization algorithm is adopted to tune the hyperparameters of complementary ensemble empirical mode decomposition in the pre-processing phase. Next, three machine learning models, including extreme learning machine, gradient boosting machine, and support vector regression models, as well as Gaussian process, are designed with the intent of handling the components obtained through the signal decomposition approach with focus on time series forecasting. The individual forecasting models are directly integrated in order to obtain the final forecasting prices one to three-months-ahead. In this case, a grid of forecasting models is obtained. The best forecasting model is the one that has better generalization out-of-sample. The empirical results show the efficiency of the proposed model. Additionally, it can achieve forecasting errors lower than 4.2% in terms of symmetric mean absolute percentage error. The ranking of importance of the variables, from the smallest to the largest is, lagged prices, demand, and supply. This paper provided useful insights for multi-step-ahead forecasting in the electrical market, once the proposed model can enhance forecasting accuracy and stability.",
+      "venue": "Energies",
+      "publishedAt": "2020-10-05",
+      "url": "https://doi.org/10.3390/en13195190",
+      "pdfUrl": "https://www.mdpi.com/1996-1073/13/19/5190/pdf?version=1603177363",
+      "citations": 85,
+      "score": 0.0604,
+      "titleHits": [
+        "ensemble",
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3149839747",
+      "title": "Ensemble deep learning: A review",
+      "authors": [
+        "M. A. Ganaie",
+        "Minghui Hu",
+        "A. K. Malik",
+        "M. Tanveer",
+        "Ponnuthurai Nagaratnam Suganthan"
+      ],
+      "abstract": "",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "publishedAt": "2022-07-30",
+      "url": "https://doi.org/10.1016/j.engappai.2022.105151",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S095219762200269X",
+      "citations": 2176,
+      "score": 0.0579,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4319332956",
+      "title": "Dispersed surface Ru ensembles on MgO(111) for catalytic ammonia decomposition",
+      "authors": [
+        "Huihuang Fang",
+        "Simson Wu",
+        "Tuğçe Ayvalı",
+        "Jianwei Zheng",
+        "Joshua P. Fellowes",
+        "Ping-Luen Ho",
+        "Kwan Chee Leung",
+        "Alexander I. Large",
+        "Georg Held",
+        "Ryuichi Kato",
+        "Kazu Suenaga",
+        "Yves Ira A. Reyes",
+        "Ho Viet Thang",
+        "Hsin‐Yi Tiffany Chen",
+        "Shik Chi Edman Tsang"
+      ],
+      "abstract": "Abstract Ammonia is regarded as an energy vector for hydrogen storage, transport and utilization, which links to usage of renewable energies. However, efficient catalysts for ammonia decomposition and their underlying mechanism yet remain obscure. Here we report that atomically-dispersed Ru atoms on MgO support on its polar (111) facets {denoted as MgO(111)} show the highest rate of ammonia decomposition, as far as we are aware, than all catalysts reported in literature due to the strong metal-support interaction and efficient surface coupling reaction. We have carefully investigated the loading effect of Ru from atomic form to cluster/nanoparticle on MgO(111). Progressive increase of surface Ru concentration, correlated with increase in specific activity per metal site, clearly indicates synergistic metal sites in close proximity, akin to those bimetallic N 2 complexes in solution are required for the stepwise dehydrogenation of ammonia to N 2 /H 2 , as also supported by DFT modelling. Whereas, beyond surface doping, the specific activity drops substantially upon the formation of Ru cluster/nanoparticle, which challenges the classical view of allegorically higher activity of coordinated Ru atoms in cluster form (B 5 sites) than isolated sites.",
+      "venue": "Nature Communications",
+      "publishedAt": "2023-02-06",
+      "url": "https://doi.org/10.1038/s41467-023-36339-w",
+      "pdfUrl": "https://www.nature.com/articles/s41467-023-36339-w.pdf",
+      "citations": 302,
+      "score": 0.044,
+      "titleHits": [
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393158972",
+      "title": "Trash to Treasure: Low-Light Object Detection via Decomposition-and-Aggregation",
+      "authors": [
+        "Xiaohan Cui",
+        "Long Ma",
+        "Tengyu Ma",
+        "Jinyuan Liu",
+        "Xin Fan",
+        "Risheng Liu"
+      ],
+      "abstract": "Object detection in low-light scenarios has attracted much attention in the past few years. A mainstream and representative scheme introduces enhancers as the pre-processing for regular detectors. However, because of the disparity in task objectives between the enhancer and detector, this paradigm cannot shine at its best ability. In this work, we try to arouse the potential of enhancer + detector. Different from existing works, we extend the illumination-based enhancers (our newly designed or existing) as a scene decomposition module, whose removed illumination is exploited as the auxiliary in the detector for extracting detection-friendly features. A semantic aggregation module is further established for integrating multi-scale scene-related semantic information in the context space. Actually, our built scheme successfully transforms the \"trash\" (i.e., the ignored illumination in the detector) into the \"treasure\" for the detector. Plenty of experiments are conducted to reveal our superiority against other state-of-the-art methods. The code will be public if it is accepted.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2024-03-24",
+      "url": "https://doi.org/10.1609/aaai.v38i2.27906",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/27906/27834",
+      "citations": 31,
+      "score": 0.0386,
+      "titleHits": [
+        "aggregation",
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221547475",
+      "title": "Exploring the Boundaries of Multi-Agent Ensembles: An Evaluation of Aggregation Operators (working paper, draft v8)",
+      "authors": [
+        "Aziz Latipov"
+      ],
+      "abstract": "Working paper, draft v8 (12 October 2026), assembling the author's ten technical notes on language-model ensembles into one evaluation. For every aggregation operator (plurality voting, repeated sampling of one model, multi-round debate, synthesis, selection and certification by judges, routing by an orchestrator, decomposition into subtasks) the paper reports how much of the distance between the best single member and the oracle (the share of problems at least one member solves) the operator collects, and under which conditions. Data: a text corpus of 733 problems answered by seven models from five vendors with every jointly failed problem re-audited; the same corpus with the frontier models removed (a pre-registered debate, synthesis and judge run); 9,600 public debate traces; the SWE-bench Verified leaderboard matrix of 175 agent submissions, at the top and in mid-ranked accuracy bands; two public leaderboard matrices; released tau-bench and OS-Harm logs; and a cost-matched study of one model's draws. Findings: operators that only rearrange answers already produced collect nothing, whether the room above the best member is 2 points or 32, because the members fail on the same hard problems; a one-factor model of shared item difficulty reproduces their joint failures and their votes, and the independent Condorcet model over-predicts the vote by up to 27 points. Operators that add computation collect a few points under named conditions: repeated sampling where a single draw is below 0.9 at about ten times one answer's tokens; debate where the members' errors are unshared, at a loss of coverage; a judge panel whose sign against the best member depends on the tie rule. The one large prize nobody collects is the oracle on agent tasks, 10 to 32 points above the best submission, which a selector with an external verifier might reach. Not peer reviewed. Files: the paper (PDF and HTML, 15 sections, 20 tables, 87 references) and the landing page. Live page: https://alatip.github.io/paper-draft-aggregation-operators/",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-12",
+      "url": "https://doi.org/10.5281/zenodo.23311675",
+      "pdfUrl": "https://zenodo.org/records/23311676/files/exploring-the-boundaries-v8.pdf",
+      "citations": 0,
+      "score": 0.0346,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402724522",
+      "title": "Ensemble everything everywhere: Multi-scale aggregation for adversarial robustness",
+      "authors": [
+        "Stanislav Fort",
+        "Balaji Lakshminarayanan"
+      ],
+      "abstract": "Adversarial examples pose a significant challenge to the robustness, reliability and alignment of deep neural networks. We propose a novel, easy-to-use approach to achieving high-quality representations that lead to adversarial robustness through the use of multi-resolution input representations and dynamic self-ensembling of intermediate layer predictions. We demonstrate that intermediate layer predictions exhibit inherent robustness to adversarial attacks crafted to fool the full classifier, and propose a robust aggregation mechanism based on Vickrey auction that we call \\textit{CrossMax} to dynamically ensemble them. By combining multi-resolution inputs and robust ensembling, we achieve significant adversarial robustness on CIFAR-10 and CIFAR-100 datasets without any adversarial training or extra data, reaching an adversarial accuracy of $\\approx$72% (CIFAR-10) and $\\approx$48% (CIFAR-100) on the RobustBench AutoAttack suite ($L_\\infty=8/255)$ with a finetuned ImageNet-pretrained ResNet152. This represents a result comparable with the top three models on CIFAR-10 and a +5 % gain compared to the best current dedicated approach on CIFAR-100. Adding simple adversarial training on top, we get $\\approx$78% on CIFAR-10 and $\\approx$51% on CIFAR-100, improving SOTA by 5 % and 9 % respectively and seeing greater gains on the harder dataset. We validate our approach through extensive experiments and provide insights into the interplay between adversarial robustness, and the hierarchical nature of deep representations. We show that simple gradient-based attacks against our model lead to human-interpretable images of the target classes as well as interpretable image changes. As a byproduct, using our multi-resolution prior, we turn pre-trained classifiers and CLIP models into controllable image generators and develop successful transferable attacks on large vision language models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-08-08",
+      "url": "https://doi.org/10.48550/arxiv.2408.05446",
+      "pdfUrl": "https://arxiv.org/pdf/2408.05446",
+      "citations": 1,
+      "score": 0.0327,
+      "titleHits": [
+        "ensemble",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2982084047",
+      "title": "Multi-layer intrusion detection system with ExtraTrees feature selection, extreme learning machine ensemble, and softmax aggregation",
+      "authors": [
+        "Jivitesh Sharma",
+        "Charul Giri",
+        "Ole‐Christoffer Granmo",
+        "Morten Goodwin"
+      ],
+      "abstract": "Abstract Recent advances in intrusion detection systems based on machine learning have indeed outperformed other techniques, but struggle with detecting multiple classes of attacks with high accuracy. We propose a method that works in three stages. First, the ExtraTrees classifier is used to select relevant features for each type of attack individually for each (ELM). Then, an ensemble of ELMs is used to detect each type of attack separately. Finally, the results of all ELMs are combined using a softmax layer to refine the results and increase the accuracy further. The intuition behind our system is that multi-class classification is quite difficult compared to binary classification. So, we divide the multi-class problem into multiple binary classifications. We test our method on the UNSW and KDDcup99 datasets. The results clearly show that our proposed method is able to outperform all the other methods, with a high margin. Our system is able to achieve 98.24% and 99.76% accuracy for multi-class classification on the UNSW and KDDcup99 datasets, respectively. Additionally, we use the weighted extreme learning machine to alleviate the problem of imbalance in classification of attacks, which further boosts performance. Lastly, we implement the ensemble of ELMs in parallel using GPUs to perform intrusion detection in real time.",
+      "venue": "EURASIP Journal on Information Security",
+      "publishedAt": "2019-10-22",
+      "url": "https://doi.org/10.1186/s13635-019-0098-y",
+      "pdfUrl": "https://jis-eurasipjournals.springeropen.com/track/pdf/10.1186/s13635-019-0098-y",
+      "citations": 85,
+      "score": 0.0326,
+      "titleHits": [
+        "ensemble",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2618037462",
+      "title": "Optimization of Tree Ensembles",
+      "authors": [
+        "Velibor V. Mišić"
+      ],
+      "abstract": "From Tree Ensemble Models to Decisions",
+      "venue": "Operations Research",
+      "publishedAt": "2020-07-07",
+      "url": "https://doi.org/10.1287/opre.2019.1928",
+      "pdfUrl": "",
+      "citations": 94,
+      "score": 0.0318,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222367158",
+      "title": "A decomposition-assisted deep ensemble framework for interpretable total nitrogen forecasting across multiple reservoir systems",
+      "authors": [
+        "Guoqing Zhao"
+      ],
+      "abstract": "",
+      "venue": "Cronfa (Swansea University)",
+      "publishedAt": "2026-01-01",
+      "url": "https://cronfa.swan.ac.uk/Record/cronfa72947",
+      "pdfUrl": "https://cronfa.swan.ac.uk/Record/cronfa72947/Download/72947__37859__2c48badd889a49399c89df5a02314d5f.pdf",
+      "citations": 0,
+      "score": 0.0285,
+      "titleHits": [
+        "ensemble",
+        "decomposition"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4312508780",
+      "title": "An Ordered Aggregation-Based Ensemble Selection Method of Lightweight Deep Neural Networks With Random Initialization",
+      "authors": [
+        "Lin He",
+        "Lijun Peng",
+        "Lile He"
+      ],
+      "abstract": "Due to the popularity of 5G connectivity and The Internet of Things sensors, deep learning algorithms are being extended to edge devices. Compared with AI(Artificial Intelligence) cloud platforms, the deployment of deep neural networks on edge devices must focus on low power consumption, low latency, stability and reliability. In recent years, the development of lightweight deep neural network architecture has provided a basis for the deployment of deep neural networks on edge devices. However, the shortcomings of deep neural networks, such as overconfidence, vulnerability to adversarial attack, and easy over fitting when samples are insufficient, still limit their applications in many fields. One of the ways to compensate for these defects is to use deep ensemble. An ordered aggregation-based ensemble selection algorithm is proposed, which uses soft-margin as the importance assessment metric to take full advantage of the diversity and complementarity of lightweight deep neural networks obtained from different initialization training, so as to improve the overall performance of multiple edge devices. The experimental results show that this algorithm has a significant improvement in generalization performance compared with random ensemble and ordered aggregation algorithms based on accuracy or diversity, and provides a new complementary idea for the deployment of lightweight deep neural networks on edge devices.",
+      "venue": "IEEE Access",
+      "publishedAt": "2022-01-01",
+      "url": "https://doi.org/10.1109/access.2022.3220666",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09941073.pdf",
+      "citations": 0,
+      "score": 0.0263,
+      "titleHits": [
+        "ensemble",
+        "aggregation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "chunk_id": 35,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p12_t24",
+      "type": "paragraph",
+      "text": "A different approach is to use the different proposals from leaders hand, can have better performance in the honest case, but it may to jointly construct the final block. For example, the final block lose its advantages under incentive attacks (such as timing games). may consist of all transactions that are present in sufficiently many Tradeoffs of this form exist for e.g., censorship-resistance [1, 13]. individual proposals. Such a design is commonly seen in so-called An interesting open direction is to design consensus protocols asynchronous “leaderless” protocols [8, 19, 28]. that balance both cooperation and competition between parties.",
+      "zh": "另一种方法是利用来自领导者的不同提议来共同构建最终区块。例如，最终区块可以由出现在足够多的单个提议中的所有交易组成。这样的设计常见于所谓的异步「无领导者」协议 [8, 19, 28] 中。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p12_t25",
+      "type": "paragraph",
+      "text": "Transaction fee mechanism (TFM) design for such protocols, i.e., This would allow for appropriately navigating tradeoffs between dividing fee revenue between different proposers, (c.f., [18, 37]) performance and incentive-compatibility.",
+      "zh": "针对此类协议的交易费机制（TFM）设计，即在不同的提议者之间分配费收入（参见 [18, 37]），"
+    },
+    {
+      "id": "p12_t26",
+      "type": "paragraph",
+      "text": "is an interesting recent direction; in our responsiveness context",
+      "zh": "是最近一个有趣的方向；在我们的响应性语境中，"
+    },
+    {
+      "id": "p12_t27",
+      "type": "heading",
+      "level": 2,
+      "text": "Conclusion",
+      "zh": "结论"
+    },
+    {
+      "id": "p12_t28",
+      "type": "paragraph",
+      "text": "however, since we can burn all observable fee revenue, this is less relevant than the MEV received. Unfortunately, it is unclear within We presented a framework for designing responsive mechanisms to",
+      "zh": "然而，由于我们可以销毁所有可观察的费收入，这一点不如收到的 MEV 重要。不幸的是，在先前的作品中，尚不清楚不可观察的 MEV 如何被分配。我们提出了一个现实的形式化作为我们分析的基础。我们提出了一个设计响应式机制的框架，用于激励共识协议的响应性并遏制时机博弈。对于单领导者协议，我们证明了此类响应式机制所需预算的一个一般下界，并给出了若干不同场景下的显式构造。"
+    },
+    {
+      "id": "p12_t29",
+      "type": "paragraph",
+      "text": "prior works how the unobservable MEV gets split. We propose one incentivize responsiveness in consensus protocols and deter timrealistic formulation that we use as basis for our analysis. ing games. For single-leader protocols, we showed a general lower Dividing MEV revenue in joint-proposal protocols. Consider bound on the budget required for such responsive mechanisms, and a model as follows: as before, each leader 𝑖chooses a delay Δ𝑖, and _2025/2136explicit constructions for a number of different settings. We then gets assigned a timestamp Δ𝑖+ (𝜓𝑖∼Ψ) that takes network latency investigated multi-leader designs to show their fundamental advaninto account. The protocol picks some 𝜅< 𝐾leaders, with the tage in incentivizing responsiveness through leader competition.",
+      "zh": "联合提议协议中的 MEV 分配。考虑如下模型：与之前一样，每位领导者 𝑖 选择一个延迟 Δ𝑖，并 _2025/2136（文献标记碎片，保留原文）。然后我们研究了多领导者设计，以展示其通过领导者竞争激励响应性的根本优势。被分配一个考虑网络延迟的时间戳 Δ𝑖 + (𝜓𝑖 ∼ Ψ)。协议选取时间戳最低的 𝜅 < 𝐾 位领导者作为「获胜者」共同构建最终区块。"
+    },
+    {
+      "id": "p12_t30",
+      "type": "paragraph",
+      "text": "lowest timestamps, as “winners” to jointly build the final block.",
+      "zh": "（承上：时间戳最低的领导者作为获胜者）"
+    },
+    {
+      "id": "p12_t31",
+      "type": "heading",
+      "level": 2,
+      "text": "References",
+      "zh": "参考文献"
+    },
+    {
+      "id": "p12_t32",
+      "type": "paragraph",
+      "text": "The MEV is distributed (unobservable to the protocol) as follows:",
+      "zh": "MEV 按如下方式分配（对协议不可观察）："
+    },
+    {
+      "id": "p12_t33",
+      "type": "note",
+      "text": "[1] Ittai Abraham, Yuval Efron, and Ling Ren. 2025. The Latency Cost Of Censorship",
+      "zh": "[1] Ittai Abraham, Yuval Efron, and Ling Ren. 2025. The Latency Cost Of Censorship（文献条目，保留原文）"
+    },
+    {
+      "id": "p12_t34",
+      "type": "paragraph",
+      "text": "let 𝜄1, . . . ,𝜄𝜅denote indices of the 𝜅earliest arriving leaders. Then,",
+      "zh": "令 𝜄1, . . . , 𝜄𝜅 表示最早到达的 𝜅 位领导者的下标。于是，"
+    },
+    {
+      "id": "p12_t35",
+      "type": "note",
+      "text": "Resistance. Cryptology ePrint Archive, Paper 2025/2136. https://eprint.iacr.org/",
+      "zh": "Resistance. Cryptology ePrint Archive, Paper 2025/2136. https://eprint.iacr.org/（文献条目，保留原文）"
+    },
+    {
+      "id": "p12_t36",
+      "type": "paragraph",
+      "text": "the earliest leader 𝜄1 gets MEV eM(Δ𝜄1), leader 𝜄2 gets eM(Δ𝜄2) −",
+      "zh": "最早的领导者 𝜄1 获得 MEV eM(Δ𝜄1)，领导者 𝜄2 获得 eM(Δ𝜄2) −"
+    },
+    {
+      "id": "p12_t37",
+      "type": "paragraph",
+      "text": "eM(Δ𝜄1) and so on. In other words, each leader captures any “leftover” MEV up to the time of its proposal. If Δ𝜄2 < Δ𝜄1 but leader 𝜄1 arrives earlier due to network delays, then then 𝜄2 gets no MEV.",
+      "zh": "eM(Δ𝜄1)，依此类推。换言之，每位领导者捕获直到其提议时刻为止的任何「剩余」MEV。若 Δ𝜄2 < Δ𝜄1，但领导者 𝜄1 由于网络延迟更早到达，则 𝜄2 得不到任何 MEV。"
+    },
+    {
+      "id": "p12_t38",
+      "type": "note",
+      "text": "[2] Kaya Alpturer, Kushal Babel, and Aditya Saraf. 2025. Timing Games in Responsive",
+      "zh": "[2] Kaya Alpturer, Kushal Babel, and Aditya Saraf. 2025. Timing Games in Responsive（文献条目，保留原文）"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "answer": "是的，新建的 OSS 存储空间（Bucket）默认是私有读写权限。\n\n根据 OSS 文档，Bucket ACL 的默认值为 private（私有），只有 Bucket 拥有者或被授权用户才能对该 Bucket 内的文件进行读写操作，其他人无法访问。 此外，OSS 控制台在创建 Bucket 时默认开启“阻止公共访问”功能，该安全开关会强制限制只能创建私有权限的 Bucket；如需设置为公共读或公共读写，需先手动关闭“阻止公共访问”。",
+ "references": [],
+ "_provider": "aliyun",
+ "_question": "我们的阿里云账号新建的 OSS 存储空间，默认是私有读写吗？",
+ "_seconds": 45.0,
+ "_biz": null
+}

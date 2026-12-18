@@ -1,0 +1,98 @@
+{
+  "chunk_id": 15,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p6_t18",
+      "type": "paragraph",
+      "text": "condition below:",
+      "zh": "如下条件："
+    },
+    {
+      "id": "p6_t19",
+      "type": "paragraph",
+      "text": "protocols where one block proposal is fully selected. In our general",
+      "zh": "只有一个区块提议被完整选中的协议。在我们的"
+    },
+    {
+      "id": "p6_t20",
+      "type": "paragraph",
+      "text": "𝑡0 + 𝑚0 + R(𝑡0) > 𝑡1 + 𝑚1 + R(𝑡1). multi-leader model in Section 5, we discuss other approaches.",
+      "zh": "𝑡0 + 𝑚0 + R(𝑡0) > 𝑡1 + 𝑚1 + R(𝑡1)。（公式保留原文）。多领导者模型中（第 5 节），我们讨论其他方法。"
+    },
+    {
+      "id": "p6_t21",
+      "type": "paragraph",
+      "text": "Now, define 𝑔(𝑡) = R(𝑡) + 𝑡and rewrite the above inequality as",
+      "zh": "现在定义 𝑔(𝑡) = R(𝑡) + 𝑡，并把上述不等式改写为"
+    },
+    {
+      "id": "p6_t22",
+      "type": "paragraph",
+      "text": "Multi-leader model. Our model extends the basic one from Sec𝑔(𝑡0) > (𝑚1 −𝑚0) + 𝑔(𝑡1). tion 3.2 to support multiple leaders; we only detail the changes here.",
+      "zh": "多领导者模型。我们的模型把第 3.2 节的基本模型扩展为支持多个领导者；这里只详述改动之处。𝑔(𝑡0) > (𝑚1 − 𝑚0) + 𝑔(𝑡1)。"
+    },
+    {
+      "id": "p6_t23",
+      "type": "paragraph",
+      "text": "Note that this needs to hold for all worlds i.e., all (𝑡0,𝑡1,𝑚0,𝑚1). First, we model 𝐾competing leaders that will each propose a block.",
+      "zh": "注意这对所有世界即所有 (𝑡0, 𝑡1, 𝑚0, 𝑚1) 都必须成立。首先，我们对 𝐾 个相互竞争的领导者建模，每位领导者都将提议一个区块。"
+    },
+    {
+      "id": "p6_t24",
+      "type": "paragraph",
+      "text": "Actions and strategies. Let a𝑖∈{early, late} denote the action",
+      "zh": "行动与策略。令 a𝑖 ∈ {early, late} 表示第"
+    },
+    {
+      "id": "p6_t25",
+      "type": "paragraph",
+      "text": "Further, it is easy to see that 𝑔must be strictly decreasing since the",
+      "zh": "此外，容易看出 𝑔 必须严格递减，因为"
+    },
+    {
+      "id": "p6_t26",
+      "type": "paragraph",
+      "text": "inequality needs to hold for arbitrarily small (𝑚1 −𝑚0). Such a 𝑔 taken by the 𝑖-th leader; denote the combined action vector by",
+      "zh": "该不等式需要对任意小的 (𝑚1 − 𝑚0) 都成立。这样的 𝑔 第 𝑖 位领导者采取的行动；用组合行动向量"
+    },
+    {
+      "id": "p6_t27",
+      "type": "paragraph",
+      "text": "®a = (a1, . . . , a𝐾). We also allow leaders to randomize between the",
+      "zh": "⃗a = (a1, . . . , a𝐾) 表示。我们也允许领导者在两个选择之间随机化。"
+    },
+    {
+      "id": "p6_t28",
+      "type": "paragraph",
+      "text": "can be discontinuous only at countably many points. two choices. In particular, define a strategy s = s(𝜙) as a tuple Now, choose arbitrary 𝑡′ 0 < 𝜖/2 where 𝑔is continuous. This means that we can find positive 𝜏,𝜈smaller than 𝜖/2 such that (𝜙, 1 −𝜙) where a = early is played with probability 𝜙and a = late",
+      "zh": "这样的 𝑔 只能有可数个不连续点。现在，任选 𝑔 连续处的 𝑡′0 < 𝜖/2。这意味着可以找到小于 𝜖/2 的正数 𝜏、𝜈，使得（特别地，定义策略 s = s(𝜙) 为元组 (𝜙, 1 − 𝜙)，其中以概率 𝜙 行动 a = early，以概率 1 − 𝜙 行动 a = late。）"
+    },
+    {
+      "id": "p6_t29",
+      "type": "paragraph",
+      "text": "is played with probability 1 −𝜙.",
+      "zh": "以概率 1 − 𝜙 行动 a = late。"
+    },
+    {
+      "id": "p6_t30",
+      "type": "paragraph",
+      "text": "𝑔(𝑡′ 0) −𝑔(𝑡′ 0 + 𝜏) < 𝜈.",
+      "zh": "𝑔(𝑡′0) − 𝑔(𝑡′0 + 𝜏) < 𝜈。（公式保留原文）"
+    },
+    {
+      "id": "p6_t31",
+      "type": "paragraph",
+      "text": "We use s𝑖to denote leader 𝑖’s strategy and ®s = (s1, . . . , s𝐾) to",
+      "zh": "我们用 s𝑖 表示领导者 𝑖 的策略，用 ⃗s = (s1, . . . , s𝐾) 表示"
+    },
+    {
+      "id": "p6_t32",
+      "type": "paragraph",
+      "text": "Now, set 𝑡′ 1 = 𝑡′ 0 + 𝜏, and any (𝑚′ 0,𝑚′ 1) with 𝜈< 𝑚′ 1 −𝑚′ denote the combined strategy profile. s(a) denotes the pure strategy",
+      "zh": "组合策略组合（profile）。s(a) 表示纯策略。现在，令 𝑡′1 = 𝑡′0 + 𝜏，并任取满足 𝜈 < 𝑚′1 − 𝑚′0（原文此处截断）"
+    }
+  ]
+}

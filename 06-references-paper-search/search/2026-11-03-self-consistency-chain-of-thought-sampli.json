@@ -1,0 +1,287 @@
+{
+  "query": "self-consistency chain-of-thought sampling aggregation",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7164051812",
+      "title": "The Wisdom of Artificial Crowds: Testing Self-Consistency Aggregation using Distributional Analysis on Output Samples",
+      "authors": [
+        "Akshan Sameullah"
+      ],
+      "abstract": "Self-consistency applied to Large Language Models has demonstrated significant improvement in LLM reasoning. A number of techniques currently exist to expand upon the improvement of self-consistency, including variation of temperature and Top-k sampling. However, utilizing distributional patterns among samples to perform self-consistency has not yet been explored. In this work, we use a variety of statistical aggregation techniques to perform self-consistency on samples of varying temperature and top-k and evaluate performance on an LLM estimation benchmark. We found that comparable performance to standard “majority vote” self-consistency can be achieved using clustering, deduplication, offsetting predicted error, and even weighting samples to break ties. This demonstrates potential avenues for further improvement in self-consistency and is likely of interest to groups improving LLM reasoning.",
+      "venue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+      "publishedAt": "2026-06-09",
+      "url": "https://doi.org/10.17615/p454-bc46",
+      "pdfUrl": "https://cdr.lib.unc.edu/downloads/t722hs10c",
+      "citations": 0,
+      "score": 0.1921,
+      "titleHits": [
+        "self-consistency",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.14098",
+      "title": "Pause and Reflect: Conformal Aggregation for Chain-of-Thought Reasoning",
+      "authors": [
+        "Yu Gu",
+        "Zijun Yu",
+        "Vahid Partovi Nia",
+        "Masoud Asgharian"
+      ],
+      "abstract": "Chain-of-thought (CoT) reasoning with self-consistency improves performance by aggregating multiple sampled reasoning paths. In this setting, correctness is no longer tied to a single reasoning trace but to the aggregation rule over a pool of candidate paths, making aggregation uncertainty the central challenge. This issue is critical where confidently incorrect answers are far more costly than abstentions. We introduce a conformal procedure for CoT reasoning that directly addresses aggregation uncertainty. Our approach replaces majority voting with weighted score aggregation over reasoning paths and calibrates an abstention rule using conformal risk control. This approach leads to finite-sample guarantees on the confident-error rate--the probability that the system answers and is wrong. We further identify score separability as the key condition under which abstention provably improves selective accuracy, and derive closed-form expressions that predict accuracy gains from calibration data alone. The method is fully inference-time, and requires no retraining. Across four benchmarks, four open-source models, and three score classes, realized confident-error rates are consistent with the prescribed targets up to calibration-split and test-set variability. Our method achieves $90.1\\%$ selective accuracy on GSM8K by abstaining on less than $5\\%$ of problems, compared with $82\\%$ accuracy under majority-voting baseline.",
+      "venue": "stat.ML cs.CL",
+      "publishedAt": "2026-05-13",
+      "url": "http://arxiv.org/abs/2605.14098v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.14098",
+      "citations": 0,
+      "score": 0.1899,
+      "titleHits": [
+        "chain-of-thought",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412944650",
+      "title": "Revisiting Self-Consistency from Dynamic Distributional Alignment Perspective on Answer Aggregation",
+      "authors": [
+        "Yiwei Li",
+        "Ji Zhang",
+        "Shaoxiong Feng",
+        "Peiwen Yuan",
+        "Xinglin Wang",
+        "Jiayi Shi",
+        "Yueqi Zhang",
+        "Chuyi Tan",
+        "Boyuan Pan",
+        "Yao Bo Hu",
+        "Kan Li"
+      ],
+      "abstract": "Self-consistency improves reasoning by aggregating diverse stochastic samples, yet the dynamics behind its efficacy remain underexplored.We reframe self-consistency as a dynamic distributional alignment problem, revealing that decoding temperature not only governs sampling randomness but also actively shapes the latent answer distribution.Given that high temperatures require prohibitively large sample sizes to stabilize, while low temperatures risk amplifying biases, we propose a confidence-driven mechanism that dynamically calibrates temperature: sharpening the sampling distribution under uncertainty to align with high-probability modes, and promoting exploration when confidence is high.Experiments on mathematical reasoning tasks show this approach outperforms fixed-diversity baselines under limited samples, improving both average and best-case performance across varying initial temperatures without additional data or modules.This establishes self-consistency as a synchronization challenge between sampling dynamics and evolving answer distributions.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1293",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.1293.pdf",
+      "citations": 0,
+      "score": 0.1769,
+      "titleHits": [
+        "self-consistency",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166817456",
+      "title": "Reliability-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning",
+      "authors": [
+        "Junseok Kim",
+        "Nakyeong Yang",
+        "Kyungmin Min",
+        "Kyomin Jung"
+      ],
+      "abstract": "Self-Consistency improves reasoning reliability through multi-sample aggregation, but incurs substantial inference cost.Adaptive selfconsistency methods mitigate this issue by adjusting the sampling budget; however, they rely on count-based stopping rules that treat all responses equally, often leading to unnecessary sampling.We propose Reliability-Aware Adaptive Self-Consistency (ReASC), which addresses this limitation by reframing adaptive sampling from response counting to evidence sufficiency, leveraging response-level confidence for principled information aggregation.ReASC operates in two stages: a single-sample decision stage that resolves instances confidently answerable from a single response, and a reliability-aware accumulation stage that aggregates responses by jointly leveraging their frequency and confidence.Across five models and four datasets, ReASC consistently achieves the best accuracy-cost trade-off compared to existing baselines, yielding improved inference efficiency across model scales from 3B to 27B parameters.As a concrete example, ReASC reduces inference cost by up to 70% relative to self-consistency while preserving accuracy on GSM8K using Gemma-3-4B-it.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1085",
+      "pdfUrl": "https://aclanthology.org/2026.findings-acl.1085.pdf",
+      "citations": 1,
+      "score": 0.1579,
+      "titleHits": [
+        "self-consistency",
+        "sampling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2092488895",
+      "title": "Microscopic view of epitaxial metal growth: Nucleation and aggregation",
+      "authors": [
+        "Harald Brune"
+      ],
+      "abstract": "",
+      "venue": "Surface Science Reports",
+      "publishedAt": "1998-01-01",
+      "url": "https://doi.org/10.1016/s0167-5729(97)00015-0",
+      "pdfUrl": "",
+      "citations": 1099,
+      "score": 0.1385,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2311.17311",
+      "title": "Universal Self-Consistency for Large Language Model Generation",
+      "authors": [
+        "Xinyun Chen",
+        "Renat Aksitov",
+        "Uri Alon",
+        "Jie Ren",
+        "Kefan Xiao",
+        "Pengcheng Yin",
+        "Sushant Prakash",
+        "Charles Sutton",
+        "Xuezhi Wang",
+        "Denny Zhou"
+      ],
+      "abstract": "Self-consistency with chain-of-thought prompting (CoT) has demonstrated remarkable performance gains on various challenging tasks, by utilizing multiple reasoning paths sampled from large language models (LLMs). However, self-consistency relies on the answer extraction process to aggregate multiple solutions, which is not applicable to free-form answers. In this work, we propose Universal Self-Consistency (USC), which leverages LLMs themselves to select the most consistent answer among multiple candidates. We evaluate USC on a variety of benchmarks, including mathematical reasoning, code generation, long-context summarization, and open-ended question answering. On open-ended generation tasks where the original self-consistency method is not applicable, USC effectively utilizes multiple samples and improves the performance. For mathematical reasoning, USC matches the standard self-consistency performance without requiring the answer formats to be similar. Finally, without access to execution results, USC also matches the execution-based voting performance on code generation.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2023-11-29",
+      "url": "http://arxiv.org/abs/2311.17311v1",
+      "pdfUrl": "https://arxiv.org/pdf/2311.17311",
+      "citations": 0,
+      "score": 0.1089,
+      "titleHits": [
+        "self-consistency"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162655283",
+      "title": "Self-Consistency via Marginal Sharpening",
+      "authors": [
+        "A P Arzhantsev",
+        "Otmane Sakhi",
+        "Nicolas Chopin"
+      ],
+      "abstract": "Inference-time sampling can elicit strong reasoning abilities from language models without additional training. Existing power-sampling methods do so by sharpening the distribution over full generated outputs, favoring completions that are individually likely under the model. We argue that this is the wrong object to target for reasoning: a completion entangles a reasoning trace with a final answer, whereas what matters is whether an answer is supported by many plausible reasoning paths. We therefore shift the target from the full-output distribution to the sharpened answer marginal, making self-consistency an inference-time objective rather than a post-hoc voting criterion. Surprisingly, this marginal target admits an efficient approximation: we propose a simple, purely autoregressive parallel sampling algorithm that approximately samples from the sharpened answer marginal, eliciting stronger performance than standard power sampling on mathematics and coding benchmarks while being orders of magnitude faster.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-27",
+      "url": "https://doi.org/10.48550/arxiv.2605.28142",
+      "pdfUrl": "https://arxiv.org/pdf/2605.28142",
+      "citations": 0,
+      "score": 0.1023,
+      "titleHits": [
+        "self-consistency"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.20090",
+      "title": "Less Languages, Less Tokens: An Efficient Unified Logic Cross-lingual Chain-of-Thought Reasoning Framework",
+      "authors": [
+        "Chenyuan Zhang",
+        "Qiguang Chen",
+        "Xie Chen",
+        "Zhuotao Tian",
+        "Bowen Xing",
+        "Meishan Zhang",
+        "Libo Qin",
+        "Baotian Hu",
+        "Min Zhang"
+      ],
+      "abstract": "Cross-lingual chain-of-thought (XCoT) with self-consistency markedly enhances multilingual reasoning, yet existing methods remain costly due to extensive sampling of full trajectories across languages. Moreover, multilingual LLM representations vary strongly by language, hindering direct feature comparisons and effective pruning. Motivated by this, we introduce UL-XCoT, the first efficient unified logic cross-lingual reasoning framework that minimizes redundancy in token usage and latency, yielding the greatest efficiency under limited sampling budgets during inference. Specifically, UL-XCoT (1) achieves less languages by selecting, per query, a small candidate language set in a language-invariant unified logic space, (2) enables less tokens by monitoring logic-space trajectory dynamics during decoding to prune low-quality reasoning paths, and (3) aggregates the remaining high-quality trajectories via voting. Experiments on PolyMath across 18 languages and MMLU-ProX-Lite across 29 languages with DeepSeek-R1-DistillQwen-7B demonstrate that UL-XCoT achieves competitive accuracy while sharply cutting over 50% decoding token cost versus prior sampling baselines. UL-XCoT also delivers more stable gains on low-resource languages, underscoring consistently superior robustness where standard XCoT self-consistency method fails.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-04-22",
+      "url": "http://arxiv.org/abs/2604.20090v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.20090",
+      "citations": 0,
+      "score": 0.0995,
+      "titleHits": [
+        "chain-of-thought"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.17433",
+      "title": "Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning",
+      "authors": [
+        "Raman Saparkhan",
+        "Majd Hawasly",
+        "Md Rizwan Parvez",
+        "Mohammad Raza"
+      ],
+      "abstract": "Self-consistency (SC) is a popular technique for improving the reasoning accuracy of large language models by aggregating multiple sampled outputs, but it comes at a high computational cost due to extensive sampling. We introduce a hybrid ensembling approach that leverages the complementary strengths of two distinct modes of reasoning: Chain-of-Thought (CoT) and Program-of-Thought (PoT). We describe a general framework for combining these two forms of reasoning in self-consistency, as well as particular strategies for both full sampling and early-stopping. We show that CoT-PoT ensembling not only improves overall accuracy, but also drastically reduces the number of samples required for SC by a factor of 9.3x. In particular, the majority of tasks (78.6%) can be addressed with only two samples, which has not been possible with any prior SC methods.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2026-04-19",
+      "url": "http://arxiv.org/abs/2604.17433v2",
+      "pdfUrl": "https://arxiv.org/pdf/2604.17433",
+      "citations": 0,
+      "score": 0.0957,
+      "titleHits": [
+        "self-consistency"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416260007",
+      "title": "Representation Consistency for Accurate and Coherent LLM Answer Aggregation",
+      "authors": [
+        "Junqi Jiang",
+        "Tom Bewley",
+        "Salim I. Amoukou",
+        "Francesco Leofante",
+        "Antonio Rago",
+        "Saumitra Mishra",
+        "Francesca Toni"
+      ],
+      "abstract": "Test-time scaling improves large language models' (LLMs) performance by allocating more compute budget during inference. To achieve this, existing methods often require intricate modifications to prompting and sampling strategies. In this work, we introduce representation consistency (RC), a test-time scaling method for aggregating answers drawn from multiple candidate responses of an LLM regardless of how they were generated, including variations in prompt phrasing and sampling strategy. RC enhances answer aggregation by not only considering the number of occurrences of each answer in the candidate response set, but also the consistency of the model's internal activations while generating the set of responses leading to each answer. These activations can be either dense (raw model activations) or sparse (encoded via pretrained sparse autoencoders). Our rationale is that if the model's representations of multiple responses converging on the same answer are highly variable, this answer is more likely to be the result of incoherent reasoning and should be down-weighted during aggregation. Importantly, our method only uses cached activations and lightweight similarity computations and requires no additional model queries. Through experiments with four open-source LLMs and four reasoning datasets, we validate the effectiveness of RC for improving task performance during inference, with consistent accuracy improvements (up to 4%) over strong test-time scaling baselines. We also show that consistency in the sparse activation signals aligns well with the common notion of coherent reasoning.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.52202/085713-1718",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0866,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389523991",
+      "title": "GRACE: Discriminator-Guided Chain-of-Thought Reasoning",
+      "authors": [
+        "Muhammad Khalifa",
+        "Lajanugen Logeswaran",
+        "Moontae Lee",
+        "Honglak Lee",
+        "Lu Wang"
+      ],
+      "abstract": "In the context of multi-step reasoning, e.g., with chain-of-thought, language models (LMs) can easily assign a high likelihood to incorrect steps.As a result, decoding strategies that optimize for solution likelihood often yield incorrect solutions.To address this issue, we propose Guiding chain-of-thought ReAsoning with a CorrectnEss Discriminator (GRACE), a stepwise decoding approach that steers the decoding process towards producing correct reasoning steps.GRACE employs a discriminator trained with a contrastive loss over correct and incorrect steps, which is used during decoding to score next-step candidates based on their correctness.Importantly, GRACE only requires sampling from the LM, without the need for LM training or fine-tuning.Using models from FLAN-T5 and LLaMA families, we evaluate GRACE over four math and two symbolic reasoning tasks, where it exhibits substantial performance gains compared to greedy decoding, verifiers, and self-consistency in most settings.When further combined with self-consistency, GRACE outperforms all the baselines by sizeable margins.Human and LLM evaluations over GSM8K show that GRACE not only improves the final answer accuracy but also the correctness of the intermediate reasoning.1",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.1022",
+      "pdfUrl": "https://aclanthology.org/2023.findings-emnlp.1022.pdf",
+      "citations": 7,
+      "score": 0.0864,
+      "titleHits": [
+        "chain-of-thought"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392340489",
+      "title": "Lemur: Log Parsing with Entropy Sampling and Chain-of-Thought Merging",
+      "authors": [
+        "Wei Zhang",
+        "Guan, Xiangyuan",
+        "Yunhong, Lu",
+        "Zhang, Jie",
+        "Song, Shuangyong",
+        "Cheng, Xianfu",
+        "Wu, Zhenhe",
+        "Zhoujun Li"
+      ],
+      "abstract": "Logs produced by extensive software systems are integral to monitoring system behaviors. Advanced log analysis facilitates the detection, alerting, and diagnosis of system faults. Log parsing, which entails transforming raw log messages into structured templates, constitutes a critical phase in the automation of log analytics. Existing log parsers fail to identify the correct templates due to reliance on human-made rules. Besides, these methods focus on statistical features while ignoring semantic information in log messages. To address these challenges, we introduce a cutting-edge \\textbf{L}og parsing framework with \\textbf{E}ntropy sampling and chain-of-thought \\textbf{M}erging (\\model{}). Specifically, to discard the tedious manual rules, we propose a novel sampling method inspired by information entropy, which efficiently clusters typical logs. Furthermore, to enhance the merging of log templates, we design a chain-of-thought method for large language models (LLMs). LLMs exhibit exceptional semantic comprehension and deftly distinguish between parameters and invariant tokens. We have conducted experiments on large-scale public datasets. Extensive evaluation demonstrates that \\model{} achieves state-of-the-art performance and impressive efficiency. The Code is available at https://github.com/zwpride/lemur.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-28",
+      "url": "https://doi.org/10.48550/arxiv.2402.18205",
+      "pdfUrl": "https://arxiv.org/pdf/2402.18205",
+      "citations": 3,
+      "score": 0.0852,
+      "titleHits": [
+        "chain-of-thought",
+        "sampling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "chunk_id": 5,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p4_t20",
+   "type": "paragraph",
+   "text": "in Section 4, for our general model, we will consider a variety of",
+   "zh": "在第 4 节中，针对我们的一般模型，我们将考虑多种"
+  },
+  {
+   "id": "p4_t21",
+   "type": "paragraph",
+   "text": "partial notions of detectability and further discuss how detection",
+   "zh": "部分的不可检测性概念，并进一步讨论检测"
+  },
+  {
+   "id": "p4_t22",
+   "type": "paragraph",
+   "text": "can be done in practice based on factors such as network delays.",
+   "zh": "在实践中可以如何基于网络延迟等因素来完成。"
+  },
+  {
+   "id": "p4_t23",
+   "type": "paragraph",
+   "text": "Setting. Formally, we define a setting Γ as (D, d) where D is a set of tuples of distributions (T, M) and d ∈{detectable, undetectable}.",
+   "zh": "场景。形式上，我们将场景 Γ 定义为 (D, d)，其中 D 是一组分布元组 (T, M) 的集合，而 d ∈{detectable, undetectable}。"
+  },
+  {
+   "id": "p4_t24",
+   "type": "paragraph",
+   "text": "In essence, Γ defines what distributions the utility could come from,",
+   "zh": "本质上，Γ 定义了效用可能来自哪些分布，"
+  },
+  {
+   "id": "p4_t25",
+   "type": "paragraph",
+   "text": "as well as whether the leader’s action can be detected. Intuitively, each 𝑤= (T, M, d) denotes a “possible world.” We often drop d from the tuple since it is the same for all worlds in Γ.",
+   "zh": "以及领导者的行动是否可被检测。直观地说，每个 𝑤= (T, M, d) 都表示一个「可能世界」。我们常从元组中省略 d，因为它在 Γ 的所有世界中都相同。"
+  },
+  {
+   "id": "p4_t26",
+   "type": "paragraph",
+   "text": "The setting Γ will be provided to the mechanism designer and",
+   "zh": "场景 Γ 将提供给机制设计者，"
+  },
+  {
+   "id": "p4_t27",
+   "type": "paragraph",
+   "text": "the leader, and nature will choose one possible world that is consistent with Γ. Since the designer does not know the exact utility distributions, given Γ, its task will be to set a reward function R that incentivizes early proposal for all worlds consistent with Γ.",
+   "zh": "领导者，而自然将选择一个与 Γ 一致的可能世界。由于设计者并不知道确切的效用分布，给定 Γ 后，其任务将是设定一个奖励函数 R，激励在所有与 Γ 一致的世界中都尽早提议。"
+  },
+  {
+   "id": "p4_t28",
+   "type": "paragraph",
+   "text": "Reward function parameters. In general, we allow R to depend only on parameters observable in the system—i.e., R can take as input the realized value of the observable exogenous utility 𝑡=T(a). To simplify the formalism, we allow the designer to provide two functions Rearly(𝑡) and Rlate(𝑡). These can be distinct only in",
+   "zh": "奖励函数参数。一般来说，我们允许 R 只依赖于系统中可观测的参数——即 R 可以以可观测的外生效用 𝑡=T(a) 的实现值作为输入。为简化形式化表述，我们允许设计者提供两个函数 Rearly(𝑡) 和 Rlate(𝑡)。它们仅在"
+  },
+  {
+   "id": "p4_t29",
+   "type": "paragraph",
+   "text": "detectable settings; for undetectable settings, they must be the same since R cannot observe the action a. We permit R to be negative subject to budget constraints. This",
+   "zh": "可检测场景中才能不同；对于不可检测场景，二者必须相同，因为 R 无法观测行动 a。我们允许 R 为负值，但受预算约束。这"
+  },
+  {
+   "id": "p4_t30",
+   "type": "paragraph",
+   "text": "can model the mechanism holding a deposit from the leader, which",
+   "zh": "可以建模机制向领导者收取押金，而"
+  },
+  {
+   "id": "p4_t31",
+   "type": "paragraph",
+   "text": "could be slashed. We provide more details in Section 3.2.",
+   "zh": "该押金可能被罚没。我们在第 3.2 节提供更多细节。"
+  },
+  {
+   "id": "p4_t32",
+   "type": "paragraph",
+   "text": "Remark 3.1 (Two-choice model as a proxy for practice). In addition",
+   "zh": "注 3.1（二选一模型作为实践的代理）。此外，"
+  },
+  {
+   "id": "p4_t33",
+   "type": "paragraph",
+   "text": "to the two-choice model capturing the qualitative nature of our",
+   "zh": "除了二选一模型捕捉了我们一般模型结果的定性性质之外，"
+  },
+  {
+   "id": "p4_t34",
+   "type": "paragraph",
+   "text": "general model results, it may itself be sufficient to capture some",
+   "zh": "一般模型结果之外，它本身也许足以刻画某些"
+  },
+  {
+   "id": "p4_t35",
+   "type": "paragraph",
+   "text": "practical settings. For example, we might only care about preventing",
+   "zh": "实际场景。例如，我们可能只关心防止"
+  },
+  {
+   "id": "p4_t36",
+   "type": "paragraph",
+   "text": "the leader from delaying by too much in a way that affects e.g.,",
+   "zh": "领导者以影响例如"
+  },
+  {
+   "id": "p4_t37",
+   "type": "paragraph",
+   "text": "protocol stability or liveness. Further, in practice, it is often easy to distinguish “small” delays (i.e., playing early) from “large” ones (i.e., playing late). Our two-choice model captures this application well.",
+   "zh": "协议稳定性或活性。此外，在实践中，通常很容易区分「小」延迟（即早行动）与「大」延迟（即晚行动）。我们的二选一模型很好地刻画了这一应用。"
+  },
+  {
+   "id": "p4_t38",
+   "type": "paragraph",
+   "text": "We expand on this “threshold detection” setting in Section 4.2.",
+   "zh": "区分「小」延迟（即早行动）与「大」延迟（即晚行动）。我们的二选一模型很好地刻画了这一应用。我们在第 4.2 节展开这一「阈值检测」场景。"
+  },
+  {
+   "id": "p4_t39",
+   "type": "heading",
+   "level": 2,
+   "text": "3.2 Formal Game Description",
+   "zh": "3.2 博弈的形式化描述"
+  }
+ ]
+}

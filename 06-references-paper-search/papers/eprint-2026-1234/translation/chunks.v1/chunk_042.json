@@ -1,0 +1,99 @@
+{
+  "chunk_id": 42,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p14_t9",
+      "type": "paragraph",
+      "text": "Note further that the first condition for responsiveness is equiv- = 𝑚∗alent to 𝑔(𝑡) > 0. In effect, R is responsive if and only if it has the 𝑤(𝛿) form R(𝑡) = −𝑡+ 𝑔(𝑡) where 𝑔is strictly decreasing. □ Then, the leader prefers to play 𝛿over any Δ > 𝛿. In other words,",
+      "zh": "进一步注意，响应性的第一个条件等价于 𝑔(𝑡) > 0。实际上，当且仅当 R 具有形式 R(𝑡) = −𝑡 + 𝑔(𝑡)（其中 𝑔 严格递减）时，R 是响应式的。□ = 𝑚∗ 于是，领导者偏好选择 𝛿 而非任何 Δ > 𝛿。换言之，𝑤(𝛿)"
+    },
+    {
+      "id": "p14_t10",
+      "type": "paragraph",
+      "text": "R is 𝛿-responsive. □",
+      "zh": "R 是 𝛿-响应式的。□"
+    },
+    {
+      "id": "p14_t11",
+      "type": "heading",
+      "level": 2,
+      "text": "A.2 General Model for a Single Leader",
+      "zh": "A.2 单领导者的一般模型"
+    },
+    {
+      "id": "p14_t12",
+      "type": "paragraph",
+      "text": "A.2.4 No finite budget with only network mean known.",
+      "zh": "A.2.4 仅知道网络均值时没有有限预算。"
+    },
+    {
+      "id": "p14_t13",
+      "type": "paragraph",
+      "text": "(Section 4)",
+      "zh": "（第 4 节）"
+    },
+    {
+      "id": "p14_t14",
+      "type": "paragraph",
+      "text": "This appendix expands on results from Section 4. Proof of Theorem 4.4. Consider a particular world 𝑤.",
+      "zh": "本附录展开第 4 节的结果。定理 4.4 的证明。考虑一个特定的世界 𝑤。"
+    },
+    {
+      "id": "p14_t15",
+      "type": "paragraph",
+      "text": "Now, fix any Δ◦> 𝛿with 𝑚∗ 𝑤(Δ◦) −𝑚∗ 𝑤(0) > 0 and any fixed 𝑧.",
+      "zh": "现在，固定任意满足 𝑚∗_𝑤(Δ◦) − 𝑚∗_𝑤(0) > 0 的 Δ◦ > 𝛿，以及任意固定的 𝑧。"
+    },
+    {
+      "id": "p14_t16",
+      "type": "paragraph",
+      "text": "A.2.1 Unbounded MEV leads to infinite budget.",
+      "zh": "A.2.1 MEV 无界导致预算无限。"
+    },
+    {
+      "id": "p14_t17",
+      "type": "paragraph",
+      "text": "The idea now is to design 𝜒Δ◦and 𝜒0 to have almost all probability",
+      "zh": "现在的想法是设计 𝜒Δ◦ 与 𝜒0，使其几乎全部概率质量"
+    },
+    {
+      "id": "p14_t18",
+      "type": "paragraph",
+      "text": "Lemma A.2. No reward R can be responsive in settings where the mass at 𝑧while still keeping the mean tied to the given 𝜏. expected MEV 𝑚∗ Γ (see Section 4.1) is unbounded. In particular, for any 𝐶> |𝜏(Δ◦) −𝜏(0)|, define 𝜒𝐶 0 and 𝜒𝐶 Δ◦as",
+      "zh": "引理 A.2。在期望 MEV 𝑚∗_Γ（见第 4.1 节）无界的场景中，不存在响应式奖励 R。特别地，对任何 𝐶 > |𝜏(Δ◦) − 𝜏(0)|，定义 𝜒𝐶_0 与 𝜒𝐶_Δ◦ 如下：集中在 𝑧 处，同时仍保持均值等于给定的 𝜏。"
+    },
+    {
+      "id": "p14_t19",
+      "type": "paragraph",
+      "text": "follows:",
+      "zh": "如下："
+    },
+    {
+      "id": "p14_t20",
+      "type": "paragraph",
+      "text": "Proof. It is sufficient to prove this impossibility in the setting • 𝜒𝐶 0 outputs 𝑧with probability 1−1/𝐶and𝑦0 with probability easiest for the mechanism—that is, when Δ is perfectly detectable 1/𝐶where 𝑦0 is set to make the mean 𝜏(0), i.e.,(𝜒Δ = Δ). First, observe that the only way 𝑚∗ Γ is unbounded is if limΔ→∞𝑚∗ 𝑦0 = 𝐶𝜏(0) −𝐶𝑧+ 𝑧.",
+      "zh": "证明。只需在机制最容易的场景——即 Δ 可被完美检测（𝜒Δ = Δ）时——证明这一不可能性即可。首先注意，𝑚∗_Γ 无界的唯一可能是 lim_{Δ→∞} 𝑚∗ • 𝜒𝐶_0 以概率 1 − 1/𝐶 输出 𝑧，以概率 1/𝐶 输出 𝑦0，其中 𝑦0 的取值使均值为 𝜏(0)，即 𝑦0 = 𝐶𝜏(0) − 𝐶𝑧 + 𝑧。"
+    },
+    {
+      "id": "p14_t21",
+      "type": "paragraph",
+      "text": "Γ(Δ) = ∞.",
+      "zh": "Γ(Δ) = ∞。"
+    },
+    {
+      "id": "p14_t22",
+      "type": "paragraph",
+      "text": "Let R be any reward with a finite budget 𝐵. Now, since 𝑚∗ Γ is • 𝜒𝐶 Δ◦similarly outputs 𝑧with probability 1 −1/𝐶and 𝑦1 othunbounded, there exists a sufficiently large Δ′ such that 𝑚∗ Γ(Δ′) − erwise where 𝑦1 is set to make the mean 𝜏(Δ◦).𝑚∗ Γ(0) > 𝐵, and as a result, some world in Γ where eM(Δ′) −eM(0) > Note that since there are no restrictions other than on the mean, for𝐵. Therefore, it is not possible to prevent the leader from choosing all 𝐶, Γ contains a world identical to 𝑤but with the family {𝜒𝐶}.",
+      "zh": "令 R 为任意预算为 𝐵 的有限预算奖励。现在，由于 𝑚∗_Γ 无界，存在足够大的 Δ′ 使得 𝑚∗_Γ(Δ′) − 𝑚∗_Γ(0) > 𝐵，从而在 Γ 中存在某个世界，使 eM(Δ′) − eM(0) > 𝐵。因此，仅预算 𝐵 无法阻止领导者选择 Δ′ 而非延迟 0。□ • 𝜒𝐶_Δ◦ 类似地以概率 1 − 1/𝐶 输出 𝑧，否则输出 𝑦1，其中 𝑦1 使均值为 𝜏(Δ◦)。注意，由于除均值外没有其他限制，对所有 𝐶，Γ 包含一个与 𝑤 相同、但分布族为 {𝜒𝐶} 的世界。"
+    },
+    {
+      "id": "p14_t23",
+      "type": "paragraph",
+      "text": "Δ′ over a delay of 0 with a budget of only 𝐵. □ Now, it is easy to see that TVD(𝜒𝐶 0 , 𝜒𝐶 Δ◦) ≤1/𝐶and therefore the",
+      "zh": "现在容易看出 TVD(𝜒𝐶_0, 𝜒𝐶_Δ◦) ≤ 1/𝐶，因此（下确界为 0）。"
+    }
+  ]
+}

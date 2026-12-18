@@ -1,0 +1,107 @@
+{
+  "chunk_id": 20,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t37",
+      "type": "term",
+      "text": "M∈Γ",
+      "zh": "M∈Γ",
+      "explain": "页边术语标注，表示 MEV 分布 M 取遍场景 Γ 中所有可能世界，用于界定晚/早 MEV 比值的取值范围。"
+    },
+    {
+      "id": "p7_t38",
+      "type": "paragraph",
+      "text": "There exists a reward function R with budget(R) = 0 such that: lows incentivizing early proposal in undetectable settings even in",
+      "zh": "存在一个满足 budget(R) = 0 的奖励函数 R，使得：即使在不可检测场景中，领导者竞争也能激励尽早提议，而这在单领导者情形下是不可行的。"
+    },
+    {
+      "id": "p7_t39",
+      "type": "paragraph",
+      "text": "the presence of MEV despite this not being feasible with a single",
+      "zh": "即使在存在 MEV 的情况下（也成立）。"
+    },
+    {
+      "id": "p7_t40",
+      "type": "list",
+      "items": [
+        "If eMΓ < 𝐾, then for all leaders, playing early is a strictly"
+      ],
+      "zh_items": [
+        "若 eMΓ < 𝐾，则对所有领导者而言，早行动是严格占优策略。"
+      ]
+    },
+    {
+      "id": "p7_t41",
+      "type": "paragraph",
+      "text": "leader. We now discuss several other advantages of the undetectable",
+      "zh": "我们现在讨论不可检测的多领导者场景相对于甚至可检测的单领导者场景的其他几项优势。"
+    },
+    {
+      "id": "p7_t42",
+      "type": "paragraph",
+      "text": "dominant strategy.",
+      "zh": "（承上）占优策略。"
+    },
+    {
+      "id": "p7_t43",
+      "type": "list",
+      "items": [
+        "If eMΓ > 𝐾while ®s(early) (everyone plays early) is still a Nash multi-leader setting to even the detectable single-leader setting. equilibrium, it is dominated by ®s(late) (everyone plays late). Budget comparison. Observe that the MEV doesn’t even need"
+      ],
+      "zh_items": [
+        "若 eMΓ > 𝐾，而 ⃗s(early)（所有人都早行动）仍是纳什均衡，则它被 ⃗s(late)（所有人都晚行动）所占优。预算比较。注意，MEV 甚至不需要"
+      ]
+    },
+    {
+      "id": "p7_t44",
+      "type": "paragraph",
+      "text": "to be bounded in absolute terms—the only requirement is on the",
+      "zh": "在绝对值意义下有界——唯一的要求是关于"
+    },
+    {
+      "id": "p7_t45",
+      "type": "paragraph",
+      "text": "As a corollary, for a fixed Γ, there exists a large enough 𝐾∗number ratio between the MEV for proposing late vs early. Further, the of leaders, such that for each leader, playing early is again a strictly budget requirement of the reward mechanism is zero! This itself is dominant strategy. significant—in the single leader setting, even in the best-case scenario where the leader action can be detected, the budget required",
+      "zh": "晚提议与早提议 MEV 之间的比值。此外，奖励机制的预算要求是零！这本身就很 significant——在单领导者场景中，即使在领导者行动可以被检测的最优情形下，所需预算作为推论，对固定的 Γ，存在一个足够大的领导者数量 𝐾*，使得对每位领导者而言，早行动再次成为严格占优策略。"
+    },
+    {
+      "id": "p7_t46",
+      "type": "paragraph",
+      "text": "Proof. Consider a reward R(𝑡) = −𝑡that is given only to the",
+      "zh": "证明。考虑只给予被选中领导者的奖励 R(𝡭) = −𝑡。"
+    },
+    {
+      "id": "p7_t47",
+      "type": "paragraph",
+      "text": "is proportional to the bound on the MEV.",
+      "zh": "（其预算）与 MEV 的上界成正比。"
+    },
+    {
+      "id": "p7_t48",
+      "type": "paragraph",
+      "text": "chosen leader. We will show that R incentivizes early proposal.",
+      "zh": "我们将证明 R 能激励尽早提议。"
+    },
+    {
+      "id": "p7_t49",
+      "type": "paragraph",
+      "text": "Robustness to changes in MEV. In the single-leader setting,",
+      "zh": "对 MEV 变化的鲁棒性。在单领导者场景中，"
+    },
+    {
+      "id": "p7_t50",
+      "type": "paragraph",
+      "text": "Our first goal is to show that when eMΓ < 𝐾, playing early is",
+      "zh": "我们的第一个目标是证明：当 eMΓ < 𝐾 时，早行动是"
+    },
+    {
+      "id": "p7_t51",
+      "type": "paragraph",
+      "text": "since the MEV bound is explicitly embedded into the mechanism R,",
+      "zh": "由于 MEV 上界被显式嵌入机制 R 之中，"
+    }
+  ]
+}

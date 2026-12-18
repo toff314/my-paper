@@ -1,0 +1,671 @@
+{
+  "query": "atomic claim extraction evidence verification",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 29,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4416702027",
+      "title": "Fact in fragments: Deconstructing complex claims via LLM-based atomic fact extraction and verification",
+      "authors": [
+        "Liwen Zheng",
+        "Chaozhuo Li",
+        "Zheng Liu",
+        "Feiran Huang",
+        "Haoran Jia",
+        "Zaisheng Ye",
+        "Xi Zhang"
+      ],
+      "abstract": "",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2025-11-26",
+      "url": "https://doi.org/10.1016/j.eswa.2025.130572",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.3041,
+      "titleHits": [
+        "atomic",
+        "extraction",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154099677",
+      "title": "Case-Grounded Evidence Verification: A Framework for Constructing Evidence-Sensitive Supervision",
+      "authors": [
+        "Soroosh Tayebi Arasteh",
+        "Mehdi Joodaki",
+        "Mahshad Lotfinia",
+        "Sven Nebelung",
+        "Daniel Truhn"
+      ],
+      "abstract": "Evidence-grounded reasoning requires more than attaching retrieved text to a prediction: a model should make decisions that depend on whether the provided evidence supports the target claim. In practice, this often fails because supervision is weak, evidence is only loosely tied to the claim, and evaluation does not test evidence dependence directly. We introduce case-grounded evidence verification, a general framework in which a model receives a local case context, external evidence, and a structured claim, and must decide whether the evidence supports the claim for that case. Our key contribution is a supervision construction procedure that generates explicit support examples together with semantically controlled non-support examples, including counterfactual wrong-state and topic-related negatives, without manual evidence annotation. We instantiate the framework in radiology and train a standard verifier on the resulting support task. The learned verifier substantially outperforms both case-only and evidence-only baselines, remains strong under correct evidence, and collapses when evidence is removed or swapped, indicating genuine evidence dependence. This behavior transfers across unseen evidence articles and an external case distribution, though performance degrades under evidence-source shift and remains sensitive to backbone choice. Overall, the results suggest that a major bottleneck in evidence grounding is not only model capacity, but the lack of supervision that encodes the causal role of evidence.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-10",
+      "url": "https://doi.org/10.48550/arxiv.2604.09537",
+      "pdfUrl": "https://arxiv.org/pdf/2604.09537",
+      "citations": 0,
+      "score": 0.1849,
+      "titleHits": [
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411119191",
+      "title": "Minimal Evidence Group Identification for Claim Verification",
+      "authors": [
+        "Xiangci Li",
+        "Sihao Chen",
+        "Rajvi Kapadia",
+        "Jessica Ouyang",
+        "Fan Zhang"
+      ],
+      "abstract": "Claim verification in real-world settings (e.g. against a large collection of candidate evidences retrieved from the web) typically requires identifying and aggregating a complete set of evidence pieces that collectively provide full support to the claim.The problem becomes particularly challenging when there exists distinct sets of evidence that could be used to verify the claim from different perspectives.In this paper, we formally define and study the problem of identifying such minimal evidence groups (MEGs) for claim verification.We show that MEG identification can be reduced from Set Cover problem, based on entailment inference of whether a given evidence group provides full/partial support to a claim.Our proposed approach achieves 18.4% & 34.8% absolute improvements on the WiCE and SciFact datasets over LLM prompting.Finally, we demonstrate the benefits of MEGs in downstream applications such as claim generation.",
+      "venue": "Workshop on Trustworthy NLP (TrustNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.trustnlp-main.8",
+      "pdfUrl": "https://aclanthology.org/2025.trustnlp-main.8.pdf",
+      "citations": 1,
+      "score": 0.1543,
+      "titleHits": [
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.12184",
+      "title": "TRUST Agents: A Collaborative Multi-Agent Framework for Fake News Detection, Explainable Verification, and Logic-Aware Claim Reasoning",
+      "authors": [
+        "Gautama Shastry Bulusu Venkata",
+        "Santhosh Kakarla",
+        "Maheedhar Omtri Mohan",
+        "Aishwarya Gaddam"
+      ],
+      "abstract": "TRUST Agents is a collaborative multi-agent framework for explainable fact verification and fake news detection. Rather than treating verification as a simple true-or-false classification task, the system identifies verifiable claims, retrieves relevant evidence, compares claims against that evidence, reasons under uncertainty, and generates explanations that humans can inspect. The baseline pipeline consists of four specialized agents. A claim extractor uses named entity recognition, dependency parsing, and LLM-based extraction to identify factual claims. A retrieval agent performs hybrid sparse and dense search using BM25 and FAISS. A verifier agent compares claims with retrieved evidence and produces verdicts with calibrated confidence. An explainer agent then generates a human-readable report with explicit evidence citations. To handle complex claims more effectively, we introduce a research-oriented extension with three additional components: a decomposer agent inspired by LoCal-style claim decomposition, a Delphi-inspired multi-agent jury with specialized verifier personas, and a logic aggregator that combines atomic verdicts using conjunction, disjunction, negation, and implication. We evaluate both pipelines on the LIAR benchmark against fine-tuned BERT, fine-tuned RoBERTa, and a zero-shot LLM baseline. Although supervised encoders remain stronger on raw metrics, TRUST Agents improves interpretability, evidence transparency, and reasoning over compound claims. Results also show that retrieval quality and uncertainty calibration remain the main bottlenecks in trustworthy automated fact verification.",
+      "venue": "cs.AI",
+      "publishedAt": "2026-04-14",
+      "url": "http://arxiv.org/abs/2604.12184v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12184",
+      "citations": 0,
+      "score": 0.1463,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128704386",
+      "title": "The Alignment Bottleneck in Decomposition-Based Claim Verification",
+      "authors": [
+        "Mahmud Elahi Akhter",
+        "Federico Ruggeri",
+        "Iman Munire Bilal",
+        "Rob Procter",
+        "Maria Liakata"
+      ],
+      "abstract": "Structured claim decomposition is often proposed as a solution for verifying complex, multi-faceted claims, yet empirical results have been inconsistent. We argue that these inconsistencies stem from two overlooked bottlenecks: evidence alignment and sub-claim error profiles. To better understand these factors, we introduce a new dataset of real-world complex claims, featuring temporally bounded evidence and human-annotated sub-claim evidence spans. We evaluate decomposition under two evidence alignment setups: Sub-claim Aligned Evidence (SAE) and Repeated Claim-level Evidence (SRE). Our results reveal that decomposition brings significant performance improvement only when evidence is granular and strictly aligned. By contrast, standard setups that rely on repeated claim-level evidence (SRE) fail to improve and often degrade performance as shown across different datasets and domains (PHEMEPlus, MMM-Fact, COVID-Fact). Furthermore, we demonstrate that in the presence of noisy sub-claim labels, the nature of the error ends up determining downstream robustness. We find that conservative \"abstention\" significantly reduces error propagation compared to aggressive but incorrect predictions. These findings suggest that future claim decomposition frameworks must prioritize precise evidence synthesis and calibrate the label bias of sub-claim verification models.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.24963/ijcai.2026/608",
+      "pdfUrl": "https://www.ijcai.org/proceedings/2026/0608.pdf",
+      "citations": 0,
+      "score": 0.1448,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W223870214",
+      "title": "Meteorology and atomic energy",
+      "authors": [
+        "Gordon Nonhebel"
+      ],
+      "abstract": "",
+      "venue": "Atmospheric Environment (1967)",
+      "publishedAt": "1969-07-01",
+      "url": "https://doi.org/10.1016/0004-6981(69)90083-3",
+      "pdfUrl": "",
+      "citations": 344,
+      "score": 0.1421,
+      "titleHits": [
+        "atomic"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404781905",
+      "title": "The Automated Verification of Textual Claims (AVeriTeC) Shared Task",
+      "authors": [
+        "Michael Schlichtkrull",
+        "Yulong Chen",
+        "Chenxi Whitehouse",
+        "Zhenyun Deng",
+        "Mubashara Akhtar",
+        "Rami Aly",
+        "Zhijiang Guo",
+        "Christos Christodoulopoulos",
+        "Oana Cocarascu",
+        "Arpit Mittal",
+        "James Thorne",
+        "Andreas Vlachos"
+      ],
+      "abstract": "Michael Schlichtkrull, Yulong Chen, Chenxi Whitehouse, Zhenyun Deng, Mubashara Akhtar, Rami Aly, Zhijiang Guo, Christos Christodoulopoulos, Oana Cocarascu, Arpit Mittal, James Thorne, Andreas Vlachos. Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER). 2024.",
+      "venue": "Fact Extraction and VERification Workshop (FEVER)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.fever-1.1",
+      "pdfUrl": "https://aclanthology.org/2024.fever-1.1.pdf",
+      "citations": 8,
+      "score": 0.1078,
+      "titleHits": [
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214071270",
+      "title": "Peerify: Benchmarking Peer-Review Claim Verification",
+      "authors": [
+        "Alireza DaghighFarsoodeh",
+        "Sajad Ebrahimi",
+        "Ali Ghorbanpour",
+        "Soroush Sadeghian",
+        "Radin Cheraghi",
+        "Negar Arabzadeh",
+        "Ebrahim Bagheri A"
+      ],
+      "abstract": "Peer review plays a central role in scholarly publishing, yet verifying whether reviewer claims are supported by manuscript evidence remains a largely manual and time-consuming process. We present Peerify, a pipeline for manuscript-grounded verification of peer-review claims. Given a manuscript and a review comment, the Peerify pipeline decomposes reviews into atomic claims, retrieves relevant manuscript evidence, and determines whether each claim is supported by the paper. To support the development and evaluation of the pipeline, we construct a benchmark of 800 claims derived from authentic peer-review interactions collected from NeurIPS 2024 and ICLR 2024, including a 300-claim hand-labeled subset used to audit the automated supervision. We evaluate state-of-the-art language models and retrieval strategies within the Peerify pipeline, together with entailment baselines. Our results demonstrate the importance of retrieval-centered verification and claim decomposition, while highlighting the challenges posed by ambiguous and interpretive reviewer claims. Automated labels agree with human consensus on 90.3% of audited claims ($κ= 0.87$), while off-the-shelf entailment models stay below 0.24 macro-F1.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-02",
+      "url": "https://doi.org/10.48550/arxiv.2609.25046",
+      "pdfUrl": "https://arxiv.org/pdf/2609.25046",
+      "citations": 0,
+      "score": 0.1015,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2610.08660",
+      "title": "Evidence-Bound Reasoning: Neuro-Semantic Verification of Biomedical AI in Glioblastoma Radiogenomics",
+      "authors": [
+        "Mariya Miteva",
+        "Maria Nisheva-Pavlova"
+      ],
+      "abstract": "Background: Biomedical AI can generate plausible explanations without reliably verifying whether each statement is supported by patient-specific evidence. We developed a neuro-semantic verification framework that converts radiomic measurements into addressable evidence records and machine-checkable claims. Methods: UPenn-GBM radiomics were aligned with de novo CaPTk extraction from standardized MRI and expert-validated segmentations in an independent multicenter cohort. The shared space comprised 1,728 features from T1, T1GD, T2, and FLAIR MRI across three tumor regions. Reference-defined semantic states were derived from 611 UPenn cases. We evaluated cross-cohort transportability, model-linked provenance, deterministic verification, controlled predictive degradation, and an LLM claim-extraction pilot; MGMT prediction served only as a transport stress test. Results: Median semantic-state agreement was 0.786 (weighted kappa 0.709), ranging from 0.918 for morphologic to 0.252 for intensity features. The external evidence ledger contained 1,655 model-linked records for 331 patients. The verifier achieved 100% exact-set accuracy in a 6,620-claim corruption benchmark. In a 24-case pilot, GPT-5.6 Sol reproduced 72/72 prespecified atomic claims, and the frozen verifier recovered 24/24 expected conditions. During controlled degradation, ROC AUC declined from 0.899 to 0.500 while verification accuracy remained 1.000. External MGMT discrimination was weak (ROC AUC 0.543). Conclusions: Verifiability can be engineered and evaluated independently of predictive performance. LLMs may structure explanations, while final evidence-consistency checking remains deterministic.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-10-06",
+      "url": "http://arxiv.org/abs/2610.08660v1",
+      "pdfUrl": "https://arxiv.org/pdf/2610.08660",
+      "citations": 0,
+      "score": 0.0929,
+      "titleHits": [
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410776821",
+      "title": "Quantifying Truthfulness: A Probabilistic Framework for Atomic Claim-Based Misinformation Detection",
+      "authors": [
+        "Fahim K Sufi",
+        "Musleh Alsulami"
+      ],
+      "abstract": "The increasing sophistication and volume of misinformation on digital platforms necessitate scalable, explainable, and semantically granular fact-checking systems. Existing approaches typically treat claims as indivisible units, overlooking internal contradictions and partial truths, thereby limiting their interpretability and trustworthiness. This paper addresses this gap by proposing a novel probabilistic framework that decomposes complex assertions into semantically atomic claims and computes their veracity through a structured evaluation of source credibility and evidence frequency. Each atomic unit is matched against a curated corpus of 11,928 cyber-related news entries using a binary alignment function, and its truthfulness is quantified via a composite score integrating both source reliability and support density. The framework introduces multiple aggregation strategies—arithmetic and geometric means—to construct claim-level veracity indices, offering both sensitivity and robustness. Empirical evaluation across eight cyber misinformation scenarios—encompassing over 40 atomic claims—demonstrates the system’s effectiveness. The model achieves a Mean Squared Error (MSE) of 0.037, Brier Score of 0.042, and a Spearman rank correlation of 0.88 against expert annotations. When thresholded for binary classification, the system records a Precision of 0.82, Recall of 0.79, and an F1-score of 0.805. The Expected Calibration Error (ECE) of 0.068 further validates the trustworthiness of the score distributions. These results affirm the framework’s ability to deliver interpretable, statistically reliable, and operationally scalable misinformation detection, with implications for automated journalism, governmental monitoring, and AI-based verification platforms.",
+      "venue": "Mathematics",
+      "publishedAt": "2025-05-27",
+      "url": "https://doi.org/10.3390/math13111778",
+      "pdfUrl": "https://www.mdpi.com/2227-7390/13/11/1778/pdf?version=1748340263",
+      "citations": 1,
+      "score": 0.0809,
+      "titleHits": [
+        "atomic",
+        "claim"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412887849",
+      "title": "Assessing the Reasoning Capabilities of LLMs in the context of Evidence-based Claim Verification",
+      "authors": [
+        "John Dougrez-Lewis",
+        "Mahmud Elahi Akhter",
+        "Federico Ruggeri",
+        "Sebastian Löbbers",
+        "Yulan He",
+        "Maria Liakata"
+      ],
+      "abstract": "Although LLMs have shown great performance on Mathematics and Coding related reasoning tasks, the reasoning capabilities of LLMs regarding other forms of reasoning are still an open problem.Here, we examine the issue of reasoning from the perspective of claim verification.We propose a framework designed to break down any claim paired with evidence into atomic reasoning types that are necessary for verification.We use this framework to create RECV, the first claim verification benchmark, incorporating real-world claims, to assess the deductive and abductive reasoning capabilities of LLMs.The benchmark comprises of three datasets, covering reasoning problems of increasing complexity.We evaluate three state-of-the-art proprietary LLMs under multiple prompt settings.Our results show that while LLMs can address deductive reasoning problems, they consistently fail in cases of abductive reasoning.Moreover, we observe that enhancing LLMs with rationale generation is not always beneficial.Nonetheless, we find that generated rationales are semantically similar to those provided by humans, especially in deductive reasoning cases.Tsun-Hin Cheung and Kin-Man Lam.2023.Factl- lama: Optimizing instruction-following language models with external knowledge for automated fact- checking.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1059",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.1059.pdf",
+      "citations": 8,
+      "score": 0.0804,
+      "titleHits": [
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392226889",
+      "title": "Retrieval augmented scientific claim verification",
+      "authors": [
+        "Hao Liu",
+        "Ali Soroush",
+        "Jordan Gabriela Nestor",
+        "Elizabeth Park",
+        "Betina Idnay",
+        "Yilu Fang",
+        "Jane Y Pan",
+        "Stan Liao",
+        "Marguerite Bernard",
+        "Yifan Peng",
+        "Chunhua Weng"
+      ],
+      "abstract": "Abstract Objective To automate scientific claim verification using PubMed abstracts. Materials and Methods We developed CliVER, an end-to-end scientific Claim VERification system that leverages retrieval-augmented techniques to automatically retrieve relevant clinical trial abstracts, extract pertinent sentences, and use the PICO framework to support or refute a scientific claim. We also created an ensemble of three state-of-the-art deep learning models to classify rationale of support, refute, and neutral. We then constructed CoVERt, a new COVID VERification dataset comprising 15 PICO-encoded drug claims accompanied by 96 manually selected and labeled clinical trial abstracts that either support or refute each claim. We used CoVERt and SciFact (a public scientific claim verification dataset) to assess CliVER’s performance in predicting labels. Finally, we compared CliVER to clinicians in the verification of 19 claims from 6 disease domains, using 189 648 PubMed abstracts extracted from January 2010 to October 2021. Results In the evaluation of label prediction accuracy on CoVERt, CliVER achieved a notable F1 score of 0.92, highlighting the efficacy of the retrieval-augmented models. The ensemble model outperforms each individual state-of-the-art model by an absolute increase from 3% to 11% in the F1 score. Moreover, when compared with four clinicians, CliVER achieved a precision of 79.0% for abstract retrieval, 67.4% for sentence selection, and 63.2% for label prediction, respectively. Conclusion CliVER demonstrates its early potential to automate scientific claim verification using retrieval-augmented strategies to harness the wealth of clinical trial abstracts in PubMed. Future studies are warranted to further test its clinical utility.",
+      "venue": "JAMIA Open",
+      "publishedAt": "2024-01-04",
+      "url": "https://doi.org/10.1093/jamiaopen/ooae021",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.0793,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166810579",
+      "title": "PhyVer: Physics-Grounded Material Claim Verification with Multi-Fidelity Physical Evidence",
+      "authors": [
+        "Jianpeng Chen",
+        "Wangzhi Zhan",
+        "Haohui Wang",
+        "Brian Mayer",
+        "Dongqi Fu",
+        "Dawei Zhou"
+      ],
+      "abstract": "Jianpeng Chen, Wangzhi Zhan, Haohui Wang, Brian Mayer, Dongqi Fu, Dawei Zhou. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations). 2026.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.acl-demo.54",
+      "pdfUrl": "https://aclanthology.org/2026.acl-demo.54.pdf",
+      "citations": 1,
+      "score": 0.0687,
+      "titleHits": [
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220746390",
+      "title": "More Claims, Less Evidence: Bounded Verification of AI-Generated Digital Knowledge Artifacts",
+      "authors": [
+        "Feliks Bańka",
+        "Jarosław A. Chudziak"
+      ],
+      "abstract": "Digital libraries, repositories, and AI-mediated knowledge services increasingly rely on generative systems to produce summaries, descriptions, and other multi-claim knowledge objects. Yet generation can scale far more easily than verification capacity: a reviewer may need to decide whether an object is suitable for publication or downstream use after checking only a small fraction of its claims. This creates a fundamental gap between claim-level verification and confidence in the object as a whole. The central question is therefore what a successful partial check implies about the reliability of the complete artifact when its size grows but the verification budget does not. This paper contributes a Bayesian model of bounded verification centered on the Predictive Value of Pass (PVP). The model predicts that evidentiary value decreases as artifacts grow under fixed verification capacity, improves with larger verification budgets, and is especially fragile when errors are sparse. Controlled experiments on FEVEROUS and FEVER support these predictions and show that adding supported claims around a fixed number of false or unsupported claims can make passing more likely while making a pass less informative. The model further yields the minimum verification budget required to maintain a target PVP, providing a practical component for AI-assisted quality-assurance workflows in which generated knowledge objects must be checked before publication or downstream use.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-04",
+      "url": "https://doi.org/10.48550/arxiv.2610.05547",
+      "pdfUrl": "https://arxiv.org/pdf/2610.05547",
+      "citations": 0,
+      "score": 0.0683,
+      "titleHits": [
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7157325970",
+      "title": "FinGround: Detecting and Grounding Financial Hallucinations via Atomic Claim Verification",
+      "authors": [
+        "Dongxin Guo",
+        "Jikun Wu",
+        "Siu‐Ming Yiu"
+      ],
+      "abstract": "Financial AI systems must produce answers grounded in specific regulatory filings, yet current LLMs fabricate metrics, invent citations, and miscalculate derived quantities. These errors carry direct regulatory consequences as the EU AI Act's high-risk enforcement deadline approaches (August 2026). Existing hallucination detectors treat all claims uniformly, missing 43% of computational errors that require arithmetic re-verification against structured tables. We present FinGround, a three-stage verify-then-ground pipeline for financial document QA. Stage 1 performs finance-aware hybrid retrieval over text and tables. Stage 2 decomposes answers into atomic claims classified by a six-type financial taxonomy and verified with type-routed strategies including formula reconstruction. Stage 3 rewrites unsupported claims with paragraph- and table-cell-level citations. To cleanly isolate verification value from retrieval quality, we propose retrieval-equalized evaluation as standard methodology for RAG verification research: when all systems receive identical retrieval, FinGround still reduces hallucination rates by 68% over the strongest baseline ($p < 0.01$). The full pipeline achieves a 78% reduction relative to GPT-4o. An 8B distilled detector retains 91.4% F1 at 18x lower per-claim latency, enabling $0.003/query deployment, supported by qualitative signals from a four-week analyst pilot.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-26",
+      "url": "https://doi.org/10.48550/arxiv.2604.23588",
+      "pdfUrl": "https://arxiv.org/pdf/2604.23588",
+      "citations": 0,
+      "score": 0.064,
+      "titleHits": [
+        "atomic",
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131804046",
+      "title": "HealthFC: Verifying Health Claims with Evidence-Based Medical Fact-Checking",
+      "authors": [
+        "Juraj Vladika",
+        "Phillip Schneider",
+        "Florian Matthes"
+      ],
+      "abstract": "In the digital age, seeking health advice on the Internet has become a common practice.At the same time, determining the trustworthiness of online medical content is increasingly challenging.Fact-checking has emerged as an approach to assess the veracity of factual claims using evidence from credible knowledge sources.To help advance automated Natural Language Processing (NLP) solutions for this task, in this paper we introduce a novel dataset HealthFC.It consists of 750 health-related claims in German and English, labeled for veracity by medical experts and backed with evidence from systematic reviews and clinical trials.We provide an analysis of the dataset, highlighting its characteristics and challenges.The dataset can be used for NLP tasks related to automated fact-checking, such as evidence retrieval, claim verification, or explanation generation.For testing purposes, we provide baseline systems based on different approaches, examine their performance, and discuss the findings.We show that the dataset is a challenging test bed with a high potential for future use.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2024-05-01",
+      "url": "https://doi.org/10.63317/3soozndxgt86",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.709.pdf",
+      "citations": 3,
+      "score": 0.0621,
+      "titleHits": [
+        "evidence"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7135044158",
+      "title": "Coverage-Controlled Preference Mining from Noisy Claim Verification for Evidence-Grounded Generation",
+      "authors": [
+        "Weixin Liu",
+        "Congning Ni",
+        "Qingyuan Song",
+        "Susannah Leigh Rose",
+        "Murat Kantarcioglu",
+        "Bradley Malin",
+        "Zhijun Yin"
+      ],
+      "abstract": "Evidence-grounded generation produces summaries whose claims should be supported by supplied evidence, but claim-level verifiers provide noisy feedback and can reward models that simply say less. We study this problem in clinical Brief Hospital Course summarization, where outputs must remain grounded in patient-specific EHR evidence. We introduce VERI-DPO, a preference-mining framework that converts noisy claim verification into coverage-controlled summary-level preferences. For each evidence-window prompt, VERI-DPO samples multiple candidate summaries, decomposes them into claims, verifies each claim against patient evidence, and forms a preference pair only when the chosen summary has better aggregate verifier-estimated support while retaining comparable verifiable content. Standard Direct Preference Optimization then distills these pairs into a single-sample policy, avoiding inference-time reranking. On patient-disjoint MIMIC-III-Ext-VeriFact-BHC test data, VERI-DPO reduces Not Supported rates from 10.7% to 1.9% under the mining verifier and from 11.6% to 6.4% under a separately prompted GPT-4o judge. In 100 blinded pairwise assessments by two domain researchers, VERI-DPO is preferred over the base model 56 times versus 18 times for factual faithfulness. In a locked zero-shot MIMIC-IV-Ext-BHC transfer test with 1,000 patients and no model adaptation, VERI-DPO lowers Not Supported rates with nearly unchanged scored-claim counts. Multi-seed ablations show that verifier-guided pair construction drives the gains, while coverage and anti-degeneration controls prevent apparent factuality improvements from coming from shorter or less checkable outputs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-11",
+      "url": "https://doi.org/10.48550/arxiv.2603.10494",
+      "pdfUrl": "https://arxiv.org/pdf/2603.10494",
+      "citations": 0,
+      "score": 0.0605,
+      "titleHits": [
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7206151230",
+      "title": "CoVer: Conflict-Aware Claim Verification",
+      "authors": [
+        "Shuning Zhang",
+        "Dai Shi",
+        "Bohao Chu",
+        "Hui Wang",
+        "Yuwei Chuai",
+        "Yifan Wang",
+        "Jingruo Chen",
+        "Simin Li",
+        "Xin Yi",
+        "Hewu Li"
+      ],
+      "abstract": "Social media fact-checking has long been challenged by evidence-level and aggregation-level conflicts, where erroneous evidence mimics authoritative news sources. To capture this challenge and support conflict verification tasks, we present ContraNote, a large-scale real-world dataset curated from X's Community Notes system. It includes 33,686 posts for evaluating evidence-level conflict resolution, and 54,474 instances for evaluating aggregation-level prioritization. Additionally, we propose CoVer, a factual adjudication framework with three-stage pipelines: evidence schema normalization, factual consensus and support verification. This prioritizes evidence over noise to prevent it from compromising the final verdict. Technical evaluations show that CoVer achieves strong performance compared with state-of-the-art baselines across ContraNote (86.0% Acc., 68.0% mac. F1, 64.5 bal. Acc. on Conflict; and 88.5% Acc., 88.5 mac. F1 and 89.2 bal. Acc. on Prioritization), CONFACT-HumC (88.4% Acc.) and CONFACT-ModC (89.4% Acc.).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.48550/arxiv.2609.00508",
+      "pdfUrl": "https://arxiv.org/pdf/2609.00508",
+      "citations": 0,
+      "score": 0.0595,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.17304",
+      "title": "Compress the Context, Keep the Commitments: A Formal Framework for Verifiable LLM Context Compression",
+      "authors": [
+        "Natalia Trukhina",
+        "Vadim Vashkelis"
+      ],
+      "abstract": "LLM context is not just tokens; it is a set of commitments. Long-running conversations accumulate goals, constraints, decisions, preferences, tool results, retrieved evidence, artifacts, and safety boundaries that future responses must preserve. Existing context-management methods reduce length through truncation, retrieval, summarization, memory systems, or token-level prompt compression, but they rarely specify which semantic commitments must survive compression or how their preservation should be measured. We propose Context Codec, a commitment-level framework for compressing prompts and chat histories. Context Codec represents dialogue state as typed, source-grounded semantic atoms with canonical identity, equivalence, conflict, confidence, risk, and evidence spans. It separates five concerns - extraction, normalization, representation, rendering, and verification - and introduces metrics for Critical Atom Recall, Weighted Atom Recall, Commitment Density, and round-trip recoverability. It also defines a taxonomy of semantic compression errors, a concrete normalization procedure, conservative fallback rules for low-confidence and safety-critical atoms, and Context Compression Language (CCL), an ASCII-first compact rendering of canonical JSON atoms. In a small diagnostic study, CCL-Core occupies a useful middle ground between structured prose and JSON: more explicit and auditable than prose, usually more compact than JSON, and less risky than heavily minified notation. The result is not a claim that shorthand solves compression, but a framework for making context compression verifiable: compress the conversation, keep the commitments.",
+      "venue": "cs.LG cs.CL",
+      "publishedAt": "2026-05-17",
+      "url": "http://arxiv.org/abs/2605.17304v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.17304",
+      "citations": 0,
+      "score": 0.0588,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412886687",
+      "title": "Optimizing Decomposition for Optimal Claim Verification",
+      "authors": [
+        "Yining Lu",
+        "Noah Ziems",
+        "Hy Dang",
+        "Meng Jiang"
+      ],
+      "abstract": "Current research on the Decompose-Then-Verify paradigm for evaluating the factuality of long-form text typically treats decomposition and verification in isolation, overlooking their interactions and potential misalignment.We find that existing decomposition policies, typically hand-crafted demonstrations, do not align well with downstream verifiers in terms of atomicity-a novel metric quantifying information density-leading to suboptimal verification results.We formulate finding the optimal decomposition policy for optimal verification as a bilevel optimization problem.To approximate a solution for this strongly NP-hard problem, we propose dynamic decomposition, a reinforcement learning framework that leverages verifier feedback to learn a policy for dynamically decomposing claims to verifier-preferred atomicity.Experimental results show that dynamic decomposition outperforms existing decomposition policies, improving verification confidence by 0.07 and accuracy by 0.12 (on a 0-1 scale) on average across varying verifiers, datasets, and atomcities of input claims.1",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.254",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.254.pdf",
+      "citations": 0,
+      "score": 0.0566,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140132634",
+      "title": "Taming Object Hallucinations with Verified Atomic Confidence Estimation",
+      "authors": [
+        "Jiarui Liu",
+        "Weihao Xuan",
+        "Zhijing Jin",
+        "Mona Diab"
+      ],
+      "abstract": "Multimodal Large Language Models (MLLMs) often suffer from hallucinations, particularly errors in object existence, attributes, or relations, which undermine their reliability.We introduce TACO (Verified Atomic Confidence Estimation), a simple framework that mitigates hallucinations through self-verification and confidence calibration without relying on external vision experts.TACO decomposes responses into atomic queries, paraphrases them to reduce sensitivity to wording, and estimates confidence using selfconsistency (black-box) or self-confidence (gray-box) aggregation, before refining answers with a language model.Experiments on five benchmarks (POPE, MME, Hallusion-Bench, AMBER, and MM-Hal Bench) with two MLLMs (LLaVA-1.5-7Band CogVLM2) show that TACO consistently outperforms direct prompting and Visual Contrastive Decoding, reduces systematic biases, and improves confidence calibration, demonstrating its effectiveness in enhancing the faithfulness of MLLMs.* attribute -shape * attribute -size * attribute -count * attribute -texture * attribute -style * attribute -temporal",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.eacl-long.252",
+      "pdfUrl": "https://aclanthology.org/2026.eacl-long.252.pdf",
+      "citations": 0,
+      "score": 0.053,
+      "titleHits": [
+        "atomic"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155181993",
+      "title": "Peerispect : Claim Verification in Scientific Peer Reviews",
+      "authors": [
+        "Ali Ghorbanpour",
+        "Soroush Sadeghian",
+        "Alireza DaghighFarsoodeh",
+        "Sajad Ebrahimi",
+        "Negar Arabzadeh",
+        "Seyed Mohammad Hosseini",
+        "Ebrahim Bagheri A"
+      ],
+      "abstract": "Peer review is central to scientific publishing, yet reviewers frequently include claims that are subjective, rhetorical, or misaligned with the submitted work. Assessing whether review statements are factual and verifiable is crucial for fairness and accountability. At the scale of modern conferences and journals, manually inspecting the grounding of such claims is infeasible. We present Peerispect, an interactive system that operationalizes claim-level verification in peer reviews by extracting check-worthy claims from peer reviews, retrieving relevant evidence from the manuscript, and verifying the claims through natural language inference. Results are presented through a visual interface that highlights evidence directly in the paper, enabling rapid inspection and interpretation. Peerispect is designed as a modular Information Retrieval (IR) pipeline, supporting alternative retrievers, rerankers, and verifiers, and is intended for use by reviewers, authors, and program committees. We demonstrate Peerispect through a live, publicly available demo at https://app.reviewer.ly/app/peerispect and API services at https://github.com/Reviewerly-Inc/Peerispect, accompanied by a video tutorial https://www.youtube.com/watch?v=pc9RkvkUh14.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2026-07-10",
+      "url": "https://doi.org/10.1145/3805712.3808368",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0477,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.11838",
+      "title": "Plan-and-Verify Video Reward Reasoning with Spatio-Temporal Scene Graph Grounding",
+      "authors": [
+        "Hyomin Kim",
+        "Junghye Kim",
+        "Joanie Hayoun Chung",
+        "Yoonjin Oh",
+        "Kyungjae Lee",
+        "Sungbin Lim",
+        "Sungwoong Kim"
+      ],
+      "abstract": "Reward models for text-to-video (T2V) generation guide post-training but often fail at fine-grained semantic alignment. We trace this to two structural weaknesses in existing reasoning-based reward models: they do not systematically verify every condition described in the prompt, and the visual evidence supporting each judgment remains implicit in their free-form reasoning. We propose SG-PVR, a video reward model that addresses these limitations through plan-and-verify reasoning grounded in spatio-temporal scene graphs. The verification plan decomposes the prompt into atomic claims, making the set of requirements to be checked explicit. The spatio-temporal scene graph, encoding entities, attributes, and temporally grounded relations, is extracted from the video and maintained as a persistent structured visual reference throughout reasoning. Each claim is verified against both the video and the scene graph, anchoring judgments in explicit visual evidence. SG-PVR achieves strong performance on semantic alignment, including fine-grained temporal semantics. As a test-time reranker, it further enhances compositional alignment in T2V generation.",
+      "venue": "cs.CV",
+      "publishedAt": "2026-06-10",
+      "url": "http://arxiv.org/abs/2606.11838v2",
+      "pdfUrl": "https://arxiv.org/pdf/2606.11838",
+      "citations": 0,
+      "score": 0.046,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404780904",
+      "title": "ClaimVer: Explainable Claim-Level Verification and Evidence Attribution of Text Through Knowledge Graphs",
+      "authors": [
+        "Preetam Prabhu Srikar Dammu",
+        "Himanshu Naidu",
+        "Mouly Dewan",
+        "Youngmin Kim",
+        "Tanya G. Roosta",
+        "Aman R. Chadha",
+        "Chirag Suresh Shah"
+      ],
+      "abstract": "In the midst of widespread misinformation and disinformation through social media and the proliferation of AI-generated texts, it has become increasingly difficult for people to validate and trust information they encounter.Many fact-checking approaches and tools have been developed, but they often lack appropriate explainability or granularity to be useful in various contexts.A text validation method that is easy to use, accessible, and can perform fine-grained evidence attribution has become crucial.More importantly, building user trust in such a method requires presenting the rationale behind each prediction, as research shows this significantly influences people's belief in automated systems.Localizing and bringing users' attention to the specific problematic content is also paramount, instead of providing simple blanket labels.In this paper, we present ClaimVer, a human-centric framework tailored to meet users' informational and verification needs by generating rich annotations and thereby reducing cognitive load.Designed to deliver comprehensive evaluations of texts, it highlights each claim, verifies it against a trusted knowledge graph (KG), presents the evidence, and provides succinct, clear explanations for each claim prediction.Finally, our framework introduces an attribution score, enhancing applicability across a wide range of downstream tasks. * Work does not relate to position at Amazon. HealthFeedback.orgClaimVer \"Autism used to be 1 in 10,000.Now it's 1 in 50.Now, where it all coming from?Vaccines are doing it.\"1 Autism used to be 1 in 10,000.Now it's 1 in 50. 2 Now, where it all coming from?3 Vaccines are doing it.R1: Prevalence of autism is not directly supported or refuted.R2: : Origin of the increase in autism prevalence is not addressed.R3: Statement that vaccines are causing the increase in autism prevalence is directly contradicted by the triplet [('autism', 'does not have cause', 'vaccine')] \"Image shows mismatch between Neil Armstrong's spacesuit and boot print left on the Moon, therefore Moon landing was a hoax.\"ClaimVer 1 Image shows mismatch between Neil Armstrong's spacesuit and boot print left on the Moon, 2 therefore Moon landing was a hoax.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.795",
+      "pdfUrl": "https://aclanthology.org/2024.findings-emnlp.795.pdf",
+      "citations": 5,
+      "score": 0.0435,
+      "titleHits": [
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7153128467",
+      "title": "AtomEval: Validity-Aware Atomic Evaluation of Adversarial Claim Rewriting in Fact Verification",
+      "authors": [
+        "Hongyi Cen",
+        "Mingxin Wang",
+        "Yule Liu",
+        "Jingyi Zheng",
+        "Hanze Jia",
+        "Tan Tang"
+      ],
+      "abstract": "Large language models (LLMs) can rewrite refuted claims to evade evidence-based fact verifiers, but conventional attack success rate (ASR) can be inflated when rewrites change, weaken, or correct the false proposition they are supposed to preserve. We introduce AtomEval, a validity-aware evaluation protocol for fixed-evidence adversarial claim rewriting. AtomEval represents claims as subject--relation--object--modifier (SROM) atoms, applies a one-way preservation gate to separate valid verifier evasion from proposition-changing rewrites, and reports validity-aware attack success rate (VASR), which counts only verifier-evasive rewrites that preserve the original false proposition. AtomEval further provides fine-grained diagnostics that explain both proposition-level failures and non-minimal valid rewrites. On FEVER refuted-claim rewriting, AtomEval exposes and explains ASR inflation: many apparent attacks fool the verifier by altering, weakening, or correcting the proposition they should preserve. By making attacked-proposition preservation explicit and measurable, AtomEval provides a stable evaluation target for evaluating adversarial rewriters that must balance verifier evasion with proposition preservation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-09",
+      "url": "https://doi.org/10.48550/arxiv.2604.07967",
+      "pdfUrl": "https://arxiv.org/pdf/2604.07967",
+      "citations": 0,
+      "score": 0.0416,
+      "titleHits": [
+        "atomic",
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7219268969",
+      "title": "ATOMIC CLAIM VERIFICATION FOR CLINICAL DIAGNOSTIC REASONING: DECOMPOSING AND VALIDATING LLM REASONING STEPS AGAINST MEDICAL EVIDENCE",
+      "authors": [
+        "Ali Nemati"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly evaluated for, and piloted in, clinical settings for diagnostic support, and a growing literature uses LLMs themselves to grade other LLMs' medical reasoning. This dissertation set out to build an atomic-claim verification pipeline for LLM medical reasoning and to evaluate that pipeline against clinician-authored reasoning statements in the MedCaseReasoning corpus (Wu et al., 2025; N = 200 cases, 620 clinician statements). The principal result is a negative methodological one: across a rule-based decomposer, a single primary LLM verifier, and five additional vendor verifiers, no single-verifier configuration is operationally reliable as a stand-alone judge of medical reasoning quality. Seven empirical findings establish this conclusion. (1) DeepSeek-R1:14b reproduces only 25.5% of clinician reasoning statements (95% bootstrap CI [21.3, 29.8]) under a stricter qwen2.5-based gold-standard judge, against Stanford's published 64% baseline. (2) Reasoning recall and effective diagnostic accuracy are statistically dissociated (Pearson r = 0.09), so reaching the correct diagnosis does not require addressing the clinician's reasoning steps. (3) Rule-based atomic-claim decomposition achieves precision 0.88 but recall 0.15 against an independent qwen2.5:32b annotator, with Cohen's kappa = 0.02 for five-type classification, at chance for the four non-observation types. (4) A marginal-matched permutation null shows that the Agreement Bias Index is mathematically determined by the verifier's support rate: 0 of 11 verifier-by-prompt conditions are distinguishable from a random labeler with the same marginal. (5) Cross-verifier agreement on SUPPORTED versus NOT_SUPPORTED is negative, with Fleiss' kappa = -0.134 (standard prompt) and -0.109 (adversarial prompt) and 95% bootstrap confidence intervals of [-0.155, -0.109] and [-0.133, -0.081]. (6) Prompt wording flips identical-claim verdicts: Opus-Sonnet pairwise agreement collapses from kappa = 0.66 (standard) to kappa = -0.02 (adversarial) on the same 250 claims. (7) The dominant LLM failure mode is exclusion failure (63.3%) and factual omission (36.1%), together 99.4% of unrecalled clinician statements and invariant to whether the final diagnosis was reached. Findings 1 through 7 establish that single-verifier LLM-as-judge evaluation is not a defensible methodology for medical reasoning assessment. The contribution of this dissertation is the systematic demonstration of this limitation, the Agreement Bias Index as a descriptive marginal-rate index (not a bias quality metric), and a gold-standard-grounded evaluation alternative built against clinician-authored reasoning statements. Knowledge-grounded verification using UMLS and PubMed is positioned as the methodological response motivated by these findings, with empirical evaluation deferred to future work.",
+      "venue": "Minds at UW (University of Wisconsin)",
+      "publishedAt": "2026-08-01",
+      "url": "https://digital.library.wisc.edu/1793/98220",
+      "pdfUrl": "https://minds.wisc.edu/bitstreams/0c9cfe0a-ae11-40f9-a24f-fb73c2eb4e97/download",
+      "citations": 0,
+      "score": 0.0363,
+      "titleHits": [
+        "atomic",
+        "claim",
+        "evidence",
+        "verification"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2608.05228",
+      "title": "TriQua: Reconciling Granularity and Context in Factuality Evaluation",
+      "authors": [
+        "Jin Liu",
+        "Steffen Thoma",
+        "Achim Rettinger"
+      ],
+      "abstract": "The \"decompose-then-verify\" paradigm for LLM factuality evaluation faces a fundamental trade-off: atomic facts, i.e., one sentence conveying one unit of information, often omit essential context, while broader statements lack the granularity needed for precise assessment. To address this, we introduce TriQua, a framework that flexibly models facts based on their complexity. Simple claims are extracted as standard triples, while complex claims are represented as hyperrelational facts by attaching auxiliary contextual qualifiers. This adaptive structure preserves the necessary context for accurate retrieval and verification without sacrificing atomicity. Furthermore, TriQua's verification process directly annotates concrete errors within specific triples and qualifiers, providing fine-grained explainability for error detection. Alongside the framework, we propose TriQuaScore to quantify the factuality of these structured fact units. Empirical evaluations show that TriQuaScore strongly aligns with human annotated factuality scores, TriQua achieves robust decomposition quality, and outperforms existing decomposition-based frameworks in evidence-based fact verification.",
+      "venue": "cs.AI cs.CL",
+      "publishedAt": "2026-08-05",
+      "url": "http://arxiv.org/abs/2608.05228v1",
+      "pdfUrl": "https://arxiv.org/pdf/2608.05228",
+      "citations": 0,
+      "score": 0.0351,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.28512",
+      "title": "On Compositional Learning Behaviours in Formal Mathematics",
+      "authors": [
+        "Kevin Yandoka Denamganaï"
+      ],
+      "abstract": "Self-evolving scientific agents capable of conquering the hard tail of formal mathematics require Compositional Learning Behaviours (CLBs) -- the capacity to ground and recombine novel symbolic structures in context, beyond mere recombination of prelearned atoms. We propose S2B-LM, an adaptation of the CLB-evaluating Symbolic Behaviour Benchmark that removes numerical processing as a confound and adds chain-of-thought scaffolding to elicit rather than merely probe latent CLB competency. Cross-evaluating ten Lean~4 theorem provers on CLB competency in S2B-LM and miniF2F whole-proof performance, we find correlational and causal evidence of our claim: First, a necessary-condition analysis via quadrant test yields $p=0.004$, with model scale being ruled out as a confound. Second, extracting a CLB-encoding activation direction from DeepSeek-Prover-V2-7B using S2B-LM traces via Contrastive Activation Addition and applying it during miniF2F whole-proof generation on the AIME subset, CLB suppression collapses solve rate from $32.3\\%$ to $2.9\\%$, without loss of coherence, while suppressing a random activation direction of equal magnitude leaves it at $31.9\\%$. Together, these results show that CLB competency is necessary but not sufficient for the hard tail of formal mathematical verification.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-05-27",
+      "url": "http://arxiv.org/abs/2605.28512v2",
+      "pdfUrl": "https://arxiv.org/pdf/2605.28512",
+      "citations": 0,
+      "score": 0.0205,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3023035014",
+      "title": "Fact or Fiction: Verifying Scientific Claims",
+      "authors": [
+        "David Wadden",
+        "Shanchuan Lin",
+        "Kyle Lo",
+        "Lucy Lu Wang",
+        "Madeleine van Zuylen",
+        "Arman Cohan",
+        "Hannaneh Hajishirzi"
+      ],
+      "abstract": "David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan, Hannaneh Hajishirzi. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.609",
+      "pdfUrl": "https://www.aclweb.org/anthology/2020.emnlp-main.609.pdf",
+      "citations": 380,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

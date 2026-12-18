@@ -1,0 +1,99 @@
+{
+  "chunk_id": 31,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p11_t11",
+      "type": "paragraph",
+      "text": "that 𝑓Ψ(𝑑−Δ∗) > 𝑓Ψ(𝑑) and consider the mechanism",
+      "zh": "满足 𝑓Ψ(𝑑 − Δ*) > 𝑓Ψ(𝑑)，并考虑机制"
+    },
+    {
+      "id": "p11_t12",
+      "type": "heading",
+      "level": 2,
+      "text": "5.1 Rewarding the Earliest Leader",
+      "zh": "5.1 奖励最早的领导者"
+    },
+    {
+      "id": "p11_t13",
+      "type": "paragraph",
+      "text": "𝑅(𝑡,𝑑) = −𝑡−I𝑑· 𝐵∗",
+      "zh": "𝑅(𝑡, 𝑑) = −𝑡 − I𝑑 · 𝐵*（公式保留原文）"
+    },
+    {
+      "id": "p11_t14",
+      "type": "paragraph",
+      "text": "One way to design multi-leader protocols is to allow multiple parties",
+      "zh": "设计多领导者协议的一种方式是允许多个参与方"
+    },
+    {
+      "id": "p11_t15",
+      "type": "paragraph",
+      "text": "Theorem A.4 (Appendix A.2) shows that this is 0-responsive. to propose their blocks, and then select the one confirmed by the",
+      "zh": "提议自己的区块，然后由底层共识协议选择被确认的那个（例如最早获得足够多来自其他节点的见证（attestation）的那个）予以奖励。我们在响应性的语境下分析这样一种协议。附录 A.2 的定理 A.4 表明这是 0-响应式的。"
+    },
+    {
+      "id": "p11_t16",
+      "type": "paragraph",
+      "text": "Practical example. As a concrete example to illustrate practical underlying consensus protocol (e.g., the earliest one to receive",
+      "zh": "实践示例。作为说明实际预算要求的具体例子，考虑基于 [35]：函数 6.5 × 10⁻³ ETH/s 上界了真实 MEV 的增长。假设"
+    },
+    {
+      "id": "p11_t17",
+      "type": "paragraph",
+      "text": "budget requirements, consider based on [35], that the function enough attestations from other nodes) to be rewarded. We analyze 6.5 × 10−3 ETH/s upper-bounds the real MEV growth. Suppose such a protocol in the context of responsiveness in this section. that the network latency for a leader’s proposal to reach a globally- Basic description. Consider a protocol with 𝐾leaders who each distributed set of consensus nodes is exponential with mean 2 propose a block. Each leader 𝑖chooses its action a𝑖= Δ𝑖for its seconds. The leader can delay by at most 6 seconds. proposal and let ®Δ = (Δ1, . . . , Δ𝐾) denote the action vector. We use We compute the budget lower-bound for incentivizing respon- ®0 to denote all leaders playing the “honest” strategy of Δ = 0. siveness as 0.041 ETH which is only slightly larger than the MEV Let Ψ denote the distribution of latency required to aggregate gained in 6 seconds (𝑀∗= 0.039 ETH). We achieve this bound",
+      "zh": "基本描述。考虑一个有 𝐾 位领导者的协议，每位领导者提议一个区块。领导者 𝑖 为其提议选择行动 a𝑖 = Δ𝑖，用 ⃗Δ = (Δ1, . . . , Δ𝐾) 表示行动向量。我们用 ⃗0 表示所有领导者都采取「诚实」策略 Δ = 0 的情形。令 Ψ 表示在某个提议上聚合足够多投票（为简单起见，我们直接称之为网络延迟）所需的延迟分布。换言之，当 𝑖 选择 Δ𝑖 时，与之相关联的时间戳可以看作 Δ𝑖 + 𝜓𝑖，其中 𝜓𝑖 ∼ Ψ。𝐾 个提议的延迟 𝜓1, . . . , 𝜓𝐾 独立同分布地从 Ψ 中抽取。获胜的提议是时间戳 Δ𝑗 + 𝜓𝑗 最小的那个。领导者的提议到达一个全球分布式共识节点集合的网络延迟是指数分布，均值为 2 秒。领导者最多可以拖延 6 秒。我们计算得到激励响应性的预算下界为 0.041 ETH，仅略大于 6 秒内可获得的 MEV（𝑀∗ = 0.039 ETH）。当完整分布已知时，我们恰好达到该下界。"
+    },
+    {
+      "id": "p11_t18",
+      "type": "paragraph",
+      "text": "enough votes on a proposal (for simplicity, we will just call this the",
+      "zh": "（承上：聚合足够多）"
+    },
+    {
+      "id": "p11_t19",
+      "type": "paragraph",
+      "text": "exactly when the full distribution is known. When only the mean is network latency). In other words, when 𝑖chooses Δ𝑖, the timestamp known, no finite budget is sufficient. If we know a bound on 𝜎≤3 associated with it can be thought of as Δ𝑖+𝜓𝑖where 𝜓𝑖∼Ψ. The sec without any other information about the distribution, we can latencies 𝜓1, . . . ,𝜓𝐾for the 𝐾proposals are sampled i.i.d. from Ψ. still design a responsive mechanism with budget roughly 0.31 ETH, The winning proposal is the one with the lowest timestamp Δ𝑗+𝜓𝑗;",
+      "zh": "仅当完整分布已知时（才能达到该下界）。若仅知道均值，任何有限预算都不够。若只知道 𝜎 ≤ 3 秒而对分布没有其他信息，我们仍能设计一个预算约为 0.31 ETH 的响应式机制，即下界的 8 倍。"
+    },
+    {
+      "id": "p11_t20",
+      "type": "paragraph",
+      "text": "i.e., 8 times larger than the lower-bound. note that for real-valued timestamps, ties occur with probability 0",
+      "zh": "即下界的 8 倍。注意对实值时间戳，平局以概率 0 发生，"
+    },
+    {
+      "id": "p11_t21",
+      "type": "paragraph",
+      "text": "For context, we can compare these numbers to existing rewards. and may be arbitrary broken.",
+      "zh": "并可任意打破（平局）。"
+    },
+    {
+      "id": "p11_t22",
+      "type": "paragraph",
+      "text": "Ethereum mints about 1700 ETH per day as consensus-layer re-",
+      "zh": "作为对照，我们可以把这些数字与现有奖励相比较。"
+    },
+    {
+      "id": "p11_t23",
+      "type": "paragraph",
+      "text": "5.1.1 Analysis. Our goal now, is to analyze the equilibria in this",
+      "zh": "以太坊每天铸造约 1700 ETH 作为共识层奖励分配给验证者 [14]——"
+    },
+    {
+      "id": "p11_t24",
+      "type": "paragraph",
+      "text": "wards distributed to validators [14]—this amounts to 0.23 ETH per",
+      "zh": "这相当于每个区块 0.23 ETH。"
+    },
+    {
+      "id": "p11_t25",
+      "type": "paragraph",
+      "text": "block. In other words, rewards would not have to substantially in- game. We find that, similar to the two-choice model, all leaders",
+      "zh": "5.1.1 分析。我们现在的目标是分析这个博弈中的均衡。我们发现，与二选一模型类似，所有领导者换言之，奖励不必大幅增加。"
+    }
+  ]
+}

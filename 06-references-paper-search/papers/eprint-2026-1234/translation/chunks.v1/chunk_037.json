@@ -1,0 +1,102 @@
+{
+  "chunk_id": 37,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t14",
+      "type": "note",
+      "text": "[11] ChorusOne Team. 2025. Timing Games on Solana: Validator Incentives, Network Proc. ACM Manag. Data 3, 1 (2025), 47:1–47:27.",
+      "zh": "[11] ChorusOne Team. 2025. Timing Games on Solana: Validator Incentives, Network Proc. ACM Manag. Data 3, 1 (2025), 47:1–47:27.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t15",
+      "type": "note",
+      "text": "Impacts, and Agave’s Hidden Inefficiencies. https://x.com/ChorusOne/status/ [39] Anton Wahrstätter, Liyi Zhou, Kaihua Qin, Davor Svetinovic, and Arthur Gervais. 1955615856580301252 2023. Time to Bribe: Measuring Block Construction Market. IACR Cryptol. ePrint",
+      "zh": "Impacts, and Agave's Hidden Inefficiencies. https://x.com/ChorusOne/status/ [39] Anton Wahrstätter, Liyi Zhou, Kaihua Qin, Davor Svetinovic, and Arthur Gervais. 1955615856580301252 2023. Time to Bribe: Measuring Block Construction Market. IACR Cryptol. ePrint（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t16",
+      "type": "note",
+      "text": "[12] Philip Daian, Steven Goldfeder, Tyler Kell, Yunqi Li, Xueyuan Zhao, Iddo Bentov, Arch. 2023 (2023), 760.",
+      "zh": "[12] Philip Daian, Steven Goldfeder, Tyler Kell, Yunqi Li, Xueyuan Zhao, Iddo Bentov, Arch. 2023 (2023), 760.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t17",
+      "type": "note",
+      "text": "Lorenz Breidenbach, and Ari Juels. 2020. Flash Boys 2.0: Frontrunning in Decen- [40] Aviv Yaish, Gilad Stern, and Aviv Zohar. 2023. Uncle Maker: (Time)Stamping",
+      "zh": "Lorenz Breidenbach, and Ari Juels. 2020. Flash Boys 2.0: Frontrunning in Decen- [40] Aviv Yaish, Gilad Stern, and Aviv Zohar. 2023. Uncle Maker: (Time)Stamping（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t18",
+      "type": "note",
+      "text": "tralized Exchanges, Miner Extractable Value, and Consensus Instability. In IEEE Out The Competition in Ethereum. In CCS. ACM, 135–149.",
+      "zh": "tralized Exchanges, Miner Extractable Value, and Consensus Instability. In IEEE Out The Competition in Ethereum. In CCS. ACM, 135–149.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t19",
+      "type": "note",
+      "text": "S&P. 585–602. [41] Maofan Yin, Dahlia Malkhi, Michael K. Reiter, Guy Golan-Gueta, and Ittai Abra-",
+      "zh": "S&P. 585–602. [41] Maofan Yin, Dahlia Malkhi, Michael K. Reiter, Guy Golan-Gueta, and Ittai Abra-（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t20",
+      "type": "note",
+      "text": "[13] Fatima Elsheimy, Ioannis Kaklamanis, Sarisht Wadhwa, Charalampos Papa- ham. 2019. HotStuff: BFT Consensus with Linearity and Responsiveness. In",
+      "zh": "[13] Fatima Elsheimy, Ioannis Kaklamanis, Sarisht Wadhwa, Charalampos Papa- ham. 2019. HotStuff: BFT Consensus with Linearity and Responsiveness. In（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t21",
+      "type": "note",
+      "text": "manthou, and Fan Zhang. 2026. Censorship Resistance vs Throughput in PODC. ACM, 347–356.",
+      "zh": "manthou, and Fan Zhang. 2026. Censorship Resistance vs Throughput in PODC. ACM, 347–356.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t22",
+      "type": "note",
+      "text": "Multi-Proposer BFT Protocols. Cryptology ePrint Archive, Paper 2026/126. [42] Liyi Zhou, Kaihua Qin, Christof Ferreira Torres, Duc V Le, and Arthur Gervais.",
+      "zh": "Multi-Proposer BFT Protocols. Cryptology ePrint Archive, Paper 2026/126. [42] Liyi Zhou, Kaihua Qin, Christof Ferreira Torres, Duc V Le, and Arthur Gervais.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t23",
+      "type": "note",
+      "text": "https://eprint.iacr.org/2026/126 2021. High-Frequency Trading on Decentralized On-Chain Exchanges. In IEEE",
+      "zh": "https://eprint.iacr.org/2026/126 2021. High-Frequency Trading on Decentralized On-Chain Exchanges. In IEEE（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t24",
+      "type": "note",
+      "text": "[14] Ethereum Foundation. 2026. How The Merge impacted ETH supply. https: S&P. 428–445.",
+      "zh": "[14] Ethereum Foundation. 2026. How The Merge impacted ETH supply. https: S&P. 428–445.（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t25",
+      "type": "term",
+      "text": "//ethereum.org/roadmap/merge/issuance/.",
+      "zh": "//ethereum.org/roadmap/merge/issuance/.",
+      "explain": "以太坊基金会关于 The Merge 对 ETH 供应影响的官方说明页面 URL，为文献 [14] 的链接尾部。"
+    },
+    {
+      "id": "p13_t26",
+      "type": "term",
+      "text": "[15] Ittay Eyal and Emin Gün Sirer. 2018. Majority is not enough: bitcoin mining is vulnerable. Commun. ACM 61, 7 (2018), 95–102.",
+      "zh": "[15] Ittay Eyal and Emin Gün Sirer. 2018. Majority is not enough: bitcoin mining is vulnerable. Commun. ACM 61, 7 (2018), 95–102.",
+      "explain": "Eyal 与 Sirer 关于比特币自私挖矿漏洞的经典论文，文献 [15]，指出多数算力并不足以保证比特币挖矿安全。"
+    },
+    {
+      "id": "p13_t27",
+      "type": "heading",
+      "level": 2,
+      "text": "A Deferred Proofs",
+      "zh": "A 推迟的证明"
+    },
+    {
+      "id": "p13_t28",
+      "type": "term",
+      "text": "[16] Flashbots and Robert Miller. 2022. MEV and the Limits of Scaling. https://writings. flashbots.net/mev-and-the-limits-of-scaling",
+      "zh": "[16] Flashbots and Robert Miller. 2022. MEV and the Limits of Scaling. https://writings. flashbots.net/mev-and-the-limits-of-scaling",
+      "explain": "Flashbots 与 Miller 讨论 MEV 对区块链扩展性限制的文章，文献 [16]，是本文 MEV 背景的重要引用。"
+    }
+  ]
+}

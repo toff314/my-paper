@@ -1,0 +1,2 @@
+K-064b https://support.huaweicloud.com/usermanual-vpc/FlowLog_0001.html
+K-064c https://support.huaweicloud.com/usermanual-vpc/FlowLog_0003.html

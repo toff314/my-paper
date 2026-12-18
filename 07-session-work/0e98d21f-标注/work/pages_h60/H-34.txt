@@ -1,0 +1,1003 @@
+URL: https://support.huaweicloud.com/usermanual-dew/dew_01_0139.html
+
+开启密钥轮换_管理密钥_密钥管理_用户指南_密码安全中心 DEW-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+密码安全中心 DEW
+密码安全中心 DEW
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 数据智能平台 DataArts Platform 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 数据智能平台 DataArts Platform 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+产品介绍
+图解密码安全中心DEW
+什么是密码安全中心
+密钥管理
+产品功能
+产品优势
+使用场景
+凭据管理
+产品功能
+产品优势
+使用场景
+密钥对管理
+产品功能
+产品优势
+使用场景
+专属加密
+图解专属加密
+产品功能
+产品优势
+使用场景
+版本说明
+云平台密码系统服务
+产品功能
+产品优势
+使用场景
+个人数据保护机制
+安全
+资产识别与管理
+身份认证与访问控制
+数据保护技术
+审计与日志
+服务韧性
+认证证书
+权限管理
+与其他云服务的关系
+约束与限制
+基本概念
+计费说明
+计费概述
+计费模式
+计费模式概述
+包年/包月
+按需计费
+计费项
+计费样例
+续费
+续费概述
+手动续费
+自动续费
+费用账单
+欠费说明
+停止计费
+成本管理
+计费FAQ
+密码安全中心如何收费和计费？
+如何为密码安全中心续费？
+如何退订密码安全中心？
+密钥被禁用后是否还计费？
+计划删除的凭据是否还计费？
+计划删除的密钥是否还计费？
+开通密钥轮转如何收费？
+RDS服务加密如何计费？
+副本密钥如何收费？
+快速入门
+创建密钥进行云服务加密
+创建凭据进行数据存储轮转
+绑定密钥对并使用私钥登录弹性云服务器
+使用密钥进行OBS服务端加密
+入门实践
+用户指南
+密钥管理标准版
+购买密钥管理标准版
+密钥空间概述
+创建密钥空间
+接入点管理
+密钥策略
+密钥管理
+密钥管理概述
+创建密钥
+创建自定义密钥
+导入外部密钥
+使用密钥
+如何使用KMS加密
+使用自定义密钥在线加解密小数据
+管理密钥
+查看密钥详细信息
+为自定义密钥创建别名
+为自定义密钥添加标签
+为自定义密钥创建副本密钥
+为自定义密钥创建授权
+将自定义密钥迁入企业项目
+查看密钥计费请求次数
+开启密钥轮换
+创建专属密钥库
+凭据管理
+凭据管理概述
+创建凭据
+管理凭据版本
+管理凭据
+轮转凭据
+为凭据添加标签
+为凭据关联事件
+密钥对管理
+密钥对概述
+创建密钥对
+使用密钥对
+为弹性云服务器绑定密钥对
+使用私钥登录Linux ECS
+使用私钥获取Windows ECS的登录密码
+管理密钥对
+将私有密钥对升级为账号密钥对
+管理公钥和私钥
+专属加密
+专属加密概述
+购买专属加密实例
+购买标准版
+购买铂金版
+激活并使用专属加密实例
+激活专属加密实例
+使用专属加密实例
+管理专属加密实例
+查看专属加密实例
+退订专属加密实例
+为专属加密实例添加标签
+添加专属加密实例到专属加密集群
+云平台密码系统服务
+购买密码服务集群
+使用密码服务集群
+查看总览
+标签与配额
+标签管理
+标签概述
+创建标签策略
+创建标签
+通过标签搜索自定义密钥
+修改标签值
+删除标签
+调整配额
+监控与审计
+使用CES监控DEW
+DEW服务支持的指标说明
+DEW服务支持的事件说明
+创建指标和事件监控告警规则
+查看指标和事件监控数据
+使用CTS审计DEW
+支持云审计的操作列表
+在CTS事件列表查看云审计事件
+使用Config审计DEW
+权限管理
+通过IAM授予使用DEW的权限
+通过IAM角色或策略授予使用DEW的权限
+通过IAM身份策略授予使用DEW的权限
+敏感操作保护
+通过RAM共享DEW资源
+共享概述
+共享KMS
+共享CSMS
+使用共享VPC激活专属加密实例
+更新共享
+退出共享
+最佳实践
+密钥管理
+如何使用KMS加密保护线下数据
+对称加解密
+敏感信息加解密（小量数据加解密）
+信封加解密（大量数据加解密）
+非对称加解密
+方案概述
+RSA非对称数据加解密
+云服务使用KMS加解密数据
+概述
+ECS服务端加密
+EVS服务端加密
+IMS服务端加密
+OBS服务端加密
+SFS服务端加密
+RDS数据库加密
+DDS数据库加密
+DWS数据库加密
+使用加密SDK进行加解密
+使用数据密钥进行本地文件加解密
+使用密钥胶囊进行加解密
+跨Region容灾加解密
+如何使用KMS对文件进行完整性保护
+使用KMS进行Secret落盘加密
+使用ECS实例委托安全访问KMS
+凭据管理
+如何使用凭据管理服务替换硬编码的数据库账号密码
+如何使用凭据管理服务解决AK&SK泄露问题
+如何使用凭据管理服务自动轮转安全密码
+如何轮换凭据
+概述
+单用户凭据轮换策略
+双用户凭据轮换策略
+通过函数工作流轮转IAM凭证
+云服务使用凭据管理服务
+CCE服务端使用凭据管理服务
+通过凭据管理服务免AK/SK硬编码访问OBS服务
+Flink Opensource SQL使用DEW管理访问凭据
+在CCE集群中使用容器组身份获取IAM凭证
+通用
+使用指数退避方法对DEW服务请求错误进行重试
+API参考
+使用前必读
+如何调用API
+构造请求
+认证鉴权
+返回结果
+API概览
+API
+管理加密密钥
+密钥生命周期管理
+创建密钥 - CreateKey
+启用密钥 - EnableKey
+禁用密钥 - DisableKey
+计划删除密钥 - DeleteKey
+取消计划删除密钥 - CancelKeyDeletion
+修改密钥别名 - UpdateKeyAlias
+修改密钥描述 - UpdateKeyDescription
+数据密钥管理
+创建随机数 - CreateRandom
+创建数据密钥 - CreateDatakey
+创建不含明文数据密钥 - CreateDatakeyWithoutPlaintext
+创建RSA数据密钥对 - CreateRsaDatakeyPair
+创建EC数据密钥对 - CreateEcDatakeyPair
+加密数据密钥 - EncryptDatakey
+解密数据密钥 - DecryptDatakey
+创建PIN码 - CreatePin
+导入密钥管理
+按需轮转密钥 - RotateOnDemand
+获取密钥导入参数 - CreateParametersForImport
+导入密钥材料 - ImportKeyMaterial
+删除密钥材料 - DeleteImportedKeyMaterial
+密钥授权管理
+创建授权 - CreateGrant
+撤销授权 - CancelGrant
+退役授权 - CancelSelfGrant
+查询授权列表 - ListGrants
+查询可退役授权列表 - ListRetirableGrants
+小数据加解密
+加密数据 - EncryptData
+解密数据 - DecryptData
+重加密 - ReEncrypt
+签名验签
+签名数据 - Sign
+验证签名 - ValidateSignature
+密钥派生
+派生共享密钥 - DeriveSharedSecret
+密钥轮换管理
+开启密钥轮换 - EnableKeyRotation
+关闭密钥轮换 - DisableKeyRotation
+修改密钥轮换周期 - UpdateKeyRotationInterval
+查询密钥轮换状态 - ShowKeyRotationStatus
+密钥标签管理
+查询密钥实例 - ListKmsByTags
+查询密钥标签 - ShowKmsTags
+添加密钥标签 - CreateKmsTag
+查询项目标签 - ListKmsTags
+批量添加删除密钥标签 - BatchCreateKmsTags
+删除密钥标签 - DeleteTag
+密钥查询
+查询密钥列表 - ListKeys
+查询密钥信息 - ListKeyDetail
+查询公钥信息 - ShowPublicKey
+查询实例数 - ShowUserInstances
+查询配额 - ShowUserQuotas
+查询密钥API版本信息
+查询版本信息列表 - ShowVersions
+查询指定版本信息 - ShowVersion
+专属密钥库管理
+创建专属密钥库 - CreateKeyStore
+查询专属密钥库列表 - ListKeyStores
+获取专属密钥库 - ShowKeyStore
+删除专属密钥库 - DeleteKeyStore
+启用专属密钥库 - EnableKeyStore
+禁用专属密钥库 - DisableKeyStore
+多区域密钥
+修改密钥所属的主区域 - UpdatePrimaryRegion
+复制密钥到指定区域 - ReplicateKey
+查询跨区域密钥所支持的区域 - ListSupportRegions
+消息验证码
+生成消息验证码 - GenerateMac
+校验消息验证码 - VerifyMac
+别名管理
+关联密钥别名 - AssociateAlias
+查询密钥关联的别名 - ListAliases
+创建密钥别名 - CreateAlias
+删除密钥别名 - DeleteAlias
+密钥空间
+创建接入点 - CreateAccessPoint
+查询接入点列表 - ListAccessPoint
+启用接入点 - EnableAccessPoint
+禁用接入点 - DisableAccessPoint
+删除接入点 - DeleteAccessPoint
+创建密钥策略 - CreateKeyPolicy
+查询密钥策略列表 - ListKeyPolicy
+查询密钥策略 - ShowKeyPolicy
+删除密钥策略 - DeleteKeyPolicy
+更新密钥策略 - UpdateKeyPolicy
+创建密钥胶囊 - CreateDatakeyCapsule
+解密密钥胶囊 - DecryptDatakeyCapsule
+管理SSH密钥对
+密钥对管理
+创建和导入SSH密钥对 - CreateKeypair
+清除私钥 - ClearPrivateKey
+查询SSH密钥对列表 - ListKeypairs
+查询SSH密钥对详细信息 - ListKeypairDetail
+删除SSH密钥对 - DeleteKeypair
+更新SSH密钥对描述 - UpdateKeypairDescription
+导入私钥 - ImportPrivateKey
+导出私钥 - ExportPrivateKey
+批量导入SSH密钥对 - BatchImportKeypair
+批量导出密钥对私钥 - BatchExportPrivateKey
+密钥对任务管理
+绑定SSH密钥对 - AssociateKeypair
+解绑SSH密钥对 - DisassociateKeypair
+批量绑定SSH密钥对 - BatchAssociateKeypair
+查询任务信息 - ListKeypairTask
+查询正在处理的任务信息 - ListRunningTask
+查询失败的任务信息 - ListFailedTask
+删除所有失败的任务 - DeleteAllFailedTask
+删除失败的任务 - DeleteFailedTask
+密钥对标签管理
+查询密钥对实例 - ListResourceInstancesFilter
+查询密钥对实例数量 - ListResourceInstancesCount
+批量添加密钥对标签 - BatchCreateTags
+批量删除密钥对标签 - BatchDeleteTags
+添加密钥对标签 - CreateKeypairTag
+查询密钥对标签 - ListKeypairTags
+查询项目标签 - ListProjectKeypairTags
+删除密钥对标签 - DeleteKeypairTag
+凭据管理服务
+生命周期管理
+创建凭据 - CreateSecret
+更新凭据 - UpdateSecret
+查询凭据列表 - ListSecrets
+查询凭据 - ShowSecret
+立即删除凭据 - DeleteSecret
+创建凭据的定时删除任务 - DeleteSecretForSchedule
+批量删除凭据 - BatchDeleteSecrets
+恢复凭据对象 - UploadSecretBlob
+下载凭据备份 - DownloadSecretBlob
+取消凭据的定时删除任务 - RestoreSecret
+轮转凭据 - RotateSecret
+凭据版本管理
+创建凭据版本 - CreateSecretVersion
+查询凭据的版本列表 - ListSecretVersions
+查询凭据的版本与凭据值 - ShowSecretVersion
+更新凭据版本信息 - UpdateVersion
+批量查询明文凭据值 - BatchShowSecretVersion
+凭据版本状态管理
+创建凭据的版本状态 - CreateSecretStage
+更新凭据的版本状态 - UpdateSecretStage
+查询凭据的版本状态 - ShowSecretStage
+删除凭据的版本状态 - DeleteSecretStage
+凭据标签管理
+查询凭据实例 - ListResourceInstances
+批量添加或删除凭据标签 - BatchCreateOrDeleteTags
+查询凭据标签 - ListSecretTags
+添加凭据标签 - CreateSecretTag
+删除凭据标签 - DeleteSecretTag
+查询项目标签 - ListProjectSecretsTags
+事件管理
+创建事件 - CreateSecretEvent
+查询事件 - ShowSecretEvent
+查询事件列表 - ListSecretEvents
+更新事件 - UpdateSecretEvent
+立即删除事件 - DeleteSecretEvent
+查询已触发的事件通知记录 - ListNotificationRecords
+凭据轮转管理
+查询任务列表 - ListSecretTask
+创建服务委托 - CreateAgency
+查看是否有服务委托 - ShowAgency
+获取凭据轮转函数模板 - ShowSecretFunctionTemplates
+凭据检测管理
+检测传入凭据的凭据强度 - CheckSecrets
+凭据密码管理
+生成随机密码 - GenerateRandomPassword
+凭据多区域管理
+复制凭据副本到指定区域 - CreateSecretReplica
+查询多区域凭据支持的区域 - ListSupportRegions
+删除指定区域的凭据副本 - DeleteSecretReplica
+云平台密码系统服务
+鉴权相关
+AK/SK 换取Cpcs token - SwitchCpcsToken
+镜像管理
+查询密码服务的镜像 - ListCcspTenantImages
+资源监控
+查询租户的资源分布信息 - ShowResourceInfo
+密码资源指标监控 - ShowVmMonitor
+获取证书详情 - ShowResourceDetailCertificate
+获取AK详情 - ShowResourceDetailAccessKey
+获取应用状态监控 - ShowStatusApp
+获取服务监控信息 - ShowStatusService
+获取集群监控信息 - ShowStatusCluster
+获取实例监控信息 - ShowStatusInstance
+获取密钥分布统计信息 - ShowStatisticSecretKey
+获取证书分布统计信息 - ShowStatisticCertificate
+获取接口调用统计信息 - ShowStatisticInterface
+获取资源总量统计信息 - ShowStatisticResource
+访问密钥管理
+启用应用的访问密钥 - BatchEnableAccessKeys
+停用应用的访问密钥 - BatchDisableAccessKeys
+创建访问密钥 - CreateAppAccessKey
+查询应用的访问密钥列表 - ShowAppAccessKeyList
+下载访问密钥 - ShowAccessKey
+删除应用的访问密钥 - DeleteAccessKey
+应用集群关联
+查询密码服务集群与应用的绑定关系列表 - ShowAssociationList
+创建密码服务集群与应用绑定关系 - AssociateApps
+解除密码服务集群与应用绑定关系 - DisassociateApps
+应用管理
+删除应用 - DeleteApp
+查询应用列表 - ShowAppList
+创建应用 - CreateApp
+集群认证
+密码服务集群授予应用访问密钥的访问权限 - AuthorizeAccessKeys
+密码服务集群解除对访问密钥的授权 - CancelAuthorizeAccessKeys
+查询密码服务集群已授权的访问密钥列表 - ShowClusterAccessKeyList
+集群管理
+查询密码服务集群列表 - ShowCcspClusterList
+查询密码服务集群详情 - ShowCcspCluster
+删除密码服务集群 - DeleteCcspCluster
+查询可创建密码服务集群的可用区列表 - ShowAvailableAz
+创建密码服务集群 - CreateCluster
+查询平台审计日志 - ShowAuditLog
+集群实例管理
+查询密码服务实例列表 - ShowCcspInstanceInfo
+启用密码服务实例的业务功能 - EnableCcspInstance
+停用密码服务实例的业务功能 - DisableCcspInstance
+集群跳转
+获取密码服务管理界面URL - ShowClusterUri
+集群端口管理
+创建集群模式端口 - AddClusterPort
+查询集群模式端口列表 - ListClusterPort
+检测集群模式端口是否正常 - CheckClusterPort
+删除集群模式端口 - DeleteClusterPort
+历史API
+管理SSH密钥对(V2.1)
+查询SSH密钥对列表(V2.1)
+查询SSH密钥对详情(V2.1)
+创建及导入SSH密钥对(V2.1)
+删除SSH密钥对(V2.1)
+修改密钥对描述信息(V2.1)
+管理SSH密钥对(V2)
+查询SSH密钥对列表(V2)
+查询SSH密钥对详情(V2)
+创建及导入SSH密钥对(V2)
+删除SSH密钥对(V2)
+复制SSH密钥对(V2)
+应用示例
+示例1：加解密小量数据
+示例2：加解密大量数据
+示例3：查询密钥相关信息
+权限和授权项
+权限及授权项说明
+策略授权参考
+身份策略授权参考
+身份策略授权参考
+身份策略授权参考（KPS）
+身份策略授权参考（CSMS）
+身份策略授权参考（DHSM）
+身份策略授权参考（CPCS）
+附录
+状态码
+错误码
+错误码
+获取项目ID
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考
+管理加密密钥
+CLI命令参考
+管理SSH密钥对
+CLI命令参考
+凭据管理服务
+CLI命令参考
+云平台密码系统服务
+CLI命令参考
+场景代码示例
+密钥管理
+密钥对管理
+常见问题
+产品咨询
+DEW采用的是什么加解密算法？
+DEW服务资源分配的机制是什么？
+什么是区域和可用区？
+密码安全中心是否可跨账号使用？
+密码安全中心支持通过哪些方式进行使用？
+为什么配置了密码安全中心的权限没有立即生效？
+密钥管理
+KMS为哪些云服务提供了默认密钥？
+自定义密钥与默认密钥有什么区别？
+如何使用数据加密密钥？
+为什么不能立即删除用户主密钥？
+哪些云服务使用KMS加密数据？
+华为云服务如何使用KMS加密数据？
+信封加密方式有什么优势？
+在KMS中创建的自定义密钥的个数是否有限制？
+是否可以从KMS中导出用户主密钥？
+如果自定义密钥被彻底删除，用户数据是否还可以解密？
+是否可以更新KMS管理的密钥？
+在什么场景下推荐使用导入的密钥？
+密钥材料被意外删除时如何处理？
+默认密钥如何生成？
+没有权限操作KMS，该如何处理？
+如何修补OpenSSL以使用-id-aes256-wrap-pad包装非对称密钥？
+如何修补GmSSL以使用-sms4-wrap-pad包装非对称密钥？
+KMS支持的密钥算法类型
+请求KMS异常，错误码401，应该如何处理？
+进行SM2签名时，如何计算SM3摘要?
+调用encrypt-data接口，返回的密文和明文有什么关系？
+KMS如何保护创建的密钥？
+如何使用非对称密钥对公钥对签名结果进行验签？
+外部导入的密钥支持轮转吗？
+密钥管理服务支持离线加解密数据吗？
+为什么SM2算法签名结果不是64字节？
+如何将原始EC私钥转换成PKCS8格式的私钥对象？
+如何将原始SM2私钥转换成PKCS8格式的私钥对象？
+密钥管理服务如何使用SM2进行离线加密数据？
+如何使用union-sdk增强代码的灵活度和兼容性？
+KMS生成的数据密钥的最大长度是多少？
+凭据管理
+TaurusDB凭据是新增的轮转凭据类型吗？
+为什么凭据版本状态不能删除？
+RDS凭据设置轮转周期为什么与实际轮转周期不一致？
+轮转TaurusDB凭据时，失败记录提示“The API does not exist or has not been published in the environment”如何处理？
+为什么不推荐通过事件网格（EG）配置凭据相关的消息通知？
+密钥对管理
+密钥对的配额是多少？
+导入通过PuTTYgen工具创建的密钥对失败如何处理？
+使用IE9浏览器无法导入密钥对如何处理？
+绑定密钥对失败如何处理？
+替换密钥对失败如何处理？
+重置密钥对失败如何处理？
+解绑密钥对失败如何处理？
+替换密钥对后，服务器需要重启吗？
+关闭弹性云服务器的密码登录方式后如何重新开启？
+解绑密钥对后用户无法登录ECS时如何处理？
+私钥不慎遗失怎么办？
+如何转换私钥文件格式？
+密钥对在创建主机成功之后可以更改吗？
+密钥对是否支持多用户共享？
+如何获取密钥对的私钥或公钥文件？
+账号密钥首次创建、首次升级时系统报错如何处理？
+私有密钥对升级账号密钥对后，会占用账号密钥对配额吗？
+用户联邦身份登录时，私有密钥对升级账号密钥对之后，为什么私有密钥对会不可见？
+专属加密
+如何获取身份识别卡（Ukey）？
+加密机是否支持明文通信？
+专属加密如何保障密钥生成的安全性？
+机房管理员是否有超级管理权限，在机房插入特权Ukey窃取信息？
+专属加密采用的是什么云加密机？
+专属加密是否支持切换密码机？
+专属加密的设备是哪个厂商的？
+专属加密支持哪些接口？
+如何开通公网访问专属加密实例？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+约束条件
+开启密钥轮换
+关闭自定义密钥轮换
+查看轮转日志
+相关操作
+展开导读
+0/0
+文档首页 / 密码安全中心 DEW / 用户指南 / 密钥管理 / 管理密钥 / 开启密钥轮换
+链接复制成功！
+开启密钥轮换
+更新时间： 2026-09-08 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+KMS提供了密钥轮换功能，您可以通过定期轮转来加强密钥使用的安全性，有效地提升业务数据的安全性。本文介绍KMS密钥轮转的原理和配置方法。
+默认情况下，自定义密钥的自动密钥轮换处于禁用状态。当您启用（或重新启用）密钥轮换时，KMS会根据您设置的轮换周期自动轮换自定义密钥。开启密钥轮换后会产生一定费用，具体费用计算可参见 开通密钥轮转如何收费？ 。
+为什么需要轮换密钥
+广泛重复的使用加密密钥，会对加密密钥的安全造成风险。为了确保加密密钥的安全性，建议您定期轮换密钥，更改原密钥的密钥材料。
+定期轮换密钥有如下优点：
+减少每个密钥加密的数据量
+一个密钥的安全性与被它加密的数据量呈反比。数据量通常是指同一个密钥加密的数据总字节数或总消息数。
+增强应对安全事件的能力
+在系统安全设计的初期，设计密钥轮换功能并将其作为日常运维手段。这样可以使系统在特定安全事件发生时具备实际执行能力。
+加强对数据的隔离能力
+轮换密钥使得轮换前后产生的密文数据形成隔离效果。特定密钥的安全事件可以被快速定义影响范围，从而采取进一步措施。
+满足合规规范
+密钥的周期性轮转功能可以帮助企业轻松符合各种合规规范。
+密钥轮换的两种方法
+华为云服务提供了两种密钥轮换方法：
+手动轮换密钥
+方式一：创建一个新的密钥B，使用密钥B替换当前正在使用的密钥A。
+方式二：对密钥A的密钥材料进行更改，继续使用密钥A。
+示例：
+以OBS服务为例：需要手动轮换密钥时，用户先在KMS界面创建一个新的自定义密钥，后在OBS界面将原自定义密钥替换为新的自定义密钥。
+图1 手动轮换密钥工作原理
+自动轮换密钥
+KMS会根据设置的轮换周期（默认365天）自动轮换密钥，系统自动生成一个新的密钥B，并替换当前使用的密钥A。自动轮换密钥只会更改主密钥的密钥材料，即加密操作中所使用的加密材料。不管密钥材料有没有变更或变更了多少次，该主密钥仍是相同的逻辑资源。主密钥的属性（密钥ID、别名、描述、权限）不会发生变化。
+自动密钥轮换具有以下特点：
+为现有的自定义密钥开启密钥轮换后，KMS自动为该自定义密钥生成新的密钥材料。
+自动密钥轮换对主密钥所保护的数据无效。它不会轮换主密钥生成的数据密钥，也不会对任何受主密钥保护的数据重新加密，并且它无法减轻数据密钥泄露的影响。
+图2 自动密钥轮换工作原理
+说明：
+KMS会保留与该自定义密钥关联的所有版本的自定义密钥。这使得KMS可以解密使用该自定义密钥加密的任何密文。
+加密数据时，KMS会自动使用当前最新版本的自定义密钥来执行加密操作。
+解密数据时，KMS会自动使用加密时所使用的自定义密钥来执行解密操作。
+两种方式的优缺点比较如下所示：
+表1 优缺点比较
+特性
+手动轮换密钥
+自动轮换密钥
+灵活性
+高，可以根据具体需求选择轮换时机。
+较低，按预定策略自动轮换。
+可控性
+强，管理员完全控制轮换过程。
+低，依赖系统自动化。
+操作性
+操作过程较为繁琐。
+操作简便。
+安全性
+手动操作容易出现人为错误，可能导致密钥管理不当，增加安全风险。
+高，定期自动轮换密钥可以减少密钥被长期使用带来的安全风险，提高系统的安全性。
+总之， 自动轮换密钥 适合需要高安全性和低管理负担的场景，特别是在大规模和复杂环境中。 手动轮换密钥 适合需要高度灵活性和控制的场景，特别是在特定时间和特定条件下需要进行密钥轮换的情况下。选择哪种方式取决于具体的安全需求、管理能力和合规性要求。在实际应用中，可以结合使用这两种方式，以达到最佳的安全性和管理效果。
+密钥支持的轮换方式
+表2 密钥轮换方式
+密钥的来源或状态
+支持的密钥轮换方式
+默认密钥
+不支持密钥轮换。
+自定义密钥
+支持自动轮换密钥或手动轮换密钥，根据密钥算法类型决定。
+对称密钥：支持自动轮换密钥和手动轮换密钥。
+非对称密钥：仅支持手动轮换密钥。
+外部密钥
+支持手动轮换密钥，根据密钥算法类型决定。
+已禁用的主密钥
+禁用主密钥后，KMS不会对它进行轮换。但是，密钥轮换状态不会发生改变，并且在主密钥处于禁用状态时不能对其进行更改。重新启用主密钥后，如果已禁用的自定义密钥已超过轮换周期，KMS会立即轮换。如果已禁用的自定义密钥少于轮换周期，KMS会恢复之前的密钥轮换计划。
+计划删除的主密钥
+对于计划删除的主密钥，KMS不会对它进行轮换。如果取消删除，将恢复之前的密钥轮换状态。如果计划删除的自定义密钥已超过轮换周期，KMS会立即轮换。如果计划删除的用户主密钥少于轮换周期，KMS会恢复之前的密钥轮换计划。
+说明：
+用户可在 “轮换策略” 页面查看轮换详情，例如：上次轮换时间、轮换次数。
+约束条件
+如果自定义密钥开启密钥轮换以后，禁用了自定义密钥，KMS也不会轮换该自定义密钥。
+当自定义密钥恢复到 “启用” 状态时，密钥轮换将立即重新激活。如果刚恢复 “启用” 状态的自定义密钥距离上次轮换的时间已超过轮换周期，KMS将在24小时内轮换该自定义密钥。
+只有区域主密钥可以进行轮转，副本密钥不支持进行密钥轮转。
+仅对称密钥支持开启密钥轮换。
+密钥必须处于 “启用” 状态才支持开启密钥轮换
+启用自定义密钥轮换可能会生成额外的费用。费用详情查阅 计费说明 。
+一个密钥材料轮转支持最大100次轮转
+开启密钥轮换
+通过KMS创建的密钥，参照 自定义密钥开启密钥轮换 执行；导入的外部密钥材料，参照 外部密钥轮转密钥材料 执行。
+自定义密钥开启密钥轮换
+外部密钥轮转密钥材料
+“状态” 为 “启用” ， “托管类型” 为 “平台托管” 的自定义密钥，且密钥算法为对称密钥，按以下方法开启密钥轮换。
+注意：
+密钥轮转后，密码安全中心会对每个新增密钥材料进行收费。请合理规划您的轮转周期。针对不同的安全考虑，推荐您配置：90天、180天、270天、365天。
+登录DEW服务控制台 。
+单击管理控制台左上角 ，选择区域或项目。
+单击目标自定义密钥的名称，进入密钥详细信息页面。
+单击 “轮换策略” 页签，进入 “轮换策略” 页面。
+单击 ，将 “密钥轮换” 设置为 ，弹出 “启用轮换策略” 对话框。
+设置轮换周期（天），单击 “确定” 。如 图3 所示。参数说明如 表3 所示。
+图3 开启密钥轮换
+表3 密钥轮换参数说明
+参数
+说明
+密钥轮换
+密钥轮换开关，默认 。
+：关闭。
+：开启。
+开启密钥轮换后，密钥在设置的轮换周期到达后开始轮换。
+说明：
+如果自定义密钥开启密钥轮换以后，禁用了自定义密钥，KMS也不会轮换该自定义密钥。
+当自定义密钥恢复到 “启用” 状态时，密钥轮换将立即重新激活。如果刚恢复 “启用” 状态的自定义密钥距离上次轮换的时间已超过轮换周期，KMS将在24小时内轮换该自定义密钥。
+轮换周期（天）
+轮换周期。取值范围为 “30~365” 的整数，默认 “365” 天。
+轮换周期需要根据自定义密钥的使用频率进行设置，如果密钥使用频率高，建议设置为短周期；反之，则设置为长周期。
+开启后，页面显示密钥轮换详情，如 图 密钥轮换详情 所示。
+图4 密钥轮换详情
+说明：
+用户可单击 ，修改轮换周期。修改轮换周期后，根据新设置的轮换周期进行轮换。
+“状态” 为 “启用” ， “托管类型” 为 “平台托管” 的外部密钥，且密钥算法为对称密钥，按以下方法开启立即轮转。
+登录DEW服务控制台 。
+单击管理控制台左上角 ，选择区域或项目。
+导入新的密钥材料。
+在 “状态” 为 “启用” 的外部密钥所在行的 “操作” 列，单击 “ 更多 > 导入密钥材料 ” 。
+在 “获取包装密钥和导入令牌” 配置项，根据 表 密钥包装算法说明 ，选择密钥包装算法。
+图5 获取包装密钥和导入令牌
+表4 密钥包装算法说明
+密钥包装算法
+说明
+设置
+RSAES_OAEP_SHA_256
+具有 “SHA-256” 哈希函数的OAEP的RSA加密算法。
+请您根据自己的HSM功能选择加密算法。
+如果您的HSM支持 “RSAES_OAEP_SHA_256” 加密算法，推荐使用 “RSAES_OAEP_SHA_256” 加密密钥材料。
+SM2_ENCRYPT
+国密推荐的SM2椭圆曲线公钥密码算法。
+请在支持国密的局点使用SM2加密算法。
+根据实际情况选择以下两种导入密钥材料的方式：
+方式一 ：使用API接口获取到包装密钥和导入令牌的场景，选择 “已有密钥材料” ，单击 “下一步” 后，在 “导入密钥材料” 配置项，填写 “密钥材料” 内容。密钥材料的获取，参考 步骤二：下载包装密钥和导入令牌 和 步骤三：使用包装密钥加密密钥材料 。
+图6 导入密钥材料
+方式二 ：选择 “下载密钥材料” ，密钥材料将自动下载到本地。
+引导程序已自动帮您传递导入令牌，您仅需使用下载的包装密钥，从您的密钥管理设备中导出密钥材料。中途退出引导程序，导入令牌将自动失效。
+单击 “下一步” 后，在 “导入密钥材料” 配置项，单击 “添加文件” ，导入本地密钥材料。
+图7 导入密钥材料
+单击 “下一步” ，进入 “密钥导入令牌” 页面。根据 表5 设置参数。
+图8 导入密钥令牌
+表5 导入密钥令牌参数说明
+参数
+操作说明
+密钥ID
+创建密钥时，随机生成的密钥ID。
+密钥材料失效模式
+仅支持选择 “永不失效” ：导入的密钥材料永久不失效。
+单击 “确定” ，完成密钥材料导入。
+开启密钥轮转。
+在 “状态” 为 “启用” 的外部密钥所在行的 “操作” 列，单击 “ 更多 > 立即轮转 ” 。
+在弹框中单击 “确定” 。
+关闭自定义密钥轮换
+外部密钥仅支持手动轮转，不涉及关闭。
+单击目标自定义密钥的名称，进入密钥详细信息页面。
+单击 “轮换策略” 页签，进入 “轮换策略” 页面。
+单击 ，关闭密钥轮换。
+在弹出的确认是否关闭密钥轮换提示框中，单击 “确定” ，完成关闭密钥轮换操作。
+查看轮转日志
+对称密钥可查看所有密钥材料的详细信息。
+说明：
+仅对称密钥支持显示密钥材料的详细信息。
+单击目标密钥的名称，进入密钥详细信息页面。
+单击 “轮换策略” 页签，进入 “轮换策略” 页面。
+查看密钥材料的详细信息，如 图9 所示。
+图9 密钥材料信息
+相关操作
+通过API开启密钥轮换，请参见 开启密钥轮换 。
+父主题： 管理密钥
+上一篇：查看密钥计费请求次数
+下一篇：创建专属密钥库
+相关文档
+最新动态
+图解密码安全中心DEW
+什么是密码安全中心
+产品功能
+产品优势
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+云宝助手
+用云指引、问题咨询、运维闭环，云宝助您轻松用云！
+秒懂你的诉求，文档查找更高效~
+文档看不懂？云宝帮你解答~
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+* 您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+* 您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+* 请针对您所遇到的问题给出具体的反馈
+0 /200
+提交 取消
+联系销售
+950808 转1
+950808 转1
+云宝助手
+产品问题咨询，做懂您的AI助手
+智能客服（已升级为云宝助手）
+点击右侧
+，直达AI助手
+建议反馈
+您的每一条建议声音，我们都认真对待
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

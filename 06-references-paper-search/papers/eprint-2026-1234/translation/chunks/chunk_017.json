@@ -1,0 +1,129 @@
+{
+  "chunk_id": 17,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p9_t42",
+      "type": "paragraph",
+      "text": "any MEV, there is no hope of responsiveness since there is no way for the mechanism to distinguish between the leader choosing Δ1 vs Δ2. Since there is a strong impossibility result even in the twochoice model, and the framing here does not provide any additional",
+      "zh": "任何 MEV，就不可能有响应性，因为机制无法区分领导者选择的是 Δ1 还是 Δ2。由于即使在双选择模型中已存在强不可能性结果，而这里的表述并未提供任何额外的"
+    },
+    {
+      "id": "p9_t43",
+      "type": "paragraph",
+      "text": "insights—we choose to omit the formal results for brevity.",
+      "zh": "洞见——为简洁起见，我们选择略去形式化结果。"
+    },
+    {
+      "id": "p9_t44",
+      "type": "paragraph",
+      "text": "Our focus for the rest of the section will therefore be on partially",
+      "zh": "因此，本节其余部分的焦点将是"
+    },
+    {
+      "id": "p9_t45",
+      "type": "paragraph",
+      "text": "detectable settings. In essence, the goal is to identify the kinds of detection that are sufficient to incentivize early proposal.",
+      "zh": "可检测场景。本质上，目标是找出足以激励提前提议的那类检测。"
+    },
+    {
+      "id": "p9_t46",
+      "type": "heading",
+      "level": 2,
+      "text": "4.3 Partially Detectable Settings",
+      "zh": "4.3 部分可检测场景"
+    },
+    {
+      "id": "p9_t47",
+      "type": "paragraph",
+      "text": "We now investigate settings where the family {𝜒Δ}, from which the",
+      "zh": "我们现在研究这样一类场景：检测 𝑑 从中采样的分布族 {𝜒Δ}"
+    },
+    {
+      "id": "p9_t48",
+      "type": "paragraph",
+      "text": "detection 𝑑is sampled, provides partial information on the leader’s actual delay Δ. Our broad goal is to find the conditions on {𝜒Δ} that will allow for designing a responsive mechanism R, and how they affect the budget requirements of R. Our main result in this section is a general lower bound on the budget required for a responsive R that depends on properties of{𝜒Δ}—namely, its total variation distance (TVD). Note that this",
+      "zh": "提供了关于领导者实际时延 Δ 的部分信息。我们的总体目标是找出 {𝜒Δ} 上允许设计响应式机制 R 的条件，以及这些条件如何影响 R 的预算需求。本节的主要结果是响应式 R 所需预算的一般下界，该下界取决于 {𝜒Δ} 的性质——即其全变差距离（TVD）。请注意，这一"
+    },
+    {
+      "id": "p9_t49",
+      "type": "paragraph",
+      "text": "automatically captures feasibility—when the budget lower bound is infinite, no responsive R exists. As alluded to earlier, properties on {𝜒Δ} are directly influenced",
+      "zh": "自动刻画了可行性——当预算下界为无穷大时，不存在响应式 R。正如前面所暗示的，{𝜒Δ} 的性质直接受到影响"
+    },
+    {
+      "id": "p9_t50",
+      "type": "paragraph",
+      "text": "by what is known about the distribution of network latency. In Section 4.4, we discuss details on exactly how this plays out.",
+      "zh": "于对网络时延分布的已知信息。在第 4.4 节中，我们将详细讨论这一点究竟如何体现。"
+    },
+    {
+      "id": "p10_t0",
+      "type": "paragraph",
+      "text": "distribution of network latency is known, there exists a responsive R with a budget that matches the lower bound.",
+      "zh": "网络时延分布已知时，存在一个预算与下界相匹配的响应式 R。"
+    },
+    {
+      "id": "p10_t1",
+      "type": "paragraph",
+      "text": "4.3.1 A general budget lower-bound. We now describe our general lower bound on the budget of a responsive R. We make two simplifications that make the description cleaner but do not affect the",
+      "zh": "4.3.1 一般预算下界。我们现在描述关于响应式 R 预算的一般下界。我们做两处简化，使描述更清晰，但不影响"
+    },
+    {
+      "id": "p10_t2",
+      "type": "paragraph",
+      "text": "nature of the result. First, we focus only on 0-responsiveness but",
+      "zh": "结果的本质。第一，我们只关注 0-响应性，但"
+    },
+    {
+      "id": "p10_t3",
+      "type": "paragraph",
+      "text": "note that our bound will naturally extend to 𝛿-responsiveness.",
+      "zh": "注意我们的界会自然推广到 𝛿-响应性。"
+    },
+    {
+      "id": "p10_t4",
+      "type": "paragraph",
+      "text": "Second, we consider settings Γ that have no constraints on T(i.e., exogenous fees). In other words, the mechanism R we design will need to work for any T. While this restriction is not necessary",
+      "zh": "第二，我们考虑对 T 没有约束的设定 Γ（即外生费用）。换言之，我们设计的机制 R 需要对任意 T 都有效。虽然这一限制并非必要"
+    },
+    {
+      "id": "p10_t5",
+      "type": "paragraph",
+      "text": "since we make it more challenging for the mechanism designer, it",
+      "zh": "因为它使机制设计者的任务更具挑战性，但"
+    },
+    {
+      "id": "p10_t6",
+      "type": "paragraph",
+      "text": "results in a cleaner formulation and budget bounds. Doing so also allows to consider only those R that “burn” all transaction fees.",
+      "zh": "它带来了更简洁的表述和预算界。这样做还允许我们只考虑那些“燃烧”全部交易费用的 R。"
+    },
+    {
+      "id": "p10_t7",
+      "type": "paragraph",
+      "text": "We are now ready to state our budget lower bound (in Theorem 4.3). Note that the even in the best case, budget(R) cannot be",
+      "zh": "现在我们准备陈述我们的预算下界（定理 4.3）。请注意，即使在最好的情况下，budget(R) 也不能"
+    },
+    {
+      "id": "p10_t8",
+      "type": "paragraph",
+      "text": "smaller than the MEV gained by delaying dishonestly—this will be",
+      "zh": "小于通过不诚实延迟所获得的 MEV——这将是"
+    },
+    {
+      "id": "p10_t9",
+      "type": "paragraph",
+      "text": "an important contrast to the multi-leader case where responsiveness can be incentivized even without any budget requirements!",
+      "zh": "与多领导者情形的一个重要对比：在多领导者情形中，即使没有任何预算要求也能激励响应性！"
+    },
+    {
+      "id": "p10_t10",
+      "type": "paragraph",
+      "text": "Theorem 4.3. Consider any setting Γ (with no restriction on T) and suppose that R is 0-responsive w.r.t. Γ. Then, it holds that",
+      "zh": "定理 4.3。考虑任意设定 Γ（对 T 无限制），并假设 R 关于 Γ 是 0-响应的。那么有"
+    }
+  ]
+}

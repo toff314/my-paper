@@ -1,0 +1,9 @@
+# VECD 查重检索式（第二批）
+# 覆盖：层次聚合、声明抽取验证、多云安全问答、时间漂移、校准拒答、跨云能力图谱
+mixture of agents layered aggregation language models
+atomic claim extraction evidence verification
+cloud security posture management question answering
+temporal document question answering outdated knowledge
+selective prediction calibration abstain large language models
+cross cloud capability comparison knowledge graph alignment
+commercial assistant distillation black box teacher evidence

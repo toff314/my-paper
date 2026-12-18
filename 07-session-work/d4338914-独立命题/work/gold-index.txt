@@ -1,0 +1,200 @@
+K-001|华为云|网络与端口|华为云 DDS 实例的默认端口是多少？|https://support.huaweicloud.com/productdesc-dds/dds_01_0031.html
+K-002|华为云|网络与端口|华为云 ECS 默认安全组的入方向默认规则是什么？|https://support.huaweicloud.com/usermanual-ecs/ecs_03_0603.html
+K-003|华为云|网络与端口|华为云网络 ACL 在没有任何自定义允许规则时的默认行为是什么？|https://support.huaweicloud.com/usermanual-vpc/acl_0002.html
+K-004|华为云|网络与端口|华为云 GaussDB 实例创建时数据库端口的默认值是多少？|https://support.huaweicloud.com/qs-gaussdb/qs-gaussdb-pdf.pdf
+K-005|华为云|网络与端口|华为云 RDS for MySQL 数据库端口可设置的范围是多少？|https://support.huaweicloud.com/usermanual-rds-mysql/rds_change_database_port.html
+K-006|华为云|身份与权限|华为云账号与 IAM 用户之间的关系是什么？|https://support.huaweicloud.com/iam_faq/iam_01_0615.html
+K-007|华为云|身份与权限|华为云新创建的 IAM 用户默认拥有什么权限？|https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html
+K-008|华为云|身份与权限|华为云一个 IAM 用户最多可以同时加入多少个用户组？|https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html
+K-009|华为云|身份与权限|华为云 IAM 是全局级服务还是区域级服务？|https://support.huaweicloud.com/productdesc-iam/iam_01_0036.html
+K-010|华为云|身份与权限|华为云缺省用户组 admin 具有什么权限？|https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html
+K-011|华为云|对象存储公共访问|华为云 OBS 支持哪几种桶级预定义访问策略？|https://support.huaweicloud.com/usermanual-obs/obs_03_0326.html
+K-012|华为云|对象存储公共访问|华为云 OBS 私有桶切换为公共读权限后，匿名用户能否直接读取桶内对象？|https://support.huaweicloud.com/usermanual-obs/obs_03_0326.html
+K-013|华为云|对象存储公共访问|自 2025 年 2 月 26 日起，华为云 OBS 新创建桶默认启用了什么|https://support.huaweicloud.com/intl/zh-cn/bulletin-obs/obs_bulletin_0001.html
+K-014|华为云|对象存储公共访问|通过 OBS Browser+ 新建桶且不指定 ACL 时，桶的默认访问策略|https://support.huaweicloud.com/usermanual-obs/obs_03_0326.html
+K-015|华为云|日志与审计|首次开通华为云 CTS 时，系统会自动创建什么？|https://support.huaweicloud.com/productdesc-cts/cts_01_0002.html
+K-016|华为云|日志与审计|华为云 CTS 默认保留多久以内的操作事件可供查询？|https://support.huaweicloud.com/usermanual-cts/cts_03_5105.html
+K-017|华为云|日志与审计|华为云一个租户最多可以创建多少个管理类追踪器和数据类追踪器？|https://support.huaweicloud.com/productdesc-cts/cts_01_0002.html
+K-018|华为云|日志与审计|华为云 CTS 数据类追踪器记录哪些事件？|https://support.huaweicloud.com/productdesc-cts/cts_01_0002.html
+K-019|华为云|日志与审计|删除华为云 CTS 管理类追踪器后，历史事件记录会丢失吗？|https://support.huaweicloud.com/usermanual-cts/cts_03_5105.html
+K-020|华为云|加密与密钥|华为云 OBS 的 SSE-OBS 服务端加密方式使用什么加密算法？|https://support.huaweicloud.com/api-obs/obs_04_0062.html
+K-021|华为云|加密与密钥|华为云 OBS 桶开启 SSE-KMS 加密后，请求者上传下载对象需要额外具|https://support.huaweicloud.com/api-obs/obs_04_0062.html
+K-022|华为云|加密与密钥|华为云 OBS 桶级默认服务端加密支持哪两种方式？|https://support.huaweicloud.com/api-obs/obs_04_0062.html
+K-023|华为云|加密与密钥|华为云 KMS 的默认密钥能否被禁用或计划删除？|https://support.huaweicloud.com/dew_faq/dew_01_0045.html
+K-024|华为云|加密与密钥|华为云 KMS 删除用户主密钥时，删除操作何时真正执行？|https://support.huaweicloud.com/intl/zh-cn/ae-ad-1-usermanual-kms/kms_01_0039.html
+K-025|华为云|加密与密钥|华为云 RDS for MySQL 实例的 SSL 加密连接默认是否开启？|https://support.huaweicloud.com/usermanual-rds-mysql/rds_mysql_connect_06.html
+K-026|阿里云|身份与权限|阿里云新创建的 RAM 用户默认拥有什么权限？|https://help.aliyun.com/zh/ram/user-guide/grant-permissions-to-the-ram-user
+K-027|阿里云|身份与权限|阿里云 RAM 角色是否拥有长期身份凭证？|https://help.aliyun.com/zh/ram/user-guide/ram-role-overview
+K-028|阿里云|身份与权限|阿里云 RAM 用户是否是独立的阿里云账号？|https://help.aliyun.com/zh/ram/user-guide/overview-of-ram-users
+K-029|阿里云|身份与权限|阿里云一个 RAM 用户最多允许创建几个 AccessKey？|https://help.aliyun.com/zh/ram/user-guide/create-an-accesskey-pair
+K-030|阿里云|身份与权限|阿里云 RAM 用户未获得授权时能否登录控制台访问资源？|https://help.aliyun.com/zh/ram/user-guide/overview-of-ram-users
+K-031|阿里云|对象存储公共访问|仅设置名称和地域创建阿里云 OSS Bucket 时，默认采用哪些配置？|https://help.aliyun.com/zh/oss/user-guide/create-a-bucket-4
+K-032|阿里云|对象存储公共访问|阿里云 OSS 创建 Bucket 时阻止公共访问功能的默认状态是什么？|https://help.aliyun.com/zh/oss/user-guide/bucket-acl-2
+K-033|阿里云|对象存储公共访问|阿里云 OSS 对象未设置访问权限时遵循什么权限？|https://help.aliyun.com/zh/oss/developer-reference/manage-object-acls-2
+K-034|阿里云|对象存储公共访问|阿里云 OSS 公共读 Bucket 的匿名访问行为是什么？|https://help.aliyun.com/zh/oss/user-guide/bucket-acl-2
+K-035|阿里云|日志与审计|阿里云操作审计默认为每个账号保存多久的管控事件？|https://help.aliyun.com/zh/actiontrail/product-overview/
+K-036|阿里云|日志与审计|阿里云操作审计的数据事件默认是否开启采集和存储？|https://help.aliyun.com/zh/actiontrail/product-overview/
+K-037|阿里云|日志与审计|通过阿里云操作审计控制台快速创建跟踪时，事件日志默认投递到哪里？|https://help.aliyun.com/zh/actiontrail/user-guide/create-a-single-account-trail
+K-038|阿里云|日志与审计|阿里云操作审计的 Insights 事件基于什么生成？|https://help.aliyun.com/zh/actiontrail/user-guide/create-a-single-account-trail
+K-039|阿里云|日志与审计|通过阿里云操作审计控制台创建跟踪时，默认投递的地域设置为什么？|https://help.aliyun.com/zh/actiontrail/user-guide/create-a-single-account-trail
+K-040|阿里云|加密与密钥|阿里云 OSS 服务器端加密支持哪几种方式？|https://help.aliyun.com/zh/oss/user-guide/server-side-encryption-8
+K-041|阿里云|加密与密钥|阿里云服务密钥（alias/acs/*）能否手动删除或禁用？|https://help.aliyun.com/zh/kms/key-management-service/user-guide/manage-keys-2
+K-042|阿里云|加密与密钥|阿里云 KMS 计划删除密钥时可设置的预删除周期范围是多少？|https://help.aliyun.com/zh/kms/key-management-service/user-guide/key-management-faq
+K-043|阿里云|加密与密钥|阿里云服务密钥如何收费？|https://help.aliyun.com/zh/kms/key-management-service/user-guide/key-management-faq
+K-044|阿里云|加密与密钥|阿里云 RDS MySQL 云盘加密功能是否收费？|https://help.aliyun.com/zh/rds/apsaradb-rds-for-mysql/configure-the-disk-encryption-feature-for-an-apsaradb-rds-for-mysql-instance
+K-045|阿里云|加密与密钥|阿里云 RDS 托管服务密钥的别名、规格及轮转状态是什么？|https://help.aliyun.com/zh/rds/apsaradb-rds-for-postgresql/configure-disk-encryption-for-an-apsaradb-rds-for-postgresql-instance
+K-046|阿里云|网络与端口|阿里云普通安全组默认的出入方向策略和组内互通性是什么？|https://help.aliyun.com/zh/ecs/user-guide/security-groups-for-different-use-cases
+K-047|阿里云|网络与端口|阿里云企业级安全组默认的出入方向策略和组内互通性是什么？|https://help.aliyun.com/zh/ecs/user-guide/security-groups-for-different-use-cases
+K-048|阿里云|网络与端口|阿里云云数据库 MongoDB 实例的默认端口号是多少？|https://help.aliyun.com/zh/sls/collect-metric-data-from-mongodb-databases
+K-049|阿里云|网络与端口|阿里云云数据库 Redis 所有白名单分组中仅剩下 127.0.0.1 时会|https://help.aliyun.com/zh/redis/user-guide/configure-whitelists
+K-050|阿里云|网络与端口|阿里云 ECS 安全组规则的授权对象为 0.0.0.0/0 时代表什么？|https://help.aliyun.com/zh/ecs/user-guide/add-security-group-rules
+K-051|腾讯云|身份与权限|腾讯云新建子用户或用户组时默认拥有什么权限？|https://cloud.tencent.com/document/product/598/10600
+K-052|腾讯云|身份与权限|腾讯云资源的创建者是否自动拥有所创建资源的访问权限？|https://cloud.tencent.com/document/product/598/10600
+K-053|腾讯云|身份与权限|腾讯云子账号分为哪几种用户类型？|https://cloud.tencent.com/document/product/598/54591
+K-054|腾讯云|身份与权限|腾讯云 CAM 的预设策略能否被用户修改？|https://cloud.tencent.com/document/product/598/10600
+K-055|腾讯云|身份与权限|腾讯云主账号的权限特征是什么？|https://cloud.tencent.com/document/product/598/43337
+K-056|腾讯云|对象存储公共访问|腾讯云 COS 新存储桶的默认访问权限是什么？|https://cloud.tencent.com/document/product/436/13312
+K-057|腾讯云|对象存储公共访问|腾讯云 COS 创建对象时默认是否会创建对象级 ACL？|https://cloud.tencent.com/document/product/436/13315
+K-058|腾讯云|对象存储公共访问|腾讯云 COS 对象是否支持授予 public-read-write 权限？|https://cloud.tencent.com/document/product/436/13315
+K-059|腾讯云|对象存储公共访问|腾讯云 COS 存储桶为公有读时，匿名用户能否直接访问对象？|https://cloud.tencent.com/document/product/436/13312
+K-060|腾讯云|对象存储公共访问|腾讯云 COS 每个主账号下存储桶 ACL 的规则数量上限是多少？|https://cloud.tencent.com/document/product/436/30740
+K-061|腾讯云|日志与审计|腾讯云操作审计支持查询的时间范围是什么？|https://cloud.tencent.com/document/product/629/56259
+K-062|腾讯云|日志与审计|腾讯云操作审计中的敏感操作由谁定义？|https://cloud.tencent.com/document/product/629/56259
+K-063|腾讯云|日志与审计|腾讯云 CLS 新建日志主题的默认存储时间是多少？|https://cloud.tencent.com/document/product/614/41035
+K-064|腾讯云|日志与审计|腾讯云 CLS 每个账号每个地域最多可以创建多少个日志集？|https://cloud.tencent.com/document/product/614/17413
+K-065|腾讯云|日志与审计|腾讯云 CLS 每个日志集下最多可以创建多少个日志主题？|https://cloud.tencent.com/document/product/614/17413
+K-066|腾讯云|加密与密钥|腾讯云 KMS 密钥计划删除的缓冲期是多少？|https://cloud.tencent.com/document/product/573/8780
+K-067|腾讯云|加密与密钥|腾讯云 KMS 直接加密敏感信息的大小限制是多少？|https://cloud.tencent.com/document/product/573/8780
+K-068|腾讯云|加密与密钥|腾讯云 KMS 是否支持用户导入自有密钥材料？|https://cloud.tencent.com/document/product/573/8780
+K-069|腾讯云|加密与密钥|腾讯云 COS 服务端加密支持哪几种方式？|https://cloud.tencent.com/document/product/436/18145
+K-070|腾讯云|加密与密钥|腾讯云 COS 中使用 SSE-KMS 加密的对象能否被匿名用户访问？|https://cloud.tencent.com/document/product/436/18145
+K-071|腾讯云|网络与端口|腾讯云安全组未添加任何规则时的默认行为是什么？|https://cloud.tencent.com/document/product/215/20089
+K-072|腾讯云|网络与端口|腾讯云安全组是否有状态？|https://cloud.tencent.com/document/product/215/20089
+K-073|腾讯云|网络与端口|在腾讯云安全组中放行云数据库 MongoDB 访问时，官方示例的协议端口是什|https://cloud.tencent.com/document/product/240/32716
+K-074|腾讯云|网络与端口|腾讯云 CVM 绑定多个安全组时优先级如何判定？|https://cloud.tencent.com/document/product/213/15377
+K-075|腾讯云|网络与端口|腾讯云创建安全组时选择放通全部端口模板会发生什么？|https://cloud.tencent.com/document/product/213/112614
+K-076|AWS|身份与权限|AWS 权限边界（permissions boundary）本身是否授予权限|https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html
+K-077|AWS|身份与权限|AWS 账户根用户（root user）拥有什么权限？|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html
+K-078|AWS|身份与权限|AWS IAM 策略评估中显式拒绝与允许冲突时结果如何？|https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html
+K-079|AWS|身份与权限|AWS IAM 角色的信任策略（trust policy）定义什么？|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_terms-and-concepts.html
+K-080|AWS|身份与权限|AWS 托管策略的默认版本能否被用户编辑？|https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html
+K-081|AWS|对象存储公共访问|自 2023 年 1 月起，Amazon S3 为所有桶默认应用哪种基础服务|https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html
+K-082|AWS|对象存储公共访问|2023 年 4 月起 Amazon S3 新桶的 Object Owner|https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-ownership.html
+K-083|AWS|对象存储公共访问|Amazon S3 新桶的 Block Public Access 默认状态|https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+K-084|AWS|对象存储公共访问|Amazon S3 存储桶策略（bucket policy）的大小限制是多少|https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html
+K-085|AWS|对象存储公共访问|S3 桶启用 Block Public Access 的 IgnorePub|https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+K-086|AWS|日志与审计|AWS CloudTrail Event history 提供多久内的管理事|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html
+K-087|AWS|日志与审计|AWS CloudTrail 跟踪和事件数据存储默认是否记录数据事件（dat|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
+K-088|AWS|日志与审计|AWS 组织跟踪（organization trail）记录哪些账户的事件？|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html
+K-089|AWS|日志与审计|如何验证 AWS CloudTrail 日志文件在投递后未被修改或删除？|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html
+K-090|AWS|日志与审计|AWS CloudTrail Event history 中的事件是否按区域|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html
+K-091|AWS|加密与密钥|AWS 托管密钥能否被删除？|https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html
+K-092|AWS|加密与密钥|AWS KMS 中控制 KMS 密钥访问的主要机制是什么？|https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html
+K-093|AWS|网络与端口|AWS 默认网络 ACL 的默认行为是什么？|https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+K-094|AWS|网络与端口|AWS 自定义网络 ACL 创建后未添加规则时的行为是什么？|https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+K-095|AWS|网络与端口|AWS 安全组是否有状态？|https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html
+K-096|AWS|网络与端口|Amazon DocumentDB 集群默认监听端口是多少？|https://docs.aws.amazon.com/documentdb/latest/developerguide/db-cluster-parameters.html
+K-097|AWS|加密与密钥|Amazon EBS 默认加密的作用范围是什么？|https://docs.aws.amazon.com/ebs/latest/userguide/workswithEBSencr.html
+K-098|AWS|加密与密钥|Amazon RDS 数据库实例创建后能否更改其存储加密状态？|https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html
+K-099|AWS|加密与密钥|AWS KMS 客户管理密钥自动轮换的默认周期是多少？|https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html
+K-100|AWS|网络与端口|AWS VPC 默认安全组的默认规则是什么？|https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html
+K-001|阿里云|身份与权限|阿里云新建的 RAM 用户默认拥有哪些资源操作权限？|https://help.aliyun.com/zh/ram/policy-overview
+K-002|阿里云|身份与权限|阿里云账号（主账号）本身是否属于 RAM 用户？|https://help.aliyun.com/zh/ram/product-overview/what-is-ram
+K-003|阿里云|身份与权限|阿里云 RAM 角色的 MaxSessionDuration（最大会话时间）|https://help.aliyun.com/zh/ram/developer-reference/api-ram-2015-05-01-createrole
+K-004|阿里云|身份与权限|阿里云 RAM 密码策略中密码有效期最大可设置为多少天？|https://help.aliyun.com/zh/ram/user-guide/configure-a-password-policy-for-ram-users
+K-005|阿里云|身份与权限|每个阿里云 RAM 用户最多可以创建几个 AccessKey？|https://help.aliyun.com/zh/ram/developer-reference/api-ram-2015-05-01-createaccesskey
+K-006|阿里云|对象存储公共访问|阿里云 OSS Bucket 创建后的默认读写权限是什么？|https://help.aliyun.com/zh/oss/user-guide/oss-bucket-acl
+K-007|阿里云|对象存储公共访问|阿里云 OSS Bucket 开启阻止公共访问后，ACL 为 public-|https://help.aliyun.com/zh/oss/user-guide/block-public-access
+K-008|阿里云|对象存储公共访问|阿里云 OSS 的 OSS 全局与单个 Bucket 都开启了阻止公共访问且|https://help.aliyun.com/zh/oss/user-guide/block-public-access
+K-009|阿里云|对象存储公共访问|通过阿里云 OSS 控制台创建新 Bucket 时，阻止公共访问功能的默认状|https://help.aliyun.com/zh/oss/user-guide/oss-bucket-acl
+K-010|阿里云|对象存储公共访问|同一阿里云账号在同一地域内默认最多可创建多少个 OSS Bucket？|https://help.aliyun.com/zh/oss/user-guide/limits
+K-011|阿里云|日志与审计|阿里云操作审计控制台默认可查询多少天内的历史事件？|https://help.aliyun.com/zh/actiontrail/support/time-range-that-actiontrail-supports-to-query-historical-events
+K-012|阿里云|日志与审计|阿里云 OSS 日志转存功能开启期间，访问日志文件按什么周期生成？|https://help.aliyun.com/zh/oss/user-guide/logging
+K-013|阿里云|日志与审计|阿里云日志服务 SLS 中新建 Logstore 的数据保存时间默认是多少天|https://help.aliyun.com/zh/sls/user-guide/manage-a-logstore
+K-014|阿里云|日志与审计|阿里云 VPC 默认是否记录网络流量日志？|https://help.aliyun.com/zh/vpc/vpc-flow-logs
+K-015|阿里云|日志与审计|阿里云 RDS MySQL 实例默认是否记录数据库登录日志？|https://help.aliyun.com/zh/rds/apsaradb-rds-for-mysql/use-the-sql-explorer-and-audit-feature-on-an-apsaradb-rds-for-mysql-instance
+K-016|阿里云|加密与密钥|阿里云 KMS 用户主密钥计划删除后，最短等待期是多少天？|https://help.aliyun.com/zh/kms/key-management-service/delete-a-key
+K-017|阿里云|加密与密钥|阿里云 KMS 的默认密钥（含服务密钥与默认主密钥）是否收费？|https://help.aliyun.com/zh/kms/key-management-service/product-overview/kms-billing
+K-018|阿里云|加密与密钥|阿里云 RDS MySQL 实例开通 TDE 透明数据加密后，能否再关闭该加|https://help.aliyun.com/zh/rds/apsaradb-rds-for-mysql/configure-tde-for-an-apsaradb-rds-for-mysql-instance
+K-019|阿里云|加密与密钥|阿里云 OSS 使用 SSE-KMS 加密时，加密密钥来自哪里？|https://help.aliyun.com/zh/oss/user-guide/data-encryption/
+K-020|阿里云|加密与密钥|阿里云 KMS 默认密钥开启轮转后，轮转周期是多少天？|https://help.aliyun.com/zh/kms/key-management-service/user-guide/configure-key-rotation
+K-021|阿里云|网络与端口|阿里云普通安全组在默认的组内互通策略下，入方向的默认访问控制规则是什么？|https://help.aliyun.com/zh/ecs/user-guide/basic-security-groups-and-advanced-security-groups
+K-022|阿里云|网络与端口|阿里云安全组规则的优先级数值如何决定生效顺序？|https://help.aliyun.com/zh/ecs/user-guide/security-group-rules
+K-023|阿里云|网络与端口|阿里云 ECS 实例创建后，公网 22 端口默认是否对外开放？|https://help.aliyun.com/zh/ecs/user-guide/start-using-security-groups
+K-024|阿里云|网络与端口|阿里云普通安全组的出方向默认访问控制规则是什么？|https://help.aliyun.com/zh/ecs/user-guide/basic-security-groups-and-advanced-security-groups
+K-025|阿里云|网络与端口|阿里云单张弹性网卡（ENI）最多可以关联多少个安全组？|https://help.aliyun.com/zh/ecs/user-guide/limitations
+K-076|AWS|身份与权限|拥有 AdministratorAccess 等管理员权限的 AWS IAM|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
+K-077|AWS|身份与权限|在 AWS 中新建一个 IAM 用户后，该用户默认拥有哪些 AWS 操作权限|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
+K-078|AWS|身份与权限|AWS 账号的 IAM 密码策略是否约束 AWS 账号根用户（root）的密|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html
+K-079|AWS|身份与权限|调用 AWS STS AssumeRole 时，DurationSecond|https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html
+K-080|AWS|身份与权限|每个 AWS IAM 用户最多可以同时拥有几个访问密钥（access key|https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html
+K-081|AWS|对象存储公共访问|新建的 AWS S3 通用存储桶默认采用哪一项 Object Ownersh|https://docs.aws.amazon.com/AmazonS3/latest/userguide/about-object-ownership.html
+K-082|AWS|对象存储公共访问|新建的 AWS S3 桶、访问点和对象，默认是否允许公共访问？|https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+K-083|AWS|对象存储公共访问|自 2023 年 1 月 5 日起，上传到 AWS S3 且请求头未指定加密|https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-bucket-encryption.html
+K-084|AWS|对象存储公共访问|AWS 通用存储桶（general purpose bucket）名称的长度|https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html
+K-085|AWS|对象存储公共访问|在启用 ACL 的 S3 存储桶上创建桶或对象时，Amazon S3 自动生|https://docs.aws.amazon.com/AmazonS3/latest/userguide/acl-overview.html
+K-086|AWS|日志与审计|AWS CloudTrail 的 Event history（事件历史）默认|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html
+K-087|AWS|日志与审计|新建 AWS CloudTrail 跟踪（trail）时，默认会记录哪一类事|https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
+K-088|AWS|日志与审计|Amazon S3 服务器访问日志（server access loggin|https://docs.aws.amazon.com/AmazonS3/latest/userguide/enable-server-access-logging.html
+K-089|AWS|日志与审计|用 AWS CLI 创建 VPC Flow Log 且未指定 --max-a|https://docs.aws.amazon.com/cli/latest/reference/ec2/create-flow-logs.html
+K-090|AWS|日志与审计|创建 CloudTrail 跟踪时若未显式设置 EnableLogFileV|https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_CreateTrail.html
+K-091|AWS|加密与密钥|对 AWS KMS 客户托管密钥执行计划删除（schedule key de|https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html
+K-092|AWS|加密与密钥|AWS 托管密钥（如 aws/s3、aws/ebs）是否收取月度密钥存在费？|https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html
+K-093|AWS|加密与密钥|启用 AWS KMS 自动密钥轮转但未指定 RotationPeriodIn|https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html
+K-094|AWS|加密与密钥|Amazon EBS 的“默认加密”（encryption by defau|https://docs.aws.amazon.com/ebs/latest/userguide/encryption-by-default.html
+K-095|AWS|加密与密钥|通过 CreateDBInstance 创建 Amazon RDS 实例时，|https://docs.aws.amazon.com/AmazonRDS/latest/APIReference/API_CreateDBInstance.html
+K-096|AWS|网络与端口|AWS VPC 默认安全组（default security group）自|https://docs.aws.amazon.com/vpc/latest/userguide/default-security-group.html
+K-097|AWS|网络与端口|在 AWS 中新建一个自定义（非默认）安全组后，该安全组的入站规则处于什么状|https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html
+K-098|AWS|网络与端口|AWS 安全组与网络 ACL 在“返回流量”处理上的区别是什么？|https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html
+K-099|AWS|网络与端口|AWS VPC 自带默认网络 ACL 的初始规则允许什么流量？|https://docs.aws.amazon.com/vpc/latest/userguide/default-network-acl.html
+K-100|AWS|网络与端口|AWS 网络 ACL 评估入站/出站流量时，如何决定使用哪一条规则？|https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+K-051|华为云|身份与权限|华为云主账号（域拥有者）是否属于 IAM 用户？|https://support.huaweicloud.com/productdesc-iam/iam_01_0023.html
+K-052|华为云|身份与权限|华为云新建 IAM 用户默认拥有什么权限？|https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html
+K-053|华为云|身份与权限|华为云临时安全凭证（临时 AK/SK 和 SecurityToken）的有效|https://support.huaweicloud.com/iam_faq/iam_01_0620.html
+K-054|华为云|身份与权限|华为云每个 IAM 用户最多可创建几组永久访问密钥？|https://support.huaweicloud.com/iam_faq/iam_01_0617.html
+K-055|华为云|身份与权限|华为云主账号（账号）的访问密钥在哪里管理，与 IAM 用户的密钥是什么关系？|https://support.huaweicloud.com/usermanual-iam/iam_02_0003.html
+K-056|华为云|对象存储公共访问|华为云 OBS 桶创建后的默认 ACL 是哪一种预定义权限？|https://support.huaweicloud.com/perms-cfg-obs/obs_40_0005.html
+K-057|华为云|对象存储公共访问|华为云 OBS 桶默认是否开启服务端加密？|https://support.huaweicloud.com/usermanual-obs/obs_03_0088.html
+K-058|华为云|对象存储公共访问|华为云 OBS 桶名的长度与字符规则是什么？|https://support.huaweicloud.com/usermanual-obs/zh-cn_topic_0045829088.html
+K-059|华为云|对象存储公共访问|华为云 OBS 桶访问域名的结构是什么？|https://support.huaweicloud.com/productdesc-obs/obs_03_0152.html
+K-060|华为云|对象存储公共访问|华为云 OBS 中桶策略与 IAM 策略都是 Default Deny 时，|https://support.huaweicloud.com/perms-cfg-obs/obs_40_0001.html
+K-061|华为云|日志与审计|华为云云审计服务 CTS 默认是否已开通？|https://support.huaweicloud.com/usermanual-cts/cts_02_0004.html
+K-062|华为云|日志与审计|华为云 OBS 桶的日志记录（访问日志）默认是否开启？|https://support.huaweicloud.com/usermanual-obs/zh-cn_topic_0045829095.html
+K-063|华为云|日志与审计|华为云 LTS 日志流的日志数据默认存储多少天？|https://support.huaweicloud.com/usermanual-lts/lts_04_0004.html
+K-064|华为云|日志与审计|华为云 VPC 流日志功能本身是否收费？|https://support.huaweicloud.com/usermanual-vpc/FlowLog_0002.html
+K-065|华为云|日志与审计|华为云 RDS for MySQL 的 SQL 审计日志默认是否开启？|https://support.huaweicloud.com/usermanual-rds-mysql/rds_sql_auditing_log.html
+K-066|华为云|加密与密钥|华为云 KMS 计划删除密钥（DeleteKey）的 pending_day|https://support.huaweicloud.com/api-dew/DeleteKey.html
+K-067|华为云|加密与密钥|华为云 KMS 的默认密钥（default key）是否收费？|https://support.huaweicloud.com/price-dew/dew_03_0006.html
+K-068|华为云|加密与密钥|华为云 RDS for MySQL 的 TDE 加密开启后能否关闭？|https://support.huaweicloud.com/usermanual-rds-mysql/rds_05_0031.html
+K-069|华为云|加密与密钥|华为云 OBS 支持哪几种服务端加密方式？|https://support.huaweicloud.com/usermanual-obs/obs_03_0088.html
+K-070|华为云|加密与密钥|华为云 KMS 自定义密钥开启密钥轮换后，默认的轮换周期是多少天？|https://support.huaweicloud.com/usermanual-dew/dew_01_0139.html
+K-071|华为云|网络与端口|华为云文档数据库 DDS 副本集实例的默认数据库端口是多少？|https://support.huaweicloud.com/productdesc-dds/dds_01_0031.html
+K-072|华为云|网络与端口|华为云 RDS for MySQL 的数据库端口可设置范围是多少？|https://support.huaweicloud.com/usermanual-rds-mysql/rds_change_database_port.html
+K-073|华为云|网络与端口|华为云自动创建的默认安全组（default）入方向默认规则是什么？|https://support.huaweicloud.com/usermanual-vpc/SecurityGroup_0003.html
+K-074|华为云|网络与端口|华为云安全组规则优先级数值越小代表什么？|https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0073379079.html
+K-075|华为云|网络与端口|华为云默认安全组（default）的出方向默认规则是什么？|https://support.huaweicloud.com/usermanual-vpc/SecurityGroup_0003.html
+K-026|腾讯云|身份与权限|腾讯云主账号本身是否属于 CAM 子用户？|https://cloud.tencent.com/document/product/598/13665
+K-027|腾讯云|身份与权限|腾讯云新建的 CAM 子用户默认拥有什么权限？|https://cloud.tencent.com/document/product/598/10600
+K-028|腾讯云|身份与权限|腾讯云 CAM 中的协作者指的是哪种身份？|https://cloud.tencent.com/document/product/598/54591
+K-029|腾讯云|身份与权限|腾讯云 STS 的 AssumeRole 接口，DurationSecond|https://cloud.tencent.com/document/product/1312/48197
+K-030|腾讯云|身份与权限|腾讯云 CAM 子用户的密码规则在没有手动修改时，是否已经生效并约束密码？|https://cloud.tencent.com/document/product/598/36249
+K-031|腾讯云|对象存储公共访问|腾讯云 COS 存储桶创建后的默认访问权限是什么？|https://cloud.tencent.com/document/product/436/13312
+K-032|腾讯云|对象存储公共访问|腾讯云 COS 存储桶名称必须以什么格式命名？|https://cloud.tencent.com/document/product/436/13312
+K-033|腾讯云|对象存储公共访问|腾讯云 COS 的子账号能否通过策略被限定为只列出指定的部分存储桶？|https://cloud.tencent.com/document/product/436/13313
+K-034|腾讯云|对象存储公共访问|腾讯云 COS 日志存储会记录通过 JSON API 发起的存储桶访问请求吗|https://cloud.tencent.com/document/product/436/16920
+K-035|腾讯云|对象存储公共访问|腾讯云 COS 存储桶的默认访问域名格式是什么？|https://cloud.tencent.com/document/product/436/6224
+K-036|腾讯云|日志与审计|腾讯云操作审计（CloudAudit）是否需要用户先手动开通才能查看账号的操|https://cloud.tencent.com/document/product/629/11937
+K-037|腾讯云|日志与审计|腾讯云 CLS 新建日志主题的日志存储时间默认是多少天？|https://cloud.tencent.com/document/product/614/41035
+K-038|腾讯云|日志与审计|腾讯云网络流日志采集到的流量日志最终存储在哪里？|https://cloud.tencent.com/document/product/682/18933
+K-039|腾讯云|日志与审计|腾讯云操作审计的跟踪集可以把日志投递到哪几类存储？|https://cloud.tencent.com/document/product/629/60625
+K-040|腾讯云|日志与审计|开通腾讯云 SQL 洞察（原数据库审计）时，SQL 分析选项的默认状态是什么|https://cloud.tencent.com/document/product/236/81406
+K-041|腾讯云|加密与密钥|腾讯云 KMS 密钥计划删除的等待期可以设置为多少天？|https://cloud.tencent.com/document/product/573/120767
+K-042|腾讯云|加密与密钥|腾讯云 KMS 的云产品托管密钥（云产品密钥）在 CMK 存储上是否收费？|https://cloud.tencent.com/document/product/573/34388
+K-043|腾讯云|加密与密钥|腾讯云云数据库 MySQL 实例开通 TDE 透明数据加密之后还能关闭吗？|https://cloud.tencent.com/document/product/236/41101
+K-044|腾讯云|加密与密钥|腾讯云 KMS 根密钥开启密钥轮换后，多久自动轮换一次？|https://cloud.tencent.com/document/product/573/38399
+K-045|腾讯云|加密与密钥|腾讯云 COS 的存储桶加密配置支持哪几种加密方式？|https://cloud.tencent.com/document/product/436/40117
+K-046|腾讯云|网络与端口|腾讯云新建安全组的入站规则默认策略是什么？|https://cloud.tencent.com/document/product/213/112626
+K-047|腾讯云|网络与端口|腾讯云安全组内的多条规则如何确定优先级？|https://cloud.tencent.com/document/product/215/20089
+K-048|腾讯云|网络与端口|腾讯云创建云服务器时选择“自定义”安全组规则，新建安全组的出站规则默认是什么|https://cloud.tencent.com/document/product/213/112626
+K-049|腾讯云|网络与端口|腾讯云 CLB 健康检查的“检测间隔”默认是多少秒？|https://cloud.tencent.com/document/product/214/6097
+K-050|腾讯云|网络与端口|腾讯云默认安全组创建后的初始规则是什么？|https://cloud.tencent.com/document/product/215/43280

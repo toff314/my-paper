@@ -1,0 +1,493 @@
+{
+  "query": "evidence attribution retrieval augmented generation",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4412889737",
+      "title": "VISA: Retrieval Augmented Generation with Visual Source Attribution",
+      "authors": [
+        "Xueguang Ma",
+        "Shengyao Zhuang",
+        "Bevan Koopman",
+        "Guido Zuccon",
+        "Wenhu Chen",
+        "Jimmy Lin"
+      ],
+      "abstract": "Generation with source attribution is important for enhancing the verifiability of retrievalaugmented generation (RAG) systems.However, existing approaches in RAG primarily link generated content to document-level references, making it challenging for users to locate evidence among multiple content-rich retrieved documents.To address this challenge, we propose Retrieval-Augmented Generation with Visual Source Attribution (VISA), a novel approach that combines answer generation with visual source attribution.Leveraging large vision-language models (VLMs), VISA identifies the evidence and highlights the exact regions that support the generated answers with bounding boxes in the retrieved document screenshots.To evaluate its effectiveness, we curated two datasets: Wiki-VISA, based on crawled Wikipedia webpage screenshots, and Paper-VISA, derived from PubLayNet and tailored to the medical domain.Experimental results demonstrate the effectiveness of VISA for visual source attribution on documents' original look, as well as highlighting the challenges for improvement.1",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1456",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.1456.pdf",
+      "citations": 12,
+      "score": 0.1959,
+      "titleHits": [
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163002159",
+      "title": "Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation",
+      "authors": [
+        "Haopeng Yang"
+      ],
+      "abstract": "Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their outputs remain vulnerable to hallucination, including factual errors, unsupported claims, spurious citations, and distorted reasoning. Retrieval-augmented generation (RAG) has been proposed as a practical remedy because it supplements parametric knowledge with external evidence retrieved at inference time. Yet RAG does not guarantee truthfulness or attribution by default. Errors may arise during query formulation, document retrieval, evidence aggregation, and answer grounding. This paper reviews the relationship between hallucination and RAG from three perspectives: mechanism, mitigation, and evaluation. First, the major causes of hallucination in both vanilla LLMs and RAG-enhanced systems are analyzed. Second, the principal mitigation strategies are organized into retrieval optimization, evidence-grounded generation, and post-generation verification. Third, the main evaluation dimensions are examined, including factuality, faithfulness, attribution quality, and retrieval relevance. It is argued that RAG should not be treated as a complete solution to hallucination. Its value lies in enabling externally grounded generation, but its effectiveness depends on the reliability of retrieval, the fidelity of evidence use, and the rigor of evaluation. Future work should prioritize attribution-aware generation, conflict-sensitive reasoning, and unified evaluation protocols for trustworthy LLM systems.",
+      "venue": "Theoretical and Natural Science",
+      "publishedAt": "2026-06-01",
+      "url": "https://doi.org/10.54254/2753-8818/2026.dl34055",
+      "pdfUrl": "https://tns.ewapub.com/article/view/34055.pdf",
+      "citations": 0,
+      "score": 0.1501,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220197711",
+      "title": "Retrieved Passage Influence Attribution Explains Clinical Report Generation in Retrieval Augmented Pipelines and Evidence",
+      "authors": [
+        "Greta Schneider"
+      ],
+      "abstract": "The integration of large language models into healthcare systems has demonstrated significant potential for automating clinical documentation, thereby reducing the administrative burden on medical practitioners. However, the adoption of these generative systems is fundamentally constrained by their propensity for hallucination and their inherent lack of transparency. Retrieval-augmented generation pipelines have emerged as a robust solution to mitigate hallucinations by grounding the generative process in external, verifiable clinical documents. Despite this advancement, the opaque nature of the generation process remains a critical barrier to clinical trust, as practitioners cannot easily ascertain which retrieved passages influenced specific statements in the generated report. This paper presents a comprehensive investigation into retrieved-passage influence attribution mechanisms designed specifically for explainable clinical report generation. By systematically quantifying the contribution of individual retrieved passages to the final generated text, we propose a framework that enhances the interpretability of retrieval-augmented generation systems. We examine various attribution methodologies, ranging from perturbation-based techniques to attention-tracing mechanisms, evaluating their efficacy in complex clinical contexts. Furthermore, we analyze the impact of such attribution on clinical validation workflows, demonstrating how transparent provenance tracing can facilitate rapid verification by medical professionals. The study highlights the intersection of explainable artificial intelligence and clinical informatics, emphasizing the necessity of traceable generation pipelines in high-stakes medical environments. Through extensive theoretical analysis and empirical evaluation, this research provides a foundational blueprint for developing trustworthy, verifiable, and transparent clinical natural language processing systems.",
+      "venue": "International Journal of Quantitative and Qualitative Research",
+      "publishedAt": "2026-06-01",
+      "url": "https://ijqqr.com/index.php/ijqqr/article/view/59",
+      "pdfUrl": "https://ijqqr.com/index.php/ijqqr/article/download/59/80",
+      "citations": 0,
+      "score": 0.1319,
+      "titleHits": [
+        "evidence",
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220211964",
+      "title": "Reliable Retrieval-Augmented Generation with Evidence Verification and Uncertainty-Aware Response Control",
+      "authors": [
+        "Alessandro Ricci",
+        "Matteo Conti"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) has become an important approach for improving the factual grounding of large language models by incorporating external knowledge during response generation. However, conventional RAG systems still face reliability challenges, including irrelevant retrieval results, incomplete evidence coverage, hallucinated responses, outdated knowledge, and insufficient transparency in source attribution. This paper investigates reliable RAG from the perspective of evidence quality, response faithfulness, and uncertainty-aware generation control. We propose a reliability-oriented RAG framework that integrates multi-stage document retrieval, semantic evidence filtering, source consistency verification, and confidence-based response regulation. The framework first retrieves candidate knowledge from external corpora, then evaluates the relevance and consistency of retrieved evidence before generation. During response construction, the model is guided to prioritize verified evidence and reduce unsupported claims. When the retrieved context is insufficient or conflicting, the system produces uncertainty-aware responses rather than generating overconfident conclusions. Experimental analysis demonstrates that the proposed framework improves answer faithfulness, reduces hallucination rates, and enhances source traceability compared with standard RAG pipelines. The results suggest that reliable RAG requires not only stronger retrieval models, but also systematic evidence verification and generation-time uncertainty control. This study provides a practical direction for building trustworthy, transparent, and enterprise-ready knowledge-intensive LLM applications.",
+      "venue": "Journal of Computer Science and Software Applications",
+      "publishedAt": "2025-10-21",
+      "url": "https://www.mfacademia.org/index.php/jcssa/article/view/273",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1273,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4320836790",
+      "title": "Characterizing Attribution and Fluency Tradeoffs for Retrieval-Augmented Large Language Models",
+      "authors": [
+        "Renat Aksitov",
+        "Chung-Ching Chang",
+        "David Reitter",
+        "Siamak Shakeri",
+        "Yun-Hsuan Sung"
+      ],
+      "abstract": "Despite recent progress, it has been difficult to prevent semantic hallucinations in generative Large Language Models. One common solution to this is augmenting LLMs with a retrieval system and making sure that the generated output is attributable to the retrieved information. Given this new added constraint, it is plausible to expect that the overall quality of the output will be affected, for example, in terms of fluency. Can scaling language models help? Here we examine the relationship between fluency and attribution in LLMs prompted with retrieved evidence in knowledge-heavy dialog settings. Our experiments were implemented with a set of auto-metrics that are aligned with human preferences. They were used to evaluate a large set of generations, produced under varying parameters of LLMs and supplied context. We show that larger models tend to do much better in both fluency and attribution, and that (naively) using top-k retrieval versus top-1 retrieval improves attribution but hurts fluency. We next propose a recipe that could allow smaller models to both close the gap with larger models and preserve the benefits of top-k retrieval while avoiding its drawbacks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-02-11",
+      "url": "https://doi.org/10.48550/arxiv.2302.05578",
+      "pdfUrl": "https://arxiv.org/pdf/2302.05578",
+      "citations": 9,
+      "score": 0.1221,
+      "titleHits": [
+        "attribution",
+        "retrieval",
+        "augmented"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213919935",
+      "title": "Reasoning-aware multimodal retrieval-augmented generation for evidence-grounded clinical decision support",
+      "authors": [
+        "Bao T. Nguyen",
+        "Hung Viet Pham",
+        "Thien Khai Tran",
+        "Son Vu Truong Dao"
+      ],
+      "abstract": "ABSTRACT Large language models (LLMs) have shown considerable potential for supporting clinical decision making by assisting clinicians in interpreting patient information and generating diagnostic recommendations. However, existing LLM-based clinical decision support systems remain limited by hallucinated outputs, insufficient integration of heterogeneous clinical evidence, and limited transparency in the reasoning process, restricting their reliability in real-world healthcare settings. To address these challenges, this paper proposes a reasoning-aware multimodal Retrieval-Augmented Generation (RAG) framework for evidence-grounded clinical decision support. The proposed framework integrates multimodal query understanding, hybrid retrieval of textual knowledge and medical images, clinical evidence verification and ranking, cross-modal reasoning, confidence-aware generation, and explicit evidence attribution within a unified diagnostic pipeline. Rather than relying solely on the internal knowledge of an LLM, the framework grounds every diagnostic recommendation in verified multimodal clinical evidence and generates transparent reasoning that can be traced to its supporting sources. Experimental evaluation on publicly available medical datasets and curated clinical cases demonstrates that the proposed framework consistently outperforms representative baseline methods, achieving a diagnostic accuracy of 87.28% , an AUROC of 0.934 , and reducing the hallucination rate to 9.47% . In addition, the framework achieves 89.23% evidence groundedness and 92.18% reasoning faithfulness, indicating substantial improvements in both the reliability and interpretability of AI-assisted clinical reasoning. Qualitative case studies further demonstrate that multimodal evidence retrieval, structured cross-modal reasoning, and explicit evidence attribution produce diagnostic recommendations that are more transparent, clinically interpretable, and better aligned with supporting evidence than conventional text-only retrieval approaches. These findings suggest that evidence-grounded multimodal reasoning provides a practical and trustworthy foundation for next-generation clinical decision support systems based on large language models.",
+      "venue": "Intelligence-Based Medicine",
+      "publishedAt": "2026-09-21",
+      "url": "https://doi.org/10.1016/j.ibmed.2026.100467",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S2666521226001250/pdf",
+      "citations": 0,
+      "score": 0.1151,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211865631",
+      "title": "Evidence-Line Attribution for Clinical Text Generation: A Grounding Standard for Retrieval-Augmented Summarization",
+      "authors": [
+        "Emily Johnson",
+        "Robert Payne 1818-1895 Smith",
+        "Laura Brown"
+      ],
+      "abstract": "",
+      "venue": "Journal of Health Informatics and Digital Systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.68159/j563691456",
+      "pdfUrl": "https://cirpublications.com/storage/pub-article-files/article-j563691456.pdf?ts=1788793181",
+      "citations": 0,
+      "score": 0.1104,
+      "titleHits": [
+        "evidence",
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161452626",
+      "title": "Why Retrieval-Augmented Generation Fails: A Graph Perspective",
+      "authors": [
+        "Kai Guo",
+        "Xinnan Dai",
+        "Zhibo Zhang",
+        "Nuohan Lin",
+        "Shenglai Zeng",
+        "Jie Ren",
+        "Haoyu Han",
+        "Jiliang Tang"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) has become a powerful and widely used approach for improving large language models by grounding generation in retrieved evidence. However, RAG systems still produce incorrect answers in many cases. Why RAG fails despite having access to external information remains poorly understood. We present a model-internal study of retrieval-augmented generation that examines how retrieved evidence influences answer generation. Using circuit tracing, we construct attribution graphs that model the flow of information through transformer layers during decoding. These graphs represent interactions among retrieved context, intermediate model activations, and generated tokens, providing a graph, circuit-level view of how external evidence is integrated into the model's reasoning process across multiple question answering benchmarks, we observe consistent structural differences: correct predictions exhibit deeper reasoning paths, more distributed evidence flow, and a more structured pattern of local connectivity, while failed predictions show shallower, fragmented, and overly concentrated evidence flow. Building on these findings, we develop a graph-based error detection framework that uses attribution-graph topology features. Furthermore, we show that attribution graphs enable targeted interventions. By reinforcing question-constrained evidence grounding, we reshape internal routing so that answer generation remains guided by the question, leading to more effective integration of retrieved information and fewer errors.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-13",
+      "url": "https://arxiv.org/abs/2605.14192",
+      "pdfUrl": "https://arxiv.org/pdf/2605.14192",
+      "citations": 0,
+      "score": 0.1083,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202155349",
+      "title": "EvoTrustRAG: Evolution-Aware Conflict Attribution and Evidence Handling for Reliable Retrieval-Augmented Generation",
+      "authors": [
+        "Xi Nie",
+        "Hongwei Li",
+        "Shenghao Wu",
+        "Wenshu Fan",
+        "Qiyang Song",
+        "Wenbo Jiang"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) improves the factuality of large language models with external knowledge, yet conflicting evidence remains a fundamental challenge in dynamic and adversarial environments. Existing approaches often treat conflicts as static inconsistencies and select more reliable knowledge, overlooking that the same conflict may arise from legitimate knowledge evolution, malicious manipulation, or unresolved uncertainty. We formulate conflict origin attribution as a new problem in RAG: identifying which explanation of conflicting evidence is supported by observable context rather than simply which fact should be trusted. We propose EvoTrustRAG, a training-free framework for evolution-aware conflict attribution and evidence handling before answer generation. EvoTrustRAG represents span-grounded retrieved facts as a conflict evidence graph, evaluates grounded evolution and directional intervention hypotheses using temporal relations, support structure, and auxiliary consistency, and projects local decisions onto a globally consistent explanation of each conflict group. The attribution determines whether earlier and later states are preserved as temporal knowledge, an intervention candidate is separated from the primary context, or an unresolved conflict remains visible to the generator. Unlike provenance-based approaches focused on post-hoc analysis, EvoTrustRAG determines during inference whether conflicting evidence follows plausible knowledge evolution, exhibits intervention-like support, or cannot be reliably attributed. Experiments show that EvoTrustRAG achieves 81.4% average accuracy on benchmark-native conflict settings, improves attribution macro-F1 from 72.2% to 79.1% over the strongest baseline, and reduces the error rate under the strongest coordinated attack from 31.2% to 16.0%.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-08",
+      "url": "https://doi.org/10.48550/arxiv.2608.07933",
+      "pdfUrl": "https://arxiv.org/pdf/2608.07933",
+      "citations": 0,
+      "score": 0.1059,
+      "titleHits": [
+        "evidence",
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203909338",
+      "title": "RADE: Responsibility-aware decoding of evidence for robust retrieval-augmented generation",
+      "authors": [
+        "Li Yin",
+        "Yanqi Cheng",
+        "Xuefeng Du",
+        "Zhen Wang",
+        "Yuduo Zheng",
+        "Fengqi Li"
+      ],
+      "abstract": "",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2026-08-21",
+      "url": "https://doi.org/10.1016/j.eswa.2026.133898",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1034,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221670394",
+      "title": "Explanations, Evidence, and Overreliance in Retrieval-Augmented Generation: A Critical Literature Review",
+      "authors": [
+        "Adam Silva"
+      ],
+      "abstract": "The presence of evidence in output generated by retrieval-augmented generation (RAG) does not guarantee that the information is correct or that the users will evaluate it properly. This research examines the ethical relationship between explanations, source attribution, and overreliance in artificial intelligence systems. It synthesizes scholarly literature of retrieval and attribution, explanation faithfulness, and human-artificial intelligence interaction. It highlights four properties: factual correctness, evidential support, source credibility, and explanatory faithfulness. The study indicates evidence that explanations can increase acceptance of incorrect answers, however useful sources and lower verification costs can support appropriate reliance. The findings observed in this research do not establish a universal standard of citations or explanations in deployed RAG systems. The review argues that users should maintain the practical ability to question recommendations in responsibly designed systems. A conceptual framework is proposed by connecting evidence presentation to verification effort, opportunities for contestation, and responsibility. Key issues include identifying unsupported claims and source disagreement, distinguishing post-hoc attribution from causal explanation, and evaluating risk controls based on decision outcomes as well as reported trust. The contribution is an interpretation and research agenda, further experiments and empirical research needs to be done to extend this research.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-12",
+      "url": "https://doi.org/10.5281/zenodo.23328347",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.103,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204078038",
+      "title": "When Failures Propagate: Causal Failure Attribution in Agentic Retrieval-Augmented Generation",
+      "authors": [
+        "Lauren Pothuru"
+      ],
+      "abstract": "Agentic retrieval-augmented generation (RAG) interleaves retrieval, reasoning, and answer generation across multiple hops. A retrieval error at hop 1 can surface only as a wrong answer at hop 3, while later retrieval can also repair the trajectory. This paper introduces AgenticRAG-FP, an interventional benchmark for causal failure attribution in agentic RAG. The benchmark injects a certified fault at a specified hop, re-executes the downstream trajectory, and evaluates diagnosers against the known intervention. Its central question is whether a post-hoc trace still identifies the injected hop after the suffix changes. In the completed strict dense Claude Haiku 4.5 sweep on 80 three-hop MuSiQue questions, coverage-based diagnosis is 0.91 at hop 1 and 0.00 at hops 2 and 3 (n=43,36,21 failed trajectories). A smaller content-corruption study changes an answer-bearing or bridge fact in topically intact evidence. At depth 2, where 18 failed cases remain after filtering, coverage-based diagnosis is 0.00 and a frozen-hop counterfactual probe is 0.67 in an exploratory pooled comparison. Depth-3 content estimates are descriptive only because they contain three failed cases. These results make propagation depth an explicit evaluation axis for diagnosing agentic RAG failures while distinguishing broad evidence of post-hoc signal loss from small-sample method comparisons.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-20",
+      "url": "https://doi.org/10.48550/arxiv.2608.20627",
+      "pdfUrl": "https://arxiv.org/pdf/2608.20627",
+      "citations": 0,
+      "score": 0.0837,
+      "titleHits": [
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204562272",
+      "title": "When Retrieved Evidence Is Not Enough: Measuring Evidence-Following in Retrieval-Augmented Generation",
+      "authors": [
+        "Charles Misheal"
+      ],
+      "abstract": "We study the generator half of RAG in isolation: evidence is placed in the prompt rather than retrieved. Retrieval-augmented generation is usually judged by whether the retriever found the right documents. That misses a second failure: the generator can ignore the evidence, fill gaps from prior knowledge, or resolve contradictions silently. We introduce a controlled synthetic benchmark of 105 agricultural questions (15 of each of seven epistemic conditions): sufficient evidence, insufficient evidence, conflicting prior, conflicting evidence, irrelevant context, partial evidence, and attribution. Evidence is placed in the prompt, so the experiment measures following, not retrieval. Three models were run on all 105 cases with a normal helpful prompt and an evidence-constrained prompt (630 answers). The author labelled every answer, blinded to prompt identity. A case passed only if the expected behaviour was met and the answer added no unsupported claim. Constrained prompting passed 103/105, 103/105, and 96/105 on Gemini 3.5 Flash-Lite, gpt-4.1-mini, and gpt-oss-20b; the normal prompt passed 57/105, 35/105, and 9/105. The gap is concentrated where the model should abstain or flag conflict. Agriculture is the testbed, not the scientific claim. The author is the sole rater.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-29",
+      "url": "https://doi.org/10.5281/zenodo.22151236",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0785,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160413516",
+      "title": "Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation",
+      "authors": [
+        "Peiyang Liu",
+        "Ziqiang Cui",
+        "Xi Wang",
+        "Di Liang",
+        "Wei Ye"
+      ],
+      "abstract": "Iterative Retrieval-Augmented Generation (iRAG) has emerged as a powerful paradigm for answering complex multi-hop questions by progressively retrieving and reasoning over external documents. However, current systems predominantly operate on parsed text, which creates two critical bottlenecks: (1) Coarse-grained attribution, where users are burdened with manually locating evidence within lengthy documents based on vague text-level citations; and (2) Visual semantic loss, where the conversion of visually rich documents (e.g., slides, PDFs with charts) into text discards spatial logic and layout cues essential for reasoning. To bridge this gap, we present Chain of Evidence (CoE), a retriever-agnostic visual attribution framework that leverages Vision-Language Models to reason directly over screenshots of retrieved document candidates. CoE eliminates format-specific parsing and outputs precise bounding boxes, visualizing the complete reasoning chain within the retrieved candidate set. We evaluate CoE on two distinct benchmarks: Wiki-CoE, a large-scale dataset of structured web pages derived from 2WikiMultiHopQA, and SlideVQA, a challenging dataset of presentation slides featuring complex diagrams and free-form layouts. Experiments demonstrate that fine-tuned Qwen3-VL-8B-Instruct achieves robust performance, significantly outperforming text-based baselines in scenarios requiring visual layout understanding, while establishing a retriever-agnostic solution for pixel-level interpretable iRAG. Our code is available at https://github.com/PeiYangLiu/CoE.git.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2026-07-15",
+      "url": "https://doi.org/10.1145/3805712.3809540",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0765,
+      "titleHits": [
+        "evidence",
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406316526",
+      "title": "Retrieval-Augmented Generation by Evidence Retroactivity in LLMs",
+      "authors": [
+        "Xiao Liang",
+        "Dai, Wen",
+        "Shuai Chen",
+        "Bin Qin",
+        "Chongyang Shi",
+        "Haopeng Jing",
+        "Tianyu Guo"
+      ],
+      "abstract": "Retrieval-augmented generation has gained significant attention due to its ability to integrate relevant external knowledge, enhancing the accuracy and reliability of the LLMs' responses. Most of the existing methods apply a dynamic multiple retrieval-generating process, to address multi-hop complex questions by decomposing them into sub-problems. However, these methods rely on an unidirectional forward reasoning paradigm, where errors from insufficient reasoning steps or inherent flaws in current retrieval systems are irreversible, potentially derailing the entire reasoning chain. For the first time, this work introduces Retroactive Retrieval-Augmented Generation (RetroRAG), a novel framework to build a retroactive reasoning paradigm. RetroRAG revises and updates the evidence, redirecting the reasoning chain to the correct direction. RetroRAG constructs an evidence-collation-discovery framework to search, generate, and refine credible evidence. It synthesizes inferential evidence related to the key entities in the question from the existing source knowledge and formulates search queries to uncover additional information. As new evidence is found, RetroRAG continually updates and organizes this information, enhancing its ability to locate further necessary evidence. Paired with an Answerer to generate and evaluate outputs, RetroRAG is capable of refining its reasoning process iteratively until a reliable answer is obtained. Empirical evaluations show that RetroRAG significantly outperforms existing methods.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-01-07",
+      "url": "https://doi.org/10.48550/arxiv.2501.05475",
+      "pdfUrl": "https://arxiv.org/pdf/2501.05475",
+      "citations": 0,
+      "score": 0.0706,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7168173065",
+      "title": "Deceptive Grounding: Entity Attribution Failure in Clinical Retrieval-Augmented Generation",
+      "authors": [
+        "Cedric Caruzzo",
+        "Donggeun Yoo",
+        "Tae Soo Kim"
+      ],
+      "abstract": "Retrieval-augmented generation evaluation checks whether model claims are factually grounded in retrieved documents. It does not check whether retrieved evidence is attributed to the correct entity. A clinical RAG response can pass every automated check (zero hallucinations, near-perfect faithfulness, real citations) while presenting drug Y's clinical evidence as evidence about queried drug X. We term this deceptive grounding (DG): a failure invisible to faithfulness, hallucination, and citation checks because every claim is sourced from a real document, about the wrong entity. Using a controlled factorial benchmark across 13 models, we find DG rates spanning 8-87% at peak adversarial conditions. Medical and biomedical fine-tuned models reach up to 86.7%; domain specialization amplifies the failure rather than mitigating it. A controlled ablation identifies the mechanism: removing entity-specific clinical evidence from retrieved documents eliminates entity-attribution failure entirely, shifting all failures to confabulation. The two failure modes respond to the same trigger, taking different paths. Production measurement across 740 drug-disease pairs finds 7.8% overall DG in a deployed RAG system, rising to 13.6% for recently approved drugs. Entity-attribution verification (checking that cited evidence applies to the queried entity) detects DG at 97.0% precision and 98.7% DG recall (IPW-adjusted human gold standard); no existing framework implements it.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-10",
+      "url": "https://doi.org/10.48550/arxiv.2607.09349",
+      "pdfUrl": "https://arxiv.org/pdf/2607.09349",
+      "citations": 0,
+      "score": 0.0658,
+      "titleHits": [
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417091775",
+      "title": "Retrieval-Augmented Generation with Conflicting Evidence",
+      "authors": [
+        "Han Wang",
+        "Archiki Prasad",
+        "Elias Stengel-Eskin",
+        "Mohit Bansal"
+      ],
+      "abstract": "Large language model (LLM) agents are increasingly employing retrieval-augmented generation (RAG) to improve the factuality of their responses. However, in practice, these systems often need to handle ambiguous user queries and potentially conflicting information from multiple sources while also suppressing inaccurate information from noisy or irrelevant documents. Prior work has generally studied and addressed these challenges in isolation, considering only one aspect at a time, such as handling ambiguity or robustness to noise and misinformation. We instead consider multiple factors simultaneously, proposing (i) RAMDocs (Retrieval with Ambiguity and Misinformation in Documents), a new dataset that simulates complex and realistic scenarios for conflicting evidence for a user query, including ambiguity, misinformation, and noise; and (ii) MADAM-RAG, a multi-agent approach in which LLM agents debate over the merits of an answer over multiple rounds, allowing an aggregator to collate responses corresponding to disambiguated entities while discarding misinformation and noise, thereby handling diverse sources of conflict jointly. We demonstrate the effectiveness of MADAM-RAG using both closed and open-source models on AmbigDocs -- which requires presenting all valid answers for ambiguous queries -- improving over strong RAG baselines by up to 11.40% and on FaithEval -- which requires suppressing misinformation -- where we improve by up to 15.80% (absolute) with Llama3.3-70B-Instruct. Furthermore, we find that RAMDocs poses a challenge for existing RAG baselines (Llama3.3-70B-Instruct only obtains 32.60 exact match score). While MADAM-RAG begins to address these conflicting factors, our analysis indicates that a substantial gap remains especially when increasing the level of imbalance in supporting evidence and misinformation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-04-17",
+      "url": "https://doi.org/10.48550/arxiv.2504.13079",
+      "pdfUrl": "https://arxiv.org/pdf/2504.13079",
+      "citations": 2,
+      "score": 0.0477,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414524849",
+      "title": "A Hybrid Retrieval-Augmented Generation and Language Model Framework for Evidence-Grounded Review Systems",
+      "authors": [
+        "Chidozie Managwu",
+        "Lanre Shittu",
+        "David Obi-Nwankpa"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2025-09-26",
+      "url": "https://doi.org/10.21203/rs.3.rs-7706204/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-7706204/latest.pdf",
+      "citations": 0,
+      "score": 0.0448,
+      "titleHits": [
+        "evidence",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151220081",
+      "title": "Attr-RAG: Attribution-Guided Retrieval-Augmented Generation for Scientific Experiment Design",
+      "authors": [
+        "Fazle Rahat",
+        "M Shifat Hossain",
+        "Arvind Ramanathan",
+        "S. K. Jha",
+        "Hao Zheng",
+        "Rickard Ewetz"
+      ],
+      "abstract": "Evidence-based science depends on the iterative integration of experimentation, a process traditionally driven by slow and error-prone human effort. This has inspired the vision of an automated \"robot scientist\" capable of conducting end-to-end experimentation. While Large Language Models (LLMs) can generate procedural instructions, they often struggle to accurately describe scientific experiments due to the limited availability of high-quality, domain-specific examples in their training data. Retrieval-Augmented Generation (RAG) helps bridge this gap by allowing LLMs to access up-to-date external information. However, despite being effective for short questions, RAG struggles with long-form scientific experimental queries due to information loss from chunk fragmentation and retrieval of irrelevant information. In this paper, we propose Attr-RAG, an attribution-guided RAG framework to remove irrelevant or misleading context and retaining only complete, relevant information. Unlike traditional RAG methods that rely solely on vector similarity, Attr-RAG introduces a refinement stage using occlusion-based attribution to identify which retrieved chunks truly influence the LLM’s response. This attribution-guided filtering ensures that only contextually coherent chunks are used for accurate and grounded final answer generation. Attr-RAG demonstrated superior performance in 9 out of 10 chemistry lab experiment tasks of the ChemEx dataset and outperformed baselines across most quantitative evaluation metrics. In qualitative evaluations conducted by state-of-the-art LLM judges (GPT-4o, Gemini 2.5, and Grok 3), the top mean scores of 27.8, 27.1, and 22.9, respectively, were achieved across six key evaluation criteria.",
+      "venue": "International Conference on Machine Learning and Applications",
+      "publishedAt": "2025-12-03",
+      "url": "https://doi.org/10.1109/icmla66185.2025.00064",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0354,
+      "titleHits": [
+        "attribution",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7118085507",
+      "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+      "authors": [
+        "Penghao Zhao",
+        "Hailin Zhang",
+        "Qinhan Yu",
+        "Zhengren Wang",
+        "Yunteng Geng",
+        "Fangcheng Fu",
+        "Ling Yang",
+        "Wentao Zhang",
+        "Jie Jiang",
+        "Bin Cui"
+      ],
+      "abstract": "Advancements in model algorithms, the growth of foundational models, and access to high-quality datasets have propelled the evolution of Artificial Intelligence Generated Content (AIGC). Despite its notable successes, AIGC still faces hurdles such as updating knowledge, handling long-tail data, mitigating data leakage, and managing high training and inference costs. Retrieval-augmented generation (RAG) has recently emerged as a paradigm to address such challenges. In particular, RAG introduces the information retrieval process, which enhances the generation process by retrieving relevant objects from available data stores, leading to higher accuracy and better robustness. In this paper, we comprehensively review existing efforts that integrate RAG techniques into AIGC scenarios. We first classify RAG foundations according to how the retriever augments the generator, distilling the fundamental abstractions of the augmentation methodologies for various retrievers and generators. This unified perspective encompasses all RAG scenarios, illuminating advancements and pivotal technologies that help with potential future progress. We also summarize additional enhancement methods for RAG, facilitating effective engineering and implementation of RAG systems. Then from another view, we survey practical applications of RAG across different modalities and tasks, offering valuable references for researchers and practitioners. Furthermore, we introduce the benchmarks for RAG, discuss the limitations of current RAG systems, and suggest potential directions for future research.",
+      "venue": "Data Science and Engineering",
+      "publishedAt": "2026-01-02",
+      "url": "https://doi.org/10.1007/s41019-025-00335-5",
+      "pdfUrl": "",
+      "citations": 239,
+      "score": 0.0332,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "chunk_id": 30,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p14_t52",
+   "type": "paragraph",
+   "text": "strictly positive) and define the reward mechanism as",
+   "zh": "严格为正），并将奖励机制定义为"
+  },
+  {
+   "id": "p14_t53",
+   "type": "paragraph",
+   "text": "R(𝑡,𝑑) = −𝑡−𝛼· 𝑐(𝑑) + 𝜈",
+   "zh": "R(𝑡,𝑑) = −𝑡−𝛼· 𝑐(𝑑) + 𝜈"
+  },
+  {
+   "id": "p14_t54",
+   "type": "paragraph",
+   "text": "where𝛼= max(2𝛾, 𝑀∗ Γ/𝜎). We show that R achieves 0-responsiveness with budget given by 𝐵= max(16𝜎𝛾, 8𝑀∗ Γ). First, define 𝑃(𝑑) as the term that depends on 𝑐(𝑑) such that R(𝑡,𝑑) = −𝑡−𝑃(𝑑) + 𝑎. Case 1: Δ ∈(0, 2𝜎). Define the event E such that 𝜀∈[−4𝜎, 4𝜎−Δ].",
+   "zh": "其中 𝛼 = max(2𝛾, 𝑀∗ Γ/𝜎)。我们证明 R 以 𝐵 = max(16𝜎𝛾, 8𝑀∗ Γ) 给出的预算实现 0-响应性。首先，定义 𝑃(𝑑) 为依赖于 𝑐(𝑑) 的项，使得 R(𝑡,𝑑) = −𝑡−𝑃(𝑑) + 𝑎。情形 1：Δ ∈ (0, 2𝜎)。定义事件 E 使得 𝜀 ∈ [−4𝜎, 4𝜎−Δ]。"
+  },
+  {
+   "id": "p14_t55",
+   "type": "paragraph",
+   "text": "In E, both 𝜀and Δ + 𝜀lie in [−4𝜎, 4𝜎] where 𝑃(𝑑) is linear with slope 𝛼. Therefore, in this region, 𝑃(Δ + 𝜀) −𝑃(𝜀) = 𝛼Δ non-decreasing. We now use Chebyshev’s inequality to get, A.3.1 Honest Equilibrium at ®0 for earliest proposal designs.",
+   "zh": "在 E 中，𝜀 与 Δ + 𝜀 都落在 [−4𝜎, 4𝜎] 内，其中 𝑃(𝑑) 是斜率为 𝛼 的线性函数。因此，在该区域内，𝑃(Δ + 𝜀) − 𝑃(𝜀) = 𝛼Δ 单调不减。我们现在使用切比雪夫不等式得到，A.3.1 最早提议设计在 ®0 处的诚实均衡。"
+  },
+  {
+   "id": "p15_t1",
+   "type": "paragraph",
+   "text": "(4𝜎)2 = 1 𝜎2",
+   "zh": "(4𝜎)² = 16𝜎² → Pr[|𝜀| > 4𝜀] ≤ 𝜎²/(16𝜎²) = 1/16（公式碎片，保留原文）"
+  },
+  {
+   "id": "p15_t2",
+   "type": "paragraph",
+   "text": "Pr[𝜀< −4𝜎] ≤Pr[|𝜀| > 4𝜎] ≤ 16. Proof of Theorem 5.1. Let 𝑓= 𝑓Ψ and 𝐹= 𝐹Ψ denote the (potentially unknown) pdf and CDF of Ψ and 𝐹= 1 −𝐹Ψ denote the",
+   "zh": "Pr[𝜀 < −4𝜎] ≤ Pr[|𝜀| > 4𝜎] ≤ 1/16。定理 5.1 的证明。令 𝑓 = 𝑓Ψ 与 𝐹 = 𝐹Ψ 表示 Ψ 的（可能未知的）概率密度函数与累积分布函数，𝐹 = 1 − 𝐹Ψ 表示"
+  },
+  {
+   "id": "p15_t3",
+   "type": "paragraph",
+   "text": "For Δ ≤2𝜎, i.e., 4𝜎−Δ ≥2𝜎, we have, “survival function.” The hazard rate is given by ℎ(𝑥) = 𝑓/𝐹with",
+   "zh": "对 Δ ≤ 2𝜎，即 4𝜎 − Δ ≥ 2𝜎，我们有「生存函数」。危险率由 ℎ(𝑥) = 𝑓/𝐹 给出，"
+  },
+  {
+   "id": "p15_t4",
+   "type": "paragraph",
+   "text": "(2𝜎)2 = 1 𝜎2 𝑐Ψ ≤ℎ(𝑥) for all 𝑥.",
+   "zh": "(2𝜎)² = 4𝜎² → Pr[|𝜀| > 2𝜎] ≤ 1/4，且 𝑐Ψ ≤ ℎ(𝑥) 对所有 𝑥 成立。（公式碎片，保留原文）"
+  },
+  {
+   "id": "p15_t5",
+   "type": "paragraph",
+   "text": "Pr[𝜀> 4𝜎−Δ] ≤Pr[𝜀> 2𝜎] ≤Pr[|𝜀| > 2𝜎] ≤ 4.",
+   "zh": "Pr[𝜀 > 4𝜎 − Δ] ≤ Pr[𝜀 > 2𝜎] ≤ Pr[|𝜀| > 2𝜎] ≤ 1/4。（公式保留原文）"
+  },
+  {
+   "id": "p15_t6",
+   "type": "paragraph",
+   "text": "We split the proof into four parts as follows: in the first two parts,",
+   "zh": "我们把证明分为如下四个部分：在前两部分中，"
+  },
+  {
+   "id": "p15_t7",
+   "type": "paragraph",
+   "text": "we provide some helpful setup. Next, we establish existence of the",
+   "zh": "我们给出一些辅助的准备。接下来，我们证明在 ⃗0 处"
+  },
+  {
+   "id": "p15_t8",
+   "type": "paragraph",
+   "text": "Taking the union bound gives us the probability of the complement Nash equilibrium at ®0. Finally, we prove uniqueness.",
+   "zh": "取并集界给出补事件的概率。纳什均衡的存在性。最后，我们证明唯一性。"
+  },
+  {
+   "id": "p15_t9",
+   "type": "paragraph",
+   "text": "E◦to be at most 5/16. In other words, Pr[E] ≥1 −(5/16) > 1/2.",
+   "zh": "E◦ 至多为 5/16。换言之，Pr[E] ≥ 1 − (5/16) > 1/2。"
+  },
+  {
+   "id": "p15_t10",
+   "type": "paragraph",
+   "text": "Now, (1) Setup",
+   "zh": "现在，(1) 准备"
+  },
+  {
+   "id": "p15_t11",
+   "type": "paragraph",
+   "text": "E[𝑃(Δ + 𝜀) −𝑃(𝜀)] > 𝛼Δ · Pr[E] + 0 · Pr[E◦] ≥𝛾Δ We start by defining two useful functions, 𝑃(Δ) and 𝑄(Δ) as",
+   "zh": "E[𝑃(Δ + 𝜀) − 𝑃(𝜀)] > 𝛼Δ · Pr[E] + 0 · Pr[E◦] ≥ 𝛾Δ。我们首先定义两个有用的函数 𝑃(Δ) 与 𝑄(Δ)，如下："
+  },
+  {
+   "id": "p15_t12",
+   "type": "paragraph",
+   "text": "Note that 𝛾Δ ≥𝑚∗ 𝑤(Δ) −𝑚∗ follows:",
+   "zh": "注意由 𝛾 的定义有 𝛾Δ ≥ 𝑚∗_𝑤(Δ) − 𝑚∗"
+  },
+  {
+   "id": "p15_t13",
+   "type": "paragraph",
+   "text": "𝑤(0) from the definition of 𝛾. Moreover,",
+   "zh": "𝑤(0)。而且，"
+  },
+  {
+   "id": "p15_t14",
+   "type": "list",
+   "items": [
+    "Let 𝑃(Δ) denote the probability that a player (WLG, player 1)"
+   ],
+   "zh_items": [
+    "令 𝑃(Δ) 表示（不失一般性，玩家 1）以延迟 Δ 行动时，战胜其他 𝐾 − 1 个都以 0 行动的玩家（的概率）。换言之，"
+   ]
+  },
+  {
+   "id": "p15_t15",
+   "type": "paragraph",
+   "text": "𝛾is finite since we are given that the derivative of 𝑚∗ 𝑤(·) at Δ = 0",
+   "zh": "𝛾 是有限的，因为我们已知 𝑚∗_𝑤(·) 在 Δ = 0 处的导数"
+  },
+  {
+   "id": "p15_t16",
+   "type": "paragraph",
+   "text": "with delay Δ beats 𝐾−1 others who each play 0. In other words,",
+   "zh": "这就是事件 𝜓𝑖 > Δ + 𝜓1 对所有 𝑖 ≠ 1 成立。容易看出，"
+  }
+ ]
+}

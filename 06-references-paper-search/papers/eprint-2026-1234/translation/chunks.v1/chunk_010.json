@@ -1,0 +1,99 @@
+{
+  "chunk_id": 10,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p4_t32",
+      "type": "paragraph",
+      "text": "let G+ be the set of tuples (𝑥0,𝑥1) ∈R2 with 0 ≤𝑥0 ≤𝑥11. Then, T and M can be defined as distributions over G+.",
+      "zh": "令 G+ 为满足 0 ≤ 𝑥0 ≤ 𝑥1 的元组 (𝑥0, 𝑥1) ∈ R² 的集合¹。于是，T 和 M 可以定义为 G+ 上的分布。（脚注 1：为防止领导者对尽早提议没有额外效用的退化情形……）"
+    },
+    {
+      "id": "p4_t33",
+      "type": "heading",
+      "level": 2,
+      "text": "3.2 Formal Game Description",
+      "zh": "3.2 博弈的形式化描述"
+    },
+    {
+      "id": "p4_t34",
+      "type": "paragraph",
+      "text": "An important point is that in general, these distributions will not",
+      "zh": "一个重要的事实是：一般地，这些分布不会被"
+    },
+    {
+      "id": "p4_t35",
+      "type": "paragraph",
+      "text": "be known to the mechanism designer or the leader. This captures the We are now ready to describe our game, which proceeds as follows: typical folklore understanding that modeling the exact distribution First, nature provides the setting Γ to the mechanism designer and of MEV is both challenging and fickle. Instead, looking ahead, for the leader and chooses any (T, M) consistent with Γ. Next, given",
+      "zh": "机制设计者或领导者所知。这刻画了那种广为流传的共识：对 MEV 精确分布的建模既困难又善变。相反，展望未来，对于我们现在可以描述我们的博弈，其进行如下：首先，自然向机制设计者和领导者提供场景 Γ，并选择与 Γ 一致的任意 (T, M)。接下来，给定"
+    },
+    {
+      "id": "p4_t36",
+      "type": "paragraph",
+      "text": "Γ but not (T, M), the designer chooses the endogenous reward",
+      "zh": "Γ 但不知道 (T, M)，设计者选择内生奖励"
+    },
+    {
+      "id": "p4_t37",
+      "type": "note",
+      "text": "1To prevent the degenerate case where the leader has no additional utility for proposing",
+      "zh": "脚注 1（原文此处截断）：为防止领导者对尽早提议没有额外效用的退化情形，"
+    },
+    {
+      "id": "p4_t38",
+      "type": "paragraph",
+      "text": "R = (Rearly, Rlate). If Γ is undetectable, then Rearly = Rlate must hold.",
+      "zh": "R = (Rearly, Rlate)。若 Γ 是不可检测的，则必须有 Rearly = Rlate。"
+    },
+    {
+      "id": "p4_t39",
+      "type": "paragraph",
+      "text": "Now, given Γ and R, the leader chooses its action a ∈{early, late}.",
+      "zh": "接着，给定 Γ 和 R，领导者选择其行动 a ∈ {early, late}。"
+    },
+    {
+      "id": "p5_t0",
+      "type": "paragraph",
+      "text": "Finally, the exogenous utilities T = (𝑡0,𝑡1) and M = (𝑚0,𝑚1) are Definition 3.3 (Budget). Let 𝑐≥0 be the minimum value such sampled from T and M respectively, and the leader receives utility that R∗defined by R∗ a(𝑡) = Ra(𝑡) + 𝑐results in EUleader (a) ≥0 for",
+      "zh": "最后，外生效用 T = (𝑡0, 𝑡1) 与 M = (𝑚0, 𝑚1) 分别从 T 和 M 中抽样，领导者获得效用定义 3.3（预算）。令 𝑐 ≥ 0 为最小的值，使得由 R∗a(𝑡) = Ra(𝑡) + 𝑐 定义的 R∗ 对所有"
+    },
+    {
+      "id": "p5_t1",
+      "type": "note",
+      "text": "𝑤",
+      "zh": "𝑤（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t2",
+      "type": "paragraph",
+      "text": "all a,𝑤. Then, budget(R) = supa,𝑡R∗ a(𝑡).",
+      "zh": "a、𝑤 都产生 EUleader(a) ≥ 0。于是 budget(R) = sup_{a,𝑡} R∗a(𝑡)。"
+    },
+    {
+      "id": "p5_t3",
+      "type": "paragraph",
+      "text": "( 𝑡0 + 𝑚0 + Rearly(𝑡0) if a = early",
+      "zh": "（ 𝑡0 + 𝑚0 + Rearly(𝑡0)，若 a = early（公式保留原文）"
+    },
+    {
+      "id": "p5_t4",
+      "type": "paragraph",
+      "text": "Uleader (T,M) (a) = When considering always responsiveness, the above needs to",
+      "zh": "Uleader_{(T,M)}(a) =（公式保留原文）。当考虑「总是响应」（always responsiveness）时，上述需要"
+    },
+    {
+      "id": "p5_t5",
+      "type": "paragraph",
+      "text": "𝑡1 + 𝑚1 + Rlate(𝑡1) if a = late hold for all realizations, i.e., Uleader (T,M) (a) ≥0 for all (T, M).",
+      "zh": "𝑡1 + 𝑚1 + Rlate(𝑡1)，若 a = late（公式保留原文）。对所有实现都成立，即 Uleader_{(T,M)}(a) ≥ 0 对所有 (T, M) 成立。"
+    },
+    {
+      "id": "p5_t6",
+      "type": "paragraph",
+      "text": "In turn, the expected utility for an action a in a given world 𝑤= When the setting Γ does not constrain T in any way (in particu-(T, M) can be given by lar, it allows transaction fees to be zero in some world), budget(R)",
+      "zh": "反过来，在给定世界 𝑤 = (T, M) 中行动 a 的期望效用可以表示为：当场景 Γ 不以任何方式约束 T 时（特别地，它允许交易费在某个世界中为零），budget(R)"
+    }
+  ]
+}

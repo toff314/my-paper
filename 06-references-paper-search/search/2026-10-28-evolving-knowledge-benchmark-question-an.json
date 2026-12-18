@@ -1,0 +1,771 @@
+{
+  "query": "evolving knowledge benchmark question answering temporal",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 30,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4221138322",
+      "title": "A Benchmark for Generalizable and Interpretable Temporal Question Answering over Knowledge Bases",
+      "authors": [
+        "Sumit Neelam",
+        "Udit Sharma",
+        "Hima Karanam",
+        "Shajith Ikbal",
+        "Pavan Kapanipathi",
+        "Ibrahim Abdelaziz",
+        "Nandana Mihindukulasooriya",
+        "Young‐Suk Lee",
+        "Santosh Kumar Srivastava",
+        "Cezar Pendus",
+        "Saswati Dana",
+        "Dinesh Kumar Garg",
+        "Achille Fokoue",
+        "G P Shrivatsa Bhargav",
+        "Khandelwal, Dinesh",
+        "Srinivas Ravishankar",
+        "Sairam Gurajada",
+        "Chang, Maria",
+        "Rosario Uceda‐Sosa",
+        "Salim Roukos",
+        "Alexander Gray",
+        "J. G. R. Lima",
+        "Ryan Riegel",
+        "Francois Luus",
+        "L. Venkata Subramaniam"
+      ],
+      "abstract": "Knowledge Base Question Answering (KBQA) tasks that involve complex reasoning are emerging as an important research direction. However, most existing KBQA datasets focus primarily on generic multi-hop reasoning over explicit facts, largely ignoring other reasoning types such as temporal, spatial, and taxonomic reasoning. In this paper, we present a benchmark dataset for temporal reasoning, TempQA-WD, to encourage research in extending the present approaches to target a more challenging set of complex reasoning tasks. Specifically, our benchmark is a temporal question answering dataset with the following advantages: (a) it is based on Wikidata, which is the most frequently curated, openly available knowledge base, (b) it includes intermediate sparql queries to facilitate the evaluation of semantic parsing based approaches for KBQA, and (c) it generalizes to multiple knowledge bases: Freebase and Wikidata. The TempQA-WD dataset is available at https://github.com/IBM/tempqa-wd.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-01-15",
+      "url": "https://doi.org/10.48550/arxiv.2201.05793",
+      "pdfUrl": "https://arxiv.org/pdf/2201.05793",
+      "citations": 7,
+      "score": 0.2428,
+      "titleHits": [
+        "knowledge",
+        "benchmark",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2505.20243",
+      "title": "It's High Time: A Survey of Temporal Question Answering",
+      "authors": [
+        "Bhawna Piryani",
+        "Abdelrahman Abdallah",
+        "Jamshid Mozafari",
+        "Avishek Anand",
+        "Adam Jatowt"
+      ],
+      "abstract": "Time plays a critical role in how information is generated, retrieved, and interpreted. In this survey, we provide a comprehensive overview of Temporal Question Answering (TQA), a research area that focuses on answering questions involving temporal constraints or context. As time-stamped content from sources like news articles, web archives, and knowledge bases continues to grow, TQA systems must address challenges such as detecting temporal intent, normalizing time expressions, ordering events, and reasoning over evolving or ambiguous facts. We organize existing work through a unified perspective that captures the interaction between corpus temporality, question temporality, and model capabilities, enabling a systematic comparison of datasets, tasks, and approaches. We review recent advances in TQA enabled by neural architectures, especially transformer-based models and Large Language Models (LLMs), highlighting progress in temporal language modeling, retrieval-augmented generation (RAG), and temporal reasoning. We also discuss benchmark datasets and evaluation strategies designed to test temporal robustness,",
+      "venue": "cs.CL cs.IR",
+      "publishedAt": "2025-05-26",
+      "url": "http://arxiv.org/abs/2505.20243v4",
+      "pdfUrl": "https://arxiv.org/pdf/2505.20243",
+      "citations": 0,
+      "score": 0.2274,
+      "titleHits": [
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4281615352",
+      "title": "Temporal knowledge graph question answering via subgraph reasoning",
+      "authors": [
+        "Ziyang Chen",
+        "Xiang Hui Zhao",
+        "Jinzhi Liao",
+        "Xinyi Li",
+        "Evangelos Kanoulas"
+      ],
+      "abstract": "Knowledge graph question answering (KGQA) has recently received a lot of attention and many innovative methods have been proposed in this area, but few have been developed for temporal KGQA. Most of the existing temporal KGQA methods focus on semantic or temporal level matching and lack the ability to reason about time constraints. In this paper we propose a subgraph-based model for answering complex questions over temporal knowledge graphs (TKG), inspired by human cognition. Our method, called SubGraph Temporal Reasoning ( SubGTR ), consists of three main modules: implicit knowledge extraction, relevant facts search, and subgraph logic reasoning. First, the question is reformulated using background knowledge stored in the temporal knowledge graph to acquire explicit time constraints. Then, the TKG is being searched to identify relevant entities and obtain an initial scoring of them. Finally the time constraints are quantified and applied using temporal logic to reach to the final answer. To evaluate our model we experiment against temporal QA benchmarks. We observe that existing benchmarks contain many pseudo-temporal questions, and we propose Complex-CronQuestions , which a filtered version of CronQuestions and which can better demonstrate the model’s inference ability for complex temporal questions. Experimental results show that SubGTR achieves state-of-the-art performance on both CronQuestions and Complex-CronQuestions . Moreover, our model shows better performance in handling the entity cold-start problem compared to existing temporal KGQA methods.",
+      "venue": "Knowledge-Based Systems",
+      "publishedAt": "2022-05-30",
+      "url": "https://doi.org/10.1016/j.knosys.2022.109134",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0950705122005603/pdf",
+      "citations": 56,
+      "score": 0.2249,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399911591",
+      "title": "Temporal Knowledge Graph Question Answering: A Survey",
+      "authors": [
+        "Miao Su",
+        "Zixuan Li",
+        "Zhuo Chen",
+        "Long Bai",
+        "Xiaolong Jin",
+        "Jiafeng Guo"
+      ],
+      "abstract": "Knowledge Base Question Answering (KBQA) has been a long-standing field to answer questions based on knowledge bases. Recently, the evolving dynamics of knowledge have attracted a growing interest in Temporal Knowledge Graph Question Answering (TKGQA), an emerging task to answer temporal questions. However, this field grapples with ambiguities in defining temporal questions and lacks a systematic categorization of existing methods for TKGQA. In response, this paper provides a thorough survey from two perspectives: the taxonomy of temporal questions and the methodological categorization for TKGQA. Specifically, we first establish a detailed taxonomy of temporal questions engaged in prior studies. Subsequently, we provide a comprehensive review of TKGQA techniques of two categories: semantic parsing-based and TKG embedding-based. Building on this review, the paper outlines potential research directions aimed at advancing the field of TKGQA. This work aims to serve as a comprehensive reference for TKGQA and to stimulate further research.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-20",
+      "url": "https://doi.org/10.48550/arxiv.2406.14191",
+      "pdfUrl": "https://arxiv.org/pdf/2406.14191",
+      "citations": 2,
+      "score": 0.2198,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4372334257",
+      "title": "The SciQA Scientific Question Answering Benchmark for Scholarly Knowledge",
+      "authors": [
+        "Sören Auer",
+        "Dante Augusto Couto Barone",
+        "Cassiano Bartz",
+        "Eduardo G. Cortes",
+        "Mohamad Yaser Jaradeh",
+        "Oliver Karras",
+        "Manolis Koubarakis",
+        "Dmitry I. Mouromtsev",
+        "Dmitrii Pliukhin",
+        "Daniil Radyush",
+        "Ivan Shilin",
+        "Markus Stocker",
+        "Eleni Tsalapati"
+      ],
+      "abstract": "Knowledge graphs have gained increasing popularity in the last decade in science and technology. However, knowledge graphs are currently relatively simple to moderate semantic structures that are mainly a collection of factual statements. Question answering (QA) benchmarks and systems were so far mainly geared towards encyclopedic knowledge graphs such as DBpedia and Wikidata. We present SciQA a scientific QA benchmark for scholarly knowledge. The benchmark leverages the Open Research Knowledge Graph (ORKG) which includes almost 170,000 resources describing research contributions of almost 15,000 scholarly articles from 709 research fields. Following a bottom-up methodology, we first manually developed a set of 100 complex questions that can be answered using this knowledge graph. Furthermore, we devised eight question templates with which we automatically generated further 2465 questions, that can also be answered with the ORKG. The questions cover a range of research fields and question types and are translated into corresponding SPARQL queries over the ORKG. Based on two preliminary evaluations, we show that the resulting SciQA benchmark represents a challenging task for next-generation QA systems. This task is part of the open competitions at the 22nd International Semantic Web Conference 2023 as the Scholarly Question Answering over Linked Data (QALD) Challenge.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2023-05-04",
+      "url": "https://doi.org/10.1038/s41598-023-33607-z",
+      "pdfUrl": "https://www.nature.com/articles/s41598-023-33607-z.pdf",
+      "citations": 40,
+      "score": 0.2011,
+      "titleHits": [
+        "knowledge",
+        "benchmark",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203907399",
+      "title": "SABET-QA: Temporal Knowledge Graph Question Answering",
+      "authors": [
+        "Brahim Touayouch",
+        "Mirette Moawad",
+        "Dmitry Akulov"
+      ],
+      "abstract": "Question Answering over Temporal Knowledge Graphs (TKGQA) requires reasoning over time-sensitive facts, yet existing embedding-based methods struggle with multi-step queries due to single-pass reasoning pipelines. We propose SABET-QA, a framework that iteratively refines reasoning states across multiple hops via a bidirectional entity-temporal scoring mechanism and a slot-aware contextualization module that aligns question semantics with temporal KG embeddings. A differentiable working memory enables progressive hypothesis refinement, while auxiliary temporal boundaries serve as coarse supervision when available. Experiments on CronQuestions, Complex-CronQuestions, MultiTQ, and TimeQuestions demonstrate consistent improvements over strong baselines, particularly on complex multi-step temporal queries.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-20",
+      "url": "https://doi.org/10.48550/arxiv.2608.20083",
+      "pdfUrl": "https://arxiv.org/pdf/2608.20083",
+      "citations": 0,
+      "score": 0.1999,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416466501",
+      "title": "A Question Answering Dataset for Temporal-Sensitive Retrieval-Augmented Generation",
+      "authors": [
+        "Ziyang Chen",
+        "Erxue Min",
+        "Xiang Hui Zhao",
+        "Yunxin Li",
+        "Xin Jia",
+        "Jinzhi Liao",
+        "Jichao Li",
+        "Shuaiqiang Wang",
+        "Baotian Hu",
+        "Dawei Yin"
+      ],
+      "abstract": "We introduce ChronoQA, a benchmark dataset for Chinese question answering focused on evaluating temporal reasoning in Retrieval-Augmented Generation (RAG) systems. Built from over 300,000 news articles published between 2019 and 2024, ChronoQA contains 5,176 questions covering absolute, aggregate, and relative temporal types, with both explicit and implicit time expressions. The dataset features both single- and multi-document scenarios, reflecting real-world requirements for temporal alignment and logical consistency. By providing structured evaluation across a wide range of temporal tasks, ChronoQA offers a dynamic, reliable, and scalable resource for benchmarking RAG systems in evolving knowledge environments.",
+      "venue": "Scientific Data",
+      "publishedAt": "2025-11-21",
+      "url": "https://doi.org/10.1038/s41597-025-06098-y",
+      "pdfUrl": "https://www.nature.com/articles/s41597-025-06098-y.pdf",
+      "citations": 6,
+      "score": 0.1882,
+      "titleHits": [
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2508.01680",
+      "title": "T-GRAG: A Dynamic GraphRAG Framework for Resolving Temporal Conflicts and Redundancy in Knowledge Retrieval",
+      "authors": [
+        "Dong Li",
+        "Yichen Niu",
+        "Ying Ai",
+        "Xiang Zou",
+        "Biqing Qi",
+        "Jianxing Liu"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated strong performance in natural language generation but remain limited in knowle- dge-intensive tasks due to outdated or incomplete internal knowledge. Retrieval-Augmented Generation (RAG) addresses this by incorporating external retrieval, with GraphRAG further enhancing performance through structured knowledge graphs and multi-hop reasoning. However, existing GraphRAG methods largely ignore the temporal dynamics of knowledge, leading to issues such as temporal ambiguity, time-insensitive retrieval, and semantic redundancy. To overcome these limitations, we propose Temporal GraphRAG (T-GRAG), a dynamic, temporally-aware RAG framework that models the evolution of knowledge over time. T-GRAG consists of five key components: (1) a Temporal Knowledge Graph Generator that creates time-stamped, evolving graph structures; (2) a Temporal Query Decomposition mechanism that breaks complex temporal queries into manageable sub-queries; (3) a Three-layer Interactive Retriever that progressively filters and refines retrieval across temporal subgraphs; (4) a Source Text Extractor to mitigate noise; and (5) a LLM-based Generator that synthesizes contextually and temporally accurate responses. We also introduce Time-LongQA, a novel benchmark dataset based on real-world corporate annual reports, designed to test temporal reasoning across evolving knowledge. Extensive experiments show that T-GRAG significantly outperforms prior RAG and GraphRAG baselines in both retrieval accuracy and response relevance under temporal constraints, highlighting the necessity of modeling knowledge evolution for robust long-text question answering. Our code is publicly available on the T-GRAG",
+      "venue": "cs.AI",
+      "publishedAt": "2025-08-03",
+      "url": "http://arxiv.org/abs/2508.01680v1",
+      "pdfUrl": "https://arxiv.org/pdf/2508.01680",
+      "citations": 0,
+      "score": 0.1805,
+      "titleHits": [
+        "knowledge",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3200796517",
+      "title": "Complex Temporal Question Answering on Knowledge Graphs",
+      "authors": [
+        "Zhen Jia",
+        "Soumajit Pramanik",
+        "Rishiraj Saha Roy",
+        "Gerhard Weikum"
+      ],
+      "abstract": "Question answering over knowledge graphs (KG-QA) is a vital topic in IR. Questions with temporal intent are a special class of practical importance, but have not received much attention in research. This work presents EXAQT, the first end-to-end system for answering complex temporal questions that have multiple entities and predicates, and associated temporal conditions. EXAQT answers natural language questions over KGs in two stages, one geared towards high recall, the other towards precision at top ranks. The first step computes question-relevant compact subgraphs within the KG, and judiciously enhances them with pertinent temporal facts, using Group Steiner Trees and fine-tuned BERT models. The second step constructs relational graph convolutional networks (R-GCNs) from the first step's output, and enhances the R-GCNs with time-aware entity embeddings and attention over temporal relations. We evaluate EXAQT on TimeQuestions, a large dataset of 16k temporal questions we compiled from a variety of general purpose KG-QA benchmarks. Results show that EXAQT outperforms three state-of-the-art systems for answering complex questions over KGs, thereby justifying specialized treatment of temporal QA.",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "publishedAt": "2021-10-26",
+      "url": "https://doi.org/10.1145/3459637.3482416",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3459637.3482416",
+      "citations": 124,
+      "score": 0.1763,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128759850",
+      "title": "Question Answering over Spatiotemporal Knowledge Graphs",
+      "authors": [
+        "Dharmen Punjani"
+      ],
+      "abstract": "% The growing availability of geospatial data from diverse sources offers the opportunity to deepen our understanding of the world and its dynamic processes. Spatial and temporal information is vital in numerous fields, including urban planning, transportation, tourism, environmental monitoring, disaster management, and navigation services. However, the challenge lies in efficiently integrating and analyzing the complex data to unlock its full potential. It is also important that these data is aaccessible by not just the domain experts but also to the people who do not have expertise of these domain. The best way to provide access of this data to non-expert user is through natural language interface and that can be provided by Question Answering over knowledge graphs. Traditional QA systems are primarily focused on general knowledge graphs, which represent information as fixed facts. However spatial and temporal domains, such as transportation, tourism, historical analysis, satellite imagery etc. require an understanding of how entities and their relationships evolve over time and space. This thesis investigates the challenges and opportunities in developing QA systems capable of reasoning over spatiotemporal KGs, where both the structural complexity of spatial relationships and the dynamic nature of temporal events should be considered. We first address the lack of comprehensive datasets in this domain which has quantitative geospatial information to be capable of answering question having spatial and temporal aspects. We start with developing geospatial knowledge graphs GeoDATA201, built using data from OpenStreetMap and GADM interlinking with DBpedia, YAGO2geo, extending YAGO2 with qauntitative geospatila information, and EarthQA KG which is metadata about satellite metadata. These knowledge graphs can be used as an underlying knowledge base to answer spatiotemporal questions. Thus we build different question answering engine over these KGs. We first developed geospatial knowledge graph GeoQA which uses detailed geometries of entities in GeoDATA201 to answer geospatial question. We also have developed benchmark dataset GeoQUESTIONS201 containing 201 natural language questions and their corresponding SPARL/GeoSPARQL queries. GeoQUESTIONS201 is used to evaluate GeoQA. GeoQA is then adapted to use YAGO2geo as underlying knowledge base in order to answer questions and expanded to answer more complex questions. GeoQUESTIONS733 benchmark is developed over YAGO2geo which contains 733 list of questions and their corresponding GeoSPARQL queries. Evaluation of GeoQA2 over GeoQUESTIONS733 is carried as to test the question answeing engine. The comparison of GeoQA2 is also done with another existing question answering engine is carried out which shows that GeoQA2 outperforms the competition significantly. Further we utilize the component developed from GeoQA and GeoQA2 and develope EarthQA and EarthQA2. EarthQA and EarthQA2 are the engine using which user can find the product id of satellite images by asking question mentioning metadata about these images in addition to time and spatial constrains. These product ids can be used to download the actual images from CREODIAS platform. We have also collected list of natural language questions from the end users who uses faceted browser to download such images. We use EarthQA KG benchmark is cretaed from such quesitons in order to evaluate the EarthQA2 system and prove that our approach to build spatiotemporal question answering can be easily extended and adapted to any knowledge graph.",
+      "venue": "HAL",
+      "publishedAt": "2025-10-06",
+      "url": "https://doi.org/10.70675/2560c7a7z1688z4dd2z84f8z2acde51c1831",
+      "pdfUrl": "https://theses.hal.science/tel-05502897v1/file/These-Dharmen-Punjani-2025.pdf",
+      "citations": 0,
+      "score": 0.1753,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385571246",
+      "title": "Multi-granularity Temporal Question Answering over Knowledge Graphs",
+      "authors": [
+        "Ziyang Chen",
+        "Jinzhi Liao",
+        "Xiang Hui Zhao"
+      ],
+      "abstract": "Recently, question answering over temporal knowledge graphs (i.e., TKGQA) has been introduced and investigated, in quest of reasoning about dynamic factual knowledge.To foster research on TKGQA, a few datasets have been curated (e.g., CRONQUESTIONS and Complex-CRONQUESTIONS), and various models have been proposed based on these datasets.Nevertheless, existing efforts overlook the fact that real-life applications of TKGQA also tend to be complex in temporal granularity, i.e., the questions may concern mixed temporal granularities (e.g., both day and month).To overcome the limitation, in this paper, we motivate the notion of multi-granularity temporal question answering over knowledge graphs and present a largescale dataset for multi-granularity TKGQA, namely MULTITQ.To the best of our knowledge, MULTITQ is among the first of its kind, and compared with existing datasets on TKGQA, MULTITQ features at least two desirable aspects-ample relevant facts and multiple temporal granularities.It is expected to better reflect real-world challenges, and serve as a test bed for TKGQA models.In addition, we propose a competing baseline MultiQA over MULTITQ, which is experimentally demonstrated to be effective in dealing with TKGQA.The data and code are released at https: //github.com/czy1999/MultiTQ.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.637",
+      "pdfUrl": "https://aclanthology.org/2023.acl-long.637.pdf",
+      "citations": 54,
+      "score": 0.1718,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402671650",
+      "title": "Temporal Knowledge Question Answering via Abstract Reasoning Induction",
+      "authors": [
+        "Ziyang Chen",
+        "Dongfang Li",
+        "Xiang Min Zhao",
+        "Baotian Hu",
+        "Min Zhang"
+      ],
+      "abstract": "In this study, we address the challenge of enhancing temporal knowledge reasoning in Large Language Models (LLMs).LLMs often struggle with this task, leading to the generation of inaccurate or misleading responses.This issue mainly arises from their limited ability to handle evolving factual knowledge and complex temporal logic.To overcome these limitations, we propose Abstract Reasoning Induction (ARI) framework, which divides temporal reasoning into two distinct phases: Knowledgeagnostic and Knowledge-based.This framework offers factual knowledge support to LLMs while minimizing the incorporation of extraneous noisy data.Concurrently, informed by the principles of constructivism, ARI provides LLMs the capability to engage in proactive, self-directed learning from both correct and incorrect historical reasoning samples.By teaching LLMs to actively construct knowledge and methods, it can significantly boosting their temporal reasoning abilities.Our approach achieves significant improvements, with relative gains of 29.7% and 9.27% on two temporal QA datasets, underscoring its efficacy in advancing temporal reasoning in LLMs.The code can be found at https: //github.com/czy1999/ARI-QA.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.267",
+      "pdfUrl": "https://aclanthology.org/2024.acl-long.267.pdf",
+      "citations": 18,
+      "score": 0.171,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4381329270",
+      "title": "Maestro: Automatic Generation of Comprehensive Benchmarks for Question Answering Over Knowledge Graphs",
+      "authors": [
+        "Abdelghny Orogat",
+        "Ahmed El-Roby"
+      ],
+      "abstract": "Recently, there has been an upsurge in the number of knowledge graphs (KG) that can only be accessed by experts. Non-expert users lack an adequate understanding of the queried knowledge graph's vocabulary and structure, as well as the syntax of the structured query language used to express the user's information needs. To increase the user base of these KGs, a set of Question Answering (QA) systems that use natural language to query these knowledge graphs have been introduced. However, finding a benchmark that accurately evaluates the quality of a QA system is a difficult task due to (1) the high degree of variation in the fine-grained properties among the existing benchmarks, (2) the static nature of the existing benchmarks versus the evolving nature of KGs, and (3) the limited number of KGs targeted by existing benchmarks, which hinders the usability of QA systems in real-world deployment over KGs that are different from those that were used in the evaluation of the QA systems. In this paper, we introduce Maestro, a benchmark generation system for question answering over knowledge graphs. Maestro can generate a new benchmark for any KG given the KG and, optionally, a text corpus that covers this KG. The benchmark generated by Maestro is guaranteed to cover all the properties of the natural language questions and queries that were encountered in the literature as long as the targeted KG includes these properties. Maestro also generates high-quality natural language questions with various utterances that are on par with manually-generated ones to better evaluate QA systems.",
+      "venue": "Proceedings of the ACM on Management of Data",
+      "publishedAt": "2023-06-13",
+      "url": "https://doi.org/10.1145/3589322",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3589322",
+      "citations": 10,
+      "score": 0.168,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2506.07270",
+      "title": "Question Answering under Temporal Conflict: Evaluating and Organizing Evolving Knowledge with LLMs",
+      "authors": [
+        "Atahan Özer",
+        "Çağatay Yıldız"
+      ],
+      "abstract": "Large language models (LLMs) exhibit remarkable capabilities in question answering and reasoning thanks to their extensive parametric memory. However, their knowledge is inherently limited by the scope of their pre-training data, while real-world information evolves continuously. Updating this knowledge typically requires costly and brittle re-training, or in-context learning (ICL), which becomes impractical at scale given the volume and volatility of modern information. Motivated by these limitations, we investigate how LLMs perform when exposed to temporal text corpora, or documents that reflect evolving knowledge over time, such as sports biographies where facts like a player's \"current team\" change year by year. To this end, we introduce two new benchmarks: Temporal Wiki, which captures factual drift across historical Wikipedia snapshots, and Unified Clark, which aggregates timestamped news articles to simulate real-world information accumulation. Our analysis reveals that LLMs often struggle to reconcile conflicting or outdated facts and can be misled when multiple versions of a fact appear in context. To address these issues, we propose a lightweight, agentic framework that incrementally builds a structured, external memory from source documents without requiring re-training. This knowledge organization strategy enables models to retrieve and reason over temporally filtered, relevant information at inference time. Empirically, our method outperforms ICL and RAG baselines across both benchmarks, especially on questions requiring more complex reasoning or integration of conflicting facts.",
+      "venue": "cs.CL",
+      "publishedAt": "2025-06-08",
+      "url": "http://arxiv.org/abs/2506.07270v1",
+      "pdfUrl": "https://arxiv.org/pdf/2506.07270",
+      "citations": 0,
+      "score": 0.1503,
+      "titleHits": [
+        "evolving",
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2510.19172",
+      "title": "When Facts Change: Probing LLMs on Evolving Knowledge with evolveQA",
+      "authors": [
+        "Nishanth Sridhar Nakshatri",
+        "Shamik Roy",
+        "Manoj Ghuhan Arivazhagan",
+        "Hanhan Zhou",
+        "Vinayshekhar Bannihatti Kumar",
+        "Rashmi Gangadharaiah"
+      ],
+      "abstract": "LLMs often fail to handle temporal knowledge conflicts--contradictions arising when facts evolve over time within their training data. Existing studies evaluate this phenomenon through benchmarks built on structured knowledge bases like Wikidata, but they focus on widely-covered, easily-memorized popular entities and lack the dynamic structure needed to fairly evaluate LLMs with different knowledge cut-off dates. We introduce evolveQA, a benchmark specifically designed to evaluate LLMs on temporally evolving knowledge, constructed from 3 real-world, time-stamped corpora: AWS updates, Azure changes, and WHO disease outbreak reports. Our framework identifies naturally occurring knowledge evolution and generates questions with gold answers tailored to different LLM knowledge cut-off dates. Through extensive evaluation of 12 open and closed-source LLMs across 3 knowledge probing formats, we demonstrate significant performance drops of up to 31% on evolveQA compared to static knowledge questions.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2025-10-22",
+      "url": "http://arxiv.org/abs/2510.19172v2",
+      "pdfUrl": "https://arxiv.org/pdf/2510.19172",
+      "citations": 0,
+      "score": 0.146,
+      "titleHits": [
+        "evolving",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411550032",
+      "title": "TimelineKGQA: A Comprehensive Question-Answer Pair Generator for Temporal Knowledge Graphs",
+      "authors": [
+        "Qiang Sun",
+        "Sirui Li",
+        "Du Q. Huynh",
+        "Mark A Reynolds",
+        "Wei Liu"
+      ],
+      "abstract": "Question answering over temporal knowledge graphs (TKGs) is crucial for understanding evolving facts and relationships, yet its development is hindered by limited datasets and difficulties in generating custom QA pairs. We propose a novel categorization framework based on timeline-context relationships, along with TimelineKGQA, a universal temporal QA generator applicable to any TKGs. The code is available at: https://github.com/PascalSun/TimelineKGQA as an open source Python package.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2025-05-08",
+      "url": "https://doi.org/10.1145/3701716.3715308",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3701716.3715308",
+      "citations": 3,
+      "score": 0.1446,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128526745",
+      "title": "AVQACL++: Toward a Robust Framework and Benchmark for Audio-Visual Question Answering Continual Learning",
+      "authors": [
+        "Kunning Wu",
+        "Xinde Li",
+        "Xinglin Li",
+        "Kezhu Zuo",
+        "Zhiwei Lv"
+      ],
+      "abstract": "This paper presents a unified framework for continual learning in Audio-Visual Question Answering (AVQACL), designed to enhance fine-grained scene understanding and spatio-temporal reasoning in dynamic multimodal task environments. To simulate realistic incremental learning scenarios, we construct two large-scale benchmark datasets, Split-AVQA and Split-MUSIC-AVQA, by reorganizing existing AVQA corpora into sequential tasks. Empirical results show that conventional models suffer from severe performance degradation and catastrophic forgetting when learning across audio, visual, and textual modalities in a continual setup. To address these challenges, we propose a novel approach that integrates four key modules: (1) Question-Guided Cross-modal Information Fusion (QCIF), which dynamically extracts task-relevant multimodal features via question-aware attention; (2) Task-specific Knowledge Distillation with Spatial-Temporal Feature Constraints (TKD-STFC), which preserves semantic output behavior and internal reasoning trajectories across tasks; (3) Question Semantic Consistency Constraint (QSCC), which regularizes evolving question representations to maintain linguistic stability. (4) Dual-Strategy Exemplar Selection (DSES), a memory-efficient replay strategy that jointly maximizes sample informativeness and diversity. All components are theoretically grounded, and formal analysis is provided to ensure modality alignment, spatial-temporal coherence, and exemplar selection reliability. Extensive experiments on both datasets demonstrate that our method consistently outperforms prior state-of-the-art AVQACL baselines in terms of accuracy, retention, and robustness.",
+      "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "publishedAt": "2026-02-09",
+      "url": "https://doi.org/10.1109/tcsvt.2026.3662386",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1212,
+      "titleHits": [
+        "benchmark",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3150459247",
+      "title": "AGQA: A Benchmark for Compositional Spatio-Temporal Reasoning",
+      "authors": [
+        "Madeleine Grunde-McLaughlin",
+        "Ranjay Krishna",
+        "Maneesh Agrawala"
+      ],
+      "abstract": "Visual events are a composition of temporal actions involving actors spatially interacting with objects. When developing computer vision models that can reason about compositional spatio-temporal events, we need benchmarks that can analyze progress and uncover shortcomings. Existing video question answering benchmarks are useful, but they often conflate multiple sources of error into one accuracy metric and have strong biases that models can exploit, making it difficult to pinpoint model weaknesses. We present Action Genome Question Answering (AGQA), a new benchmark for compositional spatio-temporal reasoning. AGQA contains 192M unbalanced question answer pairs for 9.6K videos. We also provide a balanced subset of 3.9M question answer pairs, 3 orders of magnitude larger than existing benchmarks, that minimizes bias by balancing the answer distributions and types of question structures. Although human evaluators marked 86.02% of our question-answer pairs as correct, the best model achieves only 47.74% accuracy. In addition, AGQA introduces multiple training/test splits to test for various reasoning abilities, including generalization to novel compositions, to indirect references, and to more compositional steps. Using AGQA, we evaluate modern visual reasoning systems, demonstrating that the best models barely perform better than non-visual baselines exploiting linguistic biases and that none of the existing models generalize to novel compositions unseen during training.",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "publishedAt": "2021-06-01",
+      "url": "https://doi.org/10.1109/cvpr46437.2021.01113",
+      "pdfUrl": "",
+      "citations": 89,
+      "score": 0.1132,
+      "titleHits": [
+        "benchmark",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.23497",
+      "title": "Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering",
+      "authors": [
+        "Max Prior",
+        "Andreas Schultz",
+        "Matthias Grabmair"
+      ],
+      "abstract": "Large language models are increasingly used for legal research, yet their fixed training cutoffs and reliance on static parametric knowledge are at odds with the evolving nature of statutory law. We study two temporal failure modes: post-cutoff staleness, where models apply superseded rules after legislative amendments, and recency bias, where models prefer newer provisions even when a historical version governs the fact pattern. To this end, we present a benchmark of 312 expert-validated, time-sensitive German statutory QA pairs spanning three categories: Post-Cutoff Amendment Questions, Pre-Amendment Questions, and Multi-Provision Pre-Amendment Questions. We evaluate five LLMs by OpenAI, Anthropic and DeepSeek under four inference settings: Vanilla, Web-search, and two retrieval-augmented variants that enforce temporal validity via a fact date extraction and version filtering. Using an LLM-as-a-judge validated against human expert ratings, we find severe degradation in the Vanilla post-cutoff setting. Both RAG approaches substantially improve performance across all question types, while web search yields unstable gains and exhibits a marked recency bias on historically anchored tasks. Our results indicate that reliable legal QA requires treating temporal validity as a hard constraint.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-05-22",
+      "url": "http://arxiv.org/abs/2605.23497v2",
+      "pdfUrl": "https://arxiv.org/pdf/2605.23497",
+      "citations": 0,
+      "score": 0.1105,
+      "titleHits": [
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2509.15464",
+      "title": "Temporal Reasoning with Large Language Models Augmented by Evolving Knowledge Graphs",
+      "authors": [
+        "Junhong Lin",
+        "Song Wang",
+        "Xiaojie Guo",
+        "Julian Shun",
+        "Yada Zhu"
+      ],
+      "abstract": "Large language models (LLMs) excel at many language understanding tasks but struggle to reason over knowledge that evolves. To address this, recent work has explored augmenting LLMs with knowledge graphs (KGs) to provide structured, up-to-date information. However, many existing approaches assume a static snapshot of the KG and overlook the temporal dynamics and factual inconsistencies inherent in real-world data. To address the challenge of reasoning over temporally shifting knowledge, we propose EvoReasoner, a temporal-aware multi-hop reasoning algorithm that performs global-local entity grounding, multi-route decomposition, and temporally grounded scoring. To ensure that the underlying KG remains accurate and up-to-date, we introduce EvoKG, a noise-tolerant KG evolution module that incrementally updates the KG from unstructured documents through confidence-based contradiction resolution and temporal trend tracking. We evaluate our approach on temporal QA benchmarks and a novel end-to-end setting where the KG is dynamically updated from raw documents. Our method outperforms both prompting-based and KG-enhanced baselines, effectively narrowing the gap between small and large LLMs on dynamic question answering. Notably, an 8B-parameter model using our approach matches the performance of a 671B model prompted seven months later. These results highlight the importance of combining temporal reasoning with KG evolution for robust and up-to-date LLM performance. Our code is publicly available at github.com/junhongmit/TREK.",
+      "venue": "cs.LG",
+      "publishedAt": "2025-09-18",
+      "url": "http://arxiv.org/abs/2509.15464v1",
+      "pdfUrl": "https://arxiv.org/pdf/2509.15464",
+      "citations": 0,
+      "score": 0.1099,
+      "titleHits": [
+        "evolving",
+        "knowledge",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2311.08106",
+      "title": "Carpe Diem: On the Evaluation of World Knowledge in Lifelong Language Models",
+      "authors": [
+        "Yujin Kim",
+        "Jaehong Yoon",
+        "Seonghyeon Ye",
+        "Sangmin Bae",
+        "Namgyu Ho",
+        "Sung Ju Hwang",
+        "Se-young Yun"
+      ],
+      "abstract": "The dynamic nature of knowledge in an ever-changing world presents challenges for language models trained on static data; the model in the real world often requires not only acquiring new knowledge but also overwriting outdated information into updated ones. To study the ability of language models for these time-dependent dynamics in human language, we introduce a novel task, EvolvingQA, a temporally evolving question-answering benchmark designed for training and evaluating LMs on an evolving Wikipedia database. The construction of EvolvingQA is automated with our pipeline using large language models. We uncover that existing continual learning baselines suffer from updating and removing outdated knowledge. Our analysis suggests that models fail to rectify knowledge due to small weight gradients. In addition, we elucidate that language models particularly struggle to reflect the change of numerical or temporal information. Our work aims to model the dynamic nature of real-world information, suggesting faithful evaluations of the evolution-adaptability of language models.",
+      "venue": "cs.CL",
+      "publishedAt": "2023-11-14",
+      "url": "http://arxiv.org/abs/2311.08106v2",
+      "pdfUrl": "https://arxiv.org/pdf/2311.08106",
+      "citations": 0,
+      "score": 0.102,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164489110",
+      "title": "EvoBrowseComp: Benchmarking Search Agents on Evolving Knowledge",
+      "authors": [
+        "Yunhan Wang",
+        "Jiaan Wang",
+        "Lianzhe Huang",
+        "Xianfeng Zeng",
+        "Fandong Meng"
+      ],
+      "abstract": "Search Agents -- large language models augmented with search tools -- have intensified the need for future-proof evaluation benchmarks. Existing benchmarks such as BrowseComp rely on static knowledge, making them vulnerable to test-set contamination and parametric memorization. Consequently, models can achieve high scores through fact recall rather than genuine retrieval, obscuring true browsing competence via reasoning shortcuts. In this paper, we introduce EvoBrowseComp, an evolving benchmark of 400 English and 400 Chinese contamination-free complex questions synthesized via live-web traversal. To collect these questions, we design a three-agent collaborative framework: (1) a QA synthesis agent that retrieves fresh knowledge from the live web to synthesize QA pairs; (2) an information filtering agent that filters retrieved knowledge in terms of credibility and popularity to block parametric shortcuts; and (3) a high-level guidance agent that formalizes questions into reasoning graphs to reduce logical redundancy and shortcuts in synthesized QA pairs. Because the framework supports fully automated synthesis, EvoBrowseComp can be regularly updated to prevent data contamination and maintain temporal freshness. Extensive experiments confirm its great difficulty, requiring broad horizontal search. It establishes a scalable paradigm for auto-updatable, high-difficulty benchmarking that keeps pace with both evolving world knowledge and advancing agent capabilities.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-11",
+      "url": "https://doi.org/10.48550/arxiv.2606.13120",
+      "pdfUrl": "https://arxiv.org/pdf/2606.13120",
+      "citations": 0,
+      "score": 0.1011,
+      "titleHits": [
+        "evolving",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414990986",
+      "title": "MedKGent: a large language model agent framework for constructing temporally evolving medical knowledge graph",
+      "authors": [
+        "Duzhen Zhang",
+        "Zixiao Wang",
+        "Zhongzhi Li",
+        "Yahan Yu",
+        "Shuncheng Jia",
+        "Jiahua Dong",
+        "Haotian Xu",
+        "Xing Wu",
+        "Yingying Zhang",
+        "Tielin Zhang",
+        "Jie Yang",
+        "Xiuying Chen",
+        "Le Song"
+      ],
+      "abstract": "The rapid expansion of medical literature challenges the scalable structuring of domain knowledge. Knowledge Graphs (KGs) offer a solution, yet current construction methods lack generalizability and ignore the temporal dynamics of evolving knowledge. To address this, we introduce MedKGent, a Large Language Model (LLM) agent framework for building temporally evolving medical KGs. Using over 10 million PubMed abstracts from 1975 to 2023, MedKGent incrementally constructs a KG daily via two specialized agents. The Extractor Agent identifies knowledge triples and assigns confidence scores, while the Constructor Agent integrates these triples into a temporal graph, reinforcing recurring knowledge and resolving conflicts. The resulting KG contains 156,275 entities and 2,971,384 triples, making it, to our knowledge, the largest LLM-derived medical KG to date. Automated and expert assessments showed triple-validity rates approaching 90%. In downstream evaluations, MedKGent-KG significantly improved retrieval-augmented generation for five LLMs across seven medical question-answering benchmarks. Together, these results position MedKGent as a scalable and temporally aware infrastructure for medical knowledge representation and literature-grounded AI research.",
+      "venue": "npj Digital Medicine",
+      "publishedAt": "2026-08-04",
+      "url": "https://doi.org/10.1038/s41746-026-03058-7",
+      "pdfUrl": "https://www.nature.com/articles/s41746-026-03058-7_reference.pdf",
+      "citations": 2,
+      "score": 0.0986,
+      "titleHits": [
+        "evolving",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412699845",
+      "title": "A Spatio-Temporal Evolutionary Embedding Approach for Geographic Knowledge Graph Question Answering",
+      "authors": [
+        "Chunju Zhang",
+        "Chaoqun Chu",
+        "Kang Qu Zhou",
+        "Shu Wang",
+        "Yunqiang Zhu",
+        "Jianwei Huang",
+        "Zhaofu Wu",
+        "Fei Gao"
+      ],
+      "abstract": "In recent years, geographic knowledge graphs (GeoKGs) have shown great promise in representing spatio-temporal and event-driven knowledge. However, existing knowledge graph embedding approaches mainly focus on structural patterns and often overlook the dynamic evolution of entities in both time and space, which limits their effectiveness in downstream reasoning tasks. To address this, we propose a spatio-temporal evolutionary knowledge embedding approach (ST-EKA) that enhances entity representations by modeling their evolution through type-aware encoding, temporal and spatial decay mechanisms, and context aggregation. ST-EKA integrates four core components, including an entity encoder constrained by relational type consistency, a temporal encoder capable of handling both time points and intervals through unified sampling and feedforward encoding, a multi-scale spatial encoder that combines geometric coordinates with semantic attributes, and an evolutionary knowledge encoder that employs attention-based spatio-temporal weighting to capture contextual dynamics. We evaluate ST-EKA on three representative GeoKG datasets—GDELT, ICEWS, and HAD. The results demonstrate that ST-EKA achieves an average improvement of 6.5774% in AUC and 5.0992% in APR on representation learning tasks. In question answering tasks, it yields a maximum average increase of 1.7907% in AUC and 0.5843% in APR. Notably, it exhibits superior performance in chain queries and complex spatio-temporal reasoning, validating its strong robustness, good interpretability, and practical application value.",
+      "venue": "ISPRS International Journal of Geo-Information",
+      "publishedAt": "2025-07-28",
+      "url": "https://doi.org/10.3390/ijgi14080295",
+      "pdfUrl": "https://www.mdpi.com/2220-9964/14/8/295/pdf?version=1753712293",
+      "citations": 3,
+      "score": 0.0985,
+      "titleHits": [
+        "knowledge",
+        "question",
+        "answering",
+        "temporal"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2511.01409",
+      "title": "LiveSearchBench: An Automatically Constructed Benchmark for Retrieval and Reasoning over Dynamic Knowledge",
+      "authors": [
+        "Heng Zhou",
+        "Ao Yu",
+        "Yuchen Fan",
+        "Jianing Shi",
+        "Li Kang",
+        "Hejia Geng",
+        "Yongting Zhang",
+        "Yutao Fan",
+        "Yuhao Wu",
+        "Tiancheng He",
+        "Yiran Qin",
+        "Lei Bai",
+        "Zhenfei Yin"
+      ],
+      "abstract": "Evaluating large language models (LLMs) on question answering often relies on static benchmarks that reward memorization and understate the role of retrieval, failing to capture the dynamic nature of world knowledge. We present LiveSearchBench, an automated pipeline for constructing retrieval-dependent benchmarks from recent knowledge updates. Our method computes deltas between successive Wikidata snapshots, filters candidate triples for quality, and synthesizes natural-language questions at three levels of reasoning difficulty, each guaranteed to admit a unique, verifiable answer through SPARQL validation. The pipeline is fully automated, scalable across time, and minimizes human intervention, enabling continual regeneration of temporally grounded benchmarks. Experiments show a pronounced performance drop when models confront facts that post-date pretraining, with the gap most salient on multi-hop queries. Retrieval augmented methods and larger, instruction-tuned models provide partial gains but fail to close this recency gap. By design, LiveSearchBench shifts evaluation from static memorization toward tasks that require up-to-date retrieval and reasoning, offering a foundation for systematic, long-term assessment of LLMs under evolving knowledge.",
+      "venue": "cs.CL",
+      "publishedAt": "2025-11-03",
+      "url": "http://arxiv.org/abs/2511.01409v2",
+      "pdfUrl": "https://arxiv.org/pdf/2511.01409",
+      "citations": 0,
+      "score": 0.0806,
+      "titleHits": [
+        "knowledge",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.31632",
+      "title": "EEGAgentBench: Benchmarking LLM Agents on Short- and Long-Horizon EEG Analysis",
+      "authors": [
+        "Huyu Wu",
+        "Weining Weng",
+        "Yuchen Liu",
+        "Yiqiang Chen",
+        "Yang Gu"
+      ],
+      "abstract": "Electroencephalography (EEG) analysis is evolving from short-segment classification toward long-horizon interpretation that demands iterative evidence accumulation, multi-step reasoning, and coordinated use of specialized signal-processing tools. Although large language models (LLMs) have recently shown promise as autonomous agents for EEG analysis, existing EEG agentic evaluations remain fragmented, covering limited tasks over narrow temporal horizons with inconsistent protocols, and providing no comprehensive assessment of agents' reasoning, tool-use, and workflow construction capabilities. To address this gap, we propose \\textbf{EEGAgentBench}, a unified benchmark for systematically evaluating LLM agents on short- and long-horizon EEG analysis. EEGAgentBench spans six representative EEG applications ranging from knowledge question answering to sleep staging. It encompasses signal durations from 2 seconds to nearly 23 hours, with prediction targets ranging from class labels to event intervals and epoch-level sequences. This design supports unified evaluation across knowledge reasoning, short-horizon interpretation, long-horizon event detection, and sequential understanding. The benchmark further provides 10 deterministic EEG analysis tools that expose only task-relevant signal measurements. Agents must therefore select tools autonomously, accumulate evidence iteratively, and construct multi-step workflows. For evaluation, we benchmark 29 frontier LLMs from 15 model families. Results demonstrate that EEGAgentBench effectively distinguishes agent capabilities beyond model scale and inference cost, while revealing substantial limitations of current LLM agents in long-horizon EEG analysis, particularly in sustained evidence accumulation and multi-step reasoning.",
+      "venue": "cs.LG",
+      "publishedAt": "2026-09-10",
+      "url": "http://arxiv.org/abs/2609.31632v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.31632",
+      "citations": 0,
+      "score": 0.0782,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.05139",
+      "title": "NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing",
+      "authors": [
+        "Zheng Kui Lin"
+      ],
+      "abstract": "Long-form literary narratives pose a distinctive information-processing challenge for retrieval-augmented generation: relevant evidence is distributed across chapters, relations evolve over narrative time, and correct answers may depend jointly on temporal, spatial, and relational constraints. We propose NS-ST-GraphRAG, a neuro-symbolic spatio-temporal GraphRAG framework that integrates ontology-guided extraction, deterministic constraint checking, dual temporal coordinates, spatial scene attributes, and dynamic sub-graph retrieval. Instead of retrieving from a single corpus-level graph, the framework selects the graph state valid for the temporal and spatial scope of a query and grounds generated answers in traceable evidence. We further introduce Red-Chamber-QA, to our knowledge the first open multi-hop question-answering benchmark for classical Chinese literature, with time-, space-, and general-question categories, per-part evidence spans, and deterministic shortcut controls. On a 120-question held-out split, NS-ST-GraphRAG achieves mechanical answer reproduction of 0.733 versus 0.675 for the frozen window baseline and 0.083 for a closed-book model (McNemar exact p = 0.092, directionally favorable but not significant); semantic-judge accuracy is 0.866 versus 0.850. The pre-specified constrained-category condition of H2 is not supported by the delivered comparison. These results show how temporal graph representation, constrained extraction, and auditable evaluation integrate into a unified framework for verifiable knowledge processing over long-form narrative.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-09-04",
+      "url": "http://arxiv.org/abs/2609.05139v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.05139",
+      "citations": 0,
+      "score": 0.0772,
+      "titleHits": [
+        "knowledge",
+        "temporal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3021393704",
+      "title": "A Survey on Knowledge Graph Embedding: Approaches, Applications and Benchmarks",
+      "authors": [
+        "Yuanfei Dai",
+        "Shiping Wang",
+        "Naixue N. Xiong",
+        "Wenzhong Guo"
+      ],
+      "abstract": "A knowledge graph (KG), also known as a knowledge base, is a particular kind of network structure in which the node indicates entity and the edge represent relation. However, with the explosion of network volume, the problem of data sparsity that causes large-scale KG systems to calculate and manage difficultly has become more significant. For alleviating the issue, knowledge graph embedding is proposed to embed entities and relations in a KG to a low-, dense and continuous feature space, and endow the yield model with abilities of knowledge inference and fusion. In recent years, many researchers have poured much attention in this approach, and we will systematically introduce the existing state-of-the-art approaches and a variety of applications that benefit from these methods in this paper. In addition, we discuss future prospects for the development of techniques and application trends. Specifically, we first introduce the embedding models that only leverage the information of observed triplets in the KG. We illustrate the overall framework and specific idea and compare the advantages and disadvantages of such approaches. Next, we introduce the advanced models that utilize additional semantic information to improve the performance of the original methods. We divide the additional information into two categories, including textual descriptions and relation paths. The extension approaches in each category are described, following the same classification criteria as those defined for the triplet fact-based models. We then describe two experiments for comparing the performance of listed methods and mention some broader domain tasks such as question answering, recommender systems, and so forth. Finally, we collect several hurdles that need to be overcome and provide a few future research directions for knowledge graph embedding.",
+      "venue": "Electronics",
+      "publishedAt": "2020-05-02",
+      "url": "https://doi.org/10.3390/electronics9050750",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/9/5/750/pdf?version=1589736704",
+      "citations": 264,
+      "score": 0.0712,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166799291",
+      "title": "TSAQA: Time Series Analysis Question And Answering Benchmark",
+      "authors": [
+        "Baoyu Jing",
+        "Sanhorn Chen",
+        "Lecheng Zheng",
+        "Boyu Liu",
+        "Zihao Li",
+        "Jiaru Zou",
+        "Tianxin Wei",
+        "Zhining Liu",
+        "Zhichen Zeng",
+        "Ruizhong Qiu",
+        "Xiao Lin",
+        "Yuchen Yan",
+        "Dongqi Fu",
+        "Jingchao Ni",
+        "Jingrui He",
+        "Hanghang Tong"
+      ],
+      "abstract": "Baoyu Jing, Sanhorn Chen, Lecheng Zheng, Boyu Liu, Zihao Li, Jiaru Zou, Tianxin Wei, Zhining Liu, Zhichen Zeng, Ruizhong Qiu, Xiao Lin, Yuchen Yan, Dongqi Fu, Jingchao Ni, Jingrui He, Hanghang Tong. Proceedings of the Fifth Workshop on Generation, Evaluation and Metrics (GEM). 2026.",
+      "venue": "Workshop on Generation, Evaluation and Metrics (GEM)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.gem-main.74",
+      "pdfUrl": "https://aclanthology.org/2026.gem-main.74.pdf",
+      "citations": 0,
+      "score": 0.0706,
+      "titleHits": [
+        "benchmark",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2507.13396",
+      "title": "DyG-RAG: Dynamic Graph Retrieval-Augmented Generation with Event-Centric Reasoning",
+      "authors": [
+        "Qingyun Sun",
+        "Jiaqi Yuan",
+        "Shan He",
+        "Xiao Guan",
+        "Haonan Yuan",
+        "Xingcheng Fu",
+        "Jianxin Li",
+        "Philip S. Yu"
+      ],
+      "abstract": "Graph Retrieval-Augmented Generation has emerged as a powerful paradigm for grounding large language models with external structured knowledge. However, existing Graph RAG methods struggle with temporal reasoning, due to their inability to model the evolving structure and order of real-world events. In this work, we introduce DyG-RAG, a novel event-centric dynamic graph retrieval-augmented generation framework designed to capture and reason over temporal knowledge embedded in unstructured text. To eliminate temporal ambiguity in traditional retrieval units, DyG-RAG proposes Dynamic Event Units (DEUs) that explicitly encode both semantic content and precise temporal anchors, enabling accurate and interpretable time-aware retrieval. To capture temporal and causal dependencies across events, DyG-RAG constructs an event graph by linking DEUs that share entities and occur close in time, supporting efficient and meaningful multi-hop reasoning. To ensure temporally consistent generation, DyG-RAG introduces an event timeline retrieval pipeline that retrieves event sequences via time-aware traversal, and proposes a Time Chain-of-Thought strategy for temporally grounded answer generation. This unified pipeline enables DyG-RAG to retrieve coherent, temporally ordered event sequences and to answer complex, time-sensitive queries that standard RAG systems cannot resolve. Extensive experiments on temporal QA benchmarks demonstrate that DyG-RAG significantly improves the accuracy and recall of three typical types of temporal reasoning questions, paving the way for more faithful and temporal-aware generation. DyG-RAG is available at https://github.com/RingBDStack/DyG-RAG.",
+      "venue": "cs.IR cs.CL",
+      "publishedAt": "2025-07-16",
+      "url": "http://arxiv.org/abs/2507.13396v1",
+      "pdfUrl": "https://arxiv.org/pdf/2507.13396",
+      "citations": 0,
+      "score": 0.0694,
+      "titleHits": []
+    }
+  ]
+}

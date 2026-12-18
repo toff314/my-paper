@@ -1,0 +1,130 @@
+{
+  "chunk_id": 20,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p11_t2",
+      "type": "paragraph",
+      "text": "Define 𝐵∗as the minimal budget from our lower bound and suppose that it is achieved uniquely at Δ∗. Let I𝑑denote the indicator variable that 𝑓Ψ(𝑑−Δ∗) > 𝑓Ψ(𝑑) and consider the mechanism",
+      "zh": "定义 𝐵∗ 为我们下界中的最小预算，并假设该最小值在 Δ∗ 处唯一取得。令 I𝑑 表示指示变量，当 𝑓Ψ(𝑑−Δ∗) > 𝑓Ψ(𝑑) 时取 1，并考虑如下机制"
+    },
+    {
+      "id": "p11_t3",
+      "type": "paragraph",
+      "text": "𝑅(𝑡,𝑑) = −𝑡−I𝑑· 𝐵∗",
+      "zh": "𝑅(𝑡, 𝑑) = −𝑡 − I𝑑 · 𝐵*（公式保留原文）"
+    },
+    {
+      "id": "p11_t4",
+      "type": "paragraph",
+      "text": "Theorem A.4 (Appendix A.2) shows that this is 0-responsive.",
+      "zh": "定理 A.4（附录 A.2）表明该机制是 0-响应式的。"
+    },
+    {
+      "id": "p11_t5",
+      "type": "paragraph",
+      "text": "Practical example. As a concrete example to illustrate practical budget requirements, consider based on [35], that the function 6.5 × 10−3 ETH/s upper-bounds the real MEV growth. Suppose that the network latency for a leader’s proposal to reach a globallydistributed set of consensus nodes is exponential with mean 2 seconds. The leader can delay by at most 6 seconds. We compute the budget lower-bound for incentivizing responsiveness as 0.041 ETH which is only slightly larger than the MEV gained in 6 seconds (𝑀∗= 0.039 ETH). We achieve this bound exactly when the full distribution is known. When only the mean is known, no finite budget is sufficient. If we know a bound on 𝜎≤3 sec without any other information about the distribution, we can still design a responsive mechanism with budget roughly 0.31 ETH, i.e., 8 times larger than the lower-bound. For context, we can compare these numbers to existing rewards.",
+      "zh": "实践示例。作为说明实际预算需求的具体例子，依据 [35]，假设函数 6.5 × 10−3 ETH/s 是真实 MEV 增长的上界。假设领导者的提议到达全球分布的共识节点集合所需的网络时延服从均值为 2 秒的指数分布。领导者最多可延迟 6 秒。我们计算出激励响应性的预算下界为 0.041 ETH，仅略高于 6 秒内获得的 MEV（𝑀∗= 0.039 ETH）。当完整分布已知时，我们恰好达到该下界。当仅已知均值时，任何有限预算都不够。若我们知道 𝜎≤3 秒的界而没有任何其他分布信息，我们仍可设计预算约为 0.31 ETH 的响应式机制，即比下界大 8 倍。作为参照，我们可以将这些数字与现有奖励进行比较。"
+    },
+    {
+      "id": "p11_t6",
+      "type": "paragraph",
+      "text": "Ethereum mints about 1700 ETH per day as consensus-layer rewards distributed to validators [14]—this amounts to 0.23 ETH per block. In other words, rewards would not have to substantially increases to accommodate even conservative responsive mechanisms. 4.4.2 Multiple observers and voting. We can remove the honesty assumption on a single observer by aggregating together timestamps from multiple observers. For simplicity, suppose that all consensus nodes apart from the leader act as observers. Let there be ℓof them.",
+      "zh": "以太坊每天铸造约 1700 ETH 作为分配给验证者的共识层奖励 [14]——这相当于每个区块 0.23 ETH。换言之，即使采用保守的响应式机制，奖励也无需大幅增加。4.4.2 多个观察者与投票。我们可以通过对来自多个观察者的时间戳进行聚合，来去掉对单一观察者诚实性的假设。为简单起见，假设除领导者之外的所有共识节点都充当观察者。设其数量为 ℓ。"
+    },
+    {
+      "id": "p11_t7",
+      "type": "paragraph",
+      "text": "Now, if the leader chooses delay Δ, each observer 𝑖receives the proposal at time 𝑜𝑖= Δ +𝜓𝑖where the𝜓𝑖are sampled i.i.d. from the network latency distribution Ψ. Let 𝜇and 𝜎2 denote its (potentially unknown) mean and variance respectively. Basic detection process under honesty. A simple aggregation technique is to compute the mean of all observations ˆ𝑜= Δ+Í𝜓𝑖/ℓ.",
+      "zh": "现在，若领导者选择延迟 Δ，则每个观察者 𝑖 在时刻 𝑜𝑖= Δ +𝜓𝑖 收到提议，其中 𝜓𝑖 是从网络时延分布 Ψ 中独立同分布采样得到的。令 𝜇 与 𝜎2 分别表示其（可能未知的）均值与方差。诚实情形下的基本检测过程。一种简单的聚合技术是计算所有观测值的均值 ˆ𝑜= Δ+Í𝜓𝑖/ℓ。"
+    },
+    {
+      "id": "p11_t8",
+      "type": "paragraph",
+      "text": "Note that ˆ𝑜= Δ+ ˆ𝜓where𝜓has mean 𝜇and variance 𝜎2/ℓ. In other words, using more observations reduces the variance of the “noise”and consequently using this aggregate in our budget mechanism will reduce its budget requirement. This works as expected when the observers are honest or weakly rational (i.e., report honestly under the assumption that they gain nothing from dishonest behavior).",
+      "zh": "注意 ˆ𝑜= Δ+ ˆ𝜓，其中 𝜓 的均值为 𝜇、方差为 𝜎2/ℓ。换言之，使用更多观测会降低“噪声”的方差，因此在我们的预算机制中使用该聚合量将降低其预算需求。当观察者诚实或弱理性（即在假设不诚实行为无利可图的情况下诚实上报）时，这符合预期。"
+    },
+    {
+      "id": "p11_t9",
+      "type": "paragraph",
+      "text": "Observers colluding with the leader. A problem with the previous strategy surfaces if the leader is colluding with observers—here even when the leader delays by Δ > 0, colluding observers would report as if the leader did not delay. As standard, the idea now is to use the median observation. Under the assumption that the leader corrupts less than ℓ/2 observers with the rest reporting honestly, it is easy to see that the median observation is guaranteed to be",
+      "zh": "观察者与领导者串通。若领导者与观察者串通，前述策略就会出现问题——此时即使领导者延迟 Δ > 0，串通的观察者也会报告成领导者并未延迟。按标准做法，此时的想法是使用观测值的中位数。在领导者腐化少于 ℓ/2 个观察者、其余观察者诚实上报的假设下，容易看出中位数观测值保证是"
+    },
+    {
+      "id": "p11_t10",
+      "type": "paragraph",
+      "text": "servers (with less than ℓ/2 dishonest colluders) together simulate a single honest observer. In the worse case, there is no advantage in reducing variance, and our results from Section 4.4.1 directly apply.",
+      "zh": "服务器（其中不诚实的串通者少于 ℓ/2）共同模拟出单个诚实观察者。在最坏情况下，降低方差没有任何好处，我们第 4.4.1 节的结果可直接适用。"
+    },
+    {
+      "id": "p11_t11",
+      "type": "heading",
+      "level": 2,
+      "text": "5 General Model with Multiple Leaders",
+      "zh": "5 多领导者的一般模型"
+    },
+    {
+      "id": "p11_t12",
+      "type": "paragraph",
+      "text": "We now extend our general formalism to a setting with multiple leaders. and demonstrate the inherent advantage of such a protocol in incentivizing responsiveness.",
+      "zh": "我们现在将一般形式化框架扩展到多领导者情形，并证明此类协议在激励响应性方面的固有优势。"
+    },
+    {
+      "id": "p11_t13",
+      "type": "heading",
+      "level": 2,
+      "text": "5.1 Rewarding the Earliest Leader",
+      "zh": "5.1 奖励最早的领导者"
+    },
+    {
+      "id": "p11_t14",
+      "type": "paragraph",
+      "text": "One way to design multi-leader protocols is to allow multiple parties to propose their blocks, and then select the one confirmed by the underlying consensus protocol (e.g., the earliest one to receive enough attestations from other nodes) to be rewarded. We analyze such a protocol in the context of responsiveness in this section.",
+      "zh": "设计多领导者协议的一种方式是允许多方各自提出区块，然后选择被底层共识协议确认的那一个（例如最早获得其他节点足够证明的那一个）给予奖励。本节我们在响应性的背景下分析这样一种协议。"
+    },
+    {
+      "id": "p11_t15",
+      "type": "paragraph",
+      "text": "Basic description. Consider a protocol with 𝐾leaders who each propose a block. Each leader 𝑖chooses its action a𝑖= Δ𝑖for its proposal and let ®Δ = (Δ1, . . . , Δ𝐾) denote the action vector. We use®0 to denote all leaders playing the “honest” strategy of Δ = 0.",
+      "zh": "基本描述。考虑一个拥有 𝐾 个领导者的协议，每个领导者各自提出一个区块。每个领导者 𝑖 为其提议选择动作 a𝑖= Δ𝑖，并令 ®Δ = (Δ1, . . . , Δ𝐾) 表示动作向量。我们用 ®0 表示所有领导者都采用 Δ = 0 的“诚实”策略。"
+    },
+    {
+      "id": "p11_t16",
+      "type": "paragraph",
+      "text": "Let Ψ denote the distribution of latency required to aggregate enough votes on a proposal (for simplicity, we will just call this the network latency). In other words, when 𝑖chooses Δ𝑖, the timestamp associated with it can be thought of as Δ𝑖+𝜓𝑖where 𝜓𝑖∼Ψ. The latencies 𝜓1, . . . ,𝜓𝐾for the 𝐾proposals are sampled i.i.d. from Ψ.",
+      "zh": "令 Ψ 表示聚合一个提议上足够多投票所需的时延分布（为简单起见，我们直接称之为网络时延）。换言之，当 𝑖 选择 Δ𝑖 时，与之关联的时间戳可视为 Δ𝑖+𝜓𝑖，其中 𝜓𝑖∼Ψ。这 𝐾 个提议的时延 𝜓1, . . . ,𝜓𝐾 从 Ψ 中独立同分布采样得到。"
+    },
+    {
+      "id": "p11_t17",
+      "type": "paragraph",
+      "text": "The winning proposal is the one with the lowest timestamp Δ𝑗+𝜓𝑗; note that for real-valued timestamps, ties occur with probability 0 and may be arbitrary broken. 5.1.1 Analysis. Our goal now, is to analyze the equilibria in this game. We find that, similar to the two-choice model, all leaders playing Δ = 0 will be a unique pure Nash equilibrium under suitable constraints on the growth of MEV. Further, this responsiveness can be incentivized by a mechanism with zero budget. As in our previous results, T does not constrain us since any observed fees 𝑡= T(a) can always be burned. We therefore focus only on the unknown MEV utility with expected value eM(Δ).",
+      "zh": "获胜的提议是时间戳 Δ𝑗+𝜓𝑗 最低的那一个；注意对于实值时间戳，并列以概率 0 发生，可任意打破。5.1.1 分析。我们现在的目标是分析该博弈中的均衡。我们发现，与二选一模型类似，在对 MEV 增长施加适当约束的情况下，所有领导者都采用 Δ = 0 将是一个唯一的纯纳什均衡。此外，这种响应性可以通过零预算的机制来激励。与我们之前的结果一样，T 不会对我们构成约束，因为任何观测到的费用 𝑡= T(a) 都可以被销毁。因此我们只关注期望值为 eM(Δ) 的未知 MEV 效用。"
+    },
+    {
+      "id": "p11_t18",
+      "type": "paragraph",
+      "text": "No strict dominant strategy. We first observe that, unlike the simple two-choice model, there is no strict dominant strategy. This is easy to see—for example, if other leaders chose a very large delay, the best response for leader 𝑖is to choose the largest possible Δ𝑖that will still allow it to win against the others. Doing so will give𝑖the highest MEV. In other words, 𝑖’s best response depends on others and there is no dominant strategy. Honest equilibrium at zero delay. Nevertheless, we still find strong incentive for leaders to play honestly. We find that under appropriate MEV constraints, there exists an R that makes the honest strategy ®0 a unique pure Nash equilibrium. R will give −𝑡+𝜖for arbitrarily small 𝜖> 0 to the winning proposal and 0 to others.",
+      "zh": "不存在严格占优策略。我们首先观察到，与简单的二选一模型不同，这里不存在严格占优策略。这很容易看出——例如，若其他领导者选择了非常大的延迟，则领导者 𝑖 的最佳回应是选择仍能使其胜过其他人的最大可能 Δ𝑖。这样做将给 𝑖 带来最高的 MEV。换言之，𝑖 的最佳回应取决于他人，不存在占优策略。零延迟下的诚实均衡。尽管如此，我们仍然发现领导者有强烈的动机诚实行事。我们发现，在适当的 MEV 约束下，存在一个 R 使诚实策略 ®0 成为唯一的纯纳什均衡。R 将给获胜提议 −𝑡+𝜖（𝜖> 0 可任意小），给其他提议 0。"
+    },
+    {
+      "id": "p11_t19",
+      "type": "paragraph",
+      "text": "For lack of clutter, we state our result in Theorem 5.1 in terms of a single world but it naturally extends to Γ with multiple worlds.",
+      "zh": "为免行文冗赘，我们在定理 5.1 中以单个世界来陈述结果，但它自然可推广到含多个世界的 Γ。"
+    },
+    {
+      "id": "p11_t20",
+      "type": "paragraph",
+      "text": "Theorem 5.1. Consider a setting with 𝐾≥2 leaders as described in Section 5.1. Define a function related to MEV-growth as follows,",
+      "zh": "定理 5.1。考虑如第 5.1 节所述、拥有 𝐾≥2 个领导者的情形。定义与 MEV 增长相关的函数如下，"
+    },
+    {
+      "id": "p11_t21",
+      "type": "paragraph",
+      "text": "eM(Δ) −eM(0)",
+      "zh": "eM(Δ) −eM(0)"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "query": "how is ChatGPT behavior changing over time measurement",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4392681182",
+      "title": "How Is ChatGPT’s Behavior Changing Over Time?",
+      "authors": [
+        "Lingjiao Chen",
+        "Matei Zaharia",
+        "James Zou"
+      ],
+      "abstract": "GPT-3.5 and GPT-4 are the two most widely used large language model (LLM) services. However, when and how these models are updated over time is opaque. Here, we evaluate the March 2023 and June 2023 versions of GPT-3.5 and GPT-4 on several diverse tasks: 1) math problems, 2) sensitive/dangerous questions, 3) opinion surveys, 4) multi-hop knowledge-intensive questions, 5) generating code, 6) US Medical License tests, and 7) visual reasoning. We find that the performance and behavior of both GPT-3.5 and GPT-4 can vary greatly over time. For example, GPT-4 (March 2023) was reasonable at identifying prime vs. composite numbers (84% accuracy) but GPT-4 (June 2023) was poor on these same questions (51% accuracy). This is partly explained by a drop in GPT-4’s amenity to follow chain-of-thought prompting. Interestingly, GPT-3.5 was much better in June than in March in this task. GPT-4 became less willing to answer sensitive questions and opinion survey questions in June than in March. GPT-4 performed better at multi-hop questions in June than in March, while GPT-3.5’s performance dropped on this task. Both GPT-4 and GPT-3.5 had more formatting mistakes in code generation in June than in March. We provide evidence that GPT-4’s ability to follow user instructions has decreased over time, which is one common factor behind the many behavior drifts. Overall, our findings show that the behavior of the “same” LLM service can change substantially in a relatively short amount of time, highlighting the need for continuous monitoring of LLMs.",
+      "venue": "Harvard Data Science Review",
+      "publishedAt": "2024-03-12",
+      "url": "https://doi.org/10.1162/99608f92.5317da47",
+      "pdfUrl": "https://hdsr.mitpress.mit.edu/pub/y95zitmz/download/pdf",
+      "citations": 504,
+      "score": 0.1857,
+      "titleHits": [
+        "how",
+        "chatgpt",
+        "behavior",
+        "changing",
+        "over",
+        "time"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390610074",
+      "title": "A longitudinal study on artificial intelligence adoption: understanding the drivers of ChatGPT usage behavior change in higher education",
+      "authors": [
+        "Athanasios Polyportis"
+      ],
+      "abstract": "As the field of artificial intelligence (AI) continues to progress, the use of AI-powered chatbots, such as ChatGPT, in higher education settings has gained significant attention. This paper addresses a well-defined problem pertaining to the critical need for a comprehensive examination of students' ChatGPT adoption in higher education. To examine such adoption, it is imperative to focus on measuring actual user behavior. While measuring students' ChatGPT usage behavior at a specific point in time can be valuable, a more holistic approach is necessary to understand the temporal dynamics of AI adoption. To address this need, a longitudinal survey was conducted, examining how students' ChatGPT usage behavior changes over time among students, and unveiling the drivers of such behavior change. The empirical examination of 222 Dutch higher education students revealed a significant decline in students' ChatGPT usage behavior over an 8 month period. This period was defined by two distinct data collection phases: the initial phase (T1) and a follow-up phase conducted 8 months later (T2). Furthermore, the results demonstrate that changes in trust, emotional creepiness, and Perceived Behavioral Control significantly predicted the observed change in usage behavior. The findings of this research carry significant academic and managerial implications, as they advance our comprehension of the temporal aspects of AI adoption in higher education. The findings also provide actionable guidance for AI developers and educational institutions seeking to optimize student engagement with AI technologies.",
+      "venue": "Frontiers in Artificial Intelligence",
+      "publishedAt": "2024-01-05",
+      "url": "https://doi.org/10.3389/frai.2023.1324398",
+      "pdfUrl": "https://www.frontiersin.org/articles/10.3389/frai.2023.1324398/pdf?isPublishedV2=False",
+      "citations": 111,
+      "score": 0.1805,
+      "titleHits": [
+        "chatgpt",
+        "behavior"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7122662888",
+      "title": "The Role of Time Pressure and Machiavellian Personality in the Effect of ChatGPT Service Quality on Intention to Use ChatGPT",
+      "authors": [
+        "Muhammed Furkan Taşcı",
+        "Nil Esra Dal",
+        "İlknur Saral"
+      ],
+      "abstract": "Purpose – The purpose of this research study is to determine the impact of the quality of ChatGPT, an artificial intelligence-supported application, on the intention to use ChatGPT, time pressure, and Machiavellian personality traits. Design/Methodology/Approach – To collect the data for the study, a survey was conducted on a convenience sample of 392 young consumers using ChatGPT in Turkey. The necessary statistical analyses, including frequency analysis, validity and reliability analysis, and path analysis, were performed using specialized software designed for such analyses. The quality of the ChatGPT service was assessed using the AISAQUAL scale, which encompasses five key dimensions: efficiency, security, availability, enjoyment, and anthropomorphism. Findings and Implications – The study revealed that the dimensions of efficiency, security, and anthropomorphism have a significant impact on Machiavellian tendencies. Additionally, it was found that both the efficiency and enjoyment dimensions of the AISAQUAL scale, as well as time pressure, have a positive and significant effect on the intention to use ChatGPT. Limitations – This study is based solely on data collected from young consumers in Turkey, which limits the generalizability of the results. Furthermore, a cross-sectional design was used to gather research data, making it challenging to fully establish causal relationships. Also, it should be noted that individual perceptions may influence the measurement of Machiavellian tendencies. Originality – This study is one of the rare works examining the impact of ChatGPT service quality on user behaviors and personality traits. Notably, the use of the AISAQUAL scale and analysis of the effects of Machiavellian personality traits and time pressure on usage intention make this study unique in the literature to date. It provides a valuable contribution to understanding consumer behavior toward ChatGPT and similar AI-supported applications.",
+      "venue": "Market-Tržište",
+      "publishedAt": "2025-12-31",
+      "url": "https://doi.org/10.22598/mt/2025.37.2.241",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1069,
+      "titleHits": [
+        "chatgpt",
+        "time"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4366459745",
+      "title": "In ChatGPT We Trust? Measuring and Characterizing the Reliability of ChatGPT",
+      "authors": [
+        "Xinyue Shen",
+        "Zeyuan Chen",
+        "Michael Backes A",
+        "Yang Zhang"
+      ],
+      "abstract": "The way users acquire information is undergoing a paradigm shift with the advent of ChatGPT. Unlike conventional search engines, ChatGPT retrieves knowledge from the model itself and generates answers for users. ChatGPT's impressive question-answering (QA) capability has attracted more than 100 million users within a short period of time but has also raised concerns regarding its reliability. In this paper, we perform the first large-scale measurement of ChatGPT's reliability in the generic QA scenario with a carefully curated set of 5,695 questions across ten datasets and eight domains. We find that ChatGPT's reliability varies across different domains, especially underperforming in law and science questions. We also demonstrate that system roles, originally designed by OpenAI to allow users to steer ChatGPT's behavior, can impact ChatGPT's reliability in an imperceptible way. We further show that ChatGPT is vulnerable to adversarial examples, and even a single character change can negatively affect its reliability in certain cases. We believe that our study provides valuable insights into ChatGPT's reliability and underscores the need for strengthening the reliability and security of large language models (LLMs).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-04-18",
+      "url": "https://doi.org/10.48550/arxiv.2304.08979",
+      "pdfUrl": "https://arxiv.org/pdf/2304.08979",
+      "citations": 76,
+      "score": 0.1048,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4380356334",
+      "title": "ChatGPT in medical school: how successful is AI in progress testing?",
+      "authors": [
+        "Hendrik Friederichs",
+        "Wolf Jonas Friederichs",
+        "Maren März"
+      ],
+      "abstract": "Background: As generative artificial intelligence (AI), ChatGPT provides easy access to a wide range of information, including factual knowledge in the field of medicine.Given that knowledge acquisition is a basic determinant of physicians' performance, teaching and testing different levels of medical knowledge is a central task of medical schools.To measure the factual knowledge level of the ChatGPT responses, we compared the performance of ChatGPT with that of medical students in a progress test.Methods: A total of 400 multiple-choice questions (MCQs) from the progress test in Germanspeaking countries were entered into ChatGPT's user interface to obtain the percentage of correctly answered questions.We calculated the correlations of the correctness of ChatGPT responses with behavior in terms of response time, word count, and difficulty of a progress test question.Results: Of the 395 responses evaluated, 65.5% of the progress test questions answered by ChatGPT were correct.On average, ChatGPT required 22.8 s (SD 17.5) for a complete response, containing 36.2 (SD 28.1) words.There was no correlation between the time used and word count with the accuracy of the ChatGPT response (correlation coefficient for time rho = -0.08,95% CI [-0.18, 0.02], t(393) = -1.55,p = 0.121; for word count rho = -0.03,95% CI [-0.13, 0.07], t(393) = -0.54,p = 0.592).There was a significant correlation between the difficulty index of the MCQs and the accuracy of the ChatGPT response (correlation coefficient for difficulty: rho = 0.16, 95% CI [0.06, 0.25], t(393) = 3.19, p = 0.002).Conclusion: ChatGPT was able to correctly answer two-thirds of all MCQs at the German state licensing exam level in Progress Test Medicine and outperformed almost all medical students in years 1-3.The ChatGPT answers can be compared with the performance of medical students in the second half of their studies.",
+      "venue": "Medical Education Online",
+      "publishedAt": "2023-06-12",
+      "url": "https://doi.org/10.1080/10872981.2023.2220920",
+      "pdfUrl": "https://www.tandfonline.com/doi/pdf/10.1080/10872981.2023.2220920?download=true",
+      "citations": 122,
+      "score": 0.0869,
+      "titleHits": [
+        "how",
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4395481328",
+      "title": "The Adoption of ChatGPT",
+      "authors": [
+        "Anders Humlum",
+        "Emilie Vestergaard"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.2139/ssrn.4807516",
+      "pdfUrl": "",
+      "citations": 26,
+      "score": 0.0608,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4396832954",
+      "title": "They Prefer Humans! Experimental Measurement of Student Trust in ChatGPT",
+      "authors": [
+        "Francesco Walker",
+        "Matteo Favetta",
+        "Linde Hasker",
+        "Richard D. Walker"
+      ],
+      "abstract": "We investigated student trust in ChatGPT. A multiple choice questionnaire was administered to 171 students. For each question, they chose between one answer from ChatGPT and one from a human expert. Half the answers from ChatGPT and half the answers from the human expert were correct, the other half incorrect. One group saw answers labeled by source. A second group saw unlabeled answers. Participants selected more correct than incorrect answers and showed no preference for incorrect AI answers over correct human answers. We infer that they did not overtrust ChatGPT. However, while the unlabeled group preferred correct AI answers to incorrect human answers, the labeled group did not. We infer that this group undertrusted the technology, probably because of pro-human bias. While we should not underestimate the dangers of overtrust, undertrust may also be a significant issue, depriving students of valuable opportunities.",
+      "venue": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+      "publishedAt": "2024-05-02",
+      "url": "https://doi.org/10.1145/3613905.3650955",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.0522,
+      "titleHits": [
+        "chatgpt",
+        "measurement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4398785929",
+      "title": "Does ChatGPT Help With Introductory Programming?An Experiment of Students Using ChatGPT in CS1",
+      "authors": [
+        "Yuankai Xue",
+        "Hanlin Chen",
+        "Gina R. Bai",
+        "Robert Tairas",
+        "Yu Huang"
+      ],
+      "abstract": "Generative AI, notably ChatGPT, has garnered attention in computer science education. This paper presents a controlled experiment that explores ChatGPT's role in CS1 in a classroom setting. Specifically, we aim to investigate the impact of ChatGPT on student learning outcomes and their behaviors when working on programming assignments. Participants were tasked with creating a UML diagram and subsequently implementing its design through programming, followed by a closed-book post-evaluation and a post-survey. All the participants were required to screen-record the whole process. In total, 56 participants were recruited, with 48 successful screen recordings. Participants in the Experimental Group can access ChatGPT 3.5 and other online resources, such as Google and Stack Overflow when creating the UML diagram and programming; however, participants in the Control Group can access all online resources except for ChatGPT (i.e., the only design variable is the access to ChatGPT). Finally, we measured and analyzed participants' learning outcomes through their UML diagram, programming, and post-evaluation scores. We also analyzed the time participants took to complete the tasks and their interactions with ChatGPT and other resources from the screen recordings. After finishing the tasks, student participants also provided their perceptions of using ChatGPT in CS1 through a post-survey.",
+      "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)",
+      "publishedAt": "2024-04-14",
+      "url": "https://doi.org/10.1145/3639474.3640076",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3639474.3640076",
+      "citations": 96,
+      "score": 0.0471,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413357080",
+      "title": "Learner perception changes of ChatGPT over ten days",
+      "authors": [
+        "Jinyoung Han",
+        "Jung Lee",
+        "Juyeon Ham"
+      ],
+      "abstract": "Given the increasing popularity of generative artificial intelligence (GAI) among students, this study examined learners’ experiences before and after a Python programming course using ChatGPT, conducted as part of a data-processing course. Using a pre-post study design, we gathered data from 23 participants to investigate the changes in learners’ perceptions of ChatGPT, including perceived psychological anthropomorphism, privacy concerns, trust in ChatGPT, and continuance intentions. Our quantitative analysis revealed that perceived psychological anthropomorphism, privacy concerns, and trust increased significantly after participating in the course. The study also found that, despite being beginners in programming, learners showed a willingness to continue exploring related content after participating in the course. The participants also expressed that the use of ChatGPT lowered barriers to learning programming and text mining. These findings should be considered when planning or designing GAI-related literacy education programmes in the future",
+      "venue": "JAHR",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.21860/j.16.1.12",
+      "pdfUrl": "https://ojs.srce.hr/index.php/jahr/article/download/32408/18109",
+      "citations": 1,
+      "score": 0.0453,
+      "titleHits": [
+        "chatgpt",
+        "over"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391256306",
+      "title": "How should we change teaching and assessment in response to increasingly powerful generative Artificial Intelligence? Outcomes of the ChatGPT teacher survey",
+      "authors": [
+        "Matt Bower",
+        "Jodie Torrington",
+        "Jennifer W. M. Lai",
+        "Peter Petocz",
+        "Mark Alfano"
+      ],
+      "abstract": "Abstract There has been widespread media commentary about the potential impact of generative Artificial Intelligence (AI) such as ChatGPT on the Education field, but little examination at scale of how educators believe teaching and assessment should change as a result of generative AI. This mixed methods study examines the views of educators ( n = 318) from a diverse range of teaching levels, experience levels, discipline areas, and regions about the impact of AI on teaching and assessment, the ways that they believe teaching and assessment should change, and the key motivations for changing their practices. The majority of teachers felt that generative AI would have a major or profound impact on teaching and assessment, though a sizeable minority felt it would have a little or no impact. Teaching level, experience, discipline area, region, and gender all significantly influenced perceived impact of generative AI on teaching and assessment. Higher levels of awareness of generative AI predicted higher perceived impact, pointing to the possibility of an ‘ignorance effect’. Thematic analysis revealed the specific curriculum, pedagogy, and assessment changes that teachers feel are needed as a result of generative AI, which centre around learning with AI, higher-order thinking, ethical values, a focus on learning processes and face-to-face relational learning. Teachers were most motivated to change their teaching and assessment practices to increase the performance expectancy of their students and themselves. We conclude by discussing the implications of these findings in a world with increasingly prevalent AI.",
+      "venue": "Education and Information Technologies",
+      "publishedAt": "2024-01-26",
+      "url": "https://doi.org/10.1007/s10639-023-12405-0",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10639-023-12405-0.pdf",
+      "citations": 218,
+      "score": 0.0452,
+      "titleHits": [
+        "how",
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400981465",
+      "title": "ChatGPT for Automated Qualitative Research: Content Analysis",
+      "authors": [
+        "Rimke Bijker",
+        "Stephanie Merkouris",
+        "Nicki A. Dowling",
+        "Simone N. Rodda"
+      ],
+      "abstract": "BACKGROUND: Data analysis approaches such as qualitative content analysis are notoriously time and labor intensive because of the time to detect, assess, and code a large amount of data. Tools such as ChatGPT may have tremendous potential in automating at least some of the analysis. OBJECTIVE: The aim of this study was to explore the utility of ChatGPT in conducting qualitative content analysis through the analysis of forum posts from people sharing their experiences on reducing their sugar consumption. METHODS: Inductive and deductive content analysis were performed on 537 forum posts to detect mechanisms of behavior change. Thorough prompt engineering provided appropriate instructions for ChatGPT to execute data analysis tasks. Data identification involved extracting change mechanisms from a subset of forum posts. The precision of the extracted data was assessed through comparison with human coding. On the basis of the identified change mechanisms, coding schemes were developed with ChatGPT using data-driven (inductive) and theory-driven (deductive) content analysis approaches. The deductive approach was informed by the Theoretical Domains Framework using both an unconstrained coding scheme and a structured coding matrix. In total, 10 coding schemes were created from a subset of data and then applied to the full data set in 10 new conversations, resulting in 100 conversations each for inductive and unconstrained deductive analysis. A total of 10 further conversations coded the full data set into the structured coding matrix. Intercoder agreement was evaluated across and within coding schemes. ChatGPT output was also evaluated by the researchers to assess whether it reflected prompt instructions. RESULTS: The precision of detecting change mechanisms in the data subset ranged from 66% to 88%. Overall κ scores for intercoder agreement ranged from 0.72 to 0.82 across inductive coding schemes and from 0.58 to 0.73 across unconstrained coding schemes and structured coding matrix. Coding into the best-performing coding scheme resulted in category-specific κ scores ranging from 0.67 to 0.95 for the inductive approach and from 0.13 to 0.87 for the deductive approaches. ChatGPT largely followed prompt instructions in producing a description of each coding scheme, although the wording for the inductively developed coding schemes was lengthier than specified. CONCLUSIONS: ChatGPT appears fairly reliable in assisting with qualitative analysis. ChatGPT performed better in developing an inductive coding scheme that emerged from the data than adapting an existing framework into an unconstrained coding scheme or coding directly into a structured matrix. The potential for ChatGPT to act as a second coder also appears promising, with almost perfect agreement in at least 1 coding scheme. The findings suggest that ChatGPT could prove useful as a tool to assist in each phase of qualitative content analysis, but multiple iterations are required to determine the reliability of each stage of analysis.",
+      "venue": "Journal of Medical Internet Research",
+      "publishedAt": "2024-07-25",
+      "url": "https://doi.org/10.2196/59050",
+      "pdfUrl": "",
+      "citations": 154,
+      "score": 0.0437,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4367000100",
+      "title": "Is ChatGPT the Ultimate Programming Assistant -- How far is it?",
+      "authors": [
+        "Haoye Tian",
+        "Lu, Weiqi",
+        "Tsz On Li",
+        "Xunzhu Tang",
+        "Shing-Chi Cheung",
+        "Jacques Klein",
+        "Tegawendé François Bissyandé"
+      ],
+      "abstract": "Recently, the ChatGPT LLM has received great attention: it can be used as a bot for discussing source code, prompting it to suggest changes, provide descriptions or even generate code. Typical demonstrations generally focus on existing benchmarks, which may have been used in model training (i.e., data leakage). To assess the feasibility of using an LLM as a useful assistant bot for programmers, we must assess its realistic capabilities on unseen problems as well as its capabilities on various tasks. In this paper, we present an empirical study of ChatGPT's potential as a fully automated programming assistant, focusing on the tasks of code generation, program repair, and code summariziation. The study investigates ChatGPT's performance on common programming problems and compares it with state-of-the-art approaches on two benchmarks. Among several findings, our study shows that ChatGPT is effective in dealing with common programming problems. However, our experiments also reveal limitations in terms of its attention span: detailed descriptions will constrain the focus of ChatGPT and prevent it from leveraging its vast knowledge to solve the actual problem. Surprisingly, we have identified the ability of ChatGPT to reason the original intention of the code. We expect future work to build on this insight for dealing with the open question of the oracle problem. Our findings contribute interesting insights to the development of LLMs for programming assistance, notably by demonstrating the importance of prompt engineering, and providing a better understanding of ChatGPT's practical applications for software engineering.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-04-24",
+      "url": "https://doi.org/10.48550/arxiv.2304.11938",
+      "pdfUrl": "https://arxiv.org/pdf/2304.11938",
+      "citations": 114,
+      "score": 0.0411,
+      "titleHits": [
+        "how",
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4379259169",
+      "title": "ChatGPT: Jack of all trades, master of none",
+      "authors": [
+        "Jan Kocoń",
+        "Igor Cichecki",
+        "Oliwier Kaszyca",
+        "Mateusz Kochanek",
+        "Dominika Szydło",
+        "Joanna Baran",
+        "Julita Bielaniewicz",
+        "Marcin Gruza",
+        "Arkadiusz Janz",
+        "Kamil Kanclerz",
+        "Anna Kocoń",
+        "Bartłomiej Koptyra",
+        "Wiktoria Mieleszczenko-Kowszewicz",
+        "Piotr Miłkowski",
+        "Marcin Oleksy",
+        "Maciej Piasecki",
+        "Łukasz Radliński",
+        "Konrad Wojtasik",
+        "Stanisław Woźniak",
+        "Przemysław Kazienko"
+      ],
+      "abstract": "OpenAI has released the Chat Generative Pre-trained Transformer (ChatGPT) and revolutionized the approach in artificial intelligence to human-model interaction. The first contact with the chatbot reveals its ability to provide detailed and precise answers in various areas. Several publications on ChatGPT evaluation test its effectiveness on well-known natural language processing (NLP) tasks. However, the existing studies are mostly non-automated and tested on a very limited scale. In this work, we examined ChatGPT’s capabilities on 25 diverse analytical NLP tasks, most of them subjective even to humans, such as sentiment analysis, emotion recognition, offensiveness, and stance detection. In contrast, the other tasks require more objective reasoning like word sense disambiguation, linguistic acceptability, and question answering. We also evaluated GPT-4 model on five selected subsets of NLP tasks. We automated ChatGPT and GPT-4 prompting process and analyzed more than 49k responses. Our comparison of its results with available State-of-the-Art (SOTA) solutions showed that the average loss in quality of the ChatGPT model was about 25% for zero-shot and few-shot evaluation. For GPT-4 model, a loss for semantic tasks is significantly lower than for ChatGPT. We showed that the more difficult the task (lower SOTA performance), the higher the ChatGPT loss. It especially refers to pragmatic NLP problems like emotion recognition. We also tested the ability to personalize ChatGPT responses for selected subjective tasks via Random Contextual Few-Shot Personalization, and we obtained significantly better user-based predictions. Additional qualitative analysis revealed a ChatGPT bias, most likely due to the rules imposed on human trainers by OpenAI. Our results provide the basis for a fundamental discussion of whether the high quality of recent predictive NLP models can indicate a tool’s usefulness to society and how the learning and validation procedures for such systems should be established.",
+      "venue": "Information Fusion",
+      "publishedAt": "2023-06-03",
+      "url": "https://doi.org/10.1016/j.inffus.2023.101861",
+      "pdfUrl": "",
+      "citations": 758,
+      "score": 0.0395,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414192430",
+      "title": "How People Use ChatGPT",
+      "authors": [
+        "Aaron Chatterji",
+        "Thomas Cunningham",
+        "David Deming",
+        "Zoë Hitzig",
+        "Christopher Ong",
+        "Carl Yan Shan",
+        "Kevin Wadman"
+      ],
+      "abstract": "Despite the rapid adoption of LLM chatbots, little is known about how they are used.We document the growth of ChatGPT's consumer product from its launch in November 2022 through July 2025, when it had been adopted by around 10% of the world's adult population.Early adopters were disproportionately male but the gender gap has narrowed dramatically, and we find higher growth rates in lower-income countries.Using a privacy-preserving automated pipeline, we classify usage patterns within a representative sample of ChatGPT conversations.We find steady growth in work-related messages but even faster growth in non-work-related messages, which have grown from 53% to more than 70% of all usage.Work usage is more common for educated users in highly-paid professional occupations.We classify messages by conversation topic and find that \"Practical Guidance,\" \"Seeking Information,\" and \"Writing\" are the three most common topics and collectively account for nearly 80% of all conversations.Writing dominates work-related tasks, highlighting chatbots' unique ability to generate digital outputs compared to traditional search engines.Computer programming and self-expression both represent relatively small shares of use.Overall, we find that ChatGPT provides economic value through decision support, which is especially important in knowledge-intensive jobs.",
+      "venue": "National Bureau of Economic Research",
+      "publishedAt": "2025-09-01",
+      "url": "https://doi.org/10.3386/w34255",
+      "pdfUrl": "https://doi.org/10.3386/w34255",
+      "citations": 233,
+      "score": 0.0394,
+      "titleHits": [
+        "how",
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385027818",
+      "title": "ChatGPT Chemistry Assistant for Text Mining and the Prediction of MOF Synthesis",
+      "authors": [
+        "Zhiling Zheng",
+        "Oufan Zhang",
+        "Christian Borgs",
+        "Jennifer Chayes",
+        "Omar M. Yaghi"
+      ],
+      "abstract": "We use prompt engineering to guide ChatGPT in the automation of text mining of metal-organic framework (MOF) synthesis conditions from diverse formats and styles of the scientific literature. This effectively mitigates ChatGPT's tendency to hallucinate information, an issue that previously made the use of large language models (LLMs) in scientific fields challenging. Our approach involves the development of a workflow implementing three different processes for text mining, programmed by ChatGPT itself. All of them enable parsing, searching, filtering, classification, summarization, and data unification with different trade-offs among labor, speed, and accuracy. We deploy this system to extract 26 257 distinct synthesis parameters pertaining to approximately 800 MOFs sourced from peer-reviewed research articles. This process incorporates our ChemPrompt Engineering strategy to instruct ChatGPT in text mining, resulting in impressive precision, recall, and F1 scores of 90-99%. Furthermore, with the data set built by text mining, we constructed a machine-learning model with over 87% accuracy in predicting MOF experimental crystallization outcomes and preliminarily identifying important factors in MOF crystallization. We also developed a reliable data-grounded MOF chatbot to answer questions about chemical reactions and synthesis procedures. Given that the process of using ChatGPT reliably mines and tabulates diverse MOF synthesis information in a unified format while using only narrative language requiring no coding expertise, we anticipate that our ChatGPT Chemistry Assistant will be very useful across various other chemistry subdisciplines.",
+      "venue": "Journal of the American Chemical Society",
+      "publishedAt": "2023-08-07",
+      "url": "https://doi.org/10.1021/jacs.3c05819",
+      "pdfUrl": "",
+      "citations": 539,
+      "score": 0.0375,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4408537185",
+      "title": "ChatGPT in Education: Investigating Students Online Learning Behaviors",
+      "authors": [
+        "Tri Lathif Mardi Suryanto"
+      ],
+      "abstract": "The research aims to investigate the intentions and behaviour of high school students regarding their use of ChatGPT. Self-directed learning can be challenging due to a lack of formal structure and external motivation. ChatGPT is a tool that can help address these challenges by providing personalized assistance, immediate feedback, and customized educational resources to enhance self-directed learning. The Unified Theory of Acceptance and Use of Technology (UTAUT) framework was adapted to align with the study’s case study requirements, with 385 respondents from four public high schools. The data analysis employed Structural Equation Modelling (SEM) through a Path Analysis approach. The conceptual model was developed, and hypotheses were tested. The validity and reliability of the measurement model were assessed through outer model analysis. The main contribution of this paper is investigating the factors that influence high school students’ intentions and behaviour in using ChatGPT by adapting the UTAUT framework to the context of ChatGPT usage in high schools. The study reveals that social influence, hedonic motivation, and habit significantly influence high school students’ intention to use ChatGPT. Peer recommendations, enjoyment, and satisfaction influence these factors. The primary drivers of actual usage are facilitating conditions, habit, and behavioural intention. Performance expectancy and Effort expectancy do not significantly affect students’ intention to use ChatGPT. The study emphasizes fostering a supportive social environment and positive habitual interactions to enhance ChatGPT adoption and usage. The research results among students are designed to be studied in other developing countries so that researchers can examine students’ self-learning motivation through AI.",
+      "venue": "International Journal of Information and Education Technology",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18178/ijiet.2025.15.3.2262",
+      "pdfUrl": "https://www.ijiet.org/vol15/IJIET-V15N3-2262.pdf",
+      "citations": 8,
+      "score": 0.037,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399667771",
+      "title": "On the Use of ChatGPT for Code Review: Do Developers Like Reviews By ChatGPT?",
+      "authors": [
+        "M Watanabe",
+        "Yutaro Kashiwa",
+        "Bin Lin",
+        "Toshiki HIRAO",
+        "Ken'Ichi Yamaguchi",
+        "Hajimu Iida"
+      ],
+      "abstract": "Code review is a critical but time-consuming process for ensuring code quality in modern software engineering. To alleviate the effort of reviewing source code, recent studies have investigated the possibility of automating the review process. Moreover, tools based on large language models such as ChatGPT are playing an increasingly important role in this vision. Understanding how these tools are used during code review can provide valuable insights for code review automation.",
+      "venue": "International Conference on Evaluation and Assessment in Software Engineering (EASE)",
+      "publishedAt": "2024-06-14",
+      "url": "https://doi.org/10.1145/3661167.3661183",
+      "pdfUrl": "",
+      "citations": 22,
+      "score": 0.0339,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4388817079",
+      "title": "Leveraging ChatGPT for Enhancing Critical Thinking Skills",
+      "authors": [
+        "Ying Guo",
+        "Daniel Lee"
+      ],
+      "abstract": "High Resolution Image Download MS PowerPoint Slide This article presents a study conducted at Georgia Gwinnett College (GGC) to explore the use of ChatGPT, a large language model, for fostering critical thinking skills in higher education. The study implemented a ChatGPT-based activity in introductory chemistry courses, where students engaged with ChatGPT in three stages: account setup and orientation, essay creation, and output revision and validation. The results showed significant improvements in students’ confidence to ask insightful questions, analyze information, and comprehend complex concepts. Students reported that ChatGPT provided diverse perspectives and challenged their current ways of thinking. They also expressed an increased utilization of ChatGPT to enhance critical thinking skills and a willingness to recommend it to others. However, challenges included low-quality student comments and difficulties in validating information sources. The study highlights the importance of comprehensive training for educators and access to reliable resources. Future research should focus on training educators in integrating ChatGPT effectively and ensuring student awareness of privacy and security considerations. In conclusion, this study provides valuable insights for leveraging AI technologies like ChatGPT to foster critical thinking skills in higher education.",
+      "venue": "Journal of Chemical Education",
+      "publishedAt": "2023-11-20",
+      "url": "https://doi.org/10.1021/acs.jchemed.3c00505",
+      "pdfUrl": "https://pubs.acs.org/doi/pdf/10.1021/acs.jchemed.3c00505",
+      "citations": 248,
+      "score": 0.028,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4361028617",
+      "title": "Generative artificial intelligence as a new context for management theories: analysis of ChatGPT",
+      "authors": [
+        "Paweł Korzyński",
+        "Grzegorz Mazurek",
+        "Andreas Altmann",
+        "Joanna Ejdys",
+        "Rūta Kazlauskaitė",
+        "Joanna Olga Paliszkiewicz",
+        "Krzysztof Wach",
+        "Ewa Wanda Ziemba"
+      ],
+      "abstract": "Purpose The primary purpose of this paper is to examine how generative Artificial Intelligence (AI) such as ChatGPT may serve as a new context for management theories and concepts. Design/methodology/approach The paper presents the analyses of selected management theories on decision-making, knowledge management, customer service, human resource management and administrative tasks and explains what may change after generative AI adoption. Findings The paper indicates that some management theories and concepts need to be studied in the generative AI environment that may influence managerial work at the strategic, functional and administrative levels. Research limitations/implications This paper is an opinion piece article and does not refer to empirical data. It formulates some conclusions to further empirical research studies. Originality/value The paper analyzes selected management theories in a new technological setting. The paper also provides information about the functions of generative AI that are useful in understanding and overcoming how new technology may change organizations and management.",
+      "venue": "Central European Management Journal",
+      "publishedAt": "2023-03-26",
+      "url": "https://doi.org/10.1108/cemj-02-2023-0091",
+      "pdfUrl": "https://www.emerald.com/insight/content/doi/10.1108/CEMJ-02-2023-0091/full/pdf?title=generative-artificial-intelligence-as-a-new-context-for-management-theories-analysis-of-chatgpt",
+      "citations": 358,
+      "score": 0.0278,
+      "titleHits": [
+        "chatgpt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4324370593",
+      "title": "The exciting potential for ChatGPT in obstetrics and gynecology",
+      "authors": [
+        "Amos N. Grunebaum",
+        "Joseph Chervenak",
+        "Susan L. Pollet",
+        "Adi Ashkenazi Katz",
+        "Frank A. Chervenak"
+      ],
+      "abstract": "",
+      "venue": "American Journal of Obstetrics and Gynecology",
+      "publishedAt": "2023-03-15",
+      "url": "https://doi.org/10.1016/j.ajog.2023.03.009",
+      "pdfUrl": "http://www.ajog.org/article/S0002937823001540/pdf",
+      "citations": 234,
+      "score": 0.0258,
+      "titleHits": [
+        "chatgpt"
+      ]
+    }
+  ]
+}

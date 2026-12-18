@@ -1,0 +1,181 @@
+{
+  "query": "Brown Wyatt diversity ensemble accuracy",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W3023265437",
+      "title": "Deep Neural Network Ensembles Against Deception: Ensemble Diversity, Accuracy and Robustness",
+      "authors": [
+        "Ling Liu",
+        "Wenqi Wei",
+        "Ka-Ho Chow",
+        "Margaret L. Loper",
+        "Emre Gürsoy",
+        "Stacey Truex",
+        "Yanzhao Wu"
+      ],
+      "abstract": "Ensemble learning is a methodology that integrates multiple DNN learners for improving prediction performance of individual learners. Diversity is greater when the errors of the ensemble prediction is more uniformly distributed. Greater diversity is highly correlated with the increase in ensemble accuracy. Another attractive property of diversity optimized ensemble learning is its robustness against deception: an adversarial perturbation attack can mislead one DNN model to misclassify but may not fool other ensemble DNN members consistently. In this paper we first give an overview of the concept of ensemble diversity and examine the three types of ensemble diversity in the context of DNN classifiers. We then describe a set of ensemble diversity measures, a suite of algorithms for creating diversity ensembles and for performing ensemble consensus (voted or learned) for generating high accuracy ensemble output by strategically combining outputs of individual members. This paper concludes with a discussion on a set of open issues in quantifying ensemble diversity for robust deep learning.",
+      "venue": "IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)",
+      "publishedAt": "2019-11-01",
+      "url": "https://doi.org/10.1109/mass.2019.00040",
+      "pdfUrl": "",
+      "citations": 73,
+      "score": 0.1562,
+      "titleHits": [
+        "diversity",
+        "ensemble",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1969754734",
+      "title": "Accuracy–diversity based pruning of classifier ensembles",
+      "authors": [
+        "Vasudha Bhatnagar",
+        "Manju Bhardwaj",
+        "Shivam Kumar Sharma",
+        "Sufyan Haroon"
+      ],
+      "abstract": "",
+      "venue": "Progress in Artificial Intelligence",
+      "publishedAt": "2014-02-26",
+      "url": "https://doi.org/10.1007/s13748-014-0042-9",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007%2Fs13748-014-0042-9.pdf",
+      "citations": 32,
+      "score": 0.1404,
+      "titleHits": [
+        "diversity",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3037285716",
+      "title": "A diversity-aware model for majority vote ensemble accuracy",
+      "authors": [
+        "Nick Lim",
+        "Robert John Durrant"
+      ],
+      "abstract": "Ensemble classifiers are a successful and popular approach for classification, and are frequently found to have better generalization performance than single models in practice. Although it is widely recognized that ‘diversity’ between ensemble members is important in achieving these performance gains, for classification ensembles it is not widely understood which diversity measures are most predictive of ensemble performance, nor how large an ensemble should be for a particular application. In this paper, we explore the predictive power of several common diversity measures and show – with extensive experiments – that contrary to earlier work that finds no clear link between these diversity measures (in isolation) and ensemble accuracy instead by using the ρ diversity measure of Sneath and Sokal as an estimator for the dispersion parameter of a Polya-Eggenberger distribution we can predict, independently of the choice of base classifier family, the accuracy of a majority vote classifier ensemble ridiculously well. We discuss our model and some implications of our findings – such as diversity-aware (non-greedy) pruning of a majority-voting ensemble.",
+      "venue": "Research Commons (University of Waikato)",
+      "publishedAt": "2020-01-01",
+      "url": "https://hdl.handle.net/10289/13951",
+      "pdfUrl": "https://hdl.handle.net/10289/13951",
+      "citations": 2,
+      "score": 0.1296,
+      "titleHits": [
+        "diversity",
+        "ensemble",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2102884730",
+      "title": "De praeceptis ferendis : good practice in multi-model ensembles",
+      "authors": [
+        "Ioannis Kioutsioukis",
+        "Stefano Galmarini"
+      ],
+      "abstract": "Abstract. Ensembles of air quality models have been formally and empirically shown to outperform single models in many cases. Evidence suggests that ensemble error is reduced when the members form a diverse and accurate ensemble. Diversity and accuracy are hence two factors that should be taken care of while designing ensembles in order for them to provide better predictions. There exists a trade-off between diversity and accuracy for which one cannot be gained without expenses of the other. Theoretical aspects like the bias-variance-covariance decomposition and the accuracy-diversity decomposition are linked together and support the importance of creating ensemble that incorporates both the elements. Hence, the common practice of unconditional averaging of models without prior manipulation limits the advantages of ensemble averaging. We demonstrate the importance of ensemble accuracy and diversity through an inter-comparison of ensemble products for which a sound mathematical framework exists, and provide specific recommendations for model selection and weighting for multi model ensembles. To this end we have devised statistical tools that can be used for diagnostic evaluation of ensemble modelling products, complementing existing operational methods.",
+      "venue": "Atmospheric chemistry and physics",
+      "publishedAt": "2014-11-11",
+      "url": "https://doi.org/10.5194/acp-14-11791-2014",
+      "pdfUrl": "https://acp.copernicus.org/articles/14/11791/2014/acp-14-11791-2014.pdf",
+      "citations": 36,
+      "score": 0.0964,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2149206465",
+      "title": "Accuracy and Diversity in Ensembles of Text Categorisers",
+      "authors": [
+        "Juan José García Adeva",
+        "Ulises Cerviño Beresi",
+        "Rafael A. Calvo"
+      ],
+      "abstract": "Error-Correcting Out Codes (ECOC) ensembles of binary classifiers are used in Text Cate- gorisation to improve the accuracy while benefiting from learning algorithms that only support two classes. An accurate ensemble relies on the quality of its corresponding decomposition ma- trix, which at the same time depends on the separation between the categories and the diversity of the dichotomies representing the binary classifiers. Important open questions include finding a good definition for diversity between two dichotomies and a way of combining all the pairwise diversity values into a single indicator that we call the decomposition quality. In this work we introduce a new measure to estimate the diversity between two learners and we compare it to the well-known Hamming distance. We also examine three functions to evaluate the decomposition quality. We present a set of experiments where these measures and functions are tested using two distinct document corpora with several configurations in each. The analysis of the results shows a weak relationship between the ensemble accuracy and its diversity.",
+      "venue": "CLEI electronic journal",
+      "publishedAt": "2005-12-01",
+      "url": "https://doi.org/10.19153/cleiej.8.2.1",
+      "pdfUrl": "https://www.clei.org/cleiej/index.php/cleiej/article/download/319/112",
+      "citations": 34,
+      "score": 0.0924,
+      "titleHits": [
+        "diversity",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2964017153",
+      "title": "Diversity and degrees of freedom in regression ensembles",
+      "authors": [
+        "Henry W. J. Reeve",
+        "Gavin Brown B"
+      ],
+      "abstract": "Ensemble methods are a cornerstone of modern machine learning. The performance of an ensemble depends crucially upon the level of diversity between its constituent learners. This paper establishes a connection between diversity and degrees of freedom (i.e. the capacity of the model), showing that diversity may be viewed as a form of inverse regularisation. This is achieved by focusing on a previously published algorithm Negative Correlation Learning (NCL), in which model diversity is explicitly encouraged through a diversity penalty term in the loss function. We provide an exact formula for the effective degrees of freedom in an NCL ensemble with fixed basis functions, showing that it is a continuous, convex and monotonically increasing function of the diversity parameter. We demonstrate a connection to Tikhonov regularisation and show that, with an appropriately chosen diversity parameter, an NCL ensemble can always outperform the unregularised ensemble in the presence of noise. We demonstrate the practical utility of our approach by deriving a method to efficiently tune the diversity parameter. Finally, we use a Monte-Carlo estimator to extend the connection between diversity and degrees of freedom to ensembles of deep neural networks.",
+      "venue": "Research Explorer (The University of Manchester)",
+      "publishedAt": "2018-01-01",
+      "url": "https://doi.org/10.1016/j.neucom.2017.12.066",
+      "pdfUrl": "",
+      "citations": 28,
+      "score": 0.0916,
+      "titleHits": [
+        "diversity"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4315706600",
+      "title": "A Unified Theory of Diversity in Ensemble Learning",
+      "authors": [
+        "Danny Wood",
+        "Tingting Mu",
+        "Andrew M. Webb",
+        "Henry W. J. Reeve",
+        "Mikel Luján",
+        "Gavin Brown B"
+      ],
+      "abstract": "We present a theory of ensemble diversity, explaining the nature of diversity for a wide range of supervised learning scenarios. This challenge has been referred to as the holy grail of ensemble learning, an open research issue for over 30 years. Our framework reveals that diversity is in fact a hidden dimension in the bias-variance decomposition of the ensemble loss. We prove a family of exact bias-variance-diversity decompositions, for a wide range of losses in both regression and classification, e.g., squared, cross-entropy, and Poisson losses. For losses where an additive bias-variance decomposition is not available (e.g., 0/1 loss) we present an alternative approach: quantifying the effects of diversity, which turn out to be dependent on the label distribution. Overall, we argue that diversity is a measure of model fit, in precisely the same sense as bias and variance, but accounting for statistical dependencies between ensemble members. Thus, we should not be maximising diversity as so many works aim to do -- instead, we have a bias/variance/diversity trade-off to manage.",
+      "venue": "Research Explorer (The University of Manchester)",
+      "publishedAt": "2023-01-10",
+      "url": "https://doi.org/10.48550/arxiv.2301.03962",
+      "pdfUrl": "",
+      "citations": 36,
+      "score": 0.0906,
+      "titleHits": [
+        "diversity",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3210412346",
+      "title": "Diversity and Generalization in Neural Network Ensembles",
+      "authors": [
+        "Ortega, Luis A.",
+        "Rafael Cabañas",
+        "Andrés R. Masegosa"
+      ],
+      "abstract": "Ensembles are widely used in machine learning and, usually, provide state-of-the-art performance in many prediction tasks. From the very beginning, the diversity of an ensemble has been identified as a key factor for the superior performance of these models. But the exact role that diversity plays in ensemble models is poorly understood, specially in the context of neural networks. In this work, we combine and expand previously published results in a theoretically sound framework that describes the relationship between diversity and ensemble performance for a wide range of ensemble methods. More precisely, we provide sound answers to the following questions: how to measure diversity, how diversity relates to the generalization error of an ensemble, and how diversity is promoted by neural network ensemble algorithms. This analysis covers three widely used loss functions, namely, the squared loss, the cross-entropy loss, and the 0-1 loss; and two widely used model combination strategies, namely, model averaging and weighted majority vote. We empirically validate this theoretical analysis with neural network ensembles.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2021-10-26",
+      "url": "https://doi.org/10.48550/arxiv.2110.13786",
+      "pdfUrl": "https://arxiv.org/pdf/2110.13786",
+      "citations": 17,
+      "score": 0.0881,
+      "titleHits": [
+        "diversity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "query": "version aware retrieval augmented generation evolving documents",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 26,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7154680933",
+      "title": "FRESCO: Benchmarking and Optimizing Re-rankers for Evolving Semantic Conflict in Retrieval-Augmented Generation",
+      "authors": [
+        "Sohyun An",
+        "Hayeon Lee",
+        "Shuibenyang Yuan",
+        "Chun-cheng Jason Chen",
+        "Cho‐Jui Hsieh",
+        "Vijai Mohan",
+        "Alexander Min"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) is a key approach to mitigating the temporal staleness of large language models (LLMs) by grounding responses in up-to-date evidence. Within the RAG pipeline, re-rankers play a pivotal role in selecting the most useful documents from retrieved candidates. However, existing benchmarks predominantly evaluate re-rankers in static settings and do not adequately assess performance under evolving information -- a critical gap, as real-world systems often must choose among temporally different pieces of evidence. To address this limitation, we introduce FRESCO (Factual Recency and Evolving Semantic COnflict), a benchmark for evaluating re-rankers in temporally dynamic contexts. By pairing recency-seeking queries with historical Wikipedia revisions, FRESCO tests whether re-rankers can prioritize factually recent evidence while maintaining semantic relevance. Our evaluation reveals a consistent failure mode across existing re-rankers: a strong bias toward older, semantically rich documents, even when they are factually obsolete. We further investigate an instruction optimization framework to mitigate this issue. By identifying Pareto-optimal instructions that balance Evolving and Non-Evolving Knowledge tasks, we obtain gains of up to 27% on Evolving Knowledge tasks while maintaining competitive performance on Non-Evolving Knowledge tasks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-14",
+      "url": "https://doi.org/10.48550/arxiv.2604.14227",
+      "pdfUrl": "https://arxiv.org/pdf/2604.14227",
+      "citations": 0,
+      "score": 0.1387,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation",
+        "evolving"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415441928",
+      "title": "Paragraph‐based chunking: improving Retrieval‐Augmented Generation for complex documents",
+      "authors": [
+        "Francesco Cosimo Mazzitelli",
+        "Eugenio Zimeo"
+      ],
+      "abstract": "Retrieval Augmented Generation (RAG) combines chunks of documents with a prompt to be analyzed by an LLM, enhancing the response's quality and reducing the risk of hallucinations.Existing chunking methods divides the text into chunks of predetermined length (fixed-size strategy), segments text at punctuation marks (recursive strategy), or aims at capturing the core meaning within each segment (semantic strategy).All these strategies limit context accessibility and encounter information loss, especially with larger documents and multi-layered information.They often require post-processing steps to avoid omitting crucial information, especially toward the documents' end.This paper introduces a paragraph-based chunking strategy that can benefit from larger context blocks.The proposed strategy leverages document structure metadata, such as font size and text formatting, to generate more semantically coherent chunks.The approach has been evaluated using both automated and empirical methods, exploiting standard metrics.The results demonstrate a promising enhancement for RAG applications, facilitating more effective document comprehension and improving context utilization in LLM-driven tasks compared to existing strategies.",
+      "venue": "Computer science Set (abstract data type)",
+      "publishedAt": "2025-10-01",
+      "url": "https://doi.org/10.18293/jvlc2025-072",
+      "pdfUrl": "https://doi.org/10.18293/jvlc2025-072",
+      "citations": 0,
+      "score": 0.1182,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation",
+        "documents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407197060",
+      "title": "Accelerating Retrieval-Augmented Generation",
+      "authors": [
+        "Derrick Quinn",
+        "Mohammad Nouri",
+        "Neel Patel",
+        "John Salihu",
+        "Alireza Salemi",
+        "Sukhan Lee",
+        "Hamed Zamani",
+        "Mohammad Alian"
+      ],
+      "abstract": "An evolving solution to address hallucination and enhance accuracy in large language models (LLMs) is Retrieval-Augmented Generation (RAG), which involves augmenting LLMs with information retrieved from an external knowledge source, such as the web. This paper profiles several RAG execution pipelines and demystifies the complex interplay between their retrieval and generation phases. We demonstrate that while exact retrieval schemes are expensive, they can reduce inference time compared to approximate retrieval variants because an exact retrieval model can send a smaller but more accurate list of documents to the generative model while maintaining the same end-to-end accuracy. This observation motivates the acceleration of the exact nearest neighbor search for RAG.",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "publishedAt": "2025-02-06",
+      "url": "https://doi.org/10.1145/3669940.3707264",
+      "pdfUrl": "",
+      "citations": 42,
+      "score": 0.1058,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7153987930",
+      "title": "Retrieval Augmented Classification for Confidential Documents",
+      "authors": [
+        "Yeseul Chang",
+        "Rahul Kailasa",
+        "Simon S.Y. Shim",
+        "Byunghoon Oh",
+        "Jaewoo Lee"
+      ],
+      "abstract": "Unauthorized disclosure of confidential documents demands robust, low-leakage classification. In real work environments, there is a lot of inflow and outflow of documents. To continuously update knowledge, we propose a methodology for classifying confidential documents using Retrieval Augmented Classification (RAC). To confirm this effectiveness, we compare RAC and supervised fine tuning (FT) on the WikiLeaks US Diplomacy corpus under realistic sequence-length constraints. On balanced data, RAC matches FT. On unbalanced data, RAC is more stable while delivering comparable performance--about 96% Accuracy on both the original (unbalanced) and augmented (balanced) sets, and up to 94% F1 with proper prompting--whereas FT attains 90% F1 trained on the augmented, balanced set but drops to 88% F1 trained on the original, unbalanced set. When robust augmentation is infeasible, RAC provides a practical, security-preserving path to strong classification by keeping sensitive content out of model weights and under your control, and it remains robust as real-world conditions change in class balance, data, context length, or governance requirements. Because RAC grounds decisions in an external vector store with similarity matching, it is less sensitive to label skew, reduces parameter-level leakage, and can incorporate new data immediately via reindexing--a difficult step for FT, which typically requires retraining. The contributions of this paper are threefold: first, a RAC-based classification pipeline and evaluation recipe; second, a controlled study that isolates class imbalance and context-length effects for FT versus RAC in confidential-document grading; and third, actionable guidance on RAC design patterns for governed deployments.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-09",
+      "url": "https://doi.org/10.48550/arxiv.2604.08628",
+      "pdfUrl": "https://arxiv.org/pdf/2604.08628",
+      "citations": 0,
+      "score": 0.0988,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "documents"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2510.08109",
+      "title": "VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents",
+      "authors": [
+        "Daniel Huwiler",
+        "Kurt Stockinger",
+        "Jonathan Fürst"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems fail when documents evolve through versioning-a ubiquitous characteristic of technical documentation. Existing approaches achieve only 58-64% accuracy on version-sensitive questions, retrieving semantically similar content without temporal validity checks. We present VersionRAG, a version-aware RAG framework that explicitly models document evolution through a hierarchical graph structure capturing version sequences, content boundaries, and changes between document states. During retrieval, VersionRAG routes queries through specialized paths based on intent classification, enabling precise version-aware filtering and change tracking. On our VersionQA benchmark-100 manually curated questions across 34 versioned technical documents-VersionRAG achieves 90% accuracy, outperforming naive RAG (58%) and GraphRAG (64%). VersionRAG reaches 60% accuracy on implicit change detection where baselines fail (0-10%), demonstrating its ability to track undocumented modifications. Additionally, VersionRAG requires 97% fewer tokens during indexing than GraphRAG, making it practical for large-scale deployment. Our work establishes versioned document QA as a distinct task and provides both a solution and benchmark for future research.",
+      "venue": "cs.IR cs.AI",
+      "publishedAt": "2025-10-09",
+      "url": "http://arxiv.org/abs/2510.08109v1",
+      "pdfUrl": "https://arxiv.org/pdf/2510.08109",
+      "citations": 0,
+      "score": 0.0871,
+      "titleHits": [
+        "version",
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation",
+        "evolving",
+        "documents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411203672",
+      "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+      "authors": [
+        "Lameck Mbangula Amugongo",
+        "Pietro Mascheroni",
+        "Steven Brooks",
+        "Stefan Doering",
+        "Jan Seidel"
+      ],
+      "abstract": "Large Language Models (LLMs) have demonstrated promising capabilities to solve complex tasks in critical sectors such as healthcare. However, LLMs are limited by their training data which is often outdated, the tendency to generate inaccurate (\"hallucinated\") content and a lack of transparency in the content they generate. To address these limitations, retrieval augmented generation (RAG) grounds the responses of LLMs by exposing them to external knowledge sources. However, in the healthcare domain there is currently a lack of systematic understanding of which datasets, RAG methodologies and evaluation frameworks are available. This review aims to bridge this gap by assessing RAG-based approaches employed by LLMs in healthcare, focusing on the different steps of retrieval, augmentation and generation. Additionally, we identify the limitations, strengths and gaps in the existing literature. Our synthesis shows that 78.9% of studies used English datasets and 21.1% of the datasets are in Chinese. We find that a range of techniques are employed RAG-based LLMs in healthcare, including Naive RAG, Advanced RAG, and Modular RAG. Surprisingly, proprietary models such as GPT-3.5/4 are the most used for RAG applications in healthcare. We find that there is a lack of standardised evaluation frameworks for RAG-based applications. In addition, the majority of the studies do not assess or address ethical considerations related to RAG in healthcare. It is important to account for ethical challenges that are inherent when AI systems are implemented in the clinical setting. Lastly, we highlight the need for further research and development to ensure responsible and effective adoption of RAG in the medical domain.",
+      "venue": "PLOS Digital Health",
+      "publishedAt": "2025-06-11",
+      "url": "https://doi.org/10.1371/journal.pdig.0000877",
+      "pdfUrl": "",
+      "citations": 263,
+      "score": 0.0669,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154900482",
+      "title": "Evaluating document chunking approaches for retrieval augmented generation in editorial content",
+      "authors": [
+        "Erwann Lavarec",
+        "Yu Du"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) systems promise grounded answers from large language models (LLMs), yet performance depends critically on how source documents are segmented before indexing. This study investigates how pre-index chunking strategies affect both retrieval accuracy and answer quality in domain-specific scenarios. We curated a corpus on software-as-a-service (SaaS) editorial content and constructed a high-quality evaluation dataset containing 2,419 question-answer (QA) pairs generated through automated prompting and quality control. We compared four chunking approaches, including fixed-size, structure-aware recursive, semantic, and LLM-based methods. Our evaluation protocol assessed retrieval through document localization, semantic similarity, and context relevance, while generation quality was evaluated using chain-of-thought (CoT) criteria driven by judgments from LLMs. Results demonstrate that recursive chunking consistently outperforms other approaches across all metrics. Smaller chunks improve document localization, while moderately larger chunks enhance semantic alignment and generation scores. LLM based chunking variants show competitive performance but do not exceed top recursive configurations on the dataset. These findings indicate that preserving document structure through recursive chunking is beneficial for practical RAG implementations, providing actionable guidance for chunk size selection while highlighting token-budget constraints in current long context models.",
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "publishedAt": "2026-04-01",
+      "url": "https://doi.org/10.11591/ijai.v15.i2.pp1909-1918",
+      "pdfUrl": "https://ijai.iaescore.com/index.php/IJAI/article/download/30378/15166",
+      "citations": 1,
+      "score": 0.062,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404782098",
+      "title": "EvoR: Evolving Retrieval for Code Generation",
+      "authors": [
+        "Hongjin Su",
+        "Shuyang Jiang",
+        "Yuhang Lai",
+        "Haoyuan Wu",
+        "Boao Shi",
+        "Che Liu",
+        "Qian Liu",
+        "Tao Yu"
+      ],
+      "abstract": "Recently the retrieval-augmented generation (RAG) has been successfully applied in code generation.However, existing pipelines for retrieval-augmented code generation (RACG) employ static knowledge bases with a single source, limiting the adaptation capabilities of Large Language Models (LLMs) to domains they have insufficient knowledge of.In this work, we develop a novel pipeline, EVOR, that employs the synchronous evolution of both queries and diverse knowledge bases.On two realistic settings where the external knowledge is required to solve code generation tasks, we compile four new datasets associated with frequently updated libraries and long-tail programming languages, named EVOR-BENCH.Extensive experiments demonstrate that EVOR achieves two to four times of execution accuracy compared to other methods such as Reflexion (Shinn et al., 2024), DocPrompting (Zhou et al., 2023), etc.We demonstrate that EVOR is flexible and can be easily combined with them to achieve further improvement.Further analysis reveals that EVOR benefits from the synchronous evolution of queries and documents and the diverse information sources in the knowledge base.We hope that our studies will inspire more insights into the design of advanced RACG pipelines in future research.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.143",
+      "pdfUrl": "https://aclanthology.org/2024.findings-emnlp.143.pdf",
+      "citations": 12,
+      "score": 0.0565,
+      "titleHits": [
+        "retrieval",
+        "generation",
+        "evolving"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888640",
+      "title": "CA-GAR: Context-Aware Alignment of LLM Generation for Document Retrieval",
+      "authors": [
+        "Heng Yu",
+        "Junfeng Kang",
+        "Rui Li",
+        "Qi Liu",
+        "Liyang He",
+        "Zhenya Huang",
+        "Shuanghong Shen",
+        "Junyu Lu"
+      ],
+      "abstract": "Information retrieval has evolved from traditional sparse and dense retrieval methods to approaches driven by large language models (LLMs).Recent techniques, such as Generation-Augmented Retrieval (GAR) and Generative Document Retrieval (GDR), leverage LLMs to enhance retrieval but face key challenges: GAR's generated content may not always align with the target document corpus, while GDR limits the generative capacity of LLMs by constraining outputs to predefined document identifiers.To address these issues, we propose Context-Aware Generation-Augmented Retrieval (CA-GAR), which enhances LLMs by integrating corpus information into their generation process.CA-GAR optimizes token selection by incorporating relevant document information and leverages a Distribution Alignment Strategy to extract corpus information using a lexicon-based approach.Experimental evaluations on seven tasks from the BEIR benchmark and four non-English languages from Mr.TyDi demonstrate that CA-GAR outperforms existing methods.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.303",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.303.pdf",
+      "citations": 1,
+      "score": 0.0535,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416075695",
+      "title": "Retrieval-Augmented Generation",
+      "authors": [
+        "Charles Liu"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is a hybrid architecture that combines the generative power of large language models (LLMs) with the factual reliability of information retrieval systems. Although the emergence of large language models (LLMs) has significantly improved the performance of natural language understanding and generation tasks. However, these models often suffer from information distortion, outdated information, and lack of transparency. Retrieval-augmented generation (RAG) addresses these limitations by introducing an external retrieval mechanism into the generation process. RAG systems follow the retrieve first, then generate paradigm, which retrieves relevant documents from knowledge sources and uses them as input to the language model. This approach enables the model to generate more accurate, solid, and timely responses. RAG has become an infrastructure for knowledge-intensive natural language processing (NLP) and LLM. In this review, we comprehensively review the basic architecture of RAG systems, analyze key components such as retrievers and generators, compare mainstream implementations, and evaluate their performance on various tasks. We also discuss challenges in the RAG pipeline, including latency, hallucinations, context filtering, and knowledge freshness. Finally, we highlight future research directions in terms of scalability, personalization, and integration with structured knowledge sources.",
+      "venue": "Computer science Natural language generation",
+      "publishedAt": "2025-11-10",
+      "url": "https://doi.org/10.31224/5781",
+      "pdfUrl": "https://engrxiv.org/preprint/download/5781/9636/8058",
+      "citations": 4,
+      "score": 0.0495,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411113095",
+      "title": "CodeRAG-Bench: Can Retrieval Augment Code Generation?",
+      "authors": [
+        "Zora Zhiruo Wang",
+        "Akari Asai",
+        "Xinyan Velocity Yu",
+        "Frank F. Xu",
+        "Yiqing Xie",
+        "Graham Neubig",
+        "Daniel Fried"
+      ],
+      "abstract": "While language models (LMs) excel at generating code, many programs are difficult to generate using only parametric knowledge.Despite the success of retrieval-augmented generation (RAG) in text-centric tasks, its potential for code generation remains under-explored.This work introduces CODERAG-BENCH, a holistic retrieval-augmented code generation benchmark covering tasks like basic programming, open-domain, and repository-level problems and provide reproducible evaluations on both retrieval and end-to-end code generation performance.We further create a diverse, open datastore for code retrieval, aggregating sources such as competition solutions, tutorials, library documentation, StackOverflow posts, and GitHub repositories.Based on CODERAG-BENCH, we conduct large-scale evaluations of 10 retrievers and 10 LMs and systematically analyze when retrieval can benefit code generation models and identify remaining challenges.We find that while retrieving high-quality contexts improves code generation, retrievers often struggle to fetch useful contexts, and generators face limitations in using those contexts effectively.We hope CODERAG-BENCH encourages further development in code-oriented RAG methods.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.176",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.176.pdf",
+      "citations": 34,
+      "score": 0.0463,
+      "titleHits": [
+        "retrieval",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2511.01305",
+      "title": "DeepSpecs: Expert-Level Questions Answering in 5G",
+      "authors": [
+        "Aman Ganapathy Manvattira",
+        "Yifei Xu",
+        "Ziyue Dang",
+        "Songwu Lu"
+      ],
+      "abstract": "5G technology enables mobile Internet access for billions of users. Answering expert-level questions about 5G specifications requires navigating thousands of pages of cross-referenced standards that evolve across releases. Existing retrieval-augmented generation (RAG) frameworks, including telecom-specific approaches, rely on semantic similarity and cannot reliably resolve cross-references or reason about specification evolution. We present DeepSpecs, a RAG system enhanced by structural and temporal reasoning via three metadata-rich databases: SpecDB (clause-aligned specification text), ChangeDB (line-level version diffs), and TDocDB (standardization meeting documents). DeepSpecs explicitly resolves cross-references by recursively retrieving referenced clauses through metadata lookup, and traces specification evolution by mining changes and linking them to Change Requests that document design rationale. We curate two 5G QA datasets: 573 expert-annotated real-world questions from practitioner forums and educational resources, and 350 evolution-focused questions derived from approved Change Requests. Across multiple LLM backends, DeepSpecs outperforms base models and state-of-the-art telecom RAG systems; ablations confirm that explicit cross-reference resolution and evolution-aware retrieval substantially improve answer quality, underscoring the value of modeling the structural and temporal properties of 5G standards.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2025-11-03",
+      "url": "http://arxiv.org/abs/2511.01305v1",
+      "pdfUrl": "https://arxiv.org/pdf/2511.01305",
+      "citations": 0,
+      "score": 0.043,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416034797",
+      "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "authors": [
+        "Zirui Guo",
+        "Lianghao Xia",
+        "Yanhua Yu",
+        "Tu Ao",
+        "Chao Huang"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems enhance large language models (LLMs) by integrating external knowledge sources, enabling more accurate and contextually relevant responses tailored to user needs.However, existing RAG systems have significant limitations, including reliance on flat data representations and inadequate contextual awareness, which can lead to fragmented answers that fail to capture complex interdependencies.To address these challenges, we propose Ligh-tRAG, a novel framework that incorporates graph structures into text indexing and retrieval processes.This innovative approach employs a dual-level retrieval system that enhances comprehensive information retrieval from both lowand high-level knowledge discovery.Additionally, the integration of graph structures with vector representations facilitates efficient retrieval of related entities and their relationships, significantly improving response times while maintaining contextual relevance.This capability is further enhanced by an incremental update algorithm that ensures the timely integration of new data, allowing the system to remain effective and responsive in rapidly changing data environments.Extensive experimental validation demonstrates considerable improvements in retrieval accuracy and efficiency compared to existing approaches.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.568",
+      "pdfUrl": "https://aclanthology.org/2025.findings-emnlp.568.pdf",
+      "citations": 204,
+      "score": 0.0423,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163892418",
+      "title": "Adaptive Retrieval-Augmented Generation Pipelines for Dynamic Document Landscapes in the Insurance Industry: A Comparative Study of Retrieval Strategies for Compliance-Aware Response Generation",
+      "authors": [
+        "Karteek Sonapuram"
+      ],
+      "abstract": "Insurance organizations rely on policy contracts, compliance guidance, product manuals, and regulatory filings that change frequently. Many Retrieval-Augmented Generation (RAG) systems remain built around a mostly static index, so retrieval can return passages that look relevant while reflecting an older version of the source material. In a regulated domain, such as insurance, this exposes users to outdated coverage language, exclusions, and regulatory obligations. This study presents an adaptive RAG pipeline that combines drift detection, version-aware query routing, hybrid retrieval (dense, semantic, and Best Matching 25), and compliance validation in a LangGraph workflow. The pipeline was compared against three v0-only static baselines (a Facebook artificial intelligence similarity search-based chatbot, a hybrid Azure AI Search pipeline, and a multi-modal multi-agent RAG text proxy) and two fair-comparison baselines: Static-Reindexed, in which the full corpus is re-embedded after every amendment, and Partial-Update, in which 30% or 60% of stale-flagged chunks are refreshed per cycle. Evaluation used a versioned synthetic corpus of eight insurance policy forms with 30 amended provisions across four amendment types (numeric replacements, scope shifts, definitional changes, and invariant controls) and five US jurisdictions, together with 106 version-sensitive queries (85 version-divergent, 21 invariant). Metrics separated stale chunk rate (SCR), semantic hit rate (SHR), and version-aware retrieval precision (VRP) from a corrected version-sensitive answer metric, VA-RAcc-strict, reported on the divergent subset. All comparisons report paired-bootstrap 95% confidence intervals, two-sided p-values, and Cohen's h effect sizes. The corpus remains synthetic and the contrasts sharp; the headline scores therefore reflect controlled-protocol evidence rather than production performance. A metric-coherence issue in the original VA-RAcc, under which v0-only baselines could score around 73% on version-invariant queries despite zero version-aware precision, was diagnosed and replaced by VA-RAcc-strict. Under the corrected metric, the v0-only baselines correctly score 0.000 and the proposed system scores 0.965 on the divergent subset (paired bootstrap, p < 0.001, Cohen's h = 2.80). The proposed system is statistically equivalent to Static-Reindexed (p = 1.00, h = 0) and strictly outperforms both Partial-Update configurations (30%: VRP difference = 0.736, h = 1.79; 60%: 0.245, h = 0.76; both p < 0.001). The architectural contribution is therefore the drift-aware trigger that determines when re-indexing is required, rather than retrieval gains over an operator with perfect amendment knowledge. A standalone drift-detector evaluation, a component ablation, a drift-threshold sensitivity sweep, and end-to-end latency (P50, P95, P99) per system are also reported. The results do not settle the broader production question. They indicate that document freshness should be handled inside retrieval design through a drift-aware routing trigger, rather than left to manual re-indexing cycles.",
+      "venue": "Cureus Journal of Computer Science.",
+      "publishedAt": "2026-06-08",
+      "url": "https://doi.org/10.7759/s44389-026-00107-w",
+      "pdfUrl": "https://assets.cureusjournals.com/artifacts/upload/original_article/pdf/15108/CureusJournals_1510820260608-247082-twl5c.pdf",
+      "citations": 0,
+      "score": 0.0407,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888702",
+      "title": "HopRAG: Multi-Hop Reasoning for Logic-Aware Retrieval-Augmented Generation",
+      "authors": [
+        "Hao Liu",
+        "Zhengren Wang",
+        "Xijing Chen",
+        "Zhiyu Li",
+        "Feiyu Xiong",
+        "Qinhan Yu",
+        "Wentao Zhang"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems often struggle with imperfect retrieval, as traditional retrievers focus on lexical or semantic similarity rather than logical relevance.To address this, we propose HopRAG, a novel RAG framework that augments retrieval with logical reasoning through graph-structured knowledge exploration.During indexing, Ho-pRAG constructs a passage graph, with text chunks as vertices and logical connections established via LLM-generated pseudo-queries as edges.During retrieval, it employs a retrievereason-prune mechanism: starting with lexically or semantically similar passages, the system explores multi-hop neighbors guided by pseudo-queries and LLM reasoning to identify truly relevant ones.Experiments on multiple multi-hop benchmarks demonstrate that HopRAG's retrieve-reason-prune mechanism can expand the retrieval scope based on logical connections and improve final answer quality.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.97",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.97.pdf",
+      "citations": 24,
+      "score": 0.0349,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389984066",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "authors": [
+        "Yunfan Gao",
+        "Yun Xiong",
+        "Xinyu Gao",
+        "Kangxiang Jia",
+        "Jinliu Pan",
+        "Yuxi Bi",
+        "Yi Qi Dai",
+        "Jiawei Sun",
+        "Wang, Meng",
+        "Wang, Haofen"
+      ],
+      "abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific information. RAG synergistically merges LLMs' intrinsic knowledge with the vast, dynamic repositories of external databases. This comprehensive review paper offers a detailed examination of the progression of RAG paradigms, encompassing the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes the tripartite foundation of RAG frameworks, which includes the retrieval, the generation and the augmentation techniques. The paper highlights the state-of-the-art technologies embedded in each of these critical components, providing a profound understanding of the advancements in RAG systems. Furthermore, this paper introduces up-to-date evaluation framework and benchmark. At the end, this article delineates the challenges currently faced and points out prospective avenues for research and development.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-12-18",
+      "url": "https://doi.org/10.48550/arxiv.2312.10997",
+      "pdfUrl": "https://arxiv.org/pdf/2312.10997",
+      "citations": 875,
+      "score": 0.0264,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414128336",
+      "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+      "authors": [
+        "Fnu Neha",
+        "Deepshikha Bhati",
+        "Deepak Kumar Shukla"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) enhances large language models (LLMs) by integrating external knowledge retrieval to improve factual consistency and reduce hallucinations. Despite growing interest, its use in healthcare remains fragmented. This review fills that gap through an analysis of 30 peer-reviewed studies on RAG in clinical domains, focusing on three of its most prevalent and promising applications in diagnostic support, electronic health record (EHR) summarization, and medical question answering. We synthesize existing architectural variants (naïve, advanced, and modular) and examine their deployment across these applications. Persistent challenges are identified, including retrieval noise (irrelevant or low-quality retrieved information), domain shift (performance degradation when models are applied to data distributions different from their training set), generation latency, and limited explainability. Evaluation strategies are compared using both standard metrics and clinical-specific metrics, FactScore, RadGraph-F1, and MED-F1, which are particularly critical for ensuring factual accuracy, medical validity, and clinical relevance. This synthesis offers a domain-focused perspective to guide researchers, healthcare providers, and policymakers in developing reliable, interpretable, and clinically aligned AI systems, laying the groundwork for future innovation in RAG-based healthcare solutions.",
+      "venue": "AI",
+      "publishedAt": "2025-09-11",
+      "url": "https://doi.org/10.3390/ai6090226",
+      "pdfUrl": "https://www.mdpi.com/2673-2688/6/9/226/pdf?version=1757581602",
+      "citations": 115,
+      "score": 0.0258,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7114889968",
+      "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+      "authors": [
+        "Andrew Brown",
+        "Muhammad Roman",
+        "Barry J. Devereux"
+      ],
+      "abstract": "Background: Retrieval-augmented generation (RAG) aims to reduce hallucinations and outdated knowledge by grounding LLM outputs in retrieved evidence, but empirical results are scattered across tasks, systems, and metrics, limiting cumulative insight. Objective: We aimed to synthesise empirical evidence on RAG effectiveness versus parametric-only baselines, map datasets/architectures/evaluation practices, and surface limitations and research gaps. Methods: This systematic review was conducted and reported in accordance with PRISMA 2020. We searched the ACM Digital Library, IEEE Xplore, Scopus, ScienceDirect, and DBLP; all sources were last searched on 13 May 2025. This included studies from January 2020–May 2025 that addressed RAG or similar retrieval-supported systems producing text output, met citation thresholds (≥15 for 2025; ≥30 for 2024 or earlier), and offered original contributions; excluded non-English items, irrelevant works, duplicates, and records without accessible full text. Bias was appraised with a brief checklist; screening used one reviewer with an independent check and discussion. LLM suggestions were advisory only; 2025 citation thresholds were adjusted to limit citation-lag. We used a descriptive approach to synthesise the results, organising studies by themes aligned to RQ1–RQ4 and reporting summary counts/frequencies; no meta-analysis was undertaken due to heterogeneity of designs and metrics. Results: We included 128 studies spanning knowledge-intensive tasks (35/128; 27.3%), open-domain QA (20/128; 15.6%), software engineering (13/128; 10.2%), and medical domains (11/128; 8.6%). Methods have shifted from DPR + seq2seq baselines to modular, policy-driven RAG with hybrid/structure-aware retrieval, uncertainty-triggered loops, memory, and emerging multimodality. Evaluation remains overlap-heavy (EM/F1), with increasing use of retrieval diagnostics (e.g., Recall@k, MRR@k), human judgements, and LLM-as-judge protocols. Efficiency and security (poisoning, leakage, jailbreaks) are growing concerns. Discussion: Evidence supports a shift to modular, policy-driven RAG, combining hybrid/structure-aware retrieval, uncertainty-aware control, memory, and multimodality, to improve grounding and efficiency. To advance from prototypes to dependable systems, we recommend: (i) holistic benchmarks pairing quality with cost/latency and safety, (ii) budget-aware retrieval/tool-use policies, and (iii) provenance-aware pipelines that expose uncertainty and deliver traceable evidence. We note the evidence base may be affected by citation-lag from the inclusion thresholds and by English-only, five-library coverage. Funding: Advanced Research and Engineering Centre. Registration: Not registered.",
+      "venue": "Big Data and Cognitive Computing",
+      "publishedAt": "2025-12-12",
+      "url": "https://doi.org/10.3390/bdcc9120320",
+      "pdfUrl": "https://www.mdpi.com/2504-2289/9/12/320/pdf",
+      "citations": 56,
+      "score": 0.0192,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402854593",
+      "title": "Retrieval-augmented generation for natural language processing: a survey",
+      "authors": [
+        "Shangyu Wu",
+        "Ying Xiong",
+        "Yufei Cui",
+        "Haolun Wu",
+        "Can Chen",
+        "Ye Yuan",
+        "Lianming Huang",
+        "Xue Liu",
+        "Tei‐Wei Kuo",
+        "Nan Guan",
+        "Chun Jason Xue"
+      ],
+      "abstract": "Abstract Large language models (LLMs) have demonstrated great success in various fields, benefiting from their huge amount of parameters that store knowledge.However, LLMs still suffer from several key issues, such as hallucination problems, knowledge update issues, and lacking domain-specific expertise.The appearance of retrieval-augmented generation (RAG), which leverages an external knowledge database to augment LLMs, makes up those drawbacks of LLMs.This paper reviews all significant techniques of RAG, especially in the retriever and the retrieval fusions.Besides, tutorial codes are provided for implementing the representative techniques in RAG.This paper further discusses the RAG update, including RAG with/without knowledge update.Then, we introduce RAG evaluation and benchmarking, as well as the application of RAG in representative NLP tasks and industrial scenarios.Finally, this paper discusses RAG's future directions and challenges for promoting this field's development.",
+      "venue": "Artificial Intelligence Review",
+      "publishedAt": "2026-06-01",
+      "url": "https://doi.org/10.1007/s10462-026-11605-7",
+      "pdfUrl": "",
+      "citations": 79,
+      "score": 0.0174,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214785638",
+      "title": "Retrieval-augmented generation in long-document financial question answering",
+      "authors": [
+        "Amine Kobeissi"
+      ],
+      "abstract": "La génération augmentée par récupération est une approche prometteuse pour la question-réponse financière, où les réponses doivent être appuyées par des documents sources primaires. Dans ce contexte, la principale difficulté vient souvent de la récupération d'information plutôt que de la génération seule. Les documents financiers sont longs, répétitifs et riches en tableaux, et les éléments de preuve pertinents peuvent se trouver dans des documents de plusieurs centaines de pages. Ce mémoire place donc la récupération au cœur de l'étude de la question-réponse financière et analyse l'effet des erreurs de récupération sur la qualité des réponses générées. Nous introduisons un cadre d'évaluation fondé sur des conditions oracles qui sépare les erreurs de récupération aux niveaux du document, de la page et du segment. Appliquée à FinanceBench, cette analyse montre que les systèmes retrouvent souvent le bon document tout en manquant la page qui contient la réponse. Ce constat motive l'étude de stratégies d'adaptation pour la récupération financière, notamment la récupération hiérarchique page-puis-segment, l'adaptation d'un bi-encodeur au niveau des pages, le réordonnancement par encodeur croisé, la reformulation de requêtes et le classement visuel des pages. Ce mémoire évalue aussi la génération selon la taille des modèles, les types de questions et les types de documents financiers. Les résultats montrent qu'une meilleure récupération mène à de meilleures réponses, surtout pour les questions numériques qui exigent des preuves exactes, mais que ce gain varie selon les catégories de documents et de questions. Une extension de benchmark fondée sur FinQA montre aussi qu'aucune méthode de récupération n'est la plus forte sur tous les jeux de données. Dans l'ensemble, ce mémoire soutient qu'une question-réponse financière fiable sur de longs documents nécessite une évaluation au niveau où la récupération échoue, ainsi que de meilleures stratégies pour localiser les preuves au niveau des pages.",
+      "venue": "Papyrus : Institutional Repository (Université de Montréal)",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.71781/36173",
+      "pdfUrl": "https://umontreal.scholaris.ca/bitstreams/8f0aa963-fe58-45eb-a934-91967aa7c15a/download",
+      "citations": 0,
+      "score": 0.0173,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7106122337",
+      "title": "Enhancing legal document building with Retrieval-Augmented Generation",
+      "authors": [
+        "Matteo Buffa",
+        "Alfio Ferrara",
+        "Sergio Picascia",
+        "Davide Riva",
+        "Silvana Castano"
+      ],
+      "abstract": "Legal document building refers to the process of producing a legal textual document following a predefined schema with the support of digital, automated tools. Such systems must balance two fundamental requirements: providing targeted drafting assistance while preserving judicial autonomy and decision-making authority, and systematically leveraging existing legal document corpora to enhance consistency and quality in legal documentation. In this paper, we propose a document builder architecture, called JusBuild, designed to assist and support legal practitioners in drafting new legal documents. JusBuild supports the document assembly process by relying on a predefined legal document template and on a corpus of past legal documents. The key features of JusBuild are: (i) the use of a Conditional Random Field (CRF) model for the supervised segmentation of legal documents into functional sections according to a document template; (ii) a vector database storing segmented sections and their semantically meaningful vector representations for efficiently performing semantic search for suggestions retrieval; (iii) the suggestion, at drafting time, of relevant precedent sections retrieved from the vector database and of new, AI-generated sections, using a Large Language Model and Retrieval-Augmented Generation (RAG). A featuring design choice of JusBuild is the “human-in-the-loop” approach, which allows the user (judge) to exercise his/her decision-making freedom and full control in the formulation of the provision in working with the suggestions provided by JusBuild. Thanks to the flexible nature of the architecture, adaptable to a large number of legal contexts, with different document structures and legal matters, JusBuild makes contextualized content generation accurate and efficient for legal practitioners. The application of JusBuild to legal document building in the Italian legal context is discussed. JusBuild validation is provided by considering datasets that differ for document template, language, and judicial matter, to test its applicability and adaptability to different contexts.",
+      "venue": "Computer law & security review",
+      "publishedAt": "2025-11-01",
+      "url": "https://doi.org/10.1016/j.clsr.2025.106229",
+      "pdfUrl": "",
+      "citations": 10,
+      "score": 0.0148,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403702563",
+      "title": "Trustworthiness in Retrieval-Augmented Generation Systems: A Survey",
+      "authors": [
+        "Yujia Zhou",
+        "Zhang, Wenbo",
+        "Shao, Jingying",
+        "Yan Liu",
+        "Xiaoxi Li",
+        "Jin, Jiajie",
+        "Hongjin Qian",
+        "Zheng Liu",
+        "Li, Chaozhuo",
+        "Chen Zhang",
+        "Zhicheng Dou",
+        "Philip S. Yu",
+        "Mao, Jiaxin"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) has quickly grown into a pivotal paradigm in the development of Large Language Models (LLMs). Although existing research mainly emphasizes accuracy and efficiency, the trustworthiness of RAG systems remains insufficiently explored. RAG can improve LLM reliability by grounding responses in external and up-to-date knowledge, reducing hallucinations. However, unreliable retrieval or improper knowledge utilization may still lead to undesirable outputs. To address these concerns, we propose a unified framework, Trust-RAG Compass, that assesses the trustworthiness of RAG systems across six key dimensions: factuality, robustness, fairness, transparency, accountability, and privacy. Within this framework, we provide a thorough review of the existing literature along each dimension. Furthermore, we introduce an evaluation benchmark, TRC Bench (\\underline{T}rust-\\underline{R}AG \\underline{C}ompass \\underline{Bench}mark), regarding the six dimensions and conduct comprehensive evaluations for a variety of proprietary and open-source models. Our results shed light on the performance gaps between different types of LLMs across varying dimensions of trustworthiness. Finally, we identify key challenges and promising directions for future research based on our findings. Through this work, we aim to provide a structured foundation for subsequent investigations and practical guidance for developing trustworthy RAG systems in real-world scenarios.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-09-16",
+      "url": "https://doi.org/10.48550/arxiv.2409.10102",
+      "pdfUrl": "https://arxiv.org/pdf/2409.10102",
+      "citations": 18,
+      "score": 0.0135,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415725952",
+      "title": "AQACO: Adaptive Query-Aware Chunking Optimization for Retrieval-Augmented Generation Systems",
+      "authors": [
+        "Tharakesavulu Vangalapat",
+        "Lohith Kumar Deshpande"
+      ],
+      "abstract": "Background: Retrieval-Augmented Generation (RAG) systems have revolutionized knowledge-intensive natural language processing tasks, yet their performance is fundamentally constrained by static document chunking strategies that ignore query characteristics and domain-specific requirements. Methods: We introduce AQACO (Adaptive Query-Aware Chunking Optimization), a novel framework that dynamically optimizes chunking parameters through multi-objective Bayesian optimization combined with reinforcement learning. Our approach analyzes query patterns to predict optimal chunking strategies, considering retrieval quality, context completeness, and computational efficiency simultaneously. We evaluated AQACO on six public datasets across four domains (MS MARCO, Natural Questions, HotpotQA, FEVER, SciFact, and FiQA-2018). Results: AQACO achieves substantial improvements: 24.3% higher NDCG@5, 28.7% reduction in answer fragmentation, and 19.4% lower processing latency compared to state-of-the-art static chunking methods. Conclusions: Our query-aware optimization paradigm establishes new benchmarks for adaptive document processing in RAG systems, with open-source implementation and reproducible experiments available for the research community.",
+      "venue": "International Journal of Science and Research (IJSR)",
+      "publishedAt": "2025-03-31",
+      "url": "https://doi.org/10.21275/sr25329182150",
+      "pdfUrl": "https://www.ijsr.net/archive/v14i3/SR25329182150.pdf",
+      "citations": 0,
+      "score": 0.0129,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7113598051",
+      "title": "Beyond Redundancy: Embedding-Aware Novelty Reranking in Retrieval-Augmented Generation",
+      "authors": [
+        "NAMAKI GHANEH, DANIEL"
+      ],
+      "abstract": "Questa tesi affronta il problema della ridondanza informativa nei sistemi di Retrieval-Augmented Generation (RAG), dove i modelli di linguaggio di grandi dimensioni vengono supportati da documenti recuperati da collezioni esterne. La presenza di passaggi duplicati o parafrasati limita infatti la copertura fattuale e riduce l’efficacia delle risposte generate. Per affrontare questa sfida, viene studiato un approccio di reranking basato sulla novità semantica, ottenuta attraverso il clustering in spazi di embedding densi. L’obiettivo è promuovere la diversità dei contenuti presentati al modello, riducendo la ridondanza e favorendo l’inclusione di fatti complementari. Il lavoro valuta diverse strategie di supervisione (lessicale e semantica), proponendo un fine-tuning del modello Set-Encoder con obiettivi contrastivi e listwise. La valutazione è condotta su benchmark standard (MMLU, GPQA) e sulla TREC RAG Track 2024, con metriche di accuratezza e di copertura nugget-based. I risultati mostrano che i benefici del reranking consapevole della novità emergono soprattutto in contesti di valutazione che privilegiano la copertura fine-grained dei contenuti, confermando il potenziale degli approcci embedding-aware nella costruzione di pipeline RAG più informative ed efficaci. This thesis addresses the issue of informational redundancy in Retrieval-Augmented Generation (RAG) systems, where large language models are supported by documents retrieved from external collections. Redundant or paraphrased passages reduce factual coverage and limit the effectiveness of generated answers. To overcome this challenge, the work explores a novelty-aware reranking strategy based on semantic clustering in dense embedding spaces. The goal is to promote factual diversity by reducing redundancy and prioritizing complementary evidence. The study compares lexical and semantic supervision strategies, introducing a fine-tuning of the Set-Encoder reranker with contrastive and listwise objectives. Evaluation is carried out on standard benchmarks (MMLU, GPQA) and the TREC RAG Track 2024, using both accuracy-based and nugget-based coverage metrics. Results indicate that the benefits of novelty-aware reranking are most visible under evaluation frameworks that explicitly reward fine-grained factual coverage, highlighting the potential of embedding-aware approaches in designing more informative and effective RAG pipelines.",
+      "venue": "Electronic Theses and Dissertations Repository (University of Pisa)",
+      "publishedAt": "2025-09-27",
+      "url": "https://etd.adm.unipi.it/theses/available/etd-09092025-142853/",
+      "pdfUrl": "https://etd.adm.unipi.it/theses/available/etd-09092025-142853/unrestricted/thesis_namaki.pdf",
+      "citations": 0,
+      "score": 0.0115,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413078261",
+      "title": "Context-Aware Retrieval-Augmented Generation for Artificial Intelligence in Urology",
+      "authors": [
+        "Aadhitya Sriram",
+        "N Maheswaran",
+        "Bose Sundan",
+        "Sriram Krishnamoorthy"
+      ],
+      "abstract": "Background Artificial intelligence (AI) is increasingly being used in healthcare, particularly for interpreting complex medical queries. However, conventional AI models often generate inaccurate or irrelevant responses that are commonly termed hallucinations, which may compromise patient safety. To address this, our study introduces a modified retrieval-augmented generation (RAG) framework tailored for the urology domain to enhance contextual relevance and accuracy in AI-generated responses. Methodology We developed a context-aware RAG system integrating PubMedBERT embeddings for encoding and retrieving urological literature stored in a Pinecone vector database. The system uses named entity recognition for domain-specific query filtering and incorporates dynamic memory to retain contextual flow during interactions. Response generation is powered by the LLaMA3-8B model via LangChain. A custom dataset of urology-related queries was used for evaluation, with a large language model-based scoring using the Deepseek-R1 model. Results The proposed framework demonstrated a significant reduction in hallucinations, with responses being more contextually relevant and evidence-based. Compared to baseline models, our system achieved an 89% performance improvement in generating medically appropriate answers. Integration of memory modules and named entity filtering further improved precision and reliability. Conclusions Our RAG-enhanced system shows strong potential for clinical use by producing trustworthy, context-aware responses in urology. It addresses key challenges in medical AI, including hallucination mitigation and domain relevance. Future work will focus on reducing inference latency and improving automated validation without manual oversight.",
+      "venue": "Cureus",
+      "publishedAt": "2025-07-17",
+      "url": "https://doi.org/10.7759/cureus.88167",
+      "pdfUrl": "https://www.cureus.com/articles/383916-context-aware-retrieval-augmented-generation-for-artificial-intelligence-in-urology.pdf",
+      "citations": 6,
+      "score": 0.0113,
+      "titleHits": [
+        "aware",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406031095",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "authors": [
+        "Haoyu Han",
+        "Yu Wang",
+        "Harry Shomer",
+        "Kai Guo",
+        "Jiayuan Ding",
+        "Lei, Yongjia",
+        "Mahantesh M. Halappanavar",
+        "Ryan A. Rossi",
+        "Subhabrata Mukherjee",
+        "Xianfeng Tang",
+        "Qi He",
+        "Zhigang Hua",
+        "Bo Long",
+        "Zhao, Tong",
+        "Neil Shah",
+        "Amin Javari",
+        "Yinglong Xia",
+        "Jiliang Tang"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is a powerful technique that enhances downstream task execution by retrieving additional information, such as knowledge, skills, and tools from external sources. Graph, by its intrinsic \"nodes connected by edges\" nature, encodes massive heterogeneous and relational information, making it a golden resource for RAG in tremendous real-world applications. As a result, we have recently witnessed increasing attention on equipping RAG with Graph, i.e., GraphRAG. However, unlike conventional RAG, where the retriever, generator, and external data sources can be uniformly designed in the neural-embedding space, the uniqueness of graph-structured data, such as diverse-formatted and domain-specific relational knowledge, poses unique and significant challenges when designing GraphRAG for different domains. Given the broad applicability, the associated design challenges, and the recent surge in GraphRAG, a systematic and up-to-date survey of its key concepts and techniques is urgently desired. Following this motivation, we present a comprehensive and up-to-date survey on GraphRAG. Our survey first proposes a holistic GraphRAG framework by defining its key components, including query processor, retriever, organizer, generator, and data source. Furthermore, recognizing that graphs in different domains exhibit distinct relational patterns and require dedicated designs, we review GraphRAG techniques uniquely tailored to each domain. Finally, we discuss research challenges and brainstorm directions to inspire cross-disciplinary opportunities. Our survey repository is publicly maintained at https://github.com/Graph-RAG/GraphRAG/.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-31",
+      "url": "https://doi.org/10.48550/arxiv.2501.00309",
+      "pdfUrl": "https://arxiv.org/pdf/2501.00309",
+      "citations": 34,
+      "score": 0.0072,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    }
+  ]
+}

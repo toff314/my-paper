@@ -1,0 +1,567 @@
+{
+  "query": "risk coverage selective prediction evaluation protocol",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7211923753",
+      "title": "Dataset of benchmark evaluation metrics for surgical wound infection risk classification",
+      "authors": [
+        "A Esakkiammal",
+        "Vengatesan K",
+        "Suresh Arumugam"
+      ],
+      "abstract": "This article presents a benchmark evaluation dataset generated from systematic deep learning experiments on the SurgWound dataset, a publicly available collection of 686 surgeon-annotated wound images with infection risk and urgency level annotations. The evaluation data comprise per-class classification metrics (precision, recall, F1-score), calibration diagnostics (expected calibration error, calibration slope, and intercept), and selective prediction performance across multiple coverage thresholds. Experiments were conducted using four convolutional neural network backbones (EfficientNet-B0, EfficientNet-B3, ResNet-50, DenseNet-121) under two classification paradigms (softmax and evidential deep learning), each evaluated over three independent random seeds, yielding 24 experimental runs for infection risk assessment and 6 runs for urgency level classification. The dataset documents both macro-averaged and weighted-averaged F1-scores for each configuration, exposing a persistent 0.24-0.29 gap between these two metrics that is consistent across all architectures. All raw metric tables, calibration diagnostics, and evaluation code are deposited in a public GitHub repository and archived on Zenodo (DOI: 10.5281/zenodo.22651321). These data enable researchers to benchmark new models against established baselines, reproduce the evaluation protocol, and investigate metric-reporting practices in class-imbalanced medical image classification tasks",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-09-07",
+      "url": "https://doi.org/10.5281/zenodo.22651320",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2032,
+      "titleHits": [
+        "risk",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202382463",
+      "title": "Selective Prediction and the Persistence Illusion: A Diagnostic Decomposition of VIX Regime Classification",
+      "authors": [
+        "Akshat Gupta",
+        "Jianguo Liu"
+      ],
+      "abstract": "This paper develops a six-component diagnostic protocol for evaluating confidence-based selective prediction on autocorrelated financial labels, demonstrating it on VIX regime classification across 5000 trading days (July 2006–May 2026). The protocol combines coverage-matched baseline comparison, joint-coverage decomposition, regime-transition auditing, risk–coverage analysis, feature attribution, and abstention confound testing. Applied to Random Forest, Histogram Gradient Boosting, and XGBoost classifiers with 36 features, the protocol indicates that headline selective accuracy of 90–94% largely reflects label persistence: on jointly covered days, the Random Forest and a persistence rule calibrated on training data make identical predictions at three of five horizons (McNemar b=c=0) and disagree on at most 3 of 708 days elsewhere. All three classifiers and a forecast-then-threshold HAR model achieve 0% covered accuracy on calm-to-high transitions—across 16 distinct transition episodes at the shortest horizon—and an LSTM performs below chance on the same days. The pattern is consistent with an informational constraint of the daily feature set rather than a model deficiency, and it replicates on S&P 500 trend regimes. The protocol is modular and directly applicable to other selective prediction systems on serially correlated outcomes.",
+      "venue": "Journal of risk and financial management",
+      "publishedAt": "2026-08-13",
+      "url": "https://doi.org/10.3390/jrfm19080609",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1904,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385572295",
+      "title": "On the Evaluation of Neural Selective Prediction Methods for Natural Language Processing",
+      "authors": [
+        "Zhengyao Gu",
+        "Mark Hopkins"
+      ],
+      "abstract": "We provide a survey and empirical comparison of the state-of-the-art in neural selective classification for NLP tasks.We also provide a methodological blueprint, including a novel metric called refinement that provides a calibrated evaluation of confidence functions for selective prediction.Finally, we supply documented, open-source code to support the future development of selective prediction techniques.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.437",
+      "pdfUrl": "https://aclanthology.org/2023.acl-long.437.pdf",
+      "citations": 2,
+      "score": 0.1791,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417452382",
+      "title": "Selective Conformal Risk Control",
+      "authors": [
+        "Yunpeng Xu",
+        "Wenge Guo",
+        "Wei, Zhi"
+      ],
+      "abstract": "Reliable uncertainty quantification is essential for deploying machine learning systems in high-stakes domains. Conformal prediction provides distribution-free coverage guarantees but often produces overly large prediction sets, limiting its practical utility. To address this issue, we propose \\textit{Selective Conformal Risk Control} (SCRC), a unified framework that integrates conformal prediction with selective classification. The framework formulates uncertainty control as a two-stage problem: the first stage selects confident samples for prediction, and the second stage applies conformal risk control on the selected subset to construct calibrated prediction sets. We develop two algorithms under this framework. The first, SCRC-T, preserves exchangeability by computing thresholds jointly over calibration and test samples, offering exact finite-sample guarantees. The second, SCRC-I, is a calibration-only variant that provides PAC-style probabilistic guarantees while being more computational efficient. Experiments on two public datasets show that both methods achieve the target coverage and risk levels, with nearly identical performance, while SCRC-I exhibits slightly more conservative risk control but superior computational practicality. Our results demonstrate that selective conformal risk control offers an effective and efficient path toward compact, reliable uncertainty quantification.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-14",
+      "url": "https://doi.org/10.48550/arxiv.2512.12844",
+      "pdfUrl": "https://arxiv.org/pdf/2512.12844",
+      "citations": 0,
+      "score": 0.1786,
+      "titleHits": [
+        "risk",
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169779864",
+      "title": "Course-Disjoint Evaluation and Capacity-Aware Triage for Student Dropout Risk Prediction",
+      "authors": [
+        "Wijiyanto Wijiyanto"
+      ],
+      "abstract": "Early-warning systems for student dropout prevention require evaluation protocols and outputs that remain reliable when applied across heterogeneous academic contexts. This study quantifies how conventional random splits can overestimate performance when models are expected to generalize across different courses and proposes a decision-support layer that translates predicted risk into capacity-aware intervention policies. Using a benchmark higher-education dataset (N=4,424; 34 predictors; three classes: Dropout, Enrolled, Graduate) with 17 Course groups, phased prediction is implemented to reflect increasing evidence availability: S0 (pre-enrollment), S1 (plus semester-1 academic evidence), and S2 (plus semester-2 academic evidence). Baseline results are replicated with leakage-safe preprocessing (imputation, one-hot encoding, scaling) and Synthetic Minority Over-sampling Technique (SMOTE) applied strictly within training folds, comparing multinomial logistic regression, random forest, and tree-based boosting models. Deployment-oriented performance is assessed using StratifiedGroupKFold by Course to enforce course-disjoint testing. Discrimination is reported with Macro-F1 and Balanced Accuracy, while probability quality is evaluated using LogLoss, Brier score, expected calibration error, maximum calibration error, and reliability diagrams. Calibrated probabilities are translated into capacity-aware risk bands (Top-k% triage), selective prediction is evaluated via abstention to defer low-confidence cases, and split conformal prediction sets are optionally reported for multiclass uncertainty communication. Results show consistent performance drops under course-disjoint validation, confirming a non-trivial generalization gap. Error decomposition indicates that Enrolled is the most ambiguous class and exhibits phase-dependent confusion toward both terminal outcomes. Calibration shows phase-specific trade-offs between likelihood-based and worst-case calibration metrics, while risk bands yield high-precision triage under limited capacity, and abstention improves decision quality at reduced coverage. Overall, the study provides a deployment-oriented evaluation and decision-support workflow for translating dropout risk models into actionable capacity planning.",
+      "venue": "Journal of Applied Data Sciences",
+      "publishedAt": "2026-07-20",
+      "url": "https://doi.org/10.47738/jads.v7i3.1419",
+      "pdfUrl": "https://bright-journal.org/Journal/index.php/JADS/article/download/1419/671",
+      "citations": 0,
+      "score": 0.1357,
+      "titleHits": [
+        "risk",
+        "prediction",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4281784576",
+      "title": "Selective Prediction via Training Dynamics",
+      "authors": [
+        "Stephan Rabanser",
+        "Anvith Thudi",
+        "Kimia Hamidieh",
+        "Adam Dziedzic",
+        "Bahceci, Israfil",
+        "Sediq, Akram Bin",
+        "Sokun, Hamza",
+        "Papernot, Nicolas"
+      ],
+      "abstract": "Selective Prediction is the task of rejecting inputs a model would predict incorrectly on. This involves a trade-off between input space coverage (how many data points are accepted) and model utility (how good is the performance on accepted data points). Current methods for selective prediction typically impose constraints on either the model architecture or the optimization objective; this inhibits their usage in practice and introduces unknown interactions with pre-existing loss functions. In contrast to prior work, we show that state-of-the-art selective prediction performance can be attained solely from studying the (discretized) training dynamics of a model. We propose a general framework that, given a test input, monitors metrics capturing the instability of predictions from intermediate models (i.e., checkpoints) obtained during training w.r.t. the final model's prediction. In particular, we reject data points exhibiting too much disagreement with the final prediction at late stages in training. The proposed rejection mechanism is domain-agnostic (i.e., it works for both discrete and real-valued prediction) and can be flexibly combined with existing selective prediction approaches as it does not require any train-time modifications. Our experimental evaluation on image classification, regression, and time series problems shows that our method beats past state-of-the-art accuracy/utility trade-offs on typical selective prediction benchmarks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-05-26",
+      "url": "https://doi.org/10.48550/arxiv.2205.13532",
+      "pdfUrl": "https://arxiv.org/pdf/2205.13532",
+      "citations": 2,
+      "score": 0.1333,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7168362113",
+      "title": "Calibrated early-warning models with fairness auditing and selective prediction for course withdrawal risk: Evidence from OULAD",
+      "authors": [
+        "Suhan Wu",
+        "Jingyi Duan",
+        "Min Luo"
+      ],
+      "abstract": "Early-warning systems (EWS) in learning analytics are increasingly used to identify learners at risk of course withdrawal, but their deployment-critical properties are often under-reported once predicted scores are converted into intervention policies. This study develops a deployment-oriented evaluation protocol for course-withdrawal risk using the Open University Learning Analytics Dataset (OULAD). An early-window feature set was constructed from the first four weeks of learner activity and evaluated under a group-wise train-test split by course presentation. Multiple classifiers were benchmarked, including logistic regression, histogram-based gradient boosting (HGB), random forest, support vector machine, AdaBoost, K-nearest neighbors, XGBoost, LightGBM, and CatBoost. A calibrated HGB model was then retained as the main probabilistic model for downstream analyses of probability reliability, threshold sensitivity, subgroup fairness with bootstrap uncertainty, selective prediction, and capacity-based Top-x% alerting. Several tree-based and boosting models achieved comparable held-out discrimination, while calibrated HGB remained competitive across classification, ranking, and probability-reliability metrics. Threshold choices substantially changed the precision-recall balance, indicating that operating points should be treated as policy choices rather than universal defaults. Fairness audits showed policy-dependent observed group-level differences, especially in alert rates for disability status, although several subgroup error-rate and positive predictive value (PPV) differences remained uncertain. Selective prediction reduced risk on accepted cases as coverage decreased, whereas Top-x% alerting fixed outreach volume and made workload-effectiveness trade-offs explicit. Robustness analyses supported the 28-day window as a practical early-warning compromise and showed that absolute PPV values varied across held-out course-presentation splits. The findings suggest that EWS should be evaluated as policy-linked decision systems, integrating model benchmarking, calibration, fairness uncertainty, and capacity-aware decision rules before deployment.",
+      "venue": "PLoS ONE",
+      "publishedAt": "2026-07-15",
+      "url": "https://doi.org/10.1371/journal.pone.0352867",
+      "pdfUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0352867&type=printable",
+      "citations": 0,
+      "score": 0.1319,
+      "titleHits": [
+        "risk",
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203947193",
+      "title": "Coverage-Constrained Selective Prediction for Short-Horizon Cryptocurrency Event Contracts via Adaptive Quantile Thresholds",
+      "authors": [
+        "Zehui Hao",
+        "Hang Chen",
+        "Rui Qi"
+      ],
+      "abstract": "A fixed-odds contract on short-horizon price direction has a positive expected value only when its win probability exceeds the break-even rate implied by the payout ratio. A deployable predictor must also produce signals at a sufficiently stable rate. We formulate this setting as selective prediction with a coverage constraint and combine a five-seed gradient-boosting ensemble over a 90-dimensional causal feature panel with daily adaptive quantile thresholds, each estimated from the preceding 14 to 28 days of model scores, with parameters selected on training data alone. Configurations are frozen after three chronological pseudo-out-of-sample folds and evaluated on a held-out period from 1 January to 10 June 2026, and the whole procedure is then repeated on a quarterly re-freezing cadence over seven successive windows. Across BTC and ETH at 5- and 10-min horizons, with a payout of 0.8 and a 55.56% break-even rate, the models execute 10.4 to 11.0 trades per day, and all four selective win rates exceed break-even. Under a dependence-aware block bootstrap, three of four remain significant, and within a 32-test confirmatory family, two survive Holm–Bonferroni correction. Coverage stays inside the operational band in 26 of 28 re-frozen windows. Compared under one execution protocol, a fixed calibration slice drifts out of band while a trailing window does not, and adaptive conformal inference (ACI) matches the proposed rule on coverage when its step size is tuned but not otherwise, whereas an outcome-driven conformal controller reduces coverage by more than an order of magnitude. The expected value is insensitive to exchange fees, which consume under 5% of the measured edge, and sensitive to the payout term. Under matched feature sets, training pools, and coverage, most of the apparent cross-asset difference does not persist. This paper presents a proof of concept for the framework rather than making any claim about cryptocurrency predictability.",
+      "venue": "Algorithms",
+      "publishedAt": "2026-08-21",
+      "url": "https://doi.org/10.3390/a19080704",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1094,
+      "titleHits": [
+        "coverage",
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171744901",
+      "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+      "authors": [
+        "Dorothy Torres",
+        "Wei Cheng",
+        "Henan Huang"
+      ],
+      "abstract": "Large language models (LLMs) can synthesize financial narratives but may express high confidence when evidence is sparse, stale, or contradictory. This failure is especially consequential in forecasting, where filings, news, prices, volume, and technical signals can disagree. We present FinAbstain, a research framework for uncertainty-calibrated multimodal retrieval-augmented generation (RAG) with selective prediction. A point-in-time retriever admits only information public at the forecast timestamp and supplies modality-specific evidence to fundamental, news, technical, risk, and verification agents. Their probabilistic assessments are aggregated with retrieval relevance, evidence contradiction, repeated-sample consistency, and historical calibration statistics. Temperature scaling, isotonic regression, conformal prediction, and a proposed hybrid uncertainty score are evaluated under a common chronological protocol. A controller predicts bullish, bearish, or neutral outcomes only when uncertainty is below a validated threshold; otherwise it abstains, requests evidence, reduces exposure, or routes the case to human review. The evaluation covers one- and five-day abnormal-return direction, twenty-day volatility intervals, and abstention decisions, using accuracy, calibration, risk--coverage, citation, trading, latency, and cost metrics. To make the design auditable before a full data collection is complete, we report explicitly labeled simulated results rather than empirical claims. These results illustrate the intended hypothesis: calibrated abstention may trade coverage for lower selective error and drawdown. The contribution is a time-safe architecture, a composite uncertainty formulation, and a reproducible evaluation blueprint for evidence-grounded selective financial forecasting.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-27",
+      "url": "https://doi.org/10.48550/arxiv.2607.24875",
+      "pdfUrl": "https://arxiv.org/pdf/2607.24875",
+      "citations": 0,
+      "score": 0.1035,
+      "titleHits": [
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154566765",
+      "title": "Calibrated Abstention for Reliable TCR--pMHC Binding Prediction under Epitope Shift",
+      "authors": [
+        "Arman Bekov",
+        "Timur Bekzhanov",
+        "Bekzat Sadykov"
+      ],
+      "abstract": "Predicting T-cell receptor (TCR)--peptide-MHC (pMHC) binding is central to vaccine design and T-cell therapy, yet deployed models frequently encounter epitopes unseen during training, causing silent overconfidence and unreliable prioritization. We address this by framing TCR--pMHC prediction as a \\emph{selective prediction} problem: a calibrated model should either output a trustworthy confidence score or explicitly abstain. Concretely, we (1) introduce a dual-encoder architecture encoding both CDR3$α$/CDR3$β$ and peptide sequences via a pre-trained protein language model; (2) apply temperature scaling to correct systematic probability miscalibration; and (3) impose a conformal abstention rule that provides finite-sample coverage guarantees at a user-specified target error rate. Evaluated under three split strategies -- random, epitope-held-out, and distance-aware -- our method achieves AUROC 0.813 and ECE 0.043 under the challenging epitope-held-out protocol, reducing ECE by 69.7\\% relative to an uncalibrated baseline. At 80\\% coverage, the selective model further reduces error rate from 18.7\\% to 10.9\\%, demonstrating that calibrated abstention enables principled coverage-risk trade-offs aligned with practical screening budgets.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-14",
+      "url": "https://doi.org/10.48550/arxiv.2604.13254",
+      "pdfUrl": "https://arxiv.org/pdf/2604.13254",
+      "citations": 0,
+      "score": 0.1007,
+      "titleHits": [
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162396547",
+      "title": "Trust but Verify: Prover-Verifier Deliberation for Selective LLM Prediction",
+      "authors": [
+        "João Sedoc",
+        "Baotong Zhang",
+        "Dean P. Foster"
+      ],
+      "abstract": "Reliably knowing when a language model is correct is almost as important as being correct. We introduce prover-verifier deliberation (PVD), an inference-time protocol grounded in interactive proof theory, as a mechanism for selective prediction: the protocol produces both an answer and a structured confidence verdict, allowing a system to report high-confidence answers while abstaining on uncertain cases. In each dialogue, a prover defends a candidate answer through checkable sub-claims while a verifier issues targeted challenges and returns \\textsc{Accept}, \\textsc{Challenge}, or \\textsc{Reject}. Because frozen language models are imperfect provers and verifiers operating over a noisy channel, formal soundness and completeness guarantees do not transfer; instead, we characterize the protocol empirically through its coverage-precision behavior. Our main experiment uses Claude Sonnet 4.6 as prover and Claude Haiku 4.5 as verifier on GPQA Diamond. Questions accepted with no answer revision, which we call Accept + No Change (ANC), are reported as the high-confidence subset; we evaluate this subset by its precision and coverage. ANC separates reliable from unreliable answers, yielding a $\\sim$30pp HC-Prec gap over the non-ANC complement. Robustness experiments with GPT and Gemini pairings show that high HC-Prec can transfer across model families, while verifier strictness and domain competence largely determine the size of the selection gap. On Humanity's Last Exam, weaker prover-verifier pairings can collapse or invert the ANC signal, illustrating a practical failure mode when the verifier operates outside its effective region. Comparisons with self-consistency, universal self-consistency, multi-agent debate, and Reflexion suggest that prover-verifier deliberation supplies a distinct argument-defensibility signal for selective prediction.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-24",
+      "url": "https://doi.org/10.48550/arxiv.2605.25133",
+      "pdfUrl": "https://arxiv.org/pdf/2605.25133",
+      "citations": 0,
+      "score": 0.0939,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416966054",
+      "title": "LEC: Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems",
+      "authors": [
+        "Zhiyuan Wang",
+        "Aniri",
+        "Chen, Tianlong",
+        "Yue Zhang",
+        "Heng Tao Shen",
+        "Xiaoshuang Shi",
+        "Kan Xu"
+      ],
+      "abstract": "Foundation models often generate unreliable answers, while heuristic uncertainty estimators fail to fully distinguish correct from incorrect outputs, causing users to accept erroneous answers without any statistical guarantee. We address this problem through selection-conditioned risk control, aiming to ensure that an accepted prediction has an error probability no larger than a user-specified risk level. To this end, we propose LEC, a principled framework that reframes selective prediction as a decision problem governed by a linear expectation constraint over selection and error indicators. This formulation directly controls the ratio between the expected number of accepted errors and the expected number of accepted predictions, which corresponds to the marginal error probability conditioned on selection. Under exchangeability, we derive a finite-sample sufficient condition that relies only on a held-out calibration set, enabling the computation of a risk-constrained, retention-maximizing threshold. Furthermore, we extend LEC to two-model routing systems: if the primary model's uncertainty exceeds its calibrated threshold, the input is delegated to a subsequent model, while maintaining system-level selection-conditioned error control. Experiments on both closed-ended and open-ended question answering (QA) and vision question answering (VQA) demonstrate that LEC maintains the prescribed risk level in accepted predictions and substantially improves sample retention compared to baselines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-01",
+      "url": "https://doi.org/10.48550/arxiv.2512.01556",
+      "pdfUrl": "https://arxiv.org/pdf/2512.01556",
+      "citations": 0,
+      "score": 0.0902,
+      "titleHits": [
+        "risk",
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163215908",
+      "title": "The Deferral Frontier: Reliability-Gated Selective Prediction for Clinical AI",
+      "authors": [
+        "Yunguo"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-06-02",
+      "url": "https://doi.org/10.21203/rs.3.rs-9887494/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-9887494/latest.pdf",
+      "citations": 0,
+      "score": 0.0799,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202299142",
+      "title": "Certify or Refuse: A Cross-Model Map for Selective Risk Control with Coverage Floors under Covariate Shift",
+      "authors": [
+        "Jiamiao Liu",
+        "Dewen Qiao",
+        "Yu Zhang",
+        "Xuetao Chen"
+      ],
+      "abstract": "Certified selective predictors attain whatever coverage they attain; operators impose an automation floor: answer at least a $β$-fraction of shifted target traffic with at most an $α$-fraction of answers wrong. Under bounded-ratio covariate shift we prove the Floor Certification Map: once that floor must be certified alongside the selection-conditioned risk $α$, certification acquires a feasibility frontier and a two-resource complexity map, additive up to constants: risk in labeled source, the floor in unlabeled target samples. The rates are local, needing a regular frontier margin, slack below the local-regime threshold, and lattice conditions: pre-registered with a lattice margin for the upper bounds, compatible per-slack for the lower. The displayed split is the operational route; oracle weights also allow a labeled-source floor estimate. Three model-tagged results: a lower bound (Model-B), a matching oracle-weight upper bound (Model-A), and an implementable upper bound (Model-B') valid under a pre-registered exact stratified-shift model with nuisance cost priced explicitly. The match is across these models rather than a single-model minimax theorem, and necessarily so: over the full bounded-ratio class no unknown-weight procedure matches at any sample size (Model-B is inconsistent, witnessed at $α=β=1/2$). The nuisance's necessity is only partially settled. Complexity tracks a localized accepted-region functional, not global effective sample size (ESS), on both sides, though a fixed-ESS separation theorem is left open; both lower-bound axes vanish as $β\\to0$, so the floor creates the map. Empirically, the registered bite family diverges with log-log slope $-2.002$ within its pre-registered band; a 1,024-cell audit records 0 violations where the formal certificates fire; and a single-corpus SQuAD-to-NewsQA feasibility audit returns honest refusal.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-11",
+      "url": "https://doi.org/10.48550/arxiv.2608.10893",
+      "pdfUrl": "https://arxiv.org/pdf/2608.10893",
+      "citations": 0,
+      "score": 0.0678,
+      "titleHits": [
+        "risk",
+        "coverage",
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203752566",
+      "title": "Reliability-aware Hybrid-K Ensemble Selection for Cervical Cytology Classification: Integrating Discrimination, Calibration, and Selective Prediction",
+      "authors": [
+        "Nisreen Albzour",
+        "Sarah S. Lam"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7302619",
+      "pdfUrl": "https://papers.ssrn.com/sol3/Delivery.cfm/7302619.pdf?abstractid=7302619&mirid=1",
+      "citations": 0,
+      "score": 0.0644,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204849783",
+      "title": "Reliability-Aware Screening with Subject-Independent Parkinson's Disease Classifiers: Uncertainty, Calibration, Selective Prediction, and Conformal Evaluation",
+      "authors": [
+        "Bhargavi Kapilavai"
+      ],
+      "abstract": "Handwriting and drawing tasks such as spirals, circles, and meanders, together with pen-movement signals, are widely used to build machine learning models for Parkinson's disease detection. Most studies report classification accuracy but say little about whether the predicted probabilities can be trusted for screening decisions on new people. In this work we take previously trained, subject-independent classifiers - three MobileNetV2 CNNs for circle, spiral, and meander drawings and a random forest for pen signals - and treat them as frozen models. Rather than improving accuracy, we evaluate their reliability using four tools: Monte-Carlo dropout and tree-disagreement uncertainty, temperature-scaling calibration measured by the Expected Calibration Error, selective prediction with risk-coverage analysis, and split conformal prediction, all under a strict subject-independent protocol. Reliability varies clearly across modalities, with the signal and meander models showing stronger reliability characteristics than the circle model under the evaluated criteria. Because the held-out test set has only ten subjects, we present the results as a preliminary, screening-oriented reliability assessment rather than a clinical claim.",
+      "venue": "International Journal of Science Strategic Management and Technology",
+      "publishedAt": "2026-08-31",
+      "url": "https://doi.org/10.55041/ijsmt.v2i8.091",
+      "pdfUrl": "https://ijsmt.org/wp-content/uploads/2026/08/Reliability-Aware-Screening.pdf",
+      "citations": 0,
+      "score": 0.0609,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213871946",
+      "title": "Available Guardrails: Certifying Selective Prediction across ML Systems",
+      "authors": [
+        "Parivesh Priye",
+        "Yufeng Wang",
+        "Haibin Ling",
+        "Michael Chaykowsky"
+      ],
+      "abstract": "A selective predictor acts as a safety gate: it returns an output only when the prediction appears sufficiently trustworthy. Deployments increasingly require this reliability to be certified at a target precision for every reporting unit of interest, such as a tool, policy label, or patient subgroup. The main difficulty is often not whether a granted certificate is valid, but whether finite calibration data can produce one at all. As the gate becomes safer or more fine-grained, some units may receive too little evidence to certify. We make this notion of availability computable through classical exact-binomial inversion and formulate reporting-partition selection, under a fixed group order, as a dynamic program that exposes the trade-off among safety, granularity, and served traffic. The resulting frontier reveals a large population opportunity that finite-sample estimation nearly erases: a truth-informed planner gains $0.157$ mean coverage over support balancing, whereas a naive estimator recovers only $0.005$, making recovery from finite data the central challenge. Constructing candidate partitions on one planning split and selecting among them on another recovers part of this gap, improving mean coverage over support balancing by $0.060$, with the direction reproduced in $59$ of $60$ model effects across three intent-routing datasets and two architectures. A complementary validity-preserving lever, reallocating the familywise error budget across reporting units, recovers additional coverage both with population quantities and noisy estimates. The same frontier recurs, with predictor-specific ceilings, across LLM tool-calling, content moderation, lesion classification, and recommendation. Certified availability is therefore a plannable deployment resource that determines when a safety gate can be certified, at what granularity, and over how much traffic.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.48550/arxiv.2609.22048",
+      "pdfUrl": "https://arxiv.org/pdf/2609.22048",
+      "citations": 0,
+      "score": 0.058,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223233646",
+      "title": "The Price of Choice in Selective Prediction",
+      "authors": [
+        "Daniel Cieślak",
+        "Andrzej Czyżewski"
+      ],
+      "abstract": "A selective classifier may be claimed to satisfy a risk-coverage contract if some rule from a predeclared menu (a threshold or a union of $K$ score intervals) attains coverage at least $κ$ and error at most $α$. Refuting this existential claim requires ruling out every permitted rule. The intersection-union test (IUT) achieves validity without a multiplicity correction, but its sample cost can increase with menu richness. We characterize this cost and compare it with the optimal audit. For a fixed interior risk target $α$ and gap $γ$, the minimax sample size for K-interval menus at coverage floor $κ$ is $K(1-κ)/(κγ^2)$, up to logarithmic factors, in the stated small-gap, large-menu regime; exact IUT attains this rate. The lower bound holds even with a known score distribution, while the upper bound extends to menus of VC dimension $d$. Procedures that refuse to reject whenever any rule appears feasible on the audit sample can pay a linear $K$ cost even when a square-root rate is possible. Reference-free testing reaches a smaller scale under constant-risk alternatives, whereas unknown heterogeneous risks can make the linear cost unavoidable. In simulations with $K=4$, the raw menu cost varies 7.7-fold between $κ=.5$ and $κ=.95$; after theorem-motivated normalization the endpoint values differ by approximately 5%. Held-out experiments with three VLM judges show positive exact-hiding windows in all 60 split-specific confidence-gate families, with 28/30 contracts chosen on audit-A remaining hidden on untouched audit-B. On a cleaner multi-annotator target, hiding is weaker and transfers in 3/10 resplits. Frozen image and multimodal classifiers show boundary behavior consistent with the IUT guarantee and strong power relative to practical certificates.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-21",
+      "url": "https://doi.org/10.48550/arxiv.2610.29067",
+      "pdfUrl": "https://arxiv.org/pdf/2610.29067",
+      "citations": 0,
+      "score": 0.0543,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2552390328",
+      "title": "Algorithmic Prediction in Policing: Assumptions, Evaluation, and Accountability",
+      "authors": [
+        "Lyria Bennett Moses",
+        "Janet B. L. Chan"
+      ],
+      "abstract": "The goal of predictive policing is to forecast where and when crimes will take place in the future. The idea has captured the imagination of law enforcement agencies around the world. Many agencies are purchasing software tools with the goal of reducing crime by mapping the likely locations of future crime to guide the deployment of police resources. Yet the claims and promises of predictive policing have not been subject to critical examination. This paper provides a review of the theories, techniques, and assumptions embedded in various predictive tools and highlights three key issues about the use of algorithmic prediction. Assumptions: The algorithms used to gain predictive insights build on assumptions about accuracy, continuity, the irrelevance of omitted variables, and the primary importance of particular information (such as location) over others. In making decisions based on these algorithms, police are also directed towards particular kinds of decisions and responses to the exclusion of others. Evaluation: Media coverage of these technologies implies that they are successful in reducing crime. However, these claims are not necessarily based on independent, peer reviewed evaluations. While some evaluations have been conducted, additional rigorous and independent evaluations are needed to understand more fully the effect of predictive policing programmes. Accountability: The use of predictive software can undermine the ability for individual officers or law enforcement agencies to give an account of their decisions in important ways. The paper explores how this accountability gap might be reduced.",
+      "venue": "Policing & Society",
+      "publishedAt": "2016-01-01",
+      "url": "https://doi.org/10.1080/10439463.2016.1253695",
+      "pdfUrl": "https://www.tandfonline.com/doi/pdf/10.1080/10439463.2016.1253695?needAccess=true&role=button",
+      "citations": 359,
+      "score": 0.0506,
+      "titleHits": [
+        "prediction",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222207033",
+      "title": "Selective Next-Location Prediction with MetaModelSelect: A Lightweight Post-Hoc Confidence Metamodel",
+      "authors": [
+        "Calvin Jary",
+        "Nafıseh Kahani"
+      ],
+      "abstract": "Next-location prediction can support proactive mobile-network decisions, but acting on unreliable predictions can waste resources. We apply MetaModelSelect, a lightweight post-hoc confidence metamodel, to selective cellular next-location prediction. The mobility-specific model combines a learned embedding of the predicted location with the four largest softmax probabilities and Softmax Concentration. It learns whether a frozen recurrent neural network's top-1 prediction is correct, using only its outputs and without retraining the backbone. On path-balanced Changchun cellular mobility trajectories, we evaluate backbones trained with cross-entropy (CE) and self-adaptive training plus entropy minimization (SAT+EM), comparing against eight scalar confidence scores, two location-aware lookup methods, and a raw-logit multilayer perceptron. Relative to maximum softmax probability, MetaModelSelect achieves mean per-run reductions in area under the risk--coverage curve (AURC), excess AURC (E-AURC), and area under the generalized risk--coverage curve (AUGRC) of 2.6%, 4.2%, and 3.0% for CE, and 2.0%, 3.3%, and 1.9% for SAT+EM. It also achieves the lowest reported mean risk at every evaluated partial coverage. The results show that MetaModelSelect improves confidence ranking in this mobility setting while leaving the underlying location predictor unchanged.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-14",
+      "url": "https://doi.org/10.48550/arxiv.2610.19394",
+      "pdfUrl": "https://arxiv.org/pdf/2610.19394",
+      "citations": 0,
+      "score": 0.0461,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7170367300",
+      "title": "Selective Prediction and Uncertainty-Aware Referral for Pap Smear Classification",
+      "authors": [
+        "Nisreen Albzour",
+        "Sarah S. Lam"
+      ],
+      "abstract": "Deep learning models for cervical cytology are almost always evaluated as if every prediction must be acted upon, yet a screening system deployed alongside a cytopathologist need not classify every slide: it can defer the cases it is least certain about. Evaluating such a system requires asking not only how often it is correct, but whether its confidence ranks its errors to the bottom. This paper studies selective prediction and uncertainty-aware referral on the Herlev Pap smear dataset under a binary Normal-versus-Abnormal formulation. Two lightweight transformer backbones (Swin-Tiny, TinyViT-5M) are fine-tuned on Herlev from ImageNet-pretrained weights with weighted random sampling, calibrated by post-hoc temperature scaling fit on a held-out calibration subset, and compared against a soft-voting ensemble of both models. Discrimination is reported alongside expected calibration error (ECE) and, as the primary endpoint, the area under the risk-coverage curve (AURC). No statistically significant difference was detected between the two configurations in accuracy or macro-F1, yet the ensemble halves AURC (0.0022 vs. 0.0045, a 51.8% reduction, lower in all five folds) and extends the coverage at which zero errors are made from 18.3% to 72.8% of the pooled test predictions. The same ensemble is nonetheless worse calibrated in absolute terms (ECE 0.0339 vs. 0.0247) and produces more false negatives (14 vs. 10). These results separate two properties that are frequently conflated: the ability to rank predictions by trustworthiness, and the accuracy of the confidence values themselves. Ensembling improves the former while degrading the latter, and the former directly governs the observed risk-coverage tradeoff, whereas the latter governs the interpretation of the reported confidence values.",
+      "venue": "Preprints.org",
+      "publishedAt": "2026-07-23",
+      "url": "https://doi.org/10.20944/preprints202607.1763.v1",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0418,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3200461290",
+      "title": "The future of zoonotic risk prediction",
+      "authors": [
+        "Colin J. Carlson",
+        "Maxwell J. Farrell",
+        "Zoë Grange",
+        "Barbara A. Han",
+        "Nardus Mollentze",
+        "Alexandra Phelan",
+        "Angela L. Rasmussen",
+        "Gregory F. Albery",
+        "Bernard Bett",
+        "David M. Brett‐Major",
+        "Lily Cohen",
+        "Tad Dallas",
+        "Evan A. Eskew",
+        "Anna C. Fagre",
+        "Kristian M. Forbes",
+        "Rory Gibb",
+        "Sam Halabi",
+        "Charlotte Christiane Hammer",
+        "Rebecca Katz",
+        "Jason Kindrachuk",
+        "Renata L. Muylaert",
+        "Felicia B. Nutter",
+        "Joseph Ganda Ogola",
+        "Kevin J. Olival",
+        "Michelle F. Rourke",
+        "Sadie J. Ryan",
+        "Noam Ross",
+        "Stephanie N. Seifert",
+        "Tarja A. Sironen",
+        "Claire J. Standley",
+        "Kishana Y. Taylor",
+        "Marietjie Venter",
+        "Paul W. Webala"
+      ],
+      "abstract": "In the light of the urgency raised by the COVID-19 pandemic, global investment in wildlife virology is likely to increase, and new surveillance programmes will identify hundreds of novel viruses that might someday pose a threat to humans. To support the extensive task of laboratory characterization, scientists may increasingly rely on data-driven rubrics or machine learning models that learn from known zoonoses to identify which animal pathogens could someday pose a threat to global health. We synthesize the findings of an interdisciplinary workshop on zoonotic risk technologies to answer the following questions. What are the prerequisites, in terms of open data, equity and interdisciplinary collaboration, to the development and application of those tools? What effect could the technology have on global health? Who would control that technology, who would have access to it and who would benefit from it? Would it improve pandemic prevention? Could it create new challenges? This article is part of the theme issue 'Infectious disease macroecology: parasite diversity and dynamics across the globe'.",
+      "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+      "publishedAt": "2021-09-20",
+      "url": "https://doi.org/10.1098/rstb.2020.0358",
+      "pdfUrl": "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2020.0358",
+      "citations": 98,
+      "score": 0.0368,
+      "titleHits": [
+        "risk",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214074251",
+      "title": "Predictability before Prediction: A Selective-prediction Framework for Household SKU Choice",
+      "authors": [
+        "T.Y. Lin"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7510238",
+      "pdfUrl": "https://papers.ssrn.com/sol3/Delivery.cfm/7510238.pdf?abstractid=7510238&mirid=1",
+      "citations": 0,
+      "score": 0.0301,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413895322",
+      "title": "Phenotypic Selectivity of Artificial Intelligence–Enhanced Electrocardiography in Cardiovascular Diagnosis and Risk Prediction",
+      "authors": [
+        "Philip Merio Croon",
+        "Lovedeep Singh Dhingra",
+        "Dhruva Biswas",
+        "Evangelos K. Oikonomou",
+        "Rohan Khera"
+      ],
+      "abstract": "BACKGROUND: Artificial intelligence (AI)-enhanced ECG (AI-ECG) models are often designed to detect specific anatomical and functional cardiac abnormalities. Understanding the selectivity of their phenotypic associations is essential to inform their clinical use. Here, we sought to assess whether AI-ECG models function as condition-specific classifiers or broader cardiovascular risk markers. METHODS: We included 4 distinct study populations drawn from both electronic health records and prospective cohort studies. We deployed 6 image-based AI-ECG models: 5 validated models for the detection of left ventricular systolic dysfunction, aortic stenosis, mitral regurgitation, left ventricular hypertrophy, and a composite model for structural heart disease; and 1 negative control AI-ECG model for biological sex. Additionally, we developed 6 experimental models designed to identify noncardiovascular conditions. Diagnosis codes from electronic health records and cohorts were transformed into interpretable phenotypes using a phenome-wide association study framework. We assessed associations of AI-ECG probabilities with cross-sectional phenotypes using logistic regression and with new-onset cardiovascular diseases using Cox regression. Pearson correlation coefficients were calculated to compare phenotypic signatures. RESULTS: <10⁻⁶), whereas the sex model did not show a similar pattern. All AI-ECG models were significantly associated with their respective target phenotype but also showed similar or stronger associations with a broad range of other cardiovascular phenotypes. Phenotypic associations were similar across AI-ECG models trained for different conditions, which was not observed in models for noncardiovascular conditions. Correlation of phenotype association patterns between models was high (0.67-0.96). This pattern was consistent across all models and external data sets and in both cross-sectional and prospective analyses. CONCLUSIONS: Despite being developed to detect specific cardiovascular conditions, AI-ECG models detect the presence and predict the future development of a broad range of cardiovascular diseases with similar propensity. This challenges their role as binary diagnostic tools and instead supports their use as broader cardiovascular biomarkers.",
+      "venue": "Circulation",
+      "publishedAt": "2025-09-01",
+      "url": "https://doi.org/10.1161/circulationaha.125.076279",
+      "pdfUrl": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.125.076279",
+      "citations": 25,
+      "score": 0.0215,
+      "titleHits": [
+        "risk",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2913816108",
+      "title": "Design of training populations for selective phenotyping in genomic prediction",
+      "authors": [
+        "Deniz Akdemir",
+        "Julio Isidro y Sánchez"
+      ],
+      "abstract": "Phenotyping is the current bottleneck in plant breeding, especially because next-generation sequencing has decreased genotyping cost more than 100.000 fold in the last 20 years. Therefore, the cost of phenotyping needs to be optimized within a breeding program. When designing the implementation of genomic selection scheme into the breeding cycle, breeders need to select the optimal method for (1) selecting training populations that maximize genomic prediction accuracy and (2) to reduce the cost of phenotyping while improving precision. In this article, we compared methods for selecting training populations under two scenarios: Firstly, when the objective is to select a training population set (TRS) to predict the remaining individuals from the same population (Untargeted), and secondly, when a test set (TS) is first defined and genotyped, and then the TRS is optimized specifically around the TS (Targeted). Our results show that optimization methods that include information from the test set (targeted) showed the highest accuracies, indicating that apriori information from the TS improves genomic predictions. In addition, predictive ability enhanced especially when population size was small which is a target to decrease phenotypic cost within breeding programs.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2019-02-05",
+      "url": "https://doi.org/10.1038/s41598-018-38081-6",
+      "pdfUrl": "https://www.nature.com/articles/s41598-018-38081-6.pdf",
+      "citations": 127,
+      "score": 0.0175,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    }
+  ]
+}

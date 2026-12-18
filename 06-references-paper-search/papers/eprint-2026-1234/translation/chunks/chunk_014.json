@@ -1,0 +1,133 @@
+{
+  "chunk_id": 14,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p8_t3",
+      "type": "paragraph",
+      "text": "We formalize the model with a single leader here, and will later incorporate multiple leaders in Section 5. Leader utility. As before, we model three components in the utility of the leader: the observable (T) and unknown (M) exogenous utilities chosen by nature, and the endogenous reward (R) set by the mechanism designer. We model the exogenous utility to be non-decreasing when a larger Δ is chosen—this captures the intuition that in isolation, the leader is always incentivized to delay its proposal. To maintain generality, we can define T and M as being sampled from distributions T and M over the set G+ = {𝑔: R≥0 →R≥0 | 𝑔is non-decreasing}.",
+      "zh": "我们在这里先用单领导者形式化该模型，之后将在第 5 节中纳入多个领导者。领导者效用。与之前一样，我们把领导者的效用建模为三个组成部分：由自然选择的可观测（T）与未知（M）外生效用，以及由机制设计者设定的内生奖励（R）。我们将外生效用建模为在选取更大的 Δ 时非递减——这刻画了如下直觉：在孤立情形下，领导者总是有动机推迟其提案。为保持一般性，我们可以定义 T 和 M 为从集合 G+ = {𝑔: R≥0 →R≥0 | 𝑔is non-decreasing} 上的分布 T 和 M 中采样得到。"
+    },
+    {
+      "id": "p8_t4",
+      "type": "paragraph",
+      "text": "Further, we useeT(Δ) = E[T(Δ)] and eM(Δ) = E[M(Δ)] to denote the expected exogenous utilities for a particular (T, M).",
+      "zh": "此外，我们用 eT(Δ) = E[T(Δ)] 和 eM(Δ) = E[M(Δ)] 表示特定 (T, M) 下的期望外生效用。"
+    },
+    {
+      "id": "p8_t5",
+      "type": "paragraph",
+      "text": "Note that similar to our two-slot model, these distributions will typically be unknown to the mechanism designer. We emphasize the practical nature of such a general model considering the challenge and inherent fickleness in estimating the distribution of MEV.",
+      "zh": "注意，与我们的双时隙模型类似，这些分布通常是机制设计者所未知的。考虑到估计 MEV 分布的困难及其固有的易变性，我们强调这种一般模型的实用性。"
+    },
+    {
+      "id": "p8_t6",
+      "type": "paragraph",
+      "text": "Now, if the leader chooses delay Δ, its expected utility can be computed as:",
+      "zh": "现在，若领导者选择延迟 Δ，其期望效用可计算为："
+    },
+    {
+      "id": "p8_t7",
+      "type": "paragraph",
+      "text": "EUleader(Δ) = 𝑝(Δ) · E [T(Δ) + M(Δ) + R(T(Δ),𝑑)] (1)",
+      "zh": "EUleader(Δ) = 𝑝(Δ) · E [T(Δ) + M(Δ) + R(T(Δ),𝑑)] (1)"
+    },
+    {
+      "id": "p8_t8",
+      "type": "paragraph",
+      "text": "where T ∼T, M ∼M, 𝑝(Δ) is the probability that the block is accepted by the protocol, and 𝑑denotes the “perceived” value ofΔ (which generalizes our detectability notion). We discuss these parameters in more detail next. Probability of block acceptance. For a delay Δ ≥0 chosen by the leader, we use 𝑝(Δ) to denote the probability that the leader’s block is accepted. This models the intuition that if the leader waits for too long, the consensus protocol will move forward without waiting for the leader. Here, as opposed to simply modeling a maximum delayΔmax, we allow for any Δ ≥0 and consider a more general notion using the probability 𝑝(Δ) for block acceptance. We emphasize that this generalization also enables us to capture responsiveness in partially synchronous and asynchronous protocols, for which a Δmax assumption often cannot be made. For our results, we will consider natural settings where e.g., 𝑝decreases with larger Δ.",
+      "zh": "其中 T ∼T，M ∼M，𝑝(Δ) 是区块被协议接受的概率，𝑑表示 Δ 的“感知”值（它推广了我们的可检测性概念）。我们接下来更详细地讨论这些参数。区块被接受的概率。对于领导者选择的延迟 Δ ≥0，我们用 𝑝(Δ) 表示领导者的区块被接受的概率。这建模了如下直觉：如果领导者等待过久，共识协议将会继续推进而不等待该领导者。这里，与简单地建模一个最大延迟 Δmax 不同，我们允许任意 Δ ≥0，并使用区块接受概率 𝑝(Δ) 来考虑一个更一般的概念。我们强调，这一推广还使我们能够刻画部分同步和异步协议中的响应性，而对这类协议往往无法作出 Δmax 假设。在我们的结果中，我们将考虑自然的情形，例如 𝑝 随 Δ 增大而下降。"
+    },
+    {
+      "id": "p8_t9",
+      "type": "paragraph",
+      "text": "Generalized detectability. Recall that in our two-choice model, detectability models whether the mechanism can detect a leader’s action as early or late. We generalize this notion of “detecting",
+      "zh": "广义可检测性。回顾在我们的二选模型中，可检测性建模的是机制能否及早或较晚地检测到领导者的行为。我们推广这一“检测”概念，"
+    },
+    {
+      "id": "p8_t10",
+      "type": "paragraph",
+      "text": "indexed by Δ ∈R≥0. Here, each 𝜒Δ is a probability distribution over R≥0, such that when the leader chooses delay Δ, the mechanism will observe some 𝑑∼𝜒Δ instead as a “detection” of Δ. Typically, this will be a “noised” representation of Δ due to e.g., inherent randomness in network latency or other external factors.",
+      "zh": "它以 Δ ∈R≥0 为索引。这里，每个 𝜒Δ 是 R≥0 上的一个概率分布，使得当领导者选择延迟 Δ 时，机制将改为观测到某个 𝑑∼𝜒Δ，作为对 Δ 的一次“检测”。通常，由于例如网络时延或其他外部因素的固有随机性，这会是 Δ 的一个“带噪”表示。"
+    },
+    {
+      "id": "p8_t11",
+      "type": "paragraph",
+      "text": "The mechanism can now use this observation 𝑑to set its reward",
+      "zh": "机制现在可以使用这一观测值 𝑑来设定其奖励。"
+    },
+    {
+      "id": "p8_t12",
+      "type": "list",
+      "items": [
+        "For instance, a natural approach is to use 𝑑to decide whether the leader proposed early (i.e., Δ = 0) or not, and penalize appropriately."
+      ],
+      "zh_items": [
+        "例如，一种自然的做法是使用 𝑑 来判断领导者是否提前（即 Δ = 0）提出了提案，并据此施加相应惩罚。"
+      ]
+    },
+    {
+      "id": "p8_t13",
+      "type": "paragraph",
+      "text": "Abstractly, this will be the mechanism’s “pull” to prevent a leader from simply choosing a larger Δ. Note that {𝜒Δ} will typically not be known in full to the designer. We keep the description of 𝜒Δ generic in the model here to allow for more general feasibility results. Later, in Section 4.4, we show practical examples of how this𝑑∼𝜒Δ can be provided to the reward mechanism by the consensus protocol itself. Looking ahead, one example could be an observer (e.g., a consensus node) providing the time it received the leader’s proposal to the mechanism. In effect, we discuss guidelines on consensus protocol design so that the reward mechanism can be provided an observation from a suitable𝜒Δ for which responsiveness can be incentivized. Reward function. We model the reward function R(·, ·) as taking inputs (i) the realization of the known exogenous utility, i.e., T(Δ), and (ii) An observation 𝑑∼𝜒Δ dependent on the leader’s chosen Δ.",
+      "zh": "抽象地说，这将是机制的“拉力”，用以阻止领导者简单地选择更大的 Δ。注意，{𝜒Δ} 通常是设计者无法完全知晓的。我们在此处的模型中对 𝜒Δ 的描述保持一般性，以便得到更一般的可行性结果。稍后在第 4.4 节中，我们将展示一些实际例子，说明共识协议本身如何向奖励机制提供该 𝑑∼𝜒Δ。展望后文，一个例子可以是由观察者（例如某个共识节点）向机制提供其收到领导者提案的时间。实际上，我们讨论的是共识协议设计方面的指导原则，以便能够向奖励机制提供来自合适 𝜒Δ 的观测值，从而激励响应性。奖励函数。我们将奖励函数 R(·, ·) 建模为接受以下输入：(i) 已知外生效用的实现值，即 T(Δ)，以及 (ii) 依赖于领导者所选 Δ 的观测值 𝑑∼𝜒Δ。"
+    },
+    {
+      "id": "p8_t14",
+      "type": "paragraph",
+      "text": "As before, without loss of generality, we allow R to be negative(subject to budget constraints). Its budget, denoted by budget(R) can be defined exactly as Definition 3.3 from our two-choice model.",
+      "zh": "与之前一样，不失一般性，我们允许 R 为负（受预算约束）。其预算记为 budget(R)，可以完全按照二选模型中的定义 3.3 来定义。"
+    },
+    {
+      "id": "p8_t15",
+      "type": "paragraph",
+      "text": "Game description. As before, the mechanism designer will not know the utility distributions. Instead, it will be provided a settingΓ, which effectively denotes which tuples (T, M, {𝜒Δ}, 𝑝(·)) are possible. Nature picks one of these “worlds” 𝑤(unknown to others).",
+      "zh": "博弈描述。与之前一样，机制设计者不会知道效用分布。相反，它将获得一个设定 Γ，该设定实际上指明了哪些元组 (T, M, {𝜒Δ}, 𝑝(·)) 是可能的。自然选择其中一个“世界” 𝑤（其他人未知）。"
+    },
+    {
+      "id": "p8_t16",
+      "type": "paragraph",
+      "text": "Given Γ, the designer will choose its reward function R(·, ·). The leader then learns Γ, R and chooses Δ ≥0 by which to delay its proposal. Finally, values are sampled from the distributions in the world 𝑤chosen by nature, and the leader receives total utility as described earlier. We will consider the leader’s expected utility(Eq. (1)) in our analysis. Responsive R. We now define the properties we want from R.",
+      "zh": "给定 Γ，设计者将选择其奖励函数 R(·, ·)。随后领导者得知 Γ、R，并选择用于推迟其提案的 Δ ≥0。最后，数值从自然所选世界 𝑤 中的分布采样，领导者获得如前所述的总效用。我们在分析中将考虑领导者的期望效用（式 (1)）。响应式 R。我们现在定义我们希望 R 具备的性质。"
+    },
+    {
+      "id": "p8_t17",
+      "type": "paragraph",
+      "text": "Specifically, we define a 𝛿-responsive R as one where the leader is incentivized to choose a delay no larger than 𝛿. In other words, this effectively leads to responsiveness with at most 𝛿slack.",
+      "zh": "具体来说，我们将 𝛿-响应式 R 定义为这样一种奖励函数：领导者被激励选择不超过 𝛿 的延迟。换言之，这有效地带来了至多 𝛿 松弛的响应性。"
+    },
+    {
+      "id": "p8_t18",
+      "type": "paragraph",
+      "text": "Definition 4.1 (𝛿-responsive R). A reward function R is𝛿-responsive w.r.t. Γ if there exists Δ∗≤𝛿such that for all (T, M, {𝜒Δ}, 𝑝(·)) consistent with Γ, the following hold:",
+      "zh": "定义 4.1（𝛿-响应式 R）。若存在 Δ∗≤𝛿，使得对于所有与 Γ 一致的 (T, M, {𝜒Δ}, 𝑝(·))，以下条件均成立，则奖励函数 R 关于 Γ 是 𝛿-响应式的："
+    },
+    {
+      "id": "p8_t19",
+      "type": "list",
+      "items": [
+        "EUleader(Δ∗) > 0;",
+        "EUleader(Δ∗) > EUleader(Δ′) for all Δ′ > 𝛿."
+      ],
+      "zh_items": [
+        "EUleader(Δ∗) > 0；",
+        "对所有 Δ′ > 𝛿，有 EUleader(Δ∗) > EUleader(Δ′)。"
+      ]
+    },
+    {
+      "id": "p8_t20",
+      "type": "paragraph",
+      "text": "As a non-triviality condition, we will only consider 𝛿such that𝑝(𝛿) > 0—otherwise, especially when 𝑝(·) is decaying (see Section 4.1), the leader is already incentivized to never delay by more than 𝛿since its block will never be accepted. Subsection structure. Having described the general model, we now provide an outline for the rest of this section. First, in Section 4.1, we detail practical assumptions that make our analysis cleaner. Next, in Section 4.2, we find cases where the general model effectively reduces to the simpler two-choice model. Section 4.3 lower bound on the budget required based on {𝜒Δ}. Finally, Section 4.4 shows how to interpret this lower-bound in practice and how 𝑑∼𝜒Δ itself can be provided to the mechanism.",
+      "zh": "作为一个非平凡性条件，我们只考虑满足 𝑝(𝛿) > 0 的 𝛿——否则，特别是当 𝑝(·) 衰减时（见第 4.1 节），领导者本来就会被激励永不以超过 𝛿 的幅度延迟，因为其区块将永远不会被接受。小节结构。在描述了通用模型之后，我们现在给出本节其余部分的概要。首先，在第 4.1 节中，我们详述使分析更简洁的实践假设。接下来，在第 4.2 节中，我们找出通用模型有效退化为更简单的二选模型的情形。第 4.3 节基于 {𝜒Δ} 给出所需预算的下界。最后，第 4.4 节展示如何在实际中解释这一下界，以及 𝑑∼𝜒Δ 本身如何能够被提供给机制。"
+    },
+    {
+      "id": "p9_t1",
+      "type": "heading",
+      "level": 2,
+      "text": "4.1 Practical Assumptions on Model Parameters",
+      "zh": "4.1 模型参数的实践假设"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+URL: https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-vs-IAM-user.html
+
+AWS Identity and Access Management

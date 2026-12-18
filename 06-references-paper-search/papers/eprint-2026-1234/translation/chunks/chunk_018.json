@@ -1,0 +1,128 @@
+{
+  "chunk_id": 18,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p10_t11",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0)",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t12",
+      "type": "paragraph",
+      "text": "budget(R) ≥sup sup",
+      "zh": "budget(R) ≥ sup sup（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t13",
+      "type": "paragraph",
+      "text": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 )",
+      "zh": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 )（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t14",
+      "type": "note",
+      "text": "𝑤∈Γ Δ>0",
+      "zh": "𝑤∈Γ, Δ>0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t15",
+      "type": "paragraph",
+      "text": "Proof. Suppose that R is 0-responsive. Since Γ has no restrictions on T, we can consider 𝑅(𝑡,𝑑) = −𝑡−𝑃(𝑑) + 𝑐where WLG,𝑃(𝑑) ≥0 is the penalty and 𝑐≥0 is an additive constant (note that",
+      "zh": "证明。假设 R 是 0-响应式的。由于 Γ 对 T 没有任何限制，我们可以考虑 𝑅(𝑡,𝑑) = −𝑡−𝑃(𝑑) + 𝑐，其中不失一般性，𝑃(𝑑) ≥0 是惩罚项，𝑐≥0 是加性常数（注意"
+    },
+    {
+      "id": "p10_t16",
+      "type": "paragraph",
+      "text": "to achieve minimal budget, 𝑐will be arbitrarily small).",
+      "zh": "为达到最小预算，𝑐 将任意小）。"
+    },
+    {
+      "id": "p10_t17",
+      "type": "paragraph",
+      "text": "Now, for any world 𝑤and Δ > 0, directly from the second",
+      "zh": "现在，对任意世界 𝑤 和 Δ > 0，直接由第二个"
+    },
+    {
+      "id": "p10_t18",
+      "type": "paragraph",
+      "text": "responsiveness condition,",
+      "zh": "响应性条件，"
+    },
+    {
+      "id": "p10_t19",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0) ≤E𝑦∼𝜒𝑤 Δ [𝑃(𝑦)] −E𝑦∼𝜒𝑤 0 [𝑃(𝑦)]",
+      "zh": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0) ≤E𝑦∼𝜒𝑤 Δ [𝑃(𝑦)] −E𝑦∼𝜒𝑤 0 [𝑃(𝑦)]（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t20",
+      "type": "paragraph",
+      "text": "∫= 𝑃(𝑦) \u0002 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦) \u0003 𝑑𝑦",
+      "zh": "∫= 𝑃(𝑦) \u0002 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦) \u0003 𝑑𝑦（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t21",
+      "type": "paragraph",
+      "text": "where 𝑓𝑤 𝐷denotes the p.d.f. for 𝜒𝑤 𝐷. Define ℎ(𝑦) = 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦).",
+      "zh": "其中 𝑓𝑤 𝐷 表示 𝜒𝑤 𝐷 的概率密度函数。定义 ℎ(𝑦) = 𝑓𝑤 Δ (𝑦) −𝑓𝑤 0 (𝑦)。"
+    },
+    {
+      "id": "p10_t22",
+      "type": "paragraph",
+      "text": "For an upper-bound, it is sufficient to restrict to only the positive part of the integral, i.e., in the region 𝐻+ where ℎ(𝑦) > 0. In this case, since 𝑃(𝑦) ≤𝐵, we get:",
+      "zh": "对于上界，只需限制在积分的正部，即在 ℎ(𝑦) > 0 的区域 𝐻+ 上。此时，由于 𝑃(𝑦) ≤𝐵，我们得到："
+    },
+    {
+      "id": "p10_t23",
+      "type": "paragraph",
+      "text": "∫ ∫𝑃(𝑦) · ℎ(𝑦) 𝑑𝑦≤ 𝐻+ 𝐵· ℎ(𝑦) 𝑑𝑦",
+      "zh": "∫ ∫𝑃(𝑦) · ℎ(𝑦) 𝑑𝑦≤ 𝐻+ 𝐵· ℎ(𝑦) 𝑑𝑦（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t24",
+      "type": "paragraph",
+      "text": "Observe that the definition of total variation distance directly gives:",
+      "zh": "注意到全变差距离的定义直接给出："
+    },
+    {
+      "id": "p10_t25",
+      "type": "paragraph",
+      "text": "∫",
+      "zh": "∫（积分号，公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t26",
+      "type": "paragraph",
+      "text": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 ) = 𝐻+ ℎ(𝑦)𝑑𝑦",
+      "zh": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 ) = 𝐻+ ℎ(𝑦)𝑑𝑦（公式片段，保留原文）"
+    },
+    {
+      "id": "p10_t27",
+      "type": "paragraph",
+      "text": "since ℎ(𝑦) is the difference between the density functions of 𝜒𝑤 Δ and𝜒𝑤 0 . Note that 𝐻+ is non-empty when 𝜒𝑤 Δ ≠𝜒𝑤 0 which is without loss of generality assuming Γ is not undetectable.",
+      "zh": "因为 ℎ(𝑦) 是 𝜒𝑤 Δ 与 𝜒𝑤 0 的密度函数之差。注意当 𝜒𝑤 Δ ≠𝜒𝑤 0 时 𝐻+ 非空，这在不失一般性的情况下成立，假定 Γ 不是不可检测的。"
+    },
+    {
+      "id": "p10_t28",
+      "type": "paragraph",
+      "text": "Putting it together, we have",
+      "zh": "综合起来，我们有"
+    },
+    {
+      "id": "p10_t29",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0)",
+      "zh": "𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t30",
+      "type": "paragraph",
+      "text": "≤𝐵.",
+      "zh": "≤𝐵（公式片段，保留原文）"
+    }
+  ]
+}

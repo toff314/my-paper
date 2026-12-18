@@ -1,0 +1,266 @@
+URL: https://help.aliyun.com/zh/oss/user-guide/oss-bucket-acl
+
+通过Bucket ACL控制Bucket读写权限-对象存储(OSS)-阿里云帮助中心
+大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云
+查看 "" 全部搜索结果
+AI 助理
+文档 备案 控制台
+官方文档
+用户指南
+开发参考
+产品计费
+常见问题
+动态与公告
+首页
+对象存储
+用户指南
+权限与访问控制
+Bucket ACL
+Bucket ACL
+更新时间：
+复制 MD 格式
+产品详情
+我的收藏
+Bucket ACL（访问控制列表）是 OSS 提供的 Bucket 级别访问权限控制机制。通过 Bucket ACL 可直接设置 Bucket 的公开或私有访问权限，Object 上传时若未指定 ACL，将自动继承 Bucket ACL 设置。
+工作原理
+Bucket ACL 通过预定义权限值控制 Bucket 的访问范围。OSS 支持以下三种权限：
+权限值
+说明
+private（默认值）
+私有。只有 Bucket 拥有者或被授权用户可以对该 Bucket 内的文件进行读写操作，其他人无法访问。
+public-read
+公共读。只有 Bucket 拥有者或被授权用户可以写入，任何人（包括匿名访问者）都可以读取。
+public-read-write
+公共读写。任何人（包括匿名访问者）都可以对该 Bucket 内文件进行读写操作。
+重要
+public-read-write ：互联网上任何用户都可以对该 Bucket 内的文件进行访问和写入。这可能造成数据外泄、费用激增，甚至被恶意写入违法信息。除特殊场景外，不建议配置此权限。
+public-read ：互联网上任何用户都可以访问该 Bucket 内文件，可能造成数据外泄和费用激增，请谨慎操作。
+设置 Bucket ACL
+创建 Bucket 时默认开启 阻止公共访问 ，Bucket ACL 只能设置为 private。如需设置为 public-read 或 public-read-write，请先关闭阻止公共访问。
+控制台
+前往 Bucket 列表 ，单击目标 Bucket 名称。
+在左侧导航栏，选择 权限控制 > 读写权限 。
+单击 设置 ，根据需求修改 Bucket ACL。
+单击 保存 ，完成设置。
+命令行工具 ossutil
+使用 命令行工具 ossutil 2.0 的 put-bucket-acl 命令配置 Bucket ACL。
+ossutil api put-bucket-acl --bucket example-bucket --acl private
+SDK
+以下仅列举常见 SDK 修改 Bucket ACL 的代码示例，其他 SDK 的代码示例请参见 SDK 参考。
+Java
+// 本示例展示如何设置存储空间的访问权限（ACL）
+// 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+import com.aliyun.sdk.service.oss2.OSSClient;
+import com.aliyun.sdk.service.oss2.credentials.CredentialsProvider;
+import com.aliyun.sdk.service.oss2.credentials.StaticCredentialsProvider;
+import com.aliyun.sdk.service.oss2.models.*;
+public class SetBucketAcl {
+public static void main(String[] args) {
+String bucketName = "example-bucket";
+String accessKeyId = System.getenv("OSS_ACCESS_KEY_ID");
+String accessKeySecret = System.getenv("OSS_ACCESS_KEY_SECRET");
+CredentialsProvider provider = new StaticCredentialsProvider(accessKeyId, accessKeySecret);
+try (OSSClient client = OSSClient.newBuilder()
+.credentialsProvider(provider)
+.region("<region-id>")
+.build()) {
+// 设置存储空间 ACL 为私有
+// 可选值: "private", "public-read", "public-read-write"
+PutBucketAclRequest putRequest = PutBucketAclRequest.newBuilder()
+.bucket(bucketName)
+.acl("private")
+.build();
+PutBucketAclResult putResult = client.putBucketAcl(putRequest);
+System.out.println("设置 Bucket ACL 成功，RequestId: " + putResult.requestId());
+// 获取存储空间 ACL
+GetBucketAclRequest getRequest = GetBucketAclRequest.newBuilder()
+.bucket(bucketName)
+.build();
+GetBucketAclResult getResult = client.getBucketAcl(getRequest);
+System.out.println("当前 Bucket ACL: " + getResult.accessControlPolicy().accessControlList().grant());
+} catch (Exception e) {
+System.err.println("操作失败: " + e.getMessage());
+}
+}
+}
+Python
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# 本示例展示如何设置存储空间的访问权限（ACL）
+# 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+import alibabacloud_oss_v2 as oss
+def main() -> None:
+bucket_name = "example-bucket"
+credentials_provider = oss.credentials.EnvironmentVariableCredentialsProvider()
+cfg = oss.config.load_default()
+cfg.credentials_provider = credentials_provider
+cfg.region = "<region-id>"
+client = oss.Client(cfg)
+# 设置存储空间 ACL 为私有
+# 可选值: "private", "public-read", "public-read-write"
+put_result = client.put_bucket_acl(oss.PutBucketAclRequest(
+bucket=bucket_name,
+acl="private"
+))
+print(f"设置 Bucket ACL 成功，RequestId: {put_result.request_id}")
+# 获取存储空间 ACL
+get_result = client.get_bucket_acl(oss.GetBucketAclRequest(
+bucket=bucket_name
+))
+print(f"当前 Bucket ACL: {get_result.acl}")
+if __name__ == "__main__":
+main()
+Go
+// 本示例展示如何设置存储空间的访问权限（ACL）
+// 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+package main
+import (
+"context"
+"log"
+"github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss"
+"github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss/credentials"
+)
+func main() {
+bucketName := "example-bucket"
+cfg := oss.LoadDefaultConfig().
+WithCredentialsProvider(credentials.NewEnvironmentVariableCredentialsProvider()).
+WithRegion("<region-id>")
+client := oss.NewClient(cfg)
+// 设置存储空间 ACL 为私有
+// 可选值: oss.BucketACLPrivate, oss.BucketACLPublicRead, oss.BucketACLPublicReadWrite
+putResult, err := client.PutBucketAcl(context.TODO(), &oss.PutBucketAclRequest{
+Bucket: oss.Ptr(bucketName),
+Acl: oss.BucketACLPrivate,
+})
+if err != nil {
+log.Fatalf("设置 Bucket ACL 失败: %v", err)
+}
+log.Printf("设置 Bucket ACL 成功，RequestId: %s", putResult.Headers.Get("X-Oss-Request-Id"))
+// 获取存储空间 ACL
+getResult, err := client.GetBucketAcl(context.TODO(), &oss.GetBucketAclRequest{
+Bucket: oss.Ptr(bucketName),
+})
+if err != nil {
+log.Fatalf("获取 Bucket ACL 失败: %v", err)
+}
+log.Printf("当前 Bucket ACL: %s", *getResult.ACL)
+}
+PHP
+<?php
+// 本示例展示如何设置存储空间的访问权限（ACL）
+// 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+require_once __DIR__ . '/vendor/autoload.php';
+use AlibabaCloud\Oss\V2 as Oss;
+$bucketName = 'example-bucket';
+$credentialsProvider = new Oss\Credentials\EnvironmentVariableCredentialsProvider();
+$cfg = Oss\Config::loadDefault();
+$cfg->setCredentialsProvider($credentialsProvider);
+$cfg->setRegion('<region-id>');
+$client = new Oss\Client($cfg);
+try {
+// 设置存储空间 ACL 为私有
+// 可选值: BucketACLType::PRIVATE, BucketACLType::PUBLIC_READ, BucketACLType::PUBLIC_READ_WRITE
+$putResult = $client->putBucketAcl(new Oss\Models\PutBucketAclRequest(
+bucket: $bucketName,
+acl: Oss\Models\BucketACLType::PRIVATE
+));
+printf("设置 Bucket ACL 成功，RequestId: %s\n", $putResult->requestId);
+// 获取存储空间 ACL
+$getResult = $client->getBucketAcl(new Oss\Models\GetBucketAclRequest(
+bucket: $bucketName
+));
+printf("当前 Bucket ACL: %s\n", $getResult->accessControlList->grant);
+} catch (Exception $e) {
+printf("操作失败: %s\n", $e->getMessage());
+}
+C#
+// 本示例展示如何设置存储空间的访问权限（ACL）
+// 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+using OSS = AlibabaCloud.OSS.V2;
+var bucketName = "example-bucket";
+var region = "<region-id>";
+var cfg = OSS.Configuration.LoadDefault();
+cfg.CredentialsProvider = new OSS.Credentials.EnvironmentVariableCredentialsProvider();
+cfg.Region = region;
+using var client = new OSS.Client(cfg);
+try
+{
+// 设置存储空间 ACL 为私有
+// 可选值: "private", "public-read", "public-read-write"
+var putResult = await client.PutBucketAclAsync(new OSS.Models.PutBucketAclRequest()
+{
+Bucket = bucketName,
+Acl = "private"
+});
+Console.WriteLine($"设置 Bucket ACL 成功，RequestId: {putResult.RequestId}");
+// 获取存储空间 ACL
+var getResult = await client.GetBucketAclAsync(new OSS.Models.GetBucketAclRequest()
+{
+Bucket = bucketName
+});
+Console.WriteLine($"当前 Bucket ACL: {getResult.AccessControlPolicy?.AccessControlList?.Grant}");
+}
+catch (Exception ex)
+{
+Console.WriteLine($"操作失败: {ex.Message}");
+}
+Node.js
+// 本示例展示如何设置存储空间的访问权限（ACL）
+// 使用前请配置环境变量 OSS_ACCESS_KEY_ID 和 OSS_ACCESS_KEY_SECRET
+const OSS = require('ali-oss');
+async function main() {
+const bucketName = 'example-bucket';
+const client = new OSS({
+region: 'oss-<region-id>',
+accessKeyId: process.env.OSS_ACCESS_KEY_ID,
+accessKeySecret: process.env.OSS_ACCESS_KEY_SECRET,
+authorizationV4: true,
+});
+try {
+// 设置存储空间 ACL 为私有
+// 可选值: 'private', 'public-read', 'public-read-write'
+await client.putBucketACL(bucketName, 'private');
+console.log('设置 Bucket ACL 成功');
+// 获取存储空间 ACL
+const result = await client.getBucketACL(bucketName);
+console.log(`当前 Bucket ACL: ${result.acl}`);
+} catch (err) {
+console.error('操作失败:', err.message);
+}
+}
+main();
+查询 Bucket ACL 变更记录
+当发现 Bucket 访问异常、数据意外公开、收到安全告警或进行定期审计时，可通过操作审计追踪 Bucket ACL 的修改记录，包括修改人员和修改时间。
+前往 操作审计控制台 ，在左侧菜单栏选择 事件 > 事件查询 。
+在页面上方选择要查询的 Bucket 所在地域，设置 服务名称 为 对象存储(Oss) 、 事件名称 为 PutBucketAcl ，系统将自动查询符合条件的 Bucket ACL 变更记录。
+在页面右侧关闭 归纳列表 选项，单击变更记录操作列的 查看详情 ，然后单击 配置时间线 ，查看 Bucket ACL 变更前后的记录值。
+常见问题
+CDN 回源 OSS 时，OSS 的 Bucket ACL 是否必须为公共读或者公共读写？
+无需设置为公共读权限。Bucket ACL 为私有时，可开启 CDN 回源私有 Bucket 功能。详情请参见 设置回源私有 Bucket 。
+相关文档
+对于程序自定义要求较高的场景，可直接发起 REST API 请求。需要注意的是，直接发起 REST API 请求需要手动编写代码计算签名。API 详情请参见 PutBucketAcl 。
+如需长期授予其他用户细粒度权限，例如对 Bucket 下指定前缀的文件进行只读或只写操作，可使用 Bucket Policy 或者 RAM Policy 。
+如需临时授予其他用户细粒度权限，例如列举某个 Bucket 下所有文件的权限，应使用 STS 临时授权的方式。更多信息，请参见 使用 STS 临时访问凭证访问 OSS 。
+上一篇：阻止公共访问 下一篇：Object ACL
+该文章对您有帮助吗？
+反馈
+为什么选择阿里云
+什么是云计算 全球基础设施 技术领先 稳定可靠 安全合规 分析师报告
+大模型
+大模型服务平台 千问大模型 模型市场
+产品和定价
+全部产品 免费试用 产品动态 产品定价 配置报价器 云上成本管理
+技术内容
+技术解决方案 帮助文档 开发者社区 天池大赛 阿里云认证
+权益
+免费试用 解决方案免费试用 高校计划 推荐返现计划
+服务
+基础服务 企业增值服务 迁云服务 官网公告 健康看板 信任中心
+关注阿里云
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+联系我们：4008013260
+法律声明 Cookies 政策 廉正举报 安全举报 联系我们 加入我们
+友情链接
+阿里巴巴集团 淘宝网 千问AI平台 千问办公 天猫 全球速卖通 阿里巴巴国际交易市场 1688 阿里妈妈 飞猪 阿里云计算 万网 高德 UC 友盟 优酷 钉钉 支付宝 达摩院 淘宝海外 阿里云盘
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： 浙B2-20080101 域名注册服务机构许可： 浙D3-20210002
+浙公网安备 33010602009975号

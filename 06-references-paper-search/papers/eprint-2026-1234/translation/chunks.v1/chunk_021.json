@@ -1,0 +1,98 @@
+{
+  "chunk_id": 21,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t52",
+      "type": "paragraph",
+      "text": "the strictly dominant strategy3. For this, first recall from standard",
+      "zh": "严格占优策略³。为此，首先回顾标准的"
+    },
+    {
+      "id": "p7_t53",
+      "type": "paragraph",
+      "text": "handling any changes to the distributions over repeated runs will",
+      "zh": "处理分布随多次运行发生的变化，"
+    },
+    {
+      "id": "p7_t54",
+      "type": "paragraph",
+      "text": "game-theory results, that it is sufficient to only show dominance w.r.t. any pure strategy profile—if early is dominant w.r.t. late, then require explicit updates to the mechanism’s penalty. In contrast,",
+      "zh": "博弈论结果：只需证明相对于任何纯策略组合的占优性即可——若 early 相对于 late 占优，则需要显式更新机制的惩罚项。相比之下，"
+    },
+    {
+      "id": "p7_t55",
+      "type": "paragraph",
+      "text": "the mechanism in the multi-leader setting can remain unchanged.",
+      "zh": "多领导者场景中的机制可以保持不变。"
+    },
+    {
+      "id": "p7_t56",
+      "type": "paragraph",
+      "text": "due to linearity of expectation, it is also dominant w.r.t. any mixing.",
+      "zh": "则由期望的线性性，它相对于任何混合策略也占优。"
+    },
+    {
+      "id": "p7_t57",
+      "type": "paragraph",
+      "text": "Advantage with knowledgeable leaders. So far, we model the",
+      "zh": "面对消息灵通的领导者的优势。到目前为止，我们把"
+    },
+    {
+      "id": "p7_t58",
+      "type": "paragraph",
+      "text": "world chosen by nature to be hidden from both the leader(s) and the mechanism. But what if the leader is more knowledgeable about the Δ” as follows: Consider a parametric family of distributions {𝜒Δ} indexed by Δ ∈R≥0. Here, each 𝜒Δ is a probability distribution over available MEV than the mechanism? In the extreme case, suppose",
+      "zh": "自然所选择的世界建模为对领导者和机制都不可见。但如果领导者比机制更了解可用的 MEV 呢？在极端情形下，假设我们如下定义「可检测 Δ」：考虑一个以 Δ ∈ R≥0 为参数的分布族 {𝜒Δ}，其中每个 𝜒Δ 是（定义在）"
+    },
+    {
+      "id": "p8_t3",
+      "type": "paragraph",
+      "text": "R≥0, such that when the leader chooses delay Δ, the mechanism",
+      "zh": "R≥0 上的一个概率分布，使得当领导者选择延迟 Δ 时，机制"
+    },
+    {
+      "id": "p8_t4",
+      "type": "paragraph",
+      "text": "that the leader knows not just the exact world, but also the realizations M(early) and M(late) before it make its decision. These are will observe some 𝑑∼𝜒Δ instead as a “detection” of Δ. Typically, still hidden from the mechanism as before. this will be a “noised” representation of Δ due to e.g., inherent",
+      "zh": "不仅知道精确的世界，还知道 M(early) 与 M(late) 的实现值。这些（对领导者而言）将在决策前已知，但对机制而言仍如之前一样不可见。将观察到某个 𝑑 ∼ 𝜒Δ，作为对 Δ 的一种「检测」。通常，由于网络延迟的内在随机性或其他外部因素，这将是 Δ 的一个「含噪」表示。"
+    },
+    {
+      "id": "p8_t5",
+      "type": "paragraph",
+      "text": "Observe that in the single-leader case, even with full detection, randomness in network latency or other external factors. the mechanism’s budget will need to depend on the maximum value The mechanism can now use this observation 𝑑to set its reward of M(late)−M(early) over all realizations instead of the expectation R. For instance, a natural approach is to use 𝑑to decide whether the eM(late) −eM(early). This is because the leader’s knowledge of the leader proposed early (i.e., Δ = 0) or not, and penalize appropriately.",
+      "zh": "机制现在可以利用这一观察 𝑑 来设定其奖励 R。例如，一种自然的方法是用 𝑑 来判断领导者是否早提议（即 Δ = 0），并施加相应的惩罚。可以观察到：在单领导者情形下，即使有完全检测，机制的预算也需要依赖于 M(late) − M(early) 在所有实现上的最大值，而不是期望值 eM(late) − eM(early)。这是因为领导者对世界的了解迫使机制必须满足逐点（即总是）响应性。"
+    },
+    {
+      "id": "p8_t6",
+      "type": "paragraph",
+      "text": "world forces a requirement on the mechanism to be point-wise Abstractly, this will be the mechanism’s “pull” to prevent a leader",
+      "zh": "抽象地说，这将是机制用来防止领导者"
+    },
+    {
+      "id": "p8_t7",
+      "type": "paragraph",
+      "text": "from simply choosing a larger Δ. Note that {𝜒Δ} will typically not",
+      "zh": "单纯选择更大 Δ 的「拉力」。注意 {𝜒Δ} 通常不会被设计者完全知晓。"
+    },
+    {
+      "id": "p8_t8",
+      "type": "paragraph",
+      "text": "(i.e., always) responsive. Note that this may result in a significantly",
+      "zh": "（即总是）响应。注意，这可能导致显著"
+    },
+    {
+      "id": "p8_t9",
+      "type": "paragraph",
+      "text": "larger budget requirement. In contrast, in the multi-leader setting, be known in full to the designer.",
+      "zh": "更高的预算要求。相比之下，在多领导者场景中，"
+    },
+    {
+      "id": "p8_t10",
+      "type": "paragraph",
+      "text": "the same mechanism from Theorem 3.7 with 0 budget will suffice. We keep the description of 𝜒Δ generic in the model here to allow",
+      "zh": "定理 3.7 中预算为 0 的同一个机制就足够了。我们在模型中对 𝜒Δ 的刻画保持一般化，以便"
+    }
+  ]
+}

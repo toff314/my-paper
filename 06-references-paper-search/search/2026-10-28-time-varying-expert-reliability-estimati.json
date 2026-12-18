@@ -1,0 +1,557 @@
+{
+  "query": "time varying expert reliability estimation routing",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7171485474",
+      "title": "Research on a Transformer Algorithm with Mixture-of-Experts for 3D Human Pose Estimation",
+      "authors": [
+        "Zhongzhuo Li"
+      ],
+      "abstract": "Monocular 3D Human Pose Estimation Technology has been widely applied in the field of intelligent rehabilitation devices. However, existing Transformer-based methods typically adopt a uniform parameter structure, making it difficult to effectively capture the significant pose feature differences among various action categories. This leads to suboptimal performance when handling complex or unseen actions. In recent years, the Mixture-of-Experts (MoE) architecture has achieved breakthrough progress in large-scale models, offering new insights for human pose estimation. Inspired by DeepSeekMoE, this paper proposes a novel 3D human pose estimation framework, PoseMoE Former, which significantly enhances the model’s generalization ability and modeling efficiency across different action categories by integrating both shared expert and routing expert mechanisms. Specifically, our model comprises three core modules: static and dynamic routing mechanisms that enable expert selection; shared expert and routing expert modules that capture general low-level features and category-specific features; and a loss system including the main task loss, dynamic loss, and load balancing loss, which alleviates issues of unbalanced expert utilization. Experiments on Human3.6M demonstrate that PoseMoE Former outperforms mainstream baseline methods, particularly excelling in complex action categories. Ablation studies further confirm the rationality of each module’s design, showing notable academic value and practical application potential.",
+      "venue": "Journal of Computer Science and Artificial Intelligence",
+      "publishedAt": "2026-07-28",
+      "url": "https://doi.org/10.54097/fp1ba208",
+      "pdfUrl": "https://jocsai.com/index.php/jcsai/article/download/201/199",
+      "citations": 0,
+      "score": 0.1706,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W363647265",
+      "title": "Travel Time Reliability and Quality Assessment of a Route Set through Route Aggregation",
+      "authors": [
+        "CA Boer"
+      ],
+      "abstract": "Conventional travel time reliability assessment focuses either on reliability on route level or the determination of the valuation of reliability in route choice. However, a connection between origin and destination usually consists of multiple routes, thereby providing the option to choose. This study assesses the reliability and quality of the aggregate of the route set of an OD-pair as having (an) alternative(s) can compensate for deterioration of a single route. Furthermore, it is unknown how the perception of reliability of the aggregate of available routes depends on the travel behavior of the user. An adapted Logsum is proposed as aggregation method and the perceived reliability is investigated for multiple scenarios. It is determined that the Logsum is an appropriate measure for aggregation, but should be used combined with the ratio between number of alternatives and dispersion. The perceived reliability analysis showed that informing travelers and variable departure times can significantly improve the user perceived travel time reliability.",
+      "venue": "Research Repository (Delft University of Technology)",
+      "publishedAt": "2014-06-16",
+      "url": "http://resolver.tudelft.nl/uuid:b8c5a1d8-3af2-457c-bbdc-6b82c78a55e8",
+      "pdfUrl": "http://resolver.tudelft.nl/uuid:b8c5a1d8-3af2-457c-bbdc-6b82c78a55e8",
+      "citations": 0,
+      "score": 0.1694,
+      "titleHits": [
+        "time",
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2621311084",
+      "title": "The impact of route guidance, departure time advice and alternative routes on door-to-door travel time reliability: Two data-driven assessment methods",
+      "authors": [
+        "C. de Boer",
+        "Maaike Snelder",
+        "Rob van Nes",
+        "Bart van Arem"
+      ],
+      "abstract": "Conventional travel time reliability assessment has evolved from road segments to the route level. However, a connection between origin and destination usually consists of multiple routes, thereby providing the option to choose. Having alternatives can compensate for the deterioration of a single route; therefore, this study assesses the reliability and quality of the aggregate of the route set of an origin-destination (OD) pair. This paper proposes two aggregation methods for analyzing the reliability of travel times on the OD level: 1) an adapted Logsum method and 2) a route choice model. The first method analyzes reliability from a network perspective and the second method is based on the reliability as perceived by a traveler choosing his route from the available alternatives. A case study using detailed data on actual travel times illustrates both methods and shows the impact of having variable departure times and the impact of information strategies on travel time reliability.",
+      "venue": "Journal of Intelligent Transportation Systems",
+      "publishedAt": "2017-06-01",
+      "url": "https://doi.org/10.1080/15472450.2017.1334204",
+      "pdfUrl": "https://www.tandfonline.com/doi/pdf/10.1080/15472450.2017.1334204?needAccess=true",
+      "citations": 8,
+      "score": 0.1583,
+      "titleHits": [
+        "time",
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213885417",
+      "title": "RACER: Role-Aligned Competence Estimation for Human-AI Routing",
+      "authors": [
+        "Joshua Strong",
+        "Emma Sun",
+        "Alexander Capstick",
+        "Pramit Saha",
+        "Cheng Ouyang",
+        "J. Alison Noble"
+      ],
+      "abstract": "Learning to defer asks a predictive system when to act autonomously and when to defer to a human expert. Population-adaptive deferral extends this problem to unseen experts using a small context set of expert behavior. Neural context encoders such as L2D-Pop can be query-dependent, but may learn routing shortcuts tied to absolute class coordinates. Identity-Free Deferral (IFD) removes such shortcuts through role-indexed classwise competence profiles, but its estimates are constant within each class and cannot capture instance-level expert specialization. We propose RACER---Role-Aligned Competence Estimation for Routing---a role-relative framework for estimating an unseen expert's competence from context. RACER estimates the posterior-predictive probability that the expert is correct on a query under each candidate class role, then combines these estimates with the model posterior to obtain the Bayes-relevant expert-correctness probability. Nonparametric and neural kernel-pooling estimators use candidate-role relations, shared aggregation, and symmetric summaries, excluding absolute class-identity channels. We prove coherent class-relabelling invariance, derive a Bayes-aligned deferral surrogate, and give a plug-in regret bound relating routing regret to classifier and competence-estimation error. On controlled synthetic benchmarks, including a PathMNIST histopathology context-scaling study with simulated experts, RACER benefits from additional context under hidden subtype dependence and gives the strongest aggregate performance on a separately sampled unseen-expert split in the CIFAR-100 synthetic experiments. On the radiologist and human--AI chest-radiography benchmarks (VinDr-CXR and CheXpert), the RACER family is competitive or best in budget-swept deferral, with calibration results varying across metrics and datasets.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.48550/arxiv.2609.21953",
+      "pdfUrl": "https://arxiv.org/pdf/2609.21953",
+      "citations": 0,
+      "score": 0.1503,
+      "titleHits": [
+        "estimation",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2623890172",
+      "title": "Empirical estimation of the variability of travel time",
+      "authors": [
+        "Charlotte Coupé",
+        "Hélène Le Maître",
+        "Benelli Sandra"
+      ],
+      "abstract": "This paper provides simple explanatory models for variability of road travel times with the aim to include reliability benefits in transport projects appraisal based on mean-dispersion models. It consists in an empirical investigation of the travel time distribution on urban roads in the metropolitan region of Paris, France. The analysis is based on accidents, major road works and detection loop data collected over a year on 23 urban highways. Explanatory models for several reliability indicators based on average travel time and road characteristics have been established and should allow to conduct rough estimations of reliability benefits of transport projects.",
+      "venue": "Transportation research procedia",
+      "publishedAt": "2017-01-01",
+      "url": "https://doi.org/10.1016/j.trpro.2017.05.225",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S2352146517305264/pdf",
+      "citations": 11,
+      "score": 0.1408,
+      "titleHits": [
+        "time",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4285594709",
+      "title": "A Novel Travel Time Estimation Model for Modeling a Green Time-Dependent Vehicle Routing Problem in Food Supply Chain",
+      "authors": [
+        "Ezzatollah Asgharizadeh",
+        "Sobhan Jooybar",
+        "Hannan Amoozad Mahdiraji",
+        "Jose Arturo Garza‐Reyes"
+      ],
+      "abstract": "In a green time-dependent vehicle routing optimisation problem, if the travel time is not well estimated, the values of the objective function (emissions) for different solutions will be obtained with less accuracy, which leads to wrong decision making. The purpose of this paper is to propose an accurate travel-time estimation model. The model was developed by considering the different multiple traffic modes through a continuous approach. Moreover, in this model, it was assumed that the route between two nodes was a combination of different segments (i.e., expressway, boulevard, main street, auxiliary street, alley, etc.), and the speed level varied along the route and depended on the segments of the route. Congestion is a key factor affecting the delivery time of food to customers. To assess the reliability of the model, data from the delivery and sales network of the oldest and biggest beverage manufacturer in Iran was used. A new congestion pattern was identified based on the analysis of 272 routes and several rules were described that proved the above assumption about congestion. The travel time estimated for 30 random vehicles with random departure times were compared with data from Google Maps through statistical analyses.",
+      "venue": "Sustainability",
+      "publishedAt": "2022-07-14",
+      "url": "https://doi.org/10.3390/su14148633",
+      "pdfUrl": "https://www.mdpi.com/2071-1050/14/14/8633/pdf?version=1657798905",
+      "citations": 11,
+      "score": 0.1364,
+      "titleHits": [
+        "time",
+        "estimation",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161956350",
+      "title": "LER-YOLO: Reliability-Aware Expert Routing for Misaligned RGB-Infrared UAV Detection",
+      "authors": [
+        "Liming Hou",
+        "Yueping Peng",
+        "Hexiang Hao",
+        "Ji Wang",
+        "Xuekai Zhang",
+        "Tang, Wei, 1976-",
+        "Zecong Ye",
+        "Xin Ying",
+        "Yubo He"
+      ],
+      "abstract": "Detecting small unmanned aerial vehicles from RGB-infrared remote-sensing pairs remains challenging due to tiny target scale, cluttered backgrounds, and spatial misalignment between heterogeneous sensors. Existing bimodal detectors often align or fuse features without assessing the reliability of local cross-sensor correspondence, allowing mismatch artifacts to propagate into the detection head. To address this issue, we propose LER-YOLO, a reliability-aware sparse mixture-of-experts framework for misaligned RGB-infrared UAV detection. LER-YOLO first introduces an Uncertainty-Aware Target Alignment module that resamples visible features toward the infrared reference and estimates a spatial reliability map. This reliability prior is then used by a Reliability-Guided Sparse MoE Fusion module to adaptively select k experts from RGB-dominant, infrared-dominant, and interactive fusion experts, enabling trustworthy cross-modal interaction while suppressing unreliable fusion. Experiments on the public MBU benchmark under a YOLOv5s-family protocol show that LER-YOLO achieves 89.7+/-0.2% AP50 over three independent seeds, with a best result of 89.9%. Extensive ablations, parameter-matched comparisons, synthetic-shift evaluations, and complexity analysis demonstrate that the gains mainly come from reliability-guided expert routing rather than increased model capacity.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-20",
+      "url": "https://doi.org/10.48550/arxiv.2605.20667",
+      "pdfUrl": "https://arxiv.org/pdf/2605.20667",
+      "citations": 0,
+      "score": 0.1013,
+      "titleHits": [
+        "expert",
+        "reliability",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3126411748",
+      "title": "Estimation of Link Reliability under Natural Disaster Environment",
+      "authors": [
+        "Mamoru Fujita",
+        "Hiroshi Wakabayashi"
+      ],
+      "abstract": "National resilience is an urgent necessity under disaster environment; however, this resilience can be achieved when a highly reliable highway network is built. In this paper, therefore, aiming at highly reliable highway network for long term horizon, a method for estimating the link reliability under disaster environment is proposed. A road network reliability analysis consists of two phases. The first phase is the calculation of node-to-node reliability analysis on the basis of a predefined set of link reliability developed by Wakabayashi and Iida (1992). Meanwhile, the second phase corresponds to the estimation of the link reliability. However, in this methodology, obtaining or estimating a set of link reliability as input data is difficult because few methods have been proposed to collect the necessary data. As a result, few studies were conducted to establish a method to estimate the link reliability. Furthermore, as each event has different characteristics such as earthquake, flood and land slide etc., thus different methods to estimate the link reliability should be required. In this work, first, the problems regarding link reliability estimation are discussed. Afterward, the effects and characteristics of each disaster are categorized and compared. A typical method for slope failure is, thereafter, explained, and a new method for flooding disaster is introduced. Lastly, the difficulty of link reliability estimation considering earthquakes is summarized and discussed, followed by a pilot study in which the Fuzzy set theory is applied.",
+      "venue": "Transportation research procedia",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.1016/j.trpro.2021.01.071",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S2352146521001125/pdf",
+      "citations": 4,
+      "score": 0.1001,
+      "titleHits": [
+        "reliability",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416720836",
+      "title": "Multi-expert fusion for state-of-health estimation of lithium-ion batteries",
+      "authors": [
+        "Qinyuan Fan",
+        "Guoquan He",
+        "Diwang Ruan",
+        "Clemens Gühmann"
+      ],
+      "abstract": "To achieve both high accuracy and interpretability in battery State-of-Health (SoH) estimation, this study proposes a dynamic time-varying multi-expert fusion network (MEFNet) framework. The framework consists of three specialized experts: a mechanism-based general expert that captures fundamental degradation patterns, an LSTM-based local expert for short-term dynamics, and a Transformer-based global expert for long-term dependencies. These experts are integrated through a novel linear dynamic weighting scheme that adapts to evolving battery health states. This fusion framework balances interpretability and accuracy while accounting for the scarcity of full lifecycle battery data, particularly addressing challenges stemming from limited real-world data collection conditions that typically only cover early-stage operations. The experimental validation demonstrates that the critical end-of-life threshold (SoH = 70% or 80%) typically occurs within the early (0-30%) to middle (30-60%) degradation stages. The proposed MEFNet achieves superior estimation accuracy using only 25% of the lifecycle data, outperforming models trained on complete datasets particularly during early and middle degradation stages.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2025-11-26",
+      "url": "https://doi.org/10.1038/s41598-025-26163-1",
+      "pdfUrl": "https://www.nature.com/articles/s41598-025-26163-1.pdf",
+      "citations": 4,
+      "score": 0.097,
+      "titleHits": [
+        "expert",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131741731",
+      "title": "Driver reliability estimation based on context- sensitive information",
+      "authors": [
+        "Myriam E. Vaca-Recalde"
+      ],
+      "abstract": "156 p.",
+      "venue": "Communities in ADDI (University of the Basque Country)",
+      "publishedAt": "2025-06-02",
+      "url": "http://hdl.handle.net/10810/78033",
+      "pdfUrl": "https://addi.ehu.eus/bitstream/10810/78033/1/TESIS%20MYRIAM%20ELIZABETH%20VACA%20RECALDE.pdf",
+      "citations": 0,
+      "score": 0.0942,
+      "titleHits": [
+        "reliability",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133844837",
+      "title": "Trade-offs in Ensembling, Merging and Routing Among Parameter-Efficient Experts",
+      "authors": [
+        "Sanae Lotfi",
+        "Lucas Caccia",
+        "Alessandro Sordoni",
+        "Jordan T. Ash",
+        "Miroslav Dudı́k"
+      ],
+      "abstract": "While large language models (LLMs) fine-tuned with lightweight adapters achieve strong performance across diverse tasks, their performance on individual tasks depends on the fine-tuning strategy. Fusing independently trained models with different strengths has shown promise for multi-task learning through three main strategies: ensembling, which combines outputs from independent models; merging, which fuses model weights via parameter averaging; and routing, which integrates models in an input-dependent fashion. However, many design decisions in these approaches remain understudied, and the relative benefits of more sophisticated ensembling, merging and routing techniques are not fully understood. We empirically evaluate their trade-offs, addressing two key questions: What are the advantages of going beyond uniform ensembling or merging? And does the flexibility of routing justify its complexity? Our findings indicate that non-uniform ensembling and merging improve performance, but routing offers even greater gains. To mitigate the computational cost of routing, we analyze expert selection techniques, showing that clustering and greedy subset selection can maintain reasonable performance with minimal overhead. These insights advance our understanding of model fusion for multi-task learning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-03",
+      "url": "https://doi.org/10.48550/arxiv.2603.03535",
+      "pdfUrl": "https://arxiv.org/pdf/2603.03535",
+      "citations": 0,
+      "score": 0.0941,
+      "titleHits": [
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2606662822",
+      "title": "EEPR-OLSR: an Energy Efficient and Path Reliability protocol for proactive MANET routing",
+      "authors": [
+        "Abdelkabir Sahnoun",
+        "Ahmed Habbani",
+        "Jamal El Abbadi"
+      ],
+      "abstract": "Routing in Mobile Ad-hoc Networks has received a lot of attention due to the challenges posed by the self-organizing nature of the network, the dynamic topology, and the unreliable wireless medium. One of the most critical issues for MANETs is how to increase network lifetime, since nodes are typically battery powered. In this paper we consider the proactive MANET protocol OLSR to improve the network lifetime, we propose a novel multiple metric routing scheme for MANET, based on energy efficient and path reliability metrics, integrating it to standard OLSR, named Energy Efficient and Path Reliability OLSR (EEPR-OLSR), in which we investigate cross layer parameters that effect the network lifetime and a prediction-based link availability estimation is introduced. Simulation results, by NS3 simulator, show that the proposed EEPR-OLSR provides significant performance gains in both the network lifetime and packet delivery ration (PDR), compared to the standard OLSR.",
+      "venue": "International Journal of Communication Networks and Information Security (IJCNIS)",
+      "publishedAt": "2022-04-17",
+      "url": "https://doi.org/10.17762/ijcnis.v9i1.2215",
+      "pdfUrl": "https://www.ijcnis.org/index.php/ijcnis/article/download/2215/837",
+      "citations": 5,
+      "score": 0.0845,
+      "titleHits": [
+        "reliability",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2145476317",
+      "title": "A Novel Delay- and Reliability- Aware Inter-Vehicle Routing Protocol",
+      "authors": [
+        "Kayhan Zrar Ghafoor",
+        "Kamalrulnizam Abu Bakar",
+        "Kevin Lee",
+        "Haidar AL-Hashimi"
+      ],
+      "abstract": "Intelligent transportation systems could improve transportation safety, driving assistance and traffic management system. Vehicular Ad hoc Network (VANET) is an emerging field of technology, embedding wireless communication networks into vehicles to achieve intelligent transportation systems. The development of such systems pose many unique challenges like designing routing protocols that not only forward packets with good end to end delay but also take into consideration the reliability and progress in data packets forwarding. In this article, we begin by presenting a review of recent unicast, geocast and broadcast routing protocols for message transmission. We then outline a novel Delay and Reliability aware Routing (DR 2 ) protocol that addresses these challenges (forwarding packets with low latency, high reliability and fast progress toward destination). Furthermore, our DR 2 protocol uses cross layer communication between MAC (Medium Access Control) and network layer. That is, the MAC layer observes the Signal to Noise (SNR), delay and velocity vector difference metrics for all paths of neighboring nodes, network layer then could select the best preferable path based on fuzzy inference system. We also used H∞ technique to optimize the membership functions and then tune it with rapid changing topology of VANET. To achieve a fair comparison with other routing protocols, we have implemented the proposed DR 2 protocol in Network Simulator 2 (NS 2). The preliminary results show that the proposed DR 2 protocol is able to improve end- to-end delay in sparse traffic conditions and packet delivery ratio in error prone urban vehicular scenarios.",
+      "venue": "Network Protocols and Algorithms",
+      "publishedAt": "2010-06-30",
+      "url": "https://doi.org/10.5296/npa.v2i2.427",
+      "pdfUrl": "https://www.macrothink.org/journal/index.php/npa/article/download/427/334",
+      "citations": 17,
+      "score": 0.0751,
+      "titleHits": [
+        "reliability",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401857088",
+      "title": "Interpretable Cascading Mixture-of-Experts for Urban Traffic Congestion Prediction",
+      "authors": [
+        "Wenzhao Jiang",
+        "Jindong Han",
+        "Hao Liu",
+        "Tao Tao",
+        "Naiqiang Tan",
+        "Hui Xiong"
+      ],
+      "abstract": "Rapid urbanization has significantly escalated traffic congestion, underscoring the need for advanced congestion prediction services to bolster intelligent transportation systems.As one of the world's largest ride-hailing platforms, DiDi places great emphasis on the accuracy of congestion prediction to enhance the effectiveness and reliability of their real-time services, such as travel time estimation and route planning.Despite numerous efforts have been made on congestion prediction, most of them fall short in handling heterogeneous and dynamic spatio-temporal dependencies (e.g., periodic and non-periodic congestions), particularly in the presence of noisy and incomplete traffic data.In this paper, we introduce a Congestion Prediction Mixture-of-Experts, CP-MoE, to address the above challenges.We first propose a sparsely-gated Mixture of Adaptive Graph Learners (MAGLs) with congestion-aware inductive biases to improve the model capacity for efficiently capturing complex spatio-temporal dependencies in varying traffic scenarios.Then, we devise two specialized experts to help identify stable trends and periodic patterns within the traffic data, respectively.By cascading these experts with MAGLs, CP-MoE delivers congestion predictions in a more robust and interpretable manner.Furthermore, an ordinal regression strategy is adopted to facilitate effective * Corresponding author.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2024-08-24",
+      "url": "https://doi.org/10.1145/3637528.3671507",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671507",
+      "citations": 23,
+      "score": 0.0714,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2039777448",
+      "title": "FRAMEWORK OF RELIABILITY ESTIMATION FOR MANUFACTURING PROCESSES",
+      "authors": [
+        "Tatjana Karaulova",
+        "Marina Kostina",
+        "Jevgeni Sahno"
+      ],
+      "abstract": "Reliability of production processes is a key issue to ensuring a stable system operation, increasing a product quality, and reducing production losses. In this paper we proposed a tool for the analysis of faults in a process and the definition of the most effective way for their elimination. In the centre of the offered framework is FMEA - a reliability analysis type, the most widely used in enterprises. In the paper it is proposed to extend the FMEA by introducing a classification of faults and an estimation of expert opinions for the FMEA parameters. By using the Pareto analysis, it is possible to extract from the FMEA the most critical process failures. To analyse these faults through the Bayesian Belief Network is the most effective way to address them. The Bayesian network structure duplicates the faults classifier structure, therefore this method fits well for this analysis. BBN enables to calculate the probabilities for each fault group based on the error of the manufacturing processes probability. For a more complete analysis of a process we used a structural and dynamic analysis for revealing the bottlenecks of the process, as well as the Fault Tree Analysis and Reliability Block Diagram, which may be built on the base of a structural model of a process and gives the reliability of the system on the whole. On the base of the FMEA data it is possible to calculate an optimal plan of the equipment maintenance for a current process. The framework for the analysis of the production process enables companies of machinery manufacturing enterprises to analyse processes as a whole as well as its parts for efficient forecast of the production process improvement.DOI: http://dx.doi.org/10.5755/j01.mech.18.6.3168",
+      "venue": "Mechanika",
+      "publishedAt": "2013-01-04",
+      "url": "https://doi.org/10.5755/j01.mech.18.6.3168",
+      "pdfUrl": "https://mechanika.ktu.lt/index.php/Mech/article/download/3168/2235",
+      "citations": 14,
+      "score": 0.0684,
+      "titleHits": [
+        "reliability",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7118976982",
+      "title": "MixTTE: Multi-Level Mixture-of-Experts for Scalable and Adaptive Travel Time Estimation",
+      "authors": [
+        "Wenzhao Jiang",
+        "Jindong Han",
+        "Ruiqian Han",
+        "Hao Liu"
+      ],
+      "abstract": "Accurate Travel Time Estimation (TTE) is critical for ride-hailing platforms, where errors directly impact user experience and operational efficiency. While existing production systems excel at holistic route-level dependency modeling, they struggle to capture city-scale traffic dynamics and long-tail scenarios, leading to unreliable predictions in large urban networks. In this paper, we propose \\model, a scalable and adaptive framework that synergistically integrates link-level modeling with industrial route-level TTE systems. Specifically, we propose a spatio-temporal external attention module to capture global traffic dynamic dependencies across million-scale road networks efficiently. Moreover, we construct a stabilized graph mixture-of-experts network to handle heterogeneous traffic patterns while maintaining inference efficiency. Furthermore, an asynchronous incremental learning strategy is tailored to enable real-time and stable adaptation to dynamic traffic distribution shifts. Experiments on real-world datasets validate MixTTE significantly reduces prediction errors compared to seven baselines. MixTTE has been deployed in DiDi, substantially improving the accuracy and stability of the TTE service.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2026-04-20",
+      "url": "https://doi.org/10.1145/3770854.3783940",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0622,
+      "titleHits": [
+        "time",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2873517412",
+      "title": "Reliability informed routing for Autonomous Sailing Craft",
+      "authors": [
+        "Thomas Dickson",
+        "James I.R. Blake",
+        "David Sear"
+      ],
+      "abstract": "This paper introduces a novel method for modelling the influence of likely autonomous sailing craft failure conditions into the route planning algorithm. The accuracy of the original route planning algorithm is quantified using numerical error estimation techniques. It was found that over the course of a Trans Atlantic voyage a grid size of 36 km produced an error of +/- 2 hours over the course of a $36.5$ day voyage. The implementation of the failure model within the routing algorithm is verified using a control weather scenario. This verification is shown to be significant with respect to the method's numerical error. Future work will involve gathering evidence on failure criteria in order to update the failure model.",
+      "venue": "EasyChair preprint",
+      "publishedAt": "2018-07-06",
+      "url": "https://doi.org/10.29007/9l5k",
+      "pdfUrl": "https://easychair.org/publications/preprint_open/VZDV",
+      "citations": 1,
+      "score": 0.06,
+      "titleHits": [
+        "reliability",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412009047",
+      "title": "Time-Varying Reliability Analysis of Integrated Power System Based on Dynamic Bayesian Network",
+      "authors": [
+        "Jiacheng Wei",
+        "Tong Chen",
+        "Haolin Wen",
+        "Haobang Liu"
+      ],
+      "abstract": "In response to the limitations of traditional static reliability analysis methods in characterizing the reliability changes of the Integrated Power System, this paper proposes a time-varying reliability analysis framework based on a Dynamic Bayesian Network. By embedding a multi-physics coupled degradation model into the conditional probability nodes of the Dynamic Bayesian Network, a joint stochastic differential equation for the degradation process was constructed, and the dynamic correlation between continuous degradation and discrete fault events throughout the entire life cycle was achieved. A modified method for modeling continuous degradation systems was proposed, which effectively solves the numerical stability problem of modeling complex degradation systems. Finally, the applicability and correctness of the model were verified through numerical examples, and the results showed that the analysis framework can be effectively applied to time-varying reliability assessment and dynamic health management of complex equipment systems such as the Integrated Power System.",
+      "venue": "Systems",
+      "publishedAt": "2025-07-02",
+      "url": "https://doi.org/10.3390/systems13070541",
+      "pdfUrl": "https://www.mdpi.com/2079-8954/13/7/541/pdf?version=1751525121",
+      "citations": 1,
+      "score": 0.0551,
+      "titleHits": [
+        "time",
+        "varying",
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2024617974",
+      "title": "Reliability of an expert-based runoff and erosion model: Application of STREAM to different environments",
+      "authors": [
+        "Olivier Evrard",
+        "Olivier Cerdan",
+        "Bas van Wesemael",
+        "Mehdi Chauvet",
+        "Yves Le Bissonnais",
+        "Damien Raclot",
+        "Karel Vandaele",
+        "Patrick Andrieux",
+        "Charles Louis Bielders"
+      ],
+      "abstract": "",
+      "venue": "CATENA",
+      "publishedAt": "2009-04-29",
+      "url": "https://doi.org/10.1016/j.catena.2009.03.009",
+      "pdfUrl": "",
+      "citations": 40,
+      "score": 0.0508,
+      "titleHits": [
+        "expert",
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215093814",
+      "title": "Caption-Mediated Perceived-Safety Estimation for Pedestrian Routing",
+      "authors": [
+        "Simon Parkinson",
+        "Paloma Liu",
+        "Wei Zheng",
+        "Mohammadreza Sheikhfathollahi"
+      ],
+      "abstract": "This paper presents an explainable approach to pedestrian routing, in which perceived safety is estimated from street-level imagery through an explicit natural-language intermediate representation. A vision--language model caption is generated and stored before any scoring is undertaken, and the perceived-risk class is derived entirely from structured features of that stored text, so that every segment score remains inspectable by the user. Nine captioning conditions across five model families are benchmarked against a direct Contrastive Language--Image Pre-training (CLIP) image-embedding baseline under an identical downstream pipeline, and the caption-mediated representation is found to reach parity with the image embedding rather than to trail it. The approach was deployed over 654,115 images covering 36 electoral wards in two locations in Northern England (Manchester and Huddersfield). Independent field validation against 3,669 locally collected ratings of 494 images across 70 participant sessions established agreement that is statistically significant but modest, at $r=0.262$, against a measured noise ceiling of 0.737 imposed by disagreement between raters. A single-use confirmatory test then found that a pipeline 44\\% stronger on the supervised benchmark did not produce measurable improvement in the field ($r=0.250$, $p=0.84$), so the benchmark gains did not predict the deployment gains in this case. Routing behaviour varies systematically with journey length. There is negligible change below 1\\,km, reaching a median increase of 12.78\\% in low-risk route length for a median detour of 2.73\\% on journeys of 3 to 6 km.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-29",
+      "url": "https://doi.org/10.48550/arxiv.2609.38479",
+      "pdfUrl": "https://arxiv.org/pdf/2609.38479",
+      "citations": 0,
+      "score": 0.0439,
+      "titleHits": [
+        "estimation",
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401283857",
+      "title": "A method of time-varying demand distribution estimation for high-speed railway networks with user equilibrium model",
+      "authors": [
+        "Tangjian Wei",
+        "Richard P. Batley",
+        "Ronghui Liu",
+        "Guangming Xu",
+        "Yili Tang"
+      ],
+      "abstract": "",
+      "venue": "Transportation Research Part E Logistics and Transportation Review",
+      "publishedAt": "2024-08-03",
+      "url": "https://doi.org/10.1016/j.tre.2024.103679",
+      "pdfUrl": "",
+      "citations": 8,
+      "score": 0.0426,
+      "titleHits": [
+        "time",
+        "varying",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2995697725",
+      "title": "A time-varying parameter estimation approach using split-sample calibration based on dynamic programming",
+      "authors": [
+        "Xiao‐Jing Zhang",
+        "Pan Liu"
+      ],
+      "abstract": "Abstract. Although the parameters of hydrological models are usually regarded as constant, temporal variations can occur in a changing environment. Thus, effectively estimating time-varying parameters becomes a significant challenge. Following a survey of existing estimation methodologies, this paper describes a new method that combines (1) the basic concept of split-sample calibration (SSC), whereby parameters are assumed to be stable for one sub-period, and (2) the parameter continuity assumption, i.e., the differences between parameters in consecutive time steps are small. Dynamic programming is then used to determine the optimal parameter trajectory by considering two objective functions: maximization of simulation accuracy and maximization of parameter continuity. The efficiency of the proposed method is evaluated by two synthetic experiments, one with a simple two-parameter monthly model and the second using a more complex 15-parameter daily model. The results show that the proposed method is superior to SSC alone, and outperforms the ensemble Kalman filter if the proper sub-period length is used. An application to the Wuding River basin indicates that the soil water capacity parameter varies before and after 1972, which can be interpreted according to land use and land cover changes. Further application to the Xun River basin shows that parameters are generally stationary on an annual scale, but exhibit significant changes over seasonal scales. These results demonstrate that the proposed method is an effective tool for identifying time-varying parameters in a changing environment.",
+      "venue": "Hydrology and earth system sciences",
+      "publishedAt": "2021-02-18",
+      "url": "https://doi.org/10.5194/hess-25-711-2021",
+      "pdfUrl": "https://hess.copernicus.org/articles/25/711/2021/hess-25-711-2021.pdf",
+      "citations": 31,
+      "score": 0.0328,
+      "titleHits": [
+        "time",
+        "varying",
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4293415086",
+      "title": "Traffic Demand Estimations Considering Route Trajectory Reconstruction in Congested Networks",
+      "authors": [
+        "Wenyun Tang",
+        "Jiahui Chen",
+        "Chao Ming Sun",
+        "Wang Hanbing",
+        "Gen Li"
+      ],
+      "abstract": "Traffic parameter characteristics in congested road networks are explored based on traffic flow theory, and observed variables are transformed to a uniform format. The Gaussian mixture model is used to reconstruct route trajectories based on data regarding travel routes containing only the origin and destination information. Using a bi-level optimization framework, a Bayesian traffic demand estimation model was built using route trajectory reconstruction in congested networks. Numerical examples demonstrate that traffic demand estimation errors, without considering a congested network, are within ±12; whereas estimation demands considering traffic congestion are close to the real values. Using the Gaussian mixture model’s technology of trajectory reconstruction, the mean of the traffic demand root mean square error can be stabilized to approximately 1.3. Traffic demand estimation accuracy decreases with an increase in observed data usage, and the designed iterative algorithm can predict convergence with 0.06 accuracy. The evolution rules of urban traffic demands and road flows in congested networks are uncovered, and a theoretical basis for alleviating urban traffic congestion is provided to determine traffic management and control strategies.",
+      "venue": "Algorithms",
+      "publishedAt": "2022-08-28",
+      "url": "https://doi.org/10.3390/a15090307",
+      "pdfUrl": "https://www.mdpi.com/1999-4893/15/9/307/pdf?version=1663729113",
+      "citations": 5,
+      "score": 0.0292,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171726093",
+      "title": "Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA",
+      "authors": [
+        "Tom Saliencro",
+        "Rohan Desai",
+        "Priya Nair",
+        "Maya Lindqvist",
+        "Daniel Whitmore"
+      ],
+      "abstract": "Mixture-of-Experts (MoE) variants of Low-Rank Adaptation (LoRA) route every token to a fixed number of experts $k$. Tokens differ in how uncertain the model is about them, so a single k over-spends on easy tokens and under-serves hard ones. We observe that the router's output distribution is already a per-token uncertainty signal: peaked mass indicates confidence, while a flat distribution indicates ambiguity. We introduce CARE (Confidence-Adaptive Routing of Experts), which admits experts in a nucleus fashion. Experts are activated in decreasing router weight until their cumulative mass reaches a threshold, with a small extension when the admitted experts disagree. A budget thermostat calibrates the threshold so that the average number of active experts matches any target. CARE is a drop-in, single-forward-pass rule with no extra parameters. Across eight commonsense benchmarks on LLaMA-3.1-8B and Qwen2.5-7B, as well as math, code, and knowledge tasks, CARE improves over fixed top-k MoE-LoRA at matched compute and matches the fixed-k=4 baseline while activating fewer experts. The same confidence and disagreement signals also improve out-of-distribution detection over MSP, entropy, and multi-pass proxies. We support the design with nucleus fidelity, budget optimality, and an epistemic reading of disagreement, and we release code.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-28",
+      "url": "https://doi.org/10.48550/arxiv.2607.26052",
+      "pdfUrl": "https://arxiv.org/pdf/2607.26052",
+      "citations": 0,
+      "score": 0.0247,
+      "titleHits": [
+        "routing"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220412174",
+      "title": "Do ResNets Route? Sparse Interaction Experts in Residual Networks",
+      "authors": [
+        "Liang Yan",
+        "Siying Chen",
+        "Kaijie Chen",
+        "Bo Li",
+        "Jinghao Zhang",
+        "Mu Miao"
+      ],
+      "abstract": "Residual networks execute every block for every input, yet their functional contributions need not be input independent. We formulate a trained ResNet as a set function over binary residual-branch masks and apply Möbius inversion to decompose its output exactly into individual residual corrections and higher-order interactions. For smooth residual stacks, we show that each fixed $k$-way interaction scales as $\\mathcal{O}(λ^k)$ under residual scaling. Exhaustive analysis of ImageNet-pretrained ResNet-18 and ResNet-34 reveals that interaction mass peaks at orders five and ten, respectively, rather than at low orders. Reducing the residual scale shifts both spectra toward lower orders, but also changes model predictions. The interaction coefficients are concentrated in magnitude but not hard sparse, and prediction-preserving sparsity weakens with depth. Crucially, the dominant interactions vary across inputs and predicted classes around a shared global core, while their overall complexity changes little with sample difficulty. These results show that dense ResNets implement an implicit form of soft routing: every block is executed, but different inputs rely on different residual interaction experts. Routing can therefore emerge at the level of functional contribution without an explicit router or sparse execution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.48550/arxiv.2610.02907",
+      "pdfUrl": "https://arxiv.org/pdf/2610.02907",
+      "citations": 0,
+      "score": 0.0228,
+      "titleHits": []
+    }
+  ]
+}

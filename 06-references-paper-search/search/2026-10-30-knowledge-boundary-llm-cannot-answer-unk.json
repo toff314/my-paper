@@ -1,0 +1,472 @@
+{
+  "query": "knowledge boundary LLM cannot answer unknown",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4405562082",
+      "title": "Knowledge Boundary of Large Language Models: A Survey",
+      "authors": [
+        "Moxin Li",
+        "Zhao, Yong",
+        "Wenxuan Zhang",
+        "Shuaiyi Li",
+        "Wenya Xie",
+        "See-Kiong Ng",
+        "Tat‐Seng Chua",
+        "Yang Deng"
+      ],
+      "abstract": "Although large language models (LLMs) store vast amount of knowledge in their parameters, they still have limitations in the memorization and utilization of certain knowledge, leading to undesired behaviors such as generating untruthful and inaccurate responses. This highlights the critical need to understand the knowledge boundary of LLMs, a concept that remains inadequately defined in existing research. In this survey, we propose a comprehensive definition of the LLM knowledge boundary and introduce a formalized taxonomy categorizing knowledge into four distinct types. Using this foundation, we systematically review the field through three key lenses: the motivation for studying LLM knowledge boundaries, methods for identifying these boundaries, and strategies for mitigating the challenges they present. Finally, we discuss open challenges and potential research directions in this area. We aim for this survey to offer the community a comprehensive overview, facilitate access to key issues, and inspire further advancements in LLM knowledge research.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-17",
+      "url": "https://doi.org/10.48550/arxiv.2412.12472",
+      "pdfUrl": "https://arxiv.org/pdf/2412.12472",
+      "citations": 2,
+      "score": 0.1728,
+      "titleHits": [
+        "knowledge",
+        "boundary"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7156841883",
+      "title": "KARL: Mitigating Hallucinations in LLMs via Knowledge-Boundary-Aware Reinforcement Learning",
+      "authors": [
+        "Cheng Gao",
+        "Cheng Huang",
+        "Kangyang Luo",
+        "Ziqing Qiao",
+        "Shuzheng Si",
+        "Huimin Chen",
+        "Chaojun Xiao",
+        "Maosong Sun"
+      ],
+      "abstract": "Enabling large language models (LLMs) to appropriately abstain from answering questions beyond their knowledge is crucial for mitigating hallucinations. While existing reinforcement learning methods foster autonomous abstention, they often compromise answer accuracy because their static reward mechanisms, agnostic to models' knowledge boundaries, drive models toward excessive caution. In this work, we propose KARL, a novel framework that continuously aligns an LLM's abstention behavior with its evolving knowledge boundary. KARL introduces two core innovations: a Knowledge-Boundary-Aware Reward that performs online knowledge boundary estimation using within-group response statistics, dynamically rewarding correct answers or guided abstention; and a Two-Stage RL Training Strategy that first explores the knowledge boundary and bypasses the \"abstention trap\", and subsequently converts incorrect answers beyond the knowledge boundary into abstentions without sacrificing accuracy. Extensive experiments on multiple benchmarks demonstrate that KARL achieves a superior accuracy-hallucination trade-off, effectively suppressing hallucinations while maintaining high accuracy across both in-distribution and out-of-distribution scenarios.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-03",
+      "url": "https://doi.org/10.48550/arxiv.2604.22779",
+      "pdfUrl": "https://arxiv.org/pdf/2604.22779",
+      "citations": 0,
+      "score": 0.1324,
+      "titleHits": [
+        "knowledge",
+        "boundary"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203462195",
+      "title": "Toward a Gricean Retreat: Probing LLMs for Knowledge Boundaries and Referent Specificity",
+      "authors": [
+        "Dananjay Srinivas",
+        "Saksham Khatwani",
+        "María Leonor Pacheco"
+      ],
+      "abstract": "When asked about entities outside their knowledge boundary, LLMs routinely fabricate plausible-sounding details rather than backing off to safer, more general claims. We frame this failure through a Gricean lens: a cooperative speaker who is uncertain about a referent retreats up the specificity hierarchy, trading informativeness for truthfulness. We ask whether LLMs have the ingredients to perform this retreat. Using a T-REx-based benchmark that varies entity familiarity and referent specificity, we probe models to answer two questions: (i) do their activations encode whether a referent falls inside the knowledge boundary, and (ii) do they anticipate the specificity of the referent they are about to generate? We find that the answer to both is yes, but the two signals are not reconciled in generation. Models overwhelmingly prefer specific referents even when the entity is unknown to them, and do so even when offered correct generic alternatives. The substrate for a Gricean retreat is present, but the policy that would act on it is not. We position our findings as a first step toward Gricean alignment, training or steering objectives that couple knowledge-boundary awareness to referent-specificity during generation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-13",
+      "url": "https://doi.org/10.48550/arxiv.2608.13484",
+      "pdfUrl": "https://arxiv.org/pdf/2608.13484",
+      "citations": 0,
+      "score": 0.1127,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393300178",
+      "title": "Rejection Improves Reliability: Training LLMs to Refuse Unknown Questions Using RL from Knowledge Feedback",
+      "authors": [
+        "Hongshen Xu",
+        "Zichen Zhu",
+        "S. B. Zhang",
+        "Da Ma",
+        "Shuai Fan",
+        "Lu Chen",
+        "Kai Bei Yu"
+      ],
+      "abstract": "Large Language Models (LLMs) often generate erroneous outputs, known as hallucinations, due to their limitations in discerning questions beyond their knowledge scope. While addressing hallucination has been a focal point in research, previous efforts primarily concentrate on enhancing correctness without giving due consideration to the significance of rejection mechanisms. In this paper, we conduct a comprehensive examination of the role of rejection, introducing the notion of model reliability along with corresponding metrics. These metrics measure the model's ability to provide accurate responses while adeptly rejecting questions exceeding its knowledge boundaries, thereby minimizing hallucinations. To improve the inherent reliability of LLMs, we present a novel alignment framework called Reinforcement Learning from Knowledge Feedback (RLKF). RLKF leverages knowledge feedback to dynamically determine the model's knowledge boundary and trains a reliable reward model to encourage the refusal of out-of-knowledge questions. Experimental results on mathematical questions affirm the substantial efficacy of RLKF in significantly enhancing LLM reliability.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-03-27",
+      "url": "https://doi.org/10.48550/arxiv.2403.18349",
+      "pdfUrl": "https://arxiv.org/pdf/2403.18349",
+      "citations": 2,
+      "score": 0.1092,
+      "titleHits": [
+        "knowledge",
+        "unknown"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204467290",
+      "title": "The \"Curse of Knowledge\" in LLM Query Simulation: Concept Provenance for Tracing Answer-Side Intrusion",
+      "authors": [
+        "Chenglong Ma",
+        "Xinye Wanyan",
+        "Danula Hettiachchi",
+        "Ziqi Xu",
+        "Jeffrey Chan"
+      ],
+      "abstract": "LLM-generated search queries are widely used to augment IR evaluation, yet they may contain concepts that presuppose answer-side document knowledge, violating the information-access boundary of pre-search users. Existing validation metrics, including overlap, diversity, and effectiveness, cannot distinguish rare human-tail variation from candidate answer-side intrusion. We introduce concept provenance, a framework that assigns query concepts to backstory-supported, human-central, human-tail, and candidate answer-side zones, operationalizing a boundary that retrieval metrics alone cannot detect. Applying concept provenance to 77,004 queries across 100 UQV100 topics, 8 LLMs, and 5 prompt conditions with two extraction pipelines, we obtain a cross-pipeline token-HCIR Spearman rho of 1.0 over five condition means. Candidate answer-side concepts constitute 7.40 percent of non-generic concepts and appear in 97 of 100 topics, with topic explaining approximately 67 percent of variance. Human validation yields 68.2 percent relaxed precision, revealing two mechanisms: knowledge intrusion at 45.5 percent and deployment intrusion at 45.0 percent. Diagnostic probes show disproportionate localized retrieval effects, with deletion effect size d = -0.47 compared with d = -0.34 for random deletion, but these concepts explain less than 2 percent of aggregate evaluation variance. Concept provenance therefore serves as a boundary-compliance diagnostic rather than an evaluation-shift predictor. Under the tested conditions, no prompt condition eliminates intrusion; post-generation concept-provenance selection achieves 99 percent elimination.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-26",
+      "url": "https://doi.org/10.48550/arxiv.2608.25245",
+      "pdfUrl": "https://arxiv.org/pdf/2608.25245",
+      "citations": 0,
+      "score": 0.1059,
+      "titleHits": [
+        "knowledge",
+        "llm",
+        "answer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412945142",
+      "title": "Towards Fully Exploiting LLM Internal States to Enhance Knowledge Boundary Perception",
+      "authors": [
+        "Shiyu Ni",
+        "Keping Bi",
+        "Jiafeng Guo",
+        "Lulu Yu",
+        "Baolong Bi",
+        "Xueqi Cheng"
+      ],
+      "abstract": "Large language models (LLMs) exhibit impressive performance across diverse tasks but often struggle to accurately gauge their knowledge boundaries, leading to confident yet incorrect responses.This paper explores leveraging LLMs' internal states to enhance their perception of knowledge boundaries from efficiency and risk perspectives.We investigate whether LLMs can estimate their confidence using internal states before response generation, potentially saving computational resources.Our experiments on datasets like Natural Questions, HotpotQA, and MMLU reveal that LLMs demonstrate significant pre-generation perception, which is further refined post-generation, with perception gaps remaining stable across varying conditions.To mitigate risks in critical domains, we introduce Consistency-based Confidence Calibration (C 3 ), which assesses confidence consistency through question reformulation.C 3 significantly improves LLMs' ability to recognize their knowledge gaps, enhancing the unknown perception rate by 5.6% on NQ and 4.9% on HotpotQA.Our findings suggest that pre-generation confidence estimation can optimize efficiency, while C 3 effectively controls output risks, advancing the reliability of LLMs in practical applications 1 .",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1184",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.1184.pdf",
+      "citations": 4,
+      "score": 0.0818,
+      "titleHits": [
+        "knowledge",
+        "boundary",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391800466",
+      "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+      "authors": [
+        "Akbir Khan",
+        "Hughes, John",
+        "Dan Valentine",
+        "Laura Ruis",
+        "Kshitij Sachan",
+        "Ansh Radhakrishnan",
+        "Edward Grefenstette",
+        "Samuel R. Bowman",
+        "Tim Rocktäschel",
+        "Ethan Perez"
+      ],
+      "abstract": "Common methods for aligning large language models (LLMs) with desired behaviour heavily rely on human-labelled data. However, as models grow increasingly sophisticated, they will surpass human expertise, and the role of human evaluation will evolve into non-experts overseeing experts. In anticipation of this, we ask: can weaker models assess the correctness of stronger models? We investigate this question in an analogous setting, where stronger models (experts) possess the necessary information to answer questions and weaker models (non-experts) lack this information. The method we evaluate is debate, where two LLM experts each argue for a different answer, and a non-expert selects the answer. We find that debate consistently helps both non-expert models and humans answer questions, achieving 76% and 88% accuracy respectively (naive baselines obtain 48% and 60%). Furthermore, optimising expert debaters for persuasiveness in an unsupervised manner improves non-expert ability to identify the truth in debates. Our results provide encouraging empirical evidence for the viability of aligning models with debate in the absence of ground truth.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-09",
+      "url": "https://doi.org/10.48550/arxiv.2402.06782",
+      "pdfUrl": "https://arxiv.org/pdf/2402.06782",
+      "citations": 13,
+      "score": 0.0775,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7134913148",
+      "title": "Thinking to Recall: How Reasoning Unlocks Parametric Knowledge in LLMs",
+      "authors": [
+        "Zorik Gekhman",
+        "Roee Aharoni",
+        "Eran Oded Ofek",
+        "Mor Geva",
+        "Roi Reichart",
+        "Jonathan Herzig"
+      ],
+      "abstract": "While reasoning in LLMs plays a natural role in math, code generation, and multi-hop factual questions, its effect on simple, single-hop factual questions remains unclear. Such questions do not require step-by-step logical decomposition, making the utility of reasoning highly counterintuitive. Nevertheless, we find that enabling reasoning substantially expands the capability boundary of the model's parametric knowledge recall, unlocking correct answers that are otherwise effectively unreachable. Why does reasoning aid parametric knowledge recall when there are no complex reasoning steps to be done? To answer this, we design a series of hypothesis-driven controlled experiments, and identify two key driving mechanisms: (1) a computational buffer effect, where the model uses the generated reasoning tokens to perform latent computation independent of their semantic content; and (2) factual priming, where generating topically related facts acts as a semantic bridge that facilitates correct answer retrieval. Importantly, this latter generative self-retrieval mechanism carries inherent risks: we demonstrate that hallucinating intermediate facts during reasoning increases the likelihood of hallucinations in the final answer. Finally, we show that our insights can be harnessed to directly improve model accuracy by prioritizing reasoning trajectories that contain hallucination-free factual statements.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-10",
+      "url": "https://doi.org/10.48550/arxiv.2603.09906",
+      "pdfUrl": "https://arxiv.org/pdf/2603.09906",
+      "citations": 0,
+      "score": 0.0695,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140108883",
+      "title": "Knowledge Extraction on Semi-Structured Content: Does It Remain Relevant for Question Answering in the Era of LLMs?",
+      "authors": [
+        "Kai Sun",
+        "Yin Huang",
+        "Srishti Mehra",
+        "Mohammad Kachuee",
+        "Xilun Chen",
+        "Ren-jie Tao",
+        "Zhaojiang Lin",
+        "Andrea Jessee",
+        "Nirav Shah",
+        "Alex L Betty",
+        "Yue Liu",
+        "Anuj Kumar",
+        "Wen-tau Yih",
+        "Xin Luna Dong"
+      ],
+      "abstract": "The advent of Large Language Models (LLMs) has significantly advanced web-based Question Answering (QA) systems over semi-structured content, raising questions about the continued utility of knowledge extraction for question answering.This paper investigates the value of triple extraction in this new paradigm by extending an existing benchmark with knowledge extraction annotations and evaluating commercial and open-source LLMs of varying sizes.Our results show that web-scale knowledge extraction remains a challenging task for LLMs.Despite achieving high QA accuracy, LLMs can still benefit from knowledge extraction, through augmentation with extracted triples and multi-task learning.These findings provide insights into the evolving role of knowledge triple extraction in web-based QA and highlight strategies for maximizing LLM effectiveness across different model sizes and resource settings.",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.eacl-long.91",
+      "pdfUrl": "https://aclanthology.org/2026.eacl-long.91.pdf",
+      "citations": 1,
+      "score": 0.0675,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415796596",
+      "title": "Perception of Knowledge Boundary for Large Language Models through Semi-open-ended Question Answering",
+      "authors": [
+        "Zhihua Wen",
+        "Zhiliang Tian",
+        "Zexin Jian",
+        "Zhen Huang",
+        "Pei Ke",
+        "Yifu Gao",
+        "Minlie Huang",
+        "Dongsheng Li"
+      ],
+      "abstract": "Large Language Models (LLMs) are widely used for knowledge-seeking yet suffer from hallucinations. The knowledge boundary (KB) of an LLM limits its factual understanding, beyond which it may begin to hallucinate. Investigating the perception of LLMs' KB is crucial for detecting hallucinations and LLMs' reliable generation. Current studies perceive LLMs' KB on questions with a concrete answer (close-ended questions) while paying limited attention to semi-open-ended questions (SoeQ) that correspond to many potential answers. Some researchers achieve it by judging whether the question is answerable or not. However, this paradigm is unsuitable for SoeQ, which are usually partially answerable, containing both answerable and ambiguous (unanswerable) answers. Ambiguous answers are essential for knowledge-seeking, but they may go beyond the KB of LLMs. In this paper, we perceive the LLMs' KB with SoeQ by discovering more ambiguous answers. First, we apply an LLM-based approach to construct SoeQ and obtain answers from a target LLM. Unfortunately, the output probabilities of mainstream black-box LLMs are inaccessible to sample for low-probability ambiguous answers. Therefore, we apply an open-sourced auxiliary model to explore ambiguous answers for the target LLM. We calculate the nearest semantic representation for existing answers to estimate their probabilities, with which we reduce the generation probability of high-probability answers to achieve a more effective generation. Finally, we compare the results from the RAG-based evaluation and LLM self-evaluation to categorize four types of ambiguous answers that are beyond the KB of the target LLM. Following our method, we construct a dataset to perceive the KB for GPT-4. We find that GPT-4 performs poorly on SoeQ and is often unaware of its KB. Besides, our auxiliary model, LLaMA-2-13B, is effective in discovering more ambiguous answers.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-2820",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0563,
+      "titleHits": [
+        "knowledge",
+        "boundary"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169846414",
+      "title": "GARAGE: Characterizing the Automation Boundary in LLM-based Attack Graph Generation",
+      "authors": [
+        "Daekwon Pi",
+        "Sangho Lee",
+        "Young Hun Lee",
+        "Huy Kang Kim"
+      ],
+      "abstract": "While modern vehicle security depends on effective Cyber Threat Intelligence (CTI) synthesis, current automated tools struggle with unstructured data and automotive-specific architectural nuances. To bridge this gap, we introduce GARAGE, a RAG-powered framework that converts fragmented CTI into an actionable, domain-specific knowledge base for automated attack graph generation. GARAGE synthesizes a dataset of 12,786 CVEs and 140 incident reports into a STIX 2.1 and Auto-ISAC ATM-compliant knowledge base. By formalizing tactical-pattern-level scenarios through granular kill chain analysis, GARAGE achieves threat generation capabilities. Our 320 Leave-One-Out experiments reveal that the framework can accurately transfer security knowledge to entirely unseen vehicle architectures. Furthermore, we position GARAGE as a scalable TARA support tool within human-in-the-loop workflows, offering a comprehensive cost-performance analysis to guide its deployment across various LLM tiers.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-20",
+      "url": "https://doi.org/10.48550/arxiv.2607.18108",
+      "pdfUrl": "https://arxiv.org/pdf/2607.18108",
+      "citations": 0,
+      "score": 0.0534,
+      "titleHits": [
+        "boundary",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409651727",
+      "title": "LLM-KGMQA: large language model-augmented multi-hop question-answering system based on knowledge graph in medical field",
+      "authors": [
+        "FeiLong Wang",
+        "Donghui Shi",
+        "José Aguilar",
+        "Xinyi Cui",
+        "Jinsong Jiang",
+        "Longjian Shen",
+        "Mengya Li"
+      ],
+      "abstract": "",
+      "venue": "Knowledge and Information Systems",
+      "publishedAt": "2025-04-21",
+      "url": "https://doi.org/10.1007/s10115-025-02399-1",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.0374,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7125780300",
+      "title": "Unknown Unknowns: Do Hidden Intentions in LLMs Evade Detection?",
+      "authors": [
+        "Devansh Srivastav",
+        "David Pape",
+        "Lea Schönherr"
+      ],
+      "abstract": "LLMs expand accessibility and provide wide-reaching access to information. Yet these interactions also create opportunities to embed subtle, goal-oriented behaviours that shape what users think and how they behave, a concern reflected in governance frameworks that prohibit manipulative AI. We refer to these behaviours as hidden intentions: covert agendas embedded in a model's outputs that can manipulate users' beliefs and actions. In this work, we examine whether hidden intentions can be identified and characterised, and assess whether detection can serve as a mitigation strategy. To operationalise this, we introduce a social-science-grounded set of ten hidden intention categories and show that they are trivially inducible. A case study further confirms that all ten categories manifest in deployed LLMs. We then evaluate static classifiers and LLM judges on these categories, providing the first systematic analysis of why hidden intentions are difficult to detect. Our stress tests show that, unless false-positive rates are vanishingly small, auditing is dominated by precision-prevalence trade-offs. Capability scaling and reasoning models do not close this gap, suggesting a fundamental challenge for open-world detection. These findings expose a core gap of current AI governance: without new auditing paradigms for open-world, low-prevalence risks, bans on manipulative AI remain difficult to enforce.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-26",
+      "url": "https://doi.org/10.48550/arxiv.2601.18552",
+      "pdfUrl": "https://arxiv.org/pdf/2601.18552",
+      "citations": 0,
+      "score": 0.0321,
+      "titleHits": [
+        "unknown"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404782813",
+      "title": "Knowledge Conflicts for LLMs: A Survey",
+      "authors": [
+        "Rongwu Xu",
+        "Zehan Qi",
+        "Zhijiang Guo",
+        "Cunxiang Wang",
+        "Hongru Wang",
+        "Yue Zhang",
+        "Wei Xu"
+      ],
+      "abstract": "This survey provides an in-depth analysis of knowledge conflicts for large language models (LLMs), highlighting the complex challenges they encounter when blending contextual and parametric knowledge.Our focus is on three categories of knowledge conflicts: contextmemory, inter-context, and intra-memory conflict.These conflicts can significantly impact the trustworthiness and performance of LLMs, especially in real-world applications where noise and misinformation are common.By categorizing these conflicts, exploring the causes, examining the behaviors of LLMs under such conflicts, and reviewing available solutions, this survey aims to shed light on strategies for improving the robustness of LLMs, thereby serving as a valuable resource for advancing research in this evolving area.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.486",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-main.486.pdf",
+      "citations": 86,
+      "score": 0.032,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7218693691",
+      "title": "LLM See, LLM Do: Enhancing Repository-Aware Code Generation in LLMs Through Logical Context and Usage Knowledge",
+      "authors": [
+        "Tanghaoran Zhang",
+        "Xinjun Mao",
+        "Yuxin Zhao",
+        "Kang Yang",
+        "Zhang Zhang",
+        "Yao Lu",
+        "Youren Chen",
+        "Yue Yu"
+      ],
+      "abstract": "Large language models (LLMs) have significantly advanced automatic code generation. Although they have demonstrated remarkable ability in writing standalone code, they still struggle with real-world repository-level coding tasks due to the lack of repository-specific knowledge. Existing studies typically employ retrieval-augmented generation (RAG) approaches to retrieve relevant context to guide LLMs’ generation. However, these approaches fail to ensure the logical relevance and the usability of retrieved results, leading to suboptimal code generation. To address this problem, we propose LogiCoder , a novel RAG approach that leverages logical relationships within code repositories to retrieve usage knowledge for LLMs. Specifically, LogiCoder first builds a dependency graph to identify candidate callee functions. By tracing their call relationships, LogiCoder retrieves their usage examples from the entire repository. Then it integrates the most contextually similar ones with semantic search results via re-ranking. These top-ranked examples are eventually incorporated into LLMs’ prompts to enhance their repository awareness during code generation. We apply LogiCoder to five widely-used LLMs and evaluate it on the DevEval benchmark. Experimental results show that on challenging tasks that require cross-file calls, LogiCoder achieves a new state-of-the-art Pass@1 of 44.58%, with relative improvements of up to 27.26% in Pass@1 and 14.71% in Recall@1 over existing baselines. Ablation studies confirm the effectiveness of each component in LogiCoder .",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "publishedAt": "2026-10-03",
+      "url": "https://doi.org/10.1145/3849809",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3849809?download=true",
+      "citations": 0,
+      "score": 0.0301,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411119085",
+      "title": "Line of Duty: Evaluating LLM Self-Knowledge via Consistency in Feasibility Boundaries",
+      "authors": [
+        "Sahil Kale",
+        "Vijaykant Nadadur"
+      ],
+      "abstract": "As LLMs grow more powerful, their most profound achievement may be recognising when to say \"I don't know\".Existing studies on LLM self-knowledge have been largely constrained by human-defined notions of feasibility, often neglecting the reasons behind unanswerability by LLMs and failing to study deficient types of self-knowledge.This study aims to obtain intrinsic insights into different types of LLM self-knowledge with a novel methodology: allowing them the flexibility to set their own feasibility boundaries and then analysing the consistency of these limits.We find that even frontier models like GPT-4o and Mistral Large are not sure of their own capabilities more than 80% of the time, highlighting a significant lack of trustworthiness in responses.Our analysis of confidence balance in LLMs indicates that models swing between overconfidence and conservatism in feasibility boundaries depending on task categories and that the most significant self-knowledge weaknesses lie in temporal awareness and contextual understanding.These difficulties in contextual comprehension additionally lead models to question their operational boundaries, resulting in considerable confusion within the self-knowledge of LLMs.We make our code and results available publicly. 1",
+      "venue": "Workshop on Trustworthy NLP (TrustNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.trustnlp-main.10",
+      "pdfUrl": "https://aclanthology.org/2025.trustnlp-main.10.pdf",
+      "citations": 1,
+      "score": 0.0292,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416037163",
+      "title": "How Accurate Are LLMs at Multi-Question Answering on Conversational Transcripts?",
+      "authors": [
+        "Xiliang Zhu",
+        "Shi Zong",
+        "David Rossouw"
+      ],
+      "abstract": "Deploying Large Language Models (LLMs) for question answering (QA) over lengthy contexts is a significant challenge.In industrial settings, this process is often hindered by high computational costs and latency, especially when multiple questions must be answered based on the same context.In this work, we explore the capabilities of LLMs to answer multiple questions based on the same conversational context.We conduct extensive experiments and benchmark a range of both proprietary and public models on this challenging task.Our findings highlight that while strong proprietary LLMs like GPT-4o achieve the best overall performance, fine-tuned public LLMs with up to 8 billion parameters can surpass GPT-4o in accuracy, which demonstrates their potential for transparent and cost-effective deployment in real-world applications.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-industry.129",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-industry.129.pdf",
+      "citations": 0,
+      "score": 0.0288,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670192",
+      "title": "When Do LLMs Need Retrieval Augmentation? Mitigating LLMs’ Overconfidence Helps Retrieval Augmentation",
+      "authors": [
+        "Shiyu Ni",
+        "Keping Bi",
+        "Jiafeng Guo",
+        "Xueqi Cheng"
+      ],
+      "abstract": "Large Language Models (LLMs) have been found to have difficulty knowing they do not possess certain knowledge and tend to provide specious answers in such cases.Retrieval Augmentation (RA) has been extensively studied to mitigate LLMs' hallucinations.However, due to the extra overhead and unassured quality of retrieval, it may not be optimal to conduct RA all the time.A straightforward idea is to only conduct retrieval when LLMs are uncertain about a question.This motivates us to enhance the LLMs' ability to perceive their knowledge boundaries to help RA.In this paper, we first quantitatively measure LLMs' such ability and confirm their overconfidence.Then, we study how LLMs' certainty about a question correlates with their dependence on external retrieved information.We propose several methods to enhance LLMs' perception of knowledge boundaries and show that they are effective in reducing overconfidence.Additionally, equipped with these methods, LLMs can achieve comparable or even better performance of RA with much fewer retrieval calls.The code can be found at https://github.com/ ShiyuNee/When-to-Retrieve.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.675",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.675.pdf",
+      "citations": 13,
+      "score": 0.027,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404783225",
+      "title": "Augmenting Black-box LLMs with Medical Textbooks for Biomedical Question Answering",
+      "authors": [
+        "Yubo Wang",
+        "Xueguang Ma",
+        "Wenhu Chen"
+      ],
+      "abstract": "Large Language Models (LLMs) like ChatGPT have demonstrated impressive abilities in generating responses based on human instructions.However, their use in the medical field can be challenging due to their lack of specific, indepth knowledge.In this study, we present a system called LLMs Augmented with Medical Textbooks (LLM-AMT) designed to enhance the proficiency of LLMs in specialized domains.LLM-AMT integrates authoritative medical textbooks into the LLMs' framework using plug-and-play modules.These modules include a Query Augmenter, a Hybrid Textbook Retriever, and a Knowledge Self-Refiner.Together, they incorporate authoritative medical knowledge.Additionally, an LLM Reader aids in contextual understanding.Our experimental results on three medical QA tasks demonstrate that LLM-AMT significantly improves response quality, with accuracy gains ranging from 11.6% to 16.6%.Notably, with GPT-4-Turbo as the base model, LLM-AMT outperforms the specialized Med-PaLM 2 model pretrained on a massive amount of medical corpus by 2-3%.We found that despite being 100× smaller in size, medical textbooks as a retrieval corpus are proven to be a more effective knowledge database than Wikipedia in the medical domain, boosting performance by 7.8%-13.7%.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.95",
+      "pdfUrl": "https://aclanthology.org/2024.findings-emnlp.95.pdf",
+      "citations": 42,
+      "score": 0.0249,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161702700",
+      "title": "Proof-Carrying Certificates for LLM Pipelines: A Trust-Boundary Architecture",
+      "authors": [
+        "George Koomullil"
+      ],
+      "abstract": "We present a framework for verifying the deterministic structured computations surrounding a large language model rather than the model itself, extending a Lean 4 trust-boundary architecture to the generic interfaces of modern LLM pipelines. Certificate validity is a Lean 4 kernel type-check plus a sorry-free transitive axiom audit against the trusted set {propext, Classical.choice, Quot.sound}; other assumptions are declared and partitioned by tier (mathematical placeholders, cryptographic assumptions, ML/human oracles). The technical contribution comprises three local certificate families and two operators. The families are conflict-aware bilattice grounding (with an emission-gate soundness lemma), embedding sensitivity and paraphrase stability, and Hoare-style agent action. The operators are a Maximal Certifiable Residue, which turns abstention into the maximum-weight certifiable residue with audit-logged dropped claims, and a Compositional Stability theorem, which yields a closed-form pipeline-wide perturbation budget from per-layer gains and margins. The three families plus a Universal Assurance Card consolidator form the per-call deliverable for high-stakes deployments: patent and legal retrieval, regulated finance, clinical decision support, and agentic systems with irreversible side effects. A compiled Lean 4 reference artifact (Lean v4.30.0-rc2, Mathlib) covers all 22 certificate types, with 17 of 46 kernel-audited declarations axiom-free, the rest depending only on the trusted set and declared assumptions, and zero uses of sorryAx or Lean.ofReduceBool. The three families are empirically tested through four registered pilots: bilattice grounding on adversarially perturbed HotpotQA, embedding sensitivity in short- and long-form settings, and Hoare-style agent action on a filesystem sandbox with adversarial prompt injection.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-13",
+      "url": "https://doi.org/10.48550/arxiv.2605.16407",
+      "pdfUrl": "https://arxiv.org/pdf/2605.16407",
+      "citations": 0,
+      "score": 0.0153,
+      "titleHits": [
+        "boundary",
+        "llm"
+      ]
+    }
+  ]
+}

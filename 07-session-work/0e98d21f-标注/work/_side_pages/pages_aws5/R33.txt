@@ -1,0 +1,43 @@
+URL: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-s3.html
+
+Publish flow logs to Amazon S3 - Amazon Virtual Private Cloud
+View a markdown version of this page
+Publish flow logs to Amazon S3 - Amazon Virtual Private Cloud
+Documentation Amazon VPC User Guide
+Publish flow logs to Amazon S3
+Flow logs can publish flow log data to Amazon S3. Amazon S3 (Simple Storage Service) is a
+highly scalable and durable object storage service. It is designed to store and retrieve
+any amount of data, from anywhere on the web. S3 offers industry-leading durability and
+availability, with built-in features for data versioning, encryption, and access
+control.
+When publishing to Amazon S3, flow log data is
+published to an existing Amazon S3 bucket that you specify. Flow log records for all of the
+monitored network interfaces are published to a series of log file objects that are stored
+in the bucket. If the flow log captures data for a VPC, the flow log publishes flow log
+records for all of the network interfaces in the selected VPC.
+To create an Amazon S3 bucket for use with flow logs, see Create a bucket in the
+Amazon S3 User Guide .
+For more information about how to streamline VPC flow log ingestion, flow log
+processing, and flow log visualization, see Centralized Logging with OpenSearch in the
+AWS Solutions Library.
+For more information about CloudWatch Logs, see Logs sent to Amazon S3 in the Amazon CloudWatch Logs User Guide .
+Pricing
+Data ingestion and archival charges for vended logs apply when you publish flow logs
+to Amazon S3. For more information, open Amazon CloudWatch Pricing , select Logs and find
+Vended Logs .
+Contents
+Flow log files
+Amazon S3 bucket permissions for flow logs
+Required key policy for use with SSE-KMS
+Amazon S3 log file permissions
+Create a flow log that publishes to Amazon S3
+View flow log records with Amazon S3
+Document Conventions
+Process flow log records in CloudWatch Logs
+Flow log files
+Did this page help you? - Yes
+Thanks for letting us know we're doing a good job!
+If you've got a moment, please tell us what we did right so we can do more of it.
+Did this page help you? - No
+Thanks for letting us know this page needs work. We're sorry we let you down.
+If you've got a moment, please tell us how we can make the documentation better.

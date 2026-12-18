@@ -1,0 +1,102 @@
+{
+  "chunk_id": 38,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t29",
+      "type": "paragraph",
+      "text": "In this appendix, we detail proofs deferred from the main body.",
+      "zh": "在本附录中，我们给出正文中被推迟证明的详细内容。"
+    },
+    {
+      "id": "p13_t30",
+      "type": "term",
+      "text": "[17] Robin Fritsch, Maria Inês Silva, Akaki Mamageishvili, Benjamin Livshits, and Edward W. Felten. 2025. MEV Capture Through Time-Advantaged Arbitrage. In MARBLE (Lecture Notes in Operations Research). Springer, 1–22. [18] Pranav Garimidi, Lioba Heimbach, and Tim Roughgarden. 2025. Transaction Fee Mechanism Design for Leaderless Blockchain Protocols. In FC. 20–35. [19] Bingyong Guo, Zhenliang Lu, Qiang Tang, Jing Xu, and Zhenfeng Zhang. 2020. Dumbo: Faster Asynchronous BFT Protocols. In CCS. 803–818.",
+      "zh": "[17] Robin Fritsch, Maria Inês Silva, Akaki Mamageishvili, Benjamin Livshits, and Edward W. Felten. 2025. MEV Capture Through Time-Advantaged Arbitrage. In MARBLE (Lecture Notes in Operations Research). Springer, 1–22. [18] Pranav Garimidi, Lioba Heimbach, and Tim Roughgarden. 2025. Transaction Fee Mechanism Design for Leaderless Blockchain Protocols. In FC. 20–35. [19] Bingyong Guo, Zhenliang Lu, Qiang Tang, Jing Xu, and Zhenfeng Zhang. 2020. Dumbo: Faster Asynchronous BFT Protocols. In CCS. 803–818.",
+      "explain": "三条文献条目（[17] 时间优势套利捕获 MEV、[18] 无领导者区块链的交易费机制设计、[19] 异步 BFT 协议 Dumbo），参考文献按惯例保留原文。"
+    },
+    {
+      "id": "p13_t31",
+      "type": "paragraph",
+      "text": "A.1 Two-Choice Model (Section 3)",
+      "zh": "A.1 二选一模型（第 3 节）"
+    },
+    {
+      "id": "p13_t32",
+      "type": "paragraph",
+      "text": "A.1.1 Detectable settings.",
+      "zh": "A.1.1 可检测场景。"
+    },
+    {
+      "id": "p13_t33",
+      "type": "paragraph",
+      "text": "Proof of Theorem 3.4. For always responsiveness, recall that",
+      "zh": "定理 3.4 的证明。对于「总是响应」，回顾"
+    },
+    {
+      "id": "p13_t34",
+      "type": "paragraph",
+      "text": "the first condition is Rearly(𝑡0) > −𝑡0−𝑚0 for all 𝑡0,𝑚0. Since𝑚0 ≥0,",
+      "zh": "第一个条件是 Rearly(𝑡0) > −𝑡0 − 𝑚0 对所有 𝑡0、𝑚0 成立。由于 𝑚0 ≥ 0，"
+    },
+    {
+      "id": "p13_t35",
+      "type": "term",
+      "text": "[20] Hanna Halaburda, Zhiguo He, and Jiasun Li. 2021. An Economic Model of Consen- sus on Distributed Ledgers. Technical Report.",
+      "zh": "[20] Hanna Halaburda, Zhiguo He, and Jiasun Li. 2021. An Economic Model of Consensus on Distributed Ledgers. Technical Report.",
+      "explain": "Halaburda、He 与 Li 关于分布式账本共识的经济模型技术报告，文献 [20]，为共识激励建模提供经济学基础。"
+    },
+    {
+      "id": "p13_t36",
+      "type": "paragraph",
+      "text": "this can be rewritten as",
+      "zh": "这可以改写为"
+    },
+    {
+      "id": "p13_t37",
+      "type": "term",
+      "text": "[21] Mohammad Mussadiq Jalalzai, Kushal Babel, Jovan Komatovic, Tobias Klenze, Sourav Das, Fatima Elsheimy, Mike Setrin, John Bergschneider, and Babak Gilkalaye. 2026. MonadBFT: Fast, Responsive, Fork-Resistant Streamlined Consensus. arXiv:2502.20692 [cs.DC] https://arxiv.org/abs/2502.20692",
+      "zh": "[21] Mohammad Mussadiq Jalalzai, Kushal Babel, Jovan Komatovic, Tobias Klenze, Sourav Das, Fatima Elsheimy, Mike Setrin, John Bergschneider, and Babak Gilkalaye. 2026. MonadBFT: Fast, Responsive, Fork-Resistant Streamlined Consensus. arXiv:2502.20692 [cs.DC] https://arxiv.org/abs/2502.20692",
+      "explain": "MonadBFT 协议论文，文献 [21]，提出快速、响应式、抗分叉的精简共识协议，是响应式共识设计的代表工作。"
+    },
+    {
+      "id": "p13_t38",
+      "type": "paragraph",
+      "text": "Rearly(𝑡0) > −𝑡0",
+      "zh": "Rearly(𝑡0) > −𝑡0（公式保留原文）"
+    },
+    {
+      "id": "p13_t39",
+      "type": "paragraph",
+      "text": "Now, given Rearly, the second responsiveness condition is equivalent",
+      "zh": "现在，给定 Rearly，第二个响应性条件等价于"
+    },
+    {
+      "id": "p13_t40",
+      "type": "paragraph",
+      "text": "to Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 −𝑡1) −(𝑚1 −𝑚0) for all (𝑡0,𝑡1) and",
+      "zh": "Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 − 𝑡1) − (𝑚1 − 𝑚0) 对所有 (𝑡0, 𝑡1) 及"
+    },
+    {
+      "id": "p13_t41",
+      "type": "term",
+      "text": "[22] Dakai Kang, Suyash Gupta, Dahlia Malkhi, and Mohammad Sadoghi. 2025. HotStuff-1: Linear Consensus with One-Phase Speculation. Proc. ACM Manag. Data 3, 3 (2025), 171:1–171:29.",
+      "zh": "[22] Dakai Kang, Suyash Gupta, Dahlia Malkhi, and Mohammad Sadoghi. 2025. HotStuff-1: Linear Consensus with One-Phase Speculation. Proc. ACM Manag. Data 3, 3 (2025), 171:1–171:29.",
+      "explain": "HotStuff-1 论文，文献 [22]，提出带单阶段推测的线性共识，按固定时间区间选举领导者以缓解时机博弈的思路被本文引用。"
+    },
+    {
+      "id": "p13_t42",
+      "type": "paragraph",
+      "text": "(𝑚0,𝑚1). Since 𝑚1 −𝑚0 ≤𝑚+",
+      "zh": "(𝑚0, 𝑚1) 成立。由于 𝑚1 − 𝑚0 ≤ 𝑚+"
+    },
+    {
+      "id": "p13_t43",
+      "type": "paragraph",
+      "text": "Γ is given, we can rewrite this as",
+      "zh": "给定 Γ，我们可以将其改写为"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+THIN	V-bpa	29	https://docs.aws.amazon.com/AmazonS3/latest/userguide/block-public-access.html
+THIN	V-bpak	29	https://docs.aws.amazon.com/AmazonS3/latest/userguide/block-public-access-bucket.html
+OK	V-create	23404	https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html
+OK	V-kp	1987	https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html
+OK	V-kp2	9320	https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-overview.html

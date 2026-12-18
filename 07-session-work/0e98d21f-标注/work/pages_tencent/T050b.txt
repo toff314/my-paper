@@ -1,0 +1,234 @@
+URL: https://cloud.tencent.com/document/product/215/15806
+
+私有网络 创建安全组_腾讯云
+腾讯云
+最新活动
+大模型
+产品
+解决方案
+定价
+企业中心
+云市场
+开发者
+客户支持
+合作与生态
+了解腾讯云
+搜索
+私有网络
+文档中心
+入门中心
+API 中心
+SDK 中心
+文档活动
+我的反馈
+帮你快速理解、总结文档 立即下载
+文档中心 > 私有网络 > API 文档 > 安全组相关接口 > 创建安全组
+创建安全组
+最近更新时间： 2026-10-09 03:25:01
+微信扫一扫
+QQ
+新浪微博
+复制链接
+链接复制成功
+我的收藏
+本页目录：
+1. 接口描述
+2. 输入参数
+3. 输出参数
+4. 示例
+示例1 创建安全组
+5. 开发者资源
+腾讯云 API 平台
+API Inspector
+SDK
+命令行工具
+6. 错误码
+1. 接口描述
+接口请求域名： vpc.tencentcloudapi.com 。
+本接口（CreateSecurityGroup）用于创建新的安全组（SecurityGroup）。
+每个账户下每个地域的每个项目的 安全组数量限制 。
+新建的安全组的入站和出站规则默认都是全部拒绝，在创建后通常您需要再调用CreateSecurityGroupPolicies将安全组的规则设置为需要的规则。
+创建安全组同时可以绑定标签, 应答里的标签列表代表添加成功的标签。
+默认接口请求频率限制：50次/秒。
+推荐使用 API Explorer
+点击调试
+API Explorer 提供了在线调用、签名验证、SDK 代码生成和快速检索接口等能力。您可查看每次调用的请求内容和返回结果以及自动生成 SDK 调用示例。
+2. 输入参数
+以下请求参数列表仅列出了接口请求参数和部分公共参数，完整公共参数列表见 公共请求参数 。
+参数名称
+必选
+类型
+描述
+Action
+是
+String
+公共参数 ，本接口取值：CreateSecurityGroup。
+Version
+是
+String
+公共参数 ，本接口取值：2017-03-12。
+Region
+是
+String
+公共参数 ，详见产品支持的 地域列表 。
+GroupName
+是
+String
+安全组名称，可任意命名，但不得超过60个字符。
+示例值：TestGroup
+GroupDescription
+是
+String
+安全组备注，最多100个字符。
+示例值：test-group-desc
+ProjectId
+否
+String
+项目ID，默认0。可在 控制台项目管理页面 查询到。
+示例值：0
+Tags.N
+否
+Array of Tag
+指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
+3. 输出参数
+参数名称
+类型
+描述
+SecurityGroup
+SecurityGroup
+安全组对象。
+RequestId
+String
+唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
+4. 示例
+示例1 创建安全组
+创建安全组
+输入示例
+POST / HTTP/1.1
+Host: vpc.tencentcloudapi.com
+Content-Type: application/json
+X-TC-Action: CreateSecurityGroup
+<公共请求参数>
+{
+"GroupName": "TestGroup",
+"GroupDescription": "test-group-desc",
+"Tags": [
+{
+"Value": "shanghai",
+"Key": "city"
+}
+]
+}
+输出示例
+{
+"Response" : {
+"RequestId" : "354f4ac3-8546-4516-8c8a-69e3ab73aa8a" ,
+"SecurityGroup" : {
+"SecurityGroupId" : "sg-12345678" ,
+"SecurityGroupName" : "TestGroup" ,
+"SecurityGroupDesc" : "test-group-desc" ,
+"ProjectId" : "0" ,
+"CreatedTime" : "2018-01-13 19:26:33" ,
+"UpdateTime" : "2018-01-13 19:26:33" ,
+"TagSet" : [ ] ,
+"IsDefault" : false
+}
+}
+}
+5. 开发者资源
+腾讯云 API 平台
+腾讯云 API 平台 是综合 API 文档、错误码、API Explorer 及 SDK 等资源的统一查询平台，方便您从同一入口查询及使用腾讯云提供的所有 API 服务。
+API Inspector
+用户可通过 API Inspector 查看控制台每一步操作关联的 API 调用情况，并自动生成各语言版本的 API 代码，也可前往 API Explorer 进行在线调试。
+SDK
+云 API 3.0 提供了配套的开发工具集（SDK），支持多种编程语言，能更方便的调用 API。
+Tencent Cloud SDK 3.0 for Python: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for Java: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for PHP: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for Go: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for Node.js: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for .NET: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for C++: CNB , GitHub , Gitee
+Tencent Cloud SDK 3.0 for Ruby: CNB , GitHub , Gitee
+命令行工具
+Tencent Cloud CLI 3.0
+6. 错误码
+以下仅列出了接口业务逻辑相关的错误码，其他错误码详见 公共错误码 。
+错误码
+描述
+InvalidParameter
+参数错误。
+InvalidParameterValue
+参数取值错误。
+InvalidParameterValue.Duplicate
+入参重复。
+InvalidParameterValue.LimitExceeded
+参数值超出限制。
+InvalidParameterValue.Malformed
+入参格式不合法。
+InvalidParameterValue.TagDuplicateKey
+标签键重复。
+InvalidParameterValue.TagDuplicateResourceType
+重复的标签资源类型。
+InvalidParameterValue.TagInvalidKey
+标签键无效。
+InvalidParameterValue.TagInvalidKeyLen
+标签键长度无效。
+InvalidParameterValue.TagInvalidVal
+标签值无效。
+InvalidParameterValue.TagKeyNotExists
+标签键不存在。
+InvalidParameterValue.TagNotAllocatedQuota
+标签没有分配配额。
+InvalidParameterValue.TagNotExisted
+该标签不存在。
+InvalidParameterValue.TagNotSupportTag
+不支持的标签。
+InvalidParameterValue.TagResourceFormatError
+标签资源格式错误。
+InvalidParameterValue.TagTimestampExceeded
+标签时间戳超配。
+InvalidParameterValue.TagValNotExists
+标签值不存在。
+InvalidParameterValue.TooLong
+无效参数值。参数值太长。
+LimitExceeded
+超过配额限制。
+LimitExceeded.TagKeyExceeded
+标签键已达到上限。
+LimitExceeded.TagKeyPerResourceExceeded
+每个资源的标签键已达到上限。
+LimitExceeded.TagNotEnoughQuota
+没有足够的标签配额。
+LimitExceeded.TagQuota
+标签配额已满，无法创建资源。
+LimitExceeded.TagQuotaExceeded
+标签配额已达到上限。
+LimitExceeded.TagTagsExceeded
+标签键的数目已达到上限。
+MissingParameter
+缺少参数错误。
+ResourceNotFound
+资源不存在。
+UnsupportedOperation.TagAllocate
+标签正在分配中。
+UnsupportedOperation.TagFree
+标签正在释放中。
+UnsupportedOperation.TagNotPermit
+标签没有权限。
+UnsupportedOperation.TagSystemReservedTagKey
+不支持使用系统预留的标签键。
+上一篇 : 创建安全组和规则 下一篇 : 网络ACL关联子网
+Copyright © 2013 -2026 Tencent Cloud. All Rights Reserved. 腾讯云 版权所有
+深圳市腾讯计算机系统有限公司 ICP备案/许可证号： 粤B2-20090059 粤公网安备44030502008569号
+腾讯云计算（北京）有限责任公司 京ICP证150476号 | 京ICP备11018762号
+中国站
+中文
+International
+文档“捉虫”活动
+检视指定产品文档，发现和反馈有效问题，奖！
+API专项"捉虫"
+反馈API文档问题，代金券、周边好礼奖不停！
+文档建议，你提了吗
+快来使用腾讯云产品文档，提出有效建议，奖！
+咨询

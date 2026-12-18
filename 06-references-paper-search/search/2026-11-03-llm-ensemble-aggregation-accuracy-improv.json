@@ -1,0 +1,274 @@
+{
+  "query": "LLM ensemble aggregation accuracy improvement",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7130654222",
+      "title": "A Large-Scale Empirical Study of LLM Orchestration and Ensemble Strategies for Sentiment Analysis in Recommender Systems",
+      "authors": [
+        "Konstantinos I. Roumeliotis",
+        "Dionisis Margaris",
+        "Dimitris Spiliotopoulos",
+        "Costas Vassilakis"
+      ],
+      "abstract": "This paper presents a comprehensive empirical evaluation comparing meta-model aggregation strategies with traditional ensemble methods and standalone models for sentiment analysis in recommender systems beyond standalone large language model (LLM) performance. We investigate whether aggregating multiple LLMs through a reasoning-based meta-model provides measurable performance advantages over individual models and standard statistical aggregation approaches in zero-shot sentiment classification. Using a balanced dataset of 5000 verified Amazon purchase reviews (1000 reviews per rating category from 1 to 5 stars, sampled via two-stage stratified sampling across five product categories), we evaluate 12 different leading pre-trained LLMs from four major providers (OpenAI, Anthropic, Google, and DeepSeek) in both standalone and meta-model configurations. Our experimental design systematically compares individual model performance against GPT-based meta-model aggregation and traditional ensemble baselines (majority voting, mean aggregation). Results show statistically significant improvements (McNemar’s test, p < 0.001): the GPT-5 meta-model achieves 71.40% accuracy (10.15 percentage point improvement over the 61.25% individual model average), while the GPT-5 mini meta-model reaches 70.32% (9.07 percentage point improvement). These observed improvements surpass traditional ensemble methods (majority voting: 62.64%; mean aggregation: 62.96%), suggesting potential value in meta-model aggregation for sentiment analysis tasks. Our analysis reveals empirical patterns including neutral sentiment classification challenges (3-star ratings show 64.83% failure rates across models), model influence hierarchies, and cost-accuracy trade-offs ($130.45 aggregation cost vs. $0.24–$43.97 for individual models per 5000 predictions). This work provides evidence-based insights into the comparative effectiveness of LLM aggregation strategies in recommender systems, demonstrating that meta-model aggregation with natural language reasoning capabilities achieves measurable performance gains beyond statistical aggregation alone.",
+      "venue": "Future Internet",
+      "publishedAt": "2026-02-20",
+      "url": "https://doi.org/10.3390/fi18020112",
+      "pdfUrl": "https://www.mdpi.com/1999-5903/18/2/112/pdf?version=1771587735",
+      "citations": 3,
+      "score": 0.2003,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2511.15714",
+      "title": "Majority Rules: LLM Ensemble is a Winning Approach for Content Categorization",
+      "authors": [
+        "Ariel Kamen",
+        "Yakov Kamen"
+      ],
+      "abstract": "This study introduces an ensemble framework for unstructured text categorization using large language models (LLMs). By integrating multiple models, the ensemble large language model (eLLM) framework addresses common weaknesses of individual systems, including inconsistency, hallucination, category inflation, and misclassification. The eLLM approach yields a substantial performance improvement of up to 65\\% in F1-score over the strongest single model. We formalize the ensemble process through a mathematical model of collective decision-making and establish principled aggregation criteria. Using the Interactive Advertising Bureau (IAB) hierarchical taxonomy, we evaluate ten state-of-the-art LLMs under identical zero-shot conditions on a human-annotated corpus of 8{,}660 samples. Results show that individual models plateau in performance due to the compression of semantically rich text into sparse categorical representations, while eLLM improves both robustness and accuracy. With a diverse consortium of models, eLLM achieves near human-expert-level performance, offering a scalable and reliable solution for taxonomy-based classification that may significantly reduce dependence on human expert labeling.",
+      "venue": "cs.AI",
+      "publishedAt": "2025-11-11",
+      "url": "http://arxiv.org/abs/2511.15714v1",
+      "pdfUrl": "https://arxiv.org/pdf/2511.15714",
+      "citations": 0,
+      "score": 0.1242,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.13717",
+      "title": "On Cost-Effective LLM-as-a-Judge Improvement Techniques",
+      "authors": [
+        "Ryan Lail",
+        "Luke Markham"
+      ],
+      "abstract": "Using a language model to score or rank candidate responses has become a scalable alternative to human evaluation in reinforcement learning from human feedback (RLHF) pipelines, benchmarking, and application layer evaluations. However, output reliability depends heavily on prompting and aggregation strategy. We present an empirical investigation of four drop-in techniques -- ensemble scoring, task-specific criteria injection, calibration context, and adaptive model escalation -- for improving LLM judge accuracy on RewardBench 2, with a unifying lens of noise control on the stochastic judge: ensembling as Monte Carlo averaging over per-call noise, criteria injection as between-response discrimination sharpening, and per-response score variance as an uncertainty signal. Ensemble scoring and task-specific criteria injection (the latter virtually cost free) together reach up to 85.8% accuracy, +13.5pp over baseline. Calibration context and adaptive model escalation also improve over baseline but are dominated by criteria + ensembling on the cost-accuracy Pareto frontier. Small models benefit disproportionately from ensembling, making high-accuracy LLM judges accessible at low cost. We show that these techniques generalise across model providers, evaluating on both OpenAI GPT and Anthropic Claude families.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-04-15",
+      "url": "http://arxiv.org/abs/2604.13717v3",
+      "pdfUrl": "https://arxiv.org/pdf/2604.13717",
+      "citations": 0,
+      "score": 0.1133,
+      "titleHits": [
+        "llm",
+        "improvement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407308796",
+      "title": "Dynamic Optimizations of LLM Ensembles with Two-Stage Reinforcement Learning Agents",
+      "authors": [
+        "Selim Furkan Tekin",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Ling Liu"
+      ],
+      "abstract": "The advancement of LLMs and their accessibility have triggered renewed interest in multi-agent reinforcement learning as robust and adaptive frameworks for dynamically changing environments. This paper introduces \\texttt{RL-Focal}, a two-stage RL agent framework that routes and ensembles LLMs. \\textit{First}, we develop the Decider RL-agent, which learns to dynamically select an ensemble of small size ($m_i$) among $N$ LLMs ($m_i \\ll N$) for incoming queries from a user-defined downstream task $i$, by maximizing both error-diversity and reasoning-performance of the selected ensemble through iterative updates of task-adaptive rewards and policy. \\textit{Second}, to enable effective fusion of dynamically selected LLMs, we develop the stage-2 Fusion RL-agent, which learns to resolve reasoning conflicts from different LLMs and dynamically adapt to different ensemble teams composed by the Decider Agent for different downstream tasks. {\\em Third}, we introduce the focal diversity metric to better model the error correlations among multiple LLMs further improving the generalization performance of the Decider Agent, which actively prunes the ensemble combinations. By focal diversity, we enhance performance across tasks by effectively promoting reward-aware and policy-adaptive ensemble selection and inference fusion. Extensive evaluations on five benchmarks show that RL-Focal achieves the performance improvement of 8.48\\% with an ensemble of small size compared to the best individual LLM in a pool and offers stronger robustness. Code is available \\href{https://github.com/git-disl/RL-Focal}{here}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-06",
+      "url": "https://doi.org/10.48550/arxiv.2502.04492",
+      "pdfUrl": "https://arxiv.org/pdf/2502.04492",
+      "citations": 0,
+      "score": 0.1072,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2603.00039",
+      "title": "CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+      "authors": [
+        "Jitian Zhao",
+        "Changho Shin",
+        "Tzu-Heng Huang",
+        "Satya Sai Srinath Namburi GNVV",
+        "Frederic Sala"
+      ],
+      "abstract": "LLM-as-a-judge ensembles are the standard paradigm for scalable evaluation, but their aggregation mechanisms suffer from a fundamental flaw: they implicitly assume that judges provide independent estimates of true quality. However, in practice, LLM judges exhibit correlated errors caused by shared latent confounders -- such as verbosity, stylistic preferences, or training artifacts -- causing standard aggregation rules like majority vote or averaging to provide little gain or even amplify systematic mistakes. To address this, we introduce CARE, a confounder-aware aggregation framework that explicitly models LLM judge scores as arising from both a latent true-quality signal and shared confounding factors. Rather than heuristically re-weighting judges, CARE separates quality from confounders without access to ground-truth labels. We provide theoretical guarantees for identifiability and finite-sample recovery under shared confounders, and we quantify the systematic bias incurred when aggregation models omit confounding latent factors. Across 12 public benchmarks spanning continuous scoring, binary classification, and pairwise preference settings, CARE improves aggregation accuracy, reducing error by up to 26.8\\%. Code is released in \\href{https://github.com/SprocketLab/CARE}{https://github.com/SprocketLab/CARE}.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2026-02-09",
+      "url": "http://arxiv.org/abs/2603.00039v2",
+      "pdfUrl": "https://arxiv.org/pdf/2603.00039",
+      "citations": 0,
+      "score": 0.1038,
+      "titleHits": [
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2503.15838",
+      "title": "Enhancing LLM Code Generation with Ensembles: A Similarity-Based Selection Approach",
+      "authors": [
+        "Tarek Mahmud",
+        "Bin Duan",
+        "Corina Pasareanu",
+        "Guowei Yang"
+      ],
+      "abstract": "Ensemble learning has been widely used in machine learning to improve model robustness, accuracy, and generalization, but has not yet been applied to code generation tasks with large language models (LLMs). We propose an ensemble approach for LLMs in code generation. Instead of relying on the output of a single model, we generate multiple candidate programs from different LLMs and apply a structured voting mechanism to select the most reliable solution. For voting, we compute syntactic and semantic similarity using CodeBLEU and behavioral equivalence using CrossHair's differential behavior analysis. By aggregating these similarity scores, we select the program that best aligns with the consensus among the candidates. We show through experiments that our ensemble approach consistently outperforms standalone LLMs on the well-known HumanEval and the more challenging LiveCodeBench datasets, achieving an accuracy of 90.2% and 50.2%, respectively, on the two datasets. In comparison, the best-performing LLM (GPT-4o) has an accuracy of 83.5% and 43.4%, respectively. Furthermore, even when restricted to free open-source models, our method achieves an accuracy of 80.5% and 41.6%, respectively, demonstrating the viability of our approach in resource-constrained settings.",
+      "venue": "cs.SE",
+      "publishedAt": "2025-03-20",
+      "url": "http://arxiv.org/abs/2503.15838v2",
+      "pdfUrl": "https://arxiv.org/pdf/2503.15838",
+      "citations": 0,
+      "score": 0.1035,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415274580",
+      "title": "Stable LLM Ensemble: Interaction Between Example Representativeness and Diversity",
+      "authors": [
+        "Junichiro Niimi"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in networks and systems",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1007/978-3-032-20897-2_46",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0951,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036322",
+      "title": "RLAE: Reinforcement Learning-Assisted Ensemble for LLMs",
+      "authors": [
+        "Yuqian Fu",
+        "Yuanheng Zhu",
+        "Jiajun Chai",
+        "Guojun Yin",
+        "Wei Lin",
+        "Qichao Zhang",
+        "Dongbin Zhao"
+      ],
+      "abstract": "Ensembling large language models (LLMs) can effectively combine diverse strengths of different models, offering a promising approach to enhance performance across various tasks.However, existing methods typically rely on fixed weighting strategies that fail to adapt to the dynamic, context-dependent characteristics of LLM capabilities.In this work, we propose Reinforcement Learning-Assisted Ensemble for LLMs (RLAE), a novel framework that reformulates LLM ensemble through the lens of a Markov Decision Process (MDP).Our approach introduces a RL agent that dynamically adjusts ensemble weights by considering both input context and intermediate generation states, with the agent being trained using rewards that directly correspond to the quality of final outputs.We implement RLAE using both single-agent and multi-agent reinforcement learning algorithms (RLAE PPO and RLAE MAPPO ), demonstrating substantial improvements over conventional ensemble methods.Extensive evaluations on a diverse set of tasks show that RLAE outperforms existing approaches by up to 3.3% accuracy points, offering a more effective framework for LLM ensembling.Furthermore, our method exhibits superior generalization capabilities across different tasks without the need for retraining, while simultaneously achieving lower time latency.The source code is available at here.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.680",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.680.pdf",
+      "citations": 2,
+      "score": 0.0889,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.30802",
+      "title": "Design and Evaluation of Multi-Agent AI Oracle Systems for Prediction Market Resolution",
+      "authors": [
+        "Tarun Kota"
+      ],
+      "abstract": "Prediction markets aggregate collective intelligence to forecast uncertain events, but their utility depends on reliable outcome resolution. Existing oracle systems tradeoff fast but brittle automation against accurate but costly human arbitration. Single-LLM oracles achieve meaningful accuracy but inherit all failure modes of their underlying model with no self-correction mechanism. We evaluate whether multi-agent LLM architectures can improve oracle resolution accuracy over single-model baselines. We compare independent aggregation and deliberative consensus against single-LLM baselines (GPT-5 Nano, DeepSeek V3, and Llama-3.3-70B) on 1,189 resolved prediction market questions from KalshiBench. All agents share a common evidence layer through Exa, with retrieval filtered by publication date to isolate reasoning from retrieval quality. Independent aggregation with confidence-weighted voting achieves the highest accuracy at 83.43 percent, outperforming the best individual model by 1.01 percentage points. Deliberative consensus degrades accuracy to approximately 76 percent, below every single-model baseline, attributed to error propagation during debate where confidently wrong models flip correct ones. Error correlations across models (0.529-0.689) explain why aggregation gains fall short of the theoretical Condorcet ceiling, placing a fundamental limit on ensemble approaches. Many questions resist correction by any multi-agent architecture, motivating escalation to human arbitration. We propose routing criteria for hybrid AI-human oracle systems: auto-resolving only unanimous, high-confidence questions yields 97.87 percent accuracy on 47 percent of the dataset, with inter-agent disagreement flagging the remainder for human review.",
+      "venue": "cs.MA cs.AI",
+      "publishedAt": "2026-05-29",
+      "url": "http://arxiv.org/abs/2605.30802v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.30802",
+      "citations": 0,
+      "score": 0.0888,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415308099",
+      "title": "Ensemble Bayesian Inference: Leveraging Small Language Models to Achieve Llm-Level Accuracy in Profile Matching Tasks",
+      "authors": [
+        "Haru-Tada Sato",
+        "Fuka Matsuzaki",
+        "Jun-ichiro Takahashi"
+      ],
+      "abstract": "This study explores the potential of small language model (SLM) ensembles to achieve accuracy comparable to proprietary large language models (LLMs). We propose Ensemble Bayesian Inference (EBI), a novel approach that applies Bayesian estimation to combine judgments from multiple SLMs, allowing them to exceed the performance limitations of individual models. Our experiments on diverse tasks—aptitude assessments and consumer profile analysis in both Japanese and English—demonstrate EBI’s effectiveness. Notably, we analyse cases where incorporating models with negative Lift values into ensembles improves overall performance, and we examine the method’s efficacy across different languages. These findings suggest new possibilities for constructing high-performance AI systems with limited computational resources and for effectively utilizing models with individually lower performance. Building on existing research on LLM performance evaluation, ensemble methods, and open-source LLM utilisation, we discuss the novelty and significance of our approach.",
+      "venue": "Advances in Artificial Intelligence and Machine Learning",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.54364/aaiml.2025.53232",
+      "pdfUrl": "https://doi.org/10.54364/aaiml.2025.53232",
+      "citations": 0,
+      "score": 0.084,
+      "titleHits": [
+        "llm",
+        "ensemble",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404166124",
+      "title": "Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy",
+      "authors": [
+        "Philipp Schoenegger",
+        "Indre Tuminauskaite",
+        "Peter Seho Park",
+        "Rafael Valdece Sousa Bastos",
+        "Philip E. Tetlock"
+      ],
+      "abstract": "Human forecasting accuracy improves through the \"wisdom of the crowd\" effect, in which aggregated predictions tend to outperform individual ones. Past research suggests that individual large language models (LLMs) tend to underperform compared to human crowd aggregates. We simulate a wisdom of the crowd effect with LLMs. Specifically, we use an ensemble of 12 LLMs to make probabilistic predictions about 31 binary questions, comparing them with those made by 925 human forecasters in a 3-month tournament. We show that the LLM crowd outperforms a no-information benchmark and is statistically indistinguishable from the human crowd. We also observe human-like biases, such as the acquiescence bias. In another study, we find that LLM predictions (of GPT-4 and Claude 2) improve when exposed to the median human prediction, increasing accuracy by 17 to 28%. However, simply averaging human and machine forecasts yields more accurate results. Our findings suggest that LLM predictions can rival the human crowd's forecasting accuracy through simple aggregation.",
+      "venue": "Science Advances",
+      "publishedAt": "2024-11-08",
+      "url": "https://doi.org/10.1126/sciadv.adp1528",
+      "pdfUrl": "",
+      "citations": 55,
+      "score": 0.0807,
+      "titleHits": [
+        "llm",
+        "ensemble",
+        "accuracy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415201218",
+      "title": "Harnessing Multiple Large Language Models: A Survey on LLM Ensemble",
+      "authors": [
+        "Zhijun Chen",
+        "J. Jenny Li",
+        "J. Jenny Li",
+        "Pengpeng Chen",
+        "Zhuoran Li",
+        "Kai Sun",
+        "Yuankai Luo",
+        "Qianren Mao",
+        "Ming Li",
+        "Likang Xiao",
+        "Dingqi Yang",
+        "Yikun Ban",
+        "Hailong Sun"
+      ],
+      "abstract": "LLM Ensemble---which involves the comprehensive use of multiple large language models (LLMs), each aimed at handling user queries during downstream inference, to benefit from their individual strengths---has gained substantial attention recently. The widespread availability of LLMs, coupled with their varying strengths and out-of-the-box usability, has profoundly advanced the field of LLM Ensemble. This paper presents the first systematic review of recent developments in LLM Ensemble. First, we introduce our taxonomy of LLM Ensemble and discuss several related research problems. Then, we provide a more in-depth classification of the methods under the broad categories of ``ensemble-before-inference, ensemble-during-inference, ensemble-after-inference'', and review relevant methods. Finally, we introduce related benchmarks and applications, summarize existing studies, and suggest future research directions. GitHub project link is: https://github.com/junchenzhi/Awesome-LLM-Ensemble.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.24963/ijcai.2026/867",
+      "pdfUrl": "https://www.ijcai.org/proceedings/2026/0867.pdf",
+      "citations": 7,
+      "score": 0.08,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    }
+  ]
+}

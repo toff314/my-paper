@@ -1,0 +1,484 @@
+{
+  "query": "commercial assistant distillation black box teacher evidence",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 23,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4232539774",
+      "title": "Commercial standards monthly :",
+      "authors": [
+        "National Bureau of Standards"
+      ],
+      "abstract": "The division of simplified pradfice cooperates with indus- trial and commercial groups to reduce wa^te, usually through eliminating unnecessary variety of produdf, method, or pradfice.Its fundtion is to bring together all parties inter- ested in a projedt of this charadler, and to coordinate their Industries are encouraged to apply self-certifying labels to produdls meeting the commercial Standard requirements, as a means of protedling the consumer and the scrupulous seller from misrepresentation or unfair methods of marketing.Provision is made for regular revision of the Standard through the appointment of a Standing committee to con- sider periodically any necessity for revision of the Standard, in order that it may be kept constantly compatible with progress in the induSlry.",
+      "venue": "Environmental science Business",
+      "publishedAt": "1933-01-01",
+      "url": "https://doi.org/10.6028/nbs.csm.v9n10",
+      "pdfUrl": "https://doi.org/10.6028/nbs.csm.v9n10",
+      "citations": 0,
+      "score": 0.1275,
+      "titleHits": [
+        "commercial"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216958141",
+      "title": "Musician/teacher/scholar: a postmodern autoethnographic self-study of the intersections between teacher identity, teacher be(com)ing, and music education",
+      "authors": [
+        "Curtis Westbrook"
+      ],
+      "abstract": "Doctor of Philosophy",
+      "venue": "K-State Research Exchange (Kansas State University)",
+      "publishedAt": "2026-01-01",
+      "url": "https://hdl.handle.net/2097/47124",
+      "pdfUrl": "https://krex.k-state.edu/bitstreams/cf4e2b46-ab10-4cb5-8883-f824efd554de/download",
+      "citations": 0,
+      "score": 0.0883,
+      "titleHits": [
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167921739",
+      "title": "Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment",
+      "authors": [
+        "Vinay Kumar Chaganti"
+      ],
+      "abstract": "High-volume structured extraction pays a large model's latency on every item, so distilling the task into a small on-device model is attractive: comparable output at a fraction of the time and cost. We measure what that distillation actually delivers, per sub-task. Each news article is mapped to one JSON object with a short summary and five categorical labels. We distill an 8B reasoning teacher (deepseek-r1:8b) into a 0.6B student (Qwen3-0.6B; QLoRA, three seeds), and add two teacher controls: a same-size non-reasoning teacher and a larger managed pipeline. A blinded, reference-free, three-judge panel scores every arm against the full article, alongside two non-distillation baselines, few-shot prompting and constrained decoding. The student runs at about 0.8 s per article against the teacher's 39 s, and recovers 58% of the base-to-teacher gap on summary quality, beating its primary baseline (constrained decoding) by +16.8 points and few-shot prompting by a secondary +4.9. A same-size non-reasoning teacher trains a student no better than the untuned base, so the summary gain follows from the teacher's reasoning nature rather than its scale. Capabilities then split by teacher: the reasoning teacher transfers writing quality and the managed pipeline transfers label diversity, while a same-size instruction teacher's students stay more grounded on the 22 short, thin-source articles in the 93-item test set (74 versus 55 faithful), where the reasoning-lineage student fabricates. That grounding difference is a consistent ordering rather than a significant aggregate effect, and the subgroup is small, so we report it as a direction. Because no single engine wins every field, the deliverable is a per-field routing map for on-device enrichment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-09",
+      "url": "https://doi.org/10.48550/arxiv.2607.08268",
+      "pdfUrl": "https://arxiv.org/pdf/2607.08268",
+      "citations": 0,
+      "score": 0.075,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117258347",
+      "title": "BRIDGE: Budget-aware Reasoning via Intermediate Distillation with Guided Examples",
+      "authors": [
+        "Xuan-An Le",
+        "Minh-Nam Tran",
+        "Son Nguyen"
+      ],
+      "abstract": "Distilling knowledge from large proprietary models (e.g., GPT-4) to tiny deployable models (less than 1B parameters) faces a critical capacity-budget trap: the 1000x capacity gap between teachers and students prevents effective direct transfer, while API costs prohibit extensive data collection. We introduce BRIDGE (Budget-Aware Reasoning via Intermediate Distillation), a two-phase framework that resolves these constraints through strategic intermediation and budget asymmetry. In Phase 1, a mid-sized Teacher Assistant (TA; e.g., about 7B) learns from the black-box teacher on a strictly limited subset of data (e.g., 3-5%), selected via a zero-API-cost pipeline that balances entropic difficulty and semantic diversity using only local TA inference. In Phase 2, we exploit this asymmetry-teacher queries are expensive, whereas TA inference is free to amplify supervision: the refined TA generates synthetic rationales for the full dataset to train the tiny student. Crucially, we apply an instruction-tuning curriculum to establish behavioral alignment in the tiny student before transferring reasoning. Our theoretical analysis shows that BRIDGE yields tighter generalization bounds than direct distillation when data is abundant. Experiments across medical, legal, and financial benchmarks demonstrate consistent improvements: BRIDGE delivers student performance gains of 28-41%, closing the capability gap with proprietary teachers by 12-16% while using 10x fewer teacher queries. Notably, BRIDGE defies the conventional cost-performance frontier, surpassing direct distillation baselines that use 100% of the budget while consuming only 5% of the resources.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-23",
+      "url": "https://doi.org/10.48550/arxiv.2512.20403",
+      "pdfUrl": "https://arxiv.org/pdf/2512.20403",
+      "citations": 0,
+      "score": 0.0674,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220921610",
+      "title": "What Transfers from a VLM Teacher? Comparing Supervision Signals for Visual Document Retrieval",
+      "authors": [
+        "Saba Sturua",
+        "Han Xiao"
+      ],
+      "abstract": "Visual document retrievers are trained contrastively: each query is matched to one page labelled relevant - the positive - and pushed away from negatives, pages presumed irrelevant. Recent methods distil a vision-language model (VLM) teacher into the retriever by enriching that positive, transferring the teacher's attention over it or a description of it. We ask whether the teacher is better spent on the other side, judging the candidates the retriever mines as negatives, which the label says nothing about. With student, data, optimizer and evaluation fixed, teacher-judged hard negatives and score distillation raise ViDoRe v2 nDCG@5 from 55.2 to 62.6 and 63.0; description alignment, as adapted here, gains 2.6 points and attention grounding nothing measurable. Against teacher-free rules that select four candidates from the same mined pool at identical training compute, the best of which is the positive-aware threshold current systems use, the teacher's judgement adds 4.1 points on v2 and 1.7 on v3. This is consistent with how incomplete the labels are. Annotators judge about two of a query's four top-ranked mined candidates relevant, none of them labelled, so training pushes the retriever away from relevant pages treated as negatives. What reaches the student is coarse: under a greedily decoded 0-100 rating prompt, 82% of the teacher's ratings come back at one end of the scale or the other, and a relevant/irrelevant partition keeps most of the distillation gain. A ten-annotator audit places the teacher within the range of variation among human annotators, and finds it reliable where a query has a single determinate answer. We release the code, the teacher's 3.3M judgements and page descriptions, the mined pools, the human audit and the trained adapters at https://github.com/elastic/vdr-teacher-signals.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-06",
+      "url": "https://doi.org/10.48550/arxiv.2610.09177",
+      "pdfUrl": "https://arxiv.org/pdf/2610.09177",
+      "citations": 0,
+      "score": 0.0666,
+      "titleHits": [
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154827271",
+      "title": "EduLang: A Privacy-First AI Learning Assistant for Multi-Language and Programming Proficiency",
+      "authors": [
+        "Shivam Kamble",
+        "Atharv Patil",
+        "Shriraj Ugale",
+        "Adarash Gaikwad"
+      ],
+      "abstract": "Artificial Intelligence based chatbots are really common in education now.A lot of these systems have some big problems.They need to be connected to the internet all the time.They are also very expensive to use because of the API costs..There is a big issue with keeping user data private.This project is about an AI Learning Assistant that uses a Local Large Language Model.We used Ollama and Llama 3.2 to make this happen.The good thing about this system is that it works completely offline.So Artificial Intelligence based chatbots like this one can keep user data private.Most Artificial Intelligence based chatbots only know what they were taught before..This system is different.It can understand what is being talked about and give answers.The AI Learning Assistant can rememberwhat was said before.So it can explain things in a way that makes sense.It can help with programming and answer questions that students have about school.We built this system using web technologies.The frontend is based on React.The backend is based on Node.js.We also used a Local Large Language Model that runs on the machine.This makes the system fast and cheap to use.We have control over the data.This project shows that local Artificial Intelligence systems can be very useful, in education.They can provide help that's easy to access, secure and smart Artificial Intelligence chatbots are now widely used in education.However many of these systems have problems.They need internet to work are expensive and do not keep user data private.These issues create challenges for millions of students.Students from areas with resources struggle the most.They cannot afford the internet these tools require.They face response times.They also worry about their personal data being stored on servers.To solve these problems our project introduces an AI Learning Assistant.It uses a Local Large Language Model with Ollama and the Llama 3.2 model.This allows the AI system to run directly on the users device.It does not rely on servers.Once set up the system works fully offline.No internet connection is required.No personal data is sent to servers.There are no recurring costs for internet or cloud subscriptions.Unlike AI chatbots this system does not just use pre-trained knowledge.It maintains a short-term memory of the conversation.This allows it to store messages from the session.It gives connected, relevant and thoughtful answers.It does not treat every question as new.This makes the experience feel like talking to a tutor.It is not like using a search engine.The assistant is a learning companion.Students can interact with it naturally.They can type in questions.They can seek explanations for concepts.They can get help with assignments.They can explore topics they're curious about.They can even get help with programming and academic queries.From a standpoint we developed the system using React for the frontend and Node.js for the backend.It is integrated with a running LLM.The result is a responsive and user-friendly design.It is easy for students to navigate.It is easy for developers to maintain and upgrade.The modular architecture allows for features and improvements.These can be added over time without disrupting what already works.This makes it a strong and scalable foundation for development.Overall our project shows that building a private and affordable AI system is possible.The AI Learning Assistant gives every student access to a personal tutor.This tutor is available, at any hour of the day.It never gets tired.It never judges.It does not need a Wi-Fi signal to help a student succeed in their journey.",
+      "venue": "International Journal of Research Publication and Reviews",
+      "publishedAt": "2026-04-01",
+      "url": "https://doi.org/10.55248/gengpi.07.0426.20803",
+      "pdfUrl": "https://doi.org/10.55248/gengpi.07.0426.20803",
+      "citations": 0,
+      "score": 0.056,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166882853",
+      "title": "RIPRAG: Hack a Black-box Retrieval-Augmented Generation Question-Answering System with Reinforcement Learning",
+      "authors": [
+        "Meng Xi",
+        "Sihan Lv",
+        "Yechen Jin",
+        "Guanjie Cheng",
+        "Naibo Wang",
+        "Ying Li",
+        "Jianwei Yin"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems based on Large Language Models (LLMs) have become a core technology for tasks such as question-answering (QA) and content generation.RAG poisoning is an attack method to induce LLMs to generate the attacker's expected text by injecting poisoned documents into the database of RAG systems.Existing research can be broadly divided into two classes: whitebox methods and black-box methods.Whitebox methods utilize gradient information to optimize poisoned documents, and black-box methods use a pre-trained LLM to generate them.However, existing white-box methods require knowledge of the RAG system's internal composition and implementation details, whereas black-box methods are unable to utilize interactive information.In this work, we propose the RIPRAG attack framework, an endto-end attack pipeline that treats the target RAG system as a black box and leverages our proposed Reinforcement Learning from Black-box Feedback (RLBF) method to optimize the generation model for poisoned documents.We designed two kinds of rewards: similarity reward and attack reward.Experimental results demonstrate that this method can effectively execute poisoning attacks against most complex RAG systems, achieving an attack success rate (ASR) improvement of up to 0.72 compared to baseline methods.This highlights prevalent deficiencies in current defensive methods and provides critical insights for LLM security research.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.833",
+      "pdfUrl": "https://aclanthology.org/2026.findings-acl.833.pdf",
+      "citations": 0,
+      "score": 0.0531,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7114821618",
+      "title": "Knowledge Distillation of Large Language Models for Use Cases of the German Aerospace Center",
+      "authors": [
+        "Witossek, Konstantin"
+      ],
+      "abstract": "Large Language Models (LLMs) have shown remarkable capabilities; however, their high computational demands present notable challenges for deployment in resource-limited environments, especially in real-time, domain-specific applications at the German Aerospace Center (DLR). This thesis tackles this issue by using Knowledge Distillation (KD) to compress a large, powerful teacher model into a smaller, more computationally efficient student model. This work proposes a comprehensive framework for distilling knowledge from an 8-billion-parameter teacher (LLaMA 3.1) to a 1-billion-parameter student (LLaMA 3.2). The methodology is centred around a DLR-specific use case: an autonomous vehicle system which handles natural language voice commands in real-time, integrating contextual sensor data to ensure safe and efficient command execution. For this purpose, a novel synthetic data generation pipeline was created to build a domain-specific dataset. The distilled student model was tested thoroughly against the teacher model and also a baseline student of the same size. For the DLR-specific task, the distilled model showed better safety-awareness, with a clear reduction in critical failures compared to the baseline. While the improvements on a difficult public function-calling benchmark were more modest, the distillation still led to a big increase in the baseline’s accuracy. These performance gains came together with an eightfold reduction in model size and almost a fivefold boost in inference speed, which shows the model’s potential for on-board deployment. All in all, these results suggest that knowledge distillation is a valid and practical strategy for building efficient and more reliable LLMs for specialised, high-stakes use cases.",
+      "venue": "elib (German Aerospace Center)",
+      "publishedAt": "2025-01-01",
+      "url": "https://elib.dlr.de/220552/1/Masterthesis%20Konstantin%20Witossek.pdf",
+      "pdfUrl": "https://elib.dlr.de/220552/1/Masterthesis%20Konstantin%20Witossek.pdf",
+      "citations": 0,
+      "score": 0.0498,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163208236",
+      "title": "OmniOPD: Logit-Free On-Policy Distillation via Speculative Verification",
+      "authors": [
+        "Yuhang Zhou",
+        "Lizhu Zhang",
+        "Yifan Wu",
+        "Mingyi Wang",
+        "Peng Bo",
+        "Jiayi Liu",
+        "Xiangjun Fan",
+        "Zhuokai Zhao"
+      ],
+      "abstract": "On-Policy Distillation (OPD) trains a student model on its own generative trajectories under dense token-level feedback from a stronger teacher, mitigating both the off-policy distribution shift of Supervised Fine-Tuning (SFT) and the sparse credit assignment of Reinforcement Learning (RL). However, standard OPD faces two coupled limitations. First, it requires direct access to the teacher's token-level logits, excluding a broad class of capable proprietary models from serving as teachers. Second, the token-level logit signal itself is brittle, depending on a narrow overlap of plausible next tokens between teacher and student, and prone to amplifying degenerate patterns such as repetition loops. In this paper, we introduce OmniOPD, a novel framework that addresses both limitations through a logit-free, chunk-level supervision signal. OmniOPD replaces deterministic logit matching with Monte Carlo rollouts that approximate the teacher's local preferences through a continuous semantic similarity metric over multi-token chunks, and concentrates this supervision via a peak-entropy scheduler that audits the student only at its high-uncertainty reasoning forks. A Dirichlet-Multinomial Bayesian prior and a base-model KL anchor further bound the variance of discrete sampling and prevent policy collapse across unaudited tokens. Across competitive benchmarks, OmniOPD surpasses the standard OPD approach by up to +28.64% on math, confirming that chunk-level semantic verification extracts a more reliable learning signal than token-level logit matching, whose high information density is offset by significant noise and brittleness. Furthermore, when paired with stronger black-box teachers such as Claude-4.5-Haiku and Gemini-2.5-Flash, OmniOPD achieves an additional +9.54% relative on math over its open-weight teacher counterpart, advancing the student past the performance of self-exploratory RL.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-31",
+      "url": "https://doi.org/10.48550/arxiv.2606.01476",
+      "pdfUrl": "https://arxiv.org/pdf/2606.01476",
+      "citations": 0,
+      "score": 0.0481,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404782818",
+      "title": "Performance-Guided LLM Knowledge Distillation for Efficient Text Classification at Scale",
+      "authors": [
+        "Flavio Di Palo",
+        "Prateek Singhi",
+        "Bilal H. Fadlallah"
+      ],
+      "abstract": "Large Language Models (LLMs) face significant challenges at inference time due to their high computational demands.To address this, we present Performance-Guided Knowledge Distillation (PGKD), a cost-effective and highthroughput solution for production text classification applications.PGKD utilizes teacherstudent Knowledge Distillation to distill the knowledge of LLMs into smaller, task-specific models.PGKD establishes an active learning routine between the student model and the LLM; the LLM continuously generates new training data leveraging hard-negative mining, student model validation performance, and early-stopping protocols to inform the data generation.By employing a cyclical, performanceaware approach tailored for highly multi-class, sparsely annotated datasets prevalent in industrial text classification, PGKD effectively addresses training challenges and outperforms traditional BERT-base models and other knowledge distillation methods on several multi-class classification datasets.Additionally, cost and latency benchmarking reveals that models finetuned with PGKD are up to 130X faster and 25X less expensive than LLMs for inference on the same classification task.While PGKD is showcased for text classification tasks, its versatile framework can be extended to any LLM distillation task, including language generation, making it a powerful tool for optimizing performance across a wide range of AI applications.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.215",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-main.215.pdf",
+      "citations": 19,
+      "score": 0.0313,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416180654",
+      "title": "Multi-stage knowledge distillation with layer fusion-based deep learning approach for skin cancer classification",
+      "authors": [
+        "Mahir Afser Pavel",
+        "R Usmani Asad",
+        "Michael Kah Ong Goh",
+        "Md Ikramuzzaman",
+        "Muhammad R. D. Mustakim",
+        "Riasat Khan"
+      ],
+      "abstract": "Skin cancer is one of the most common types of cancer globally, caused by prolonged exposure to the sun's UV rays. Despite recent developments in research, early diagnosis, prevention, and treatment, skin cancer remains a significant health concern. This study proposes a multi-stage knowledge distillation-based deep learning technique with a layer fusion strategy to classify different types of skin lesion cells using the HAM10000 dataset. Augmentation and basic preprocessing steps have been applied to the HAM10000 dataset to enhance robustness. The applied multi-stage knowledge distillation incorporates intermediate features by measuring several loss values and coefficients to balance the corresponding losses. The proposed ViT and ConvNeXT-integrated teacher model leverages hybrid architectures derived from baseline models, combining convolutional feature extraction with transformer-based attention mechanisms. The distilled model, built using CNN and EfficientNet, achieved significant performance improvements over the baseline. The optimized model achieved an accuracy of 95.88%, F1 and AUC scores of 95.91% and 99.02%, respectively. Multi-stage knowledge distillation with intermediate exits and layer fusion improved model accuracy and performance metrics with the lowest training and inference times of 61 and 15 ms/step, respectively. Post-training quantization was applied to reduce the parameters and size of the distilled model. Multiple XAI techniques-Grad-CAM, Score-CAM, and LIME-have been explored to enhance the interpretability of the applied multi-stage knowledge distillation model. The implementation codes with the quantized and distilled model are available in the following repository: https://github.com/codewith-pavel/Optimizations .",
+      "venue": "Scientific Reports",
+      "publishedAt": "2025-11-13",
+      "url": "https://doi.org/10.1038/s41598-025-23403-2",
+      "pdfUrl": "https://www.nature.com/articles/s41598-025-23403-2.pdf",
+      "citations": 1,
+      "score": 0.0281,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385571230",
+      "title": "Bridging the Gap between Decision and Logits in Decision-based Knowledge Distillation for Pre-trained Language Models",
+      "authors": [
+        "Qinhong Zhou",
+        "Zonghan Yang",
+        "Peng Li",
+        "Yang Liu"
+      ],
+      "abstract": "Conventional knowledge distillation (KD) methods require access to the internal information of teachers, e.g., logits.However, such information may not always be accessible for large pre-trained language models (PLMs).In this work, we focus on decision-based KD for PLMs, where only teacher decisions (i.e., top-1 labels) are accessible.Considering the information gap between logits and decisions, we propose a novel method to estimate logits from the decision distributions.Specifically, decision distributions can be both derived as a function of logits theoretically and estimated with test-time data augmentation empirically.By combining the theoretical and empirical estimations of the decision distributions together, the estimation of logits can be successfully reduced to a simple root-finding problem.Extensive experiments show that our method significantly outperforms strong baselines on both natural language understanding and machine reading comprehension datasets.1",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.738",
+      "pdfUrl": "https://aclanthology.org/2023.acl-long.738.pdf",
+      "citations": 2,
+      "score": 0.0253,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417291014",
+      "title": "Black-Box Behavioral Distillation Breaks Safety Alignment in Medical LLMs",
+      "authors": [
+        "Sohely Jahan",
+        "Ruimin Sun"
+      ],
+      "abstract": "As medical large language models (LLMs) become increasingly integrated into clinical workflows, concerns around alignment robustness, and safety are escalating. Prior work on model extraction has focused on classification models or memorization leakage, leaving the vulnerability of safety-aligned generative medical LLMs underexplored. We present a black-box distillation attack that replicates the domain-specific reasoning of safety-aligned medical LLMs using only output-level access. By issuing 48,000 instruction queries to Meditron-7B and collecting 25,000 benign instruction response pairs, we fine-tune a LLaMA3 8B surrogate via parameter efficient LoRA under a zero-alignment supervision setting, requiring no access to model weights, safety filters, or training data. With a cost of $12, the surrogate achieves strong fidelity on benign inputs while producing unsafe completions for 86% of adversarial prompts, far exceeding both Meditron-7B (66%) and the untuned base model (46%). This reveals a pronounced functional-ethical gap, task utility transfers, while alignment collapses. To analyze this collapse, we develop a dynamic adversarial evaluation framework combining Generative Query (GQ)-based harmful prompt generation, verifier filtering, category-wise failure analysis, and adaptive Random Search (RS) jailbreak attacks. We also propose a layered defense system, as a prototype detector for real-time alignment drift in black-box deployments. Our findings show that benign-only black-box distillation exposes a practical and under-recognized threat: adversaries can cheaply replicate medical LLM capabilities while stripping safety mechanisms, underscoring the need for extraction-aware safety monitoring.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-10",
+      "url": "https://doi.org/10.48550/arxiv.2512.09403",
+      "pdfUrl": "https://arxiv.org/pdf/2512.09403",
+      "citations": 1,
+      "score": 0.0166,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215076297",
+      "title": "Revisiting On-policy Adversarial Black-Box Distillation: Calibrating Groupwise Reward Geometry for Effective Advantage Construction",
+      "authors": [
+        "Xiao Cui",
+        "Mo Zhu",
+        "Yulei Qin",
+        "Yuze Wu",
+        "Wengang Zhou",
+        "Houqiang Li"
+      ],
+      "abstract": "Black-box distillation is a practical route for transferring capabilities from API-accessible large language models that expose only text outputs into smaller student models. Recent on-policy adversarial methods such as GAD improve over SeqKD by forming an adversarial loop between a critic and a student, where the critic provides rewards for GRPO-based student policy optimization over the student's sampled responses. However, GRPO computes advantages from the within-group relative rewards of student samples for the same prompt, whereas the critic is trained primarily to distinguish teacher responses from student responses. This objective mismatch can produce reward groups with collapsed scale or fragile margins, leading to brittle grouped optimization signals. We propose Groupwise Reward Geometry Conditioning (GRGC), a two-stage framework that improves advantage construction by shaping student-side reward groups during both critic training and policy optimization. To improve critic-side conditioning, Gaussian groupwise Optimal Transport calibration regularizes the critic during training to produce reward groups with non-collapsed spread and smooth rank-wise gaps by matching sorted prompt-wise rewards to group-centered Gaussian quantiles. Building on this conditioned reward geometry, policy-side group power modulation reshapes the prompt-wise reward groups before they are converted into advantages, preserving the critic-induced ordering while increasing optimization-relevant margin separability. Extensive experiments across diverse teachers, student model families and scales, and training datasets demonstrate the effectiveness of GRGC on both in-distribution and out-of-distribution evaluations, while introducing negligible overhead over GAD. The code is available at https://github.com/2018cx/GRGC.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.48550/arxiv.2609.39757",
+      "pdfUrl": "https://arxiv.org/pdf/2609.39757",
+      "citations": 0,
+      "score": 0.0166,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412886798",
+      "title": "“Yes, My LoRD.” Guiding Language Model Extraction with Locality Reinforced Distillation",
+      "authors": [
+        "Zi Liang",
+        "Qingqing Ye",
+        "Yanyun Wang",
+        "Sen Zhang",
+        "Yaxin Xiao",
+        "RongHua Li",
+        "Jianliang Xu",
+        "Haibo Hu"
+      ],
+      "abstract": "Zi Liang, Qingqing Ye, Yanyun Wang, Sen Zhang, Yaxin Xiao, RongHua Li, Jianliang Xu, Haibo Hu. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.73",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.73.pdf",
+      "citations": 3,
+      "score": 0.0137,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214284753",
+      "title": "Conflict-aware commonsense knowledge distillation with hypergraph reasoning for robust multimodal sentiment analysis",
+      "authors": [
+        "Chenhui Deng",
+        "Zhanyou Ma",
+        "Meng Du",
+        "Yanjie Zheng"
+      ],
+      "abstract": "Existing graph-structured multimodal sentiment analysis (MSA) methods generally rely on heuristic topology construction and shallow statistical correlation modeling, making them susceptible to spurious semantic cues and modality bias under implicit sarcasm, semantic reversal, and cross-modal conflict scenarios. To address these limitations, this paper proposes CKD-MHR, a robust framework based on conflict-aware commonsense knowledge distillation and population manifold hypergraph reasoning. Specifically, the framework leverages a multimodal large language model (MLLM) to construct a commonsense knowledge elicitation (CKE) mechanism that extracts structured semantic rationales and conflict-aware signals from image–text pairs in a zero-shot manner. The same MLLM-derived semantic supervision jointly guides conflict-aware pathway allocation, rationale-derived intent-prototype hypergraph construction, and rationale-aligned contrastive learning. This coordinated design connects intra-sample interaction with cross-sample high-order semantic propagation while reducing reliance on misleading cross-modal associations. Experimental results show that CKD-MHR improves the F1 score by 2.89% over the strongest baseline on MVSA and achieves the best AUPRC, ACC, and F1 on Hateful Memes, while remaining competitive in MMSD2.0, indicating improved robustness to cross-modal conflicts and misleading cross-modal associations.",
+      "venue": "Journal of King Saud University - Computer and Information Sciences",
+      "publishedAt": "2026-09-25",
+      "url": "https://doi.org/10.1007/s44443-026-01277-2",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s44443-026-01277-2.pdf",
+      "citations": 0,
+      "score": 0.0117,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7130536286",
+      "title": "KD4MT: A Survey of Knowledge Distillation for Machine Translation",
+      "authors": [
+        "Ona de Gibert",
+        "Joseph Attieh",
+        "Timothee Mickus",
+        "Yves Scherrer",
+        "Jörg Tiedemann"
+      ],
+      "abstract": "Abstract Knowledge Distillation (KD) as a research area has gained a lot of traction in recent years as a compression tool to address challenges related to ever-larger models in NLP. Remarkably, Machine Translation (MT) offers a much more nuanced take on this narrative: in MT, KD also functions as a general-purpose knowledge transfer mechanism that shapes supervision and translation quality as well as efficiency. This survey synthesizes KD for MT (KD4MT) across 105 papers. We begin by introducing both MT and KD for non-experts, followed by an overview of the standard KD approaches relevant to MT applications. Subsequently, we categorize advances in the KD4MT literature based on (i) their methodological contributions and (ii) their practical applications. Our qualitative and quantitative analyses identify common trends in the field and highlight key research gaps as well as the absence of unified evaluation practice for KD methods in MT. We further provide practical guidelines for selecting a KD method in concrete settings and highlight potential risks associated with the application of KD to MT such as increased hallucination and bias amplification. Finally, we discuss the role of LLMs in re-shaping the KD4MT field. To support further research, we complement our survey with a publicly available database summarizing the main characteristics of the surveyed KD methods and a glossary of key terms.",
+      "venue": "Computational Linguistics",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.1162/coli.a.651",
+      "pdfUrl": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.651/2629042/coli.a.651.pdf",
+      "citations": 0,
+      "score": 0.0106,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3128441218",
+      "title": "Supporting teachers in unpredictable robotics learning environments",
+      "authors": [
+        "Ilkka Jormanainen"
+      ],
+      "abstract": "Understanding and supporting school student groups' progress in educational robotics classes is demanding because the groups usually take unpredictable paths in problem solving.To improve teachers' possibilities for intervention at the right time, we have introduced Open Monitoring Environment (OME) that allows the teacher to monitor, model and, thus, understand, the learning process based on the real data rising from the current learning setting.In parallel with developing the OME, we have defined a Conflative Learning Environment (CLE) approach that guides construction process of environments for unpredictable learning settings.The environments built by following the CLE approach allow teachers to blend design and development activities of a learning environment with their conventional work in the classroom.The aim of the role blending process is to make the learning environment to support facilitation better also in unpredictable learning situations.The work presented is a result of an experimental development research with initial implementations of the OME.The OME was tested in authentic educational robotics settings in a Finnish afterschool technology club and in a South African primary school.The results show that the teachers can use their pedagogical expertise effectively to analyse their students' progress, as informed by the OME.Furthermore, the results show that open data mining techniques, and decision trees in particular, can be used to support teachers' intervention in robotics classes.",
+      "venue": "UEF eRepo (University of Eastern Finland)",
+      "publishedAt": "2013-09-20",
+      "url": "http://urn.fi/URN:ISBN:978-952-61-1231-2",
+      "pdfUrl": "https://erepo.uef.fi/bitstreams/926808ca-6b5f-4298-a75f-57a80d2835cc/download",
+      "citations": 4,
+      "score": 0.0077,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171532579",
+      "title": "Tiny-IDS: A Pruned Ensemble Distillation Pipeline for Lightweight and Explainable IoT Intrusion Detection",
+      "authors": [
+        "Shyam Bahadur",
+        "Sudhanshu Kumar Jha",
+        "Rajkumar Singh Rathore",
+        "Shiv Prakash",
+        "Vishal Krishna Singh",
+        "Saurav Tripathi"
+      ],
+      "abstract": "The exponential growth of IoT (Internet of Things) devices and their deployment has raised numerous threats of botnet-based cyberattacks, making IoT networks more vulnerable than traditional IT systems. The deployment of intelligent network-based intrusion detection systems (NIDS) on these edge devices forces researchers into an impossible trilemma: accuracy, speed, or size of the model. This study presents Tiny-IDS, an intelligent, lightweight system that predicts Mirai botnet attacks on IoT devices. Tiny-IDS is a lightweight and efficient Intrusion Detection System (IDS) that jointly optimizes for four key objectives: high accuracy, low inference latency, a nominal memory footprint, and high interpretability. The core of Tiny-IDS is a three-phase pipeline applied on N-BaIoT dataset. Model performance was evaluated using accuracy, inference time, model size, and interpretability. LightGBM achieved accuracy of 0.999999 but with a inference time of $0.904~\\mu $ s/sample and bigger model size of 1.74 MB. Our proposed Distilled Student Tree outperformed other models in terms of efficiency, and achieved classification accuracy of 0.999562 while reducing inference time to $0.278~\\mu $ s/sample and model size to 6.25 KB. The results demonstrate the effectiveness of the proposed Tiny-IDS in accurately identifying Mirai botnet attacks on IoT devices along with a minimal memory footprint and low inference time, while also emphasizing the need for IoT-specific evaluation frameworks to support the development of robust and lightweight IDS.",
+      "venue": "IEEE Open Journal of the Communications Society",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/ojcoms.2026.3717864",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0048,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3123941558",
+      "title": "Smart Home Personal Assistants",
+      "authors": [
+        "Jide Edu",
+        "José M. Such",
+        "Guillermo Suárez‐Tangil"
+      ],
+      "abstract": "Smart Home Personal Assistants (SPA) are an emerging innovation that is changing the means by which home users interact with technology. However, several elements expose these systems to various risks: (i) the open nature of the voice channel they use, (ii) the complexity of their architecture, (iii) the AI features they rely on, and (iv) their use of a wide range of underlying technologies. This article presents an in-depth review of SPA’s security and privacy issues, categorizing the most important attack vectors and their countermeasures. Based on this, we discuss open research challenges that can help steer the community to tackle and address current security and privacy issues in SPA. One of our key findings is that even though the attack surface of SPA is conspicuously broad and there has been a significant amount of recent research efforts in this area, research has so far focused on a small part of the attack surface, particularly on issues related to the interaction between the user and the SPA devices. To the best of our knowledge, this is the first article to conduct such a comprehensive review and characterization of the security and privacy issues and countermeasures of SPA.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2020-12-06",
+      "url": "https://doi.org/10.1145/3412383",
+      "pdfUrl": "",
+      "citations": 190,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2235380574",
+      "title": "Ziziphus mauritiana (masau) fruits fermentation in Zimbabwe: from black-box to starter culture development",
+      "authors": [
+        "Loveness Kuziwa Nyanga"
+      ],
+      "abstract": "This thesis reports on studies of microbiological and biochemical properties of masau (Ziziphus mauritiana) fruit fermentation and the development of starter cultures for the production of masau beverages. A survey to document the traditional processing techniques was conducted using a questionnaire and focus group discussions in each of the three districts, i.e., Mudzi, Mt Darwin and Muzarabani in Zimbabwe. The survey results showed that the masau fruit is usually gathered by women and children, and eaten raw or processed into products such as porridge, traditional cakes, mahewu (non-alcoholic fermented beverage), jam, which are sold at local markets. It is also naturally fermented under uncontrolled conditions and distilled into kachasu. The nutritional composition of the masau fruit was analysed. The fruits are good sources of nutrients such as carbohydrates, protein, and essential micronutrients such as calcium, potassium, phosphorus, copper, iron, zinc and vitamin C. In order to enable the selection of starter cultures for the production of masau wine and distillate, yeasts, yeast-like fungi, and lactic acid bacteria present on the unripe, ripe and dried fruits, and in the fermented masau fruits were isolated and identified using physiological and molecular methods. The predominant species were identified as Saccharomyces cerevisiae, Pichia kudriavzevii, P. fabianii, Aureobasidium pullulans, Lactobacillus agilisand L. plantarum. The yeast species were then characterised with respect to ethanol and flavour compounds production. Significant differences in the production of ethanol and other volatile compounds were observed during fermentation of masau juice among and within the tested Saccharomyces, Pichia and Saccharomycopsis species. Alcohols and esters were the major volatiles detected in the fermented juice. Ethyl hexanoate and ethyl octanoate were produced in highest amounts as compared to the other flavour compounds. Two traditional low-tech methods for preserving starter cultures, i.e., stabilisation of yeast cultures in dried plant fibre strands, and in rice cakes, were compared with standard lyophilisation. Viable cell counts made during six months storage at 4 °C and 25 °C of lyophilised yeasts, and yeast cultures preserved in dry rice cakes and dry plant fibre strands showed that the rice cake method performed significantly better than lyophilisation. The developed library of fermentation characteristics of yeasts can help in the design of mixtures of strains to obtain a specific melange of masau product functionalities. The defined starter cultures could be preserved using the traditional approaches, which are suitable for small-scale, low-tech applications.",
+      "venue": "Food science Fermentation",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.18174/239532",
+      "pdfUrl": "",
+      "citations": 4,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169757734",
+      "title": "Do Agents Dream of False Memories? Black-box Visual Attacks on Long-term Memory in Multimodal AI Agents",
+      "authors": [
+        "Halima Bouzidi",
+        "Mboutidem Ekemini Mkpong",
+        "Mohammad Abdullah Al Faruque"
+      ],
+      "abstract": "Multimodal AI agents increasingly rely on persistent long-term memory to ground generation in past visual and textual episodes. We show that unconditional trust in visual data creates a critical vulnerability. We propose Lucid, a black-box adversarial framework that compromises multimodal memory pipelines under a strictly image-bounded threat model, requiring no access to the target MLLM, target retrieval encoder, or the text channel. Lucid crafts imperceptible perturbations to enable two distinct failure modes based on the availability of historical context: (1) Memory poisoning, an in-context attack where the adversarial image replaces a benign one whose content is reinforced by prior textual context, reliably corrupting visual recall and steering the agent toward attacker-chosen narratives; (2) Memory injection, an out-of-context attack where the adversarial image replaces a benign one in a conversation turn devoid of prior textual grounding, causing the agent to generate attacker-influenced responses with no corrective signal from memory. We evaluate Lucid across various conversation domains and five black-box memory architectures, including graph-structured, LLM-summarized, and commercially deployed systems. Lucid achieves 61.6% ASR on poisoning and 58.4% ASR on injection, exposing a structural vulnerability in multimodal memory pipelines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-17",
+      "url": "https://doi.org/10.48550/arxiv.2607.15657",
+      "pdfUrl": "https://arxiv.org/pdf/2607.15657",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1560204579",
+      "title": "The Rise and Fall of the Apothecaries' Assistants 1815 - 1923",
+      "authors": [
+        "Derek Westwood Adams"
+      ],
+      "abstract": "The central theme of this work is the elucidation of the circumstances that led to the decline of the apothecaries??? assistants. The Apothecaries Act (1815) formerly recognised them as dispensers of medicine and provided an appropriate examination and qualification. Initially, starting in 1850, men were the only candidates for the examination and it was not until 1887 that the first woman qualified. From that time the occupation became increasingly popular among young women, as it provided them with respectable employment dispensing medicines in institutions and doctors??? surgeries. This situation prevailed until The National Insurance Act (1911) transferred almost all the dispensing to the chemists and druggists. This dissertation examines the aspirations of the Pharmaceutical Society, the Society of Apothecaries, the government and the assistants themselves, all of whom were intimately involved in the changes brought about by the Act. \\n\\tWhile much has been written about medical history in the nineteenth century, little interest has been shown in the apothecaries??? assistants who were the main dispensers of medicines for a period of about 70 years. This thesis advances our understanding on this subject. Additionally, as most of the assistants were women from middle class families, it opens a window on the social and cultural changes that these young women and their families were experiencing in the second half of the nineteenth century.",
+      "venue": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+      "publishedAt": "2011-03-24",
+      "url": "https://uhra.herts.ac.uk/id/eprint/16293/1/Derek%20Adams%20-%20final%20PhD%20submission.pdf",
+      "pdfUrl": "https://uhra.herts.ac.uk/id/eprint/16293/1/Derek%20Adams%20-%20final%20PhD%20submission.pdf",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

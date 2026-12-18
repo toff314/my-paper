@@ -1,0 +1,547 @@
+{
+  "query": "query document association knowledge graph LLM",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4412944608",
+      "title": "Memory-augmented Query Reconstruction for LLM-based Knowledge Graph Reasoning",
+      "authors": [
+        "Mingze Xu",
+        "Gewen Liang",
+        "Kehai Chen",
+        "Wei Wang",
+        "Xun Zhou",
+        "Muyun Yang",
+        "Tiejun Zhao",
+        "Min Zhang"
+      ],
+      "abstract": "Large language models (LLMs) have achieved remarkable performance on knowledge graph question answering (KGQA) tasks by planning and interacting with knowledge graphs.However, existing methods often confuse tool utilization with knowledge reasoning, harming readability of model outputs and giving rise to hallucinatory tool invocations, which hinders the advancement of KGQA.To address this issue, we propose Memoryaugmented Query Reconstruction for LLMbased Knowledge Graph Reasoning (MemQ) to decouple LLM from tool invocation tasks using LLM-built query memory.By establishing a memory module with explicit descriptions of query statements, the proposed MemQ facilitates the KGQA process with natural language reasoning and memoryaugmented query reconstruction.Meanwhile, we design an effective and readable reasoning to enhance the LLM's reasoning capability in KGQA.Experimental results demonstrate that MemQ achieves state-of-the-art performance on widely used benchmarks WebQSP and CWQ.Our code and data is available at https://github.com/HITlgw/MemQ.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1234",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.1234.pdf",
+      "citations": 2,
+      "score": 0.1817,
+      "titleHits": [
+        "query",
+        "knowledge",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393152682",
+      "title": "Knowledge Graph Prompting for Multi-Document Question Answering",
+      "authors": [
+        "Yu Wang",
+        "Nedim Lipka",
+        "Ryan A. Rossi",
+        "Alexa Fay Siu",
+        "Ruiyi Zhang",
+        "Tyler Derr"
+      ],
+      "abstract": "The `pre-train, prompt, predict' paradigm of large language models (LLMs) has achieved remarkable success in open-domain question answering (OD-QA). However, few works explore this paradigm in multi-document question answering (MD-QA), a task demanding a thorough understanding of the logical associations among the contents and structures of documents. To fill this crucial gap, we propose a Knowledge Graph Prompting (KGP) method to formulate the right context in prompting LLMs for MD-QA, which consists of a graph construction module and a graph traversal module. For graph construction, we create a knowledge graph (KG) over multiple documents with nodes symbolizing passages or document structures (e.g., pages/tables), and edges denoting the semantic/lexical similarity between passages or document structural relations. For graph traversal, we design an LLM-based graph traversal agent that navigates across nodes and gathers supporting passages assisting LLMs in MD-QA. The constructed graph serves as the global ruler that regulates the transitional space among passages and reduces retrieval latency. Concurrently, the graph traversal agent acts as a local navigator that gathers pertinent context to progressively approach the question and guarantee retrieval quality. Extensive experiments underscore the efficacy of KGP for MD-QA, signifying the potential of leveraging graphs in enhancing the prompt design and retrieval augmented generation for LLMs. Our code: https://github.com/YuWVandy/KG-LLM-MDQA.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2024-03-24",
+      "url": "https://doi.org/10.1609/aaai.v38i17.29889",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/29889/31552",
+      "citations": 169,
+      "score": 0.1524,
+      "titleHits": [
+        "document",
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221439834",
+      "title": "An Expert-Curated Benchmark for Frontier and Local LLMs Querying a Biomedical Knowledge Graph",
+      "authors": [
+        "Johannes Fenoude Pancrace Medagbe",
+        "Munyoki Kilyungi",
+        "Arun Isaac",
+        "Alexander Kabua",
+        "Felix Lisso",
+        "Sammy Wambua",
+        "Robert L. Williams",
+        "Pjotr Prins"
+      ],
+      "abstract": "Abstract We combine GeneNetwork’s 1TB structured database with its metadata as an RDF graph and an associated literature corpus. We benchmark frontier and local LLMs querying it through four architectures: document, graph and agentic retrieval-augmented generation (RAG), and a combination of the three. We evaluate them on 40 domain specific expert-curated questions with a new metric: the satisfaction frequency ψ ( psi , i.e, the share of questions answered with precision and recall of at least 70% or an f1 of at least 60%). ψ ranks systems the same way precision, recall and f1 — a machine learning metric built from the harmonic mean of precision and recall — but is easier to read and assess for humans. System architecture had a large effect: with full use of Claude Opus 4.8 the plain document RAG of our earlier GNQA system had a ψ of 36% against 86% for our new combined tools. Delegating most of the work from Claude Opus 4.8 to a local model halved query costs while still reaching a ψ of 59%.",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "publishedAt": "2026-10-11",
+      "url": "https://doi.org/10.64898/2026.10.04.756532",
+      "pdfUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/10/11/2026.10.04.756532.full.pdf",
+      "citations": 0,
+      "score": 0.1266,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411120113",
+      "title": "CuriousLLM: Elevating Multi-Document Question Answering with LLM-Enhanced Knowledge Graph Reasoning",
+      "authors": [
+        "Zukang Yang",
+        "Zixuan Zhu",
+        "Jennifer Y. Zhu"
+      ],
+      "abstract": "Zukang Yang, Zixuan Zhu, Jennifer Zhu. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 3: Industry Track). 2025.",
+      "venue": "Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.naacl-industry.23",
+      "pdfUrl": "https://aclanthology.org/2025.naacl-industry.23.pdf",
+      "citations": 4,
+      "score": 0.1142,
+      "titleHits": [
+        "document",
+        "knowledge",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409561248",
+      "title": "Enhancing LLM Accuracy and Reducing Hallucinations using Query Refinement Technique and Knowledge Graphs",
+      "authors": [
+        "Akshaya A M",
+        "P. Sai Gowtham Kumar",
+        "Sam leo A",
+        "DrTKavitha"
+      ],
+      "abstract": "Recent developments in natural language processing (NLP) using large language models (LLMs) have transformed information retrieval systems. Problems still exist, however, in high stakes use cases where high accuracy is an essential requirement. A key issue is the hallucination problem, where models generate information unsupported by the underlying data, potentially leading to dangerous misinformation. This paper introduces a new approach addressing this gap by combining large language models (LLMs) with Query Refinement Technique and knowledge graphs (KGs) to improve question-answering system accuracy and credibility. Our approach employs LLMs to transform natural language questions into Cypher queries and complements this with a three-phase query-checking Module. The Module enforces syntactic correctness, semantic compatibility with KG schemas, and logical relationship integrity to enable proper information extraction from a knowledge graph in order to mitigate errors such as hallucinations. Evaluating on MedQA and Custom biomedical dataset for various tasks, our method drastically reduced hallucinations and achieved F1 rates of 91.1% (MedQA) and 86.0% (our dataset) with domain-fine-tuned models like Llama-3.1-8B-UltraMedical. Importantly, KG-validated data coupled with domain-fine-tuned models performed best amongst other LLM methods. Our query checker addressed crucial errors in 85% of the cases, correcting node-type mismatching and reversed relationships. Open-source models significantly improved through prompt engineering and algorithmic optimization and approached accuracy of closed-source LLMs. By grounding responses on the Unified Medical Language System (UMLS) KG, our system illustrates how structure-based knowledge verification can balance LLM flexibility with clinical precision. The method presents a roadmap for building reliable AI systems in mission-critical applications.",
+      "venue": "Computer science Knowledge graph",
+      "publishedAt": "2025-04-17",
+      "url": "https://doi.org/10.22541/au.174491149.99244128/v1",
+      "pdfUrl": "https://www.authorea.com/doi/pdf/10.22541/au.174491149.99244128/v1",
+      "citations": 0,
+      "score": 0.1107,
+      "titleHits": [
+        "query",
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412889887",
+      "title": "Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation",
+      "authors": [
+        "Shijie Wang",
+        "Wenqi Fan",
+        "Yue Feng",
+        "Shanru Lin",
+        "Xinyu Ma",
+        "Shuaiqiang Wang",
+        "Dawei Yin"
+      ],
+      "abstract": "Shijie Wang, Wenqi Fan, Yue Feng, Lin Shanru, Xinyu Ma, Shuaiqiang Wang, Dawei Yin. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.1317",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.1317.pdf",
+      "citations": 62,
+      "score": 0.1058,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171505730",
+      "title": "Robust Interpretation of Historical Documents in Knowledge Graphs Through Query Inference and Execution",
+      "authors": [
+        "Sebastià Nicolau",
+        "Adrià Molina",
+        "Oriol Ramos Terrades",
+        "Josep Lladós"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-08-23",
+      "url": "https://doi.org/10.1007/978-3-032-36039-7_14",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1054,
+      "titleHits": [
+        "query",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401043168",
+      "title": "Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey",
+      "authors": [
+        "Garima Agrawal",
+        "Tharindu Kumarage",
+        "Zeyad Alghamdi",
+        "Huan Liu"
+      ],
+      "abstract": "Garima Agrawal, Tharindu Kumarage, Zeyad Alghamdi, Huan Liu. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2024.",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.219",
+      "pdfUrl": "https://aclanthology.org/2024.naacl-long.219.pdf",
+      "citations": 113,
+      "score": 0.096,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223543053",
+      "title": "Talking to LADM: natural-language querying of land and property knowledge graphs with LLM agents",
+      "authors": [
+        "H Hosseini",
+        "B Atazadeh",
+        "A Rajabifard"
+      ],
+      "abstract": "Land and property data are highly fragmented, unstructured, and multimodal, and are distributed across disconnected data repositories. Although the Land Administration Domain Model (LADM) provides a standard structure for representing this information, accessing LADM-based databases generally requires knowledge of the database schema and technical query languages such as SQL, SPARQL, GQL, and Cypher. This limits users’ access to land and property data since they typically do not have database-querying expertise. Large language models (LLMs) provide an opportunity to address this problem through natural language interaction. However, relying on an LLM alone can produce incorrect answers, particularly in the land administration domain in which relationships between parties, rights, restrictions, responsibilities, land parcels, and source documents are important. This paper presents an end-to-end framework for natural-language querying of land and property data by integrating an LLM agent with an LADM II-driven knowledge graph. The knowledge graph is implemented as a labelled property graph (LPG) in the Neo4j graph database management system using a top-down mapping approach based on core LADM concepts. The LADM knowledge graph, which comprises more than 1481 nodes and 2656 relationships, was created using real-world land and property data extracted from cadastral plans and administrative instruments in Victoria, Australia. The framework was implemented as a prototype in which Neo4j was used to store the LADM II-driven knowledge graph, while LangChain and LangGraph were used to connect the language model with the knowledge graph and manage the query-processing workflow. The prototype was evaluated using 143 expert-curated natural-language questions such as legal, spatial, and temporal queries. The benchmark questions included both attribute retrieval and reasoning tasks and were reviewed and refined with input from licensed land surveyors and land registry specialists. Performance was assessed using semantic result accuracy, which evaluates whether the generated query retrieves the required land and property information to answer the question. By comparing the results returned by the prototype-generated queries with the gold-standard results, the prototype achieved an overall accuracy of 87.4%. This demonstrates substantially better performance than the Text2Cypher baseline, a direct approach that converts natural-language questions into Cypher queries. The baseline achieved accuracies of 2.1% in the zero-shot scenario and 14.0% in the domain-prompted scenario. The main contribution of this work is to demonstrate that LADM can provide a semantic foundation for LLM-based interaction with land and property data and can provide a step towards conversational access to land and property data.",
+      "venue": "Minerva Access (University of Melbourne)",
+      "publishedAt": "2026-01-01",
+      "url": "https://hdl.handle.net/11343/371498",
+      "pdfUrl": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/49038f0b-7373-4ecb-9b8a-f0fdea48f16f/content",
+      "citations": 0,
+      "score": 0.0787,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161013364",
+      "title": "LLM-S2KG: LLM-Based Semantic–Structural Dual Knowledge Graph",
+      "authors": [
+        "Jiang Jiang",
+        "Xiangtao Jiang"
+      ],
+      "abstract": "In knowledge graph construction tasks, recent research often leverages Large Language Models (LLMs) to enhance the efficiency and accuracy of unstructured data processing. However, current LLMs rely on lexical co-occurrence statistical patterns, making it difficult to capture deep semantic relationships. Furthermore, existing research largely focuses on entity-relation extraction or semantic-level optimization, overlooking the inherent hierarchical logical structures within text paragraphs (e.g., chapter organization, paragraph coherence). This leads to insufficient semantic completeness and damaged structural consistency in the constructed knowledge graphs. To address this dual limitation, we propose LLM-S2KG, a semantic–structural information extraction method that integrates LLMs with semantic correlation analysis. This method achieves synergistic modeling of semantic depth and logical structure by simultaneously performing dual parsing of keywords and structure, discovering and completing semantic associations, and finally integrating these dual graphs for construction. Experiments show that in query tasks, LLM-S2KG improved the F1 score by 0.1183, 0.1412, and 0.0231 compared with KeyBERT, TF-IDF, and LLM-KG, respectively. In fill-in-the-blank QA tasks, it achieved an accuracy of 94.81%; and in open-ended QA tasks, an accuracy of 85.885%, moderately outperforming LLM Triple Extraction (73.308%), LLM Triple Extraction with Source Sentence Augmentation (80.085%), and Chroma Database Import (76.150%). In summary, LLM-S2KG provides a unified modeling paradigm for structured knowledge extraction using LLMs, featuring mutual empowerment and co-evolution of semantics and structure.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.3390/app16104720",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/16/10/4720/pdf?version=1778335717",
+      "citations": 0,
+      "score": 0.0691,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036779",
+      "title": "Can LLMs be Good Graph Judge for Knowledge Graph Construction?",
+      "authors": [
+        "Haoyu Huang",
+        "Chong Chen",
+        "Zeang Sheng",
+        "Yang Li",
+        "Wentao Zhang"
+      ],
+      "abstract": "In real-world scenarios, most of the data obtained from the information retrieval (IR) system is unstructured.Converting natural language sentences into structured Knowledge Graphs (KGs) remains a critical challenge.We identified three limitations with respect to existing KG construction methods: (1) There could be a large amount of noise in real-world documents, which could result in extracting messy information.(2) Naive LLMs usually extract inaccurate knowledge from some domainspecific documents.(3) Hallucination phenomenon cannot be overlooked when directly using LLMs to construct KGs.In this paper, we propose GraphJudge, a KG construction framework to address the aforementioned challenges.In this framework, we designed an entity-centric strategy to eliminate the noise information in the documents.And we fine-tuned a LLM as a graph judge to finally enhance the quality of generated KGs.Experiments conducted on two general and one domain-specific text-graph pair datasets demonstrate state-ofthe-art performance against various baseline methods with strong generalization abilities.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.554",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.554.pdf",
+      "citations": 17,
+      "score": 0.0684,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402671178",
+      "title": "HOLMES: Hyper-Relational Knowledge Graphs for Multi-hop Question Answering using LLMs",
+      "authors": [
+        "Pranoy Panda",
+        "Ankush Agarwal",
+        "Chaitanya Devaguptapu",
+        "Manohar Kaul",
+        "Prathosh Ap"
+      ],
+      "abstract": "Given unstructured text, Large Language Models (LLMs) are adept at answering simple (single-hop) questions.However, as the complexity of the questions increase, the performance of LLMs degrade.We believe this is due to the overhead associated with understanding the complex question followed by filtering and aggregating unstructured information in the raw text.Recent methods try to reduce this burden by integrating structured knowledge triples into the raw text, aiming to provide a structured overview that simplifies information processing.However, this simplistic approach is query-agnostic and the extracted facts are ambiguous as they lack context.To address these drawbacks and to enable LLMs to answer complex (multi-hop) questions with ease, we propose to use a knowledge graph (KG) that is context-aware and is distilled to contain query-relevant information.The use of our compressed distilled KG as input to the LLM results in our method utilizing up to 67% fewer tokens to represent the query relevant information present in the supporting documents, compared to the state-of-the-art (SoTA) method.Our experiments show consistent improvements over the SoTA across several metrics (EM, F1, BERTScore, and Human Eval) on two popular benchmark datasets (HotpotQA and MuSiQue).",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.717",
+      "pdfUrl": "https://aclanthology.org/2024.acl-long.717.pdf",
+      "citations": 19,
+      "score": 0.062,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403586379",
+      "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering",
+      "authors": [
+        "Larissa Pusch",
+        "Tim Conrad"
+      ],
+      "abstract": "Advancements in natural language processing have revolutionized the way we can interact with digital information systems, such as databases, making them more accessible. However, challenges persist, especially when accuracy is critical, as in the biomedical domain. A key issue is the hallucination problem, where models generate information unsupported by the underlying data, potentially leading to dangerous misinformation. This paper presents a novel approach designed to bridge this gap by combining Large Language Models (LLM) and Knowledge Graphs (KG) to improve the accuracy and reliability of question-answering systems, on the example of a biomedical KG. Built on the LangChain framework, our method incorporates a query checker that ensures the syntactical and semantic validity of LLM-generated queries, which are then used to extract information from a Knowledge Graph, substantially reducing errors like hallucinations. We evaluated the overall performance using a new benchmark dataset of 50 biomedical questions, testing several LLMs, including GPT-4 Turbo and llama3:70b. Our results indicate that while GPT-4 Turbo outperforms other models in generating accurate queries, open-source models like llama3:70b show promise with appropriate prompt engineering. To make this approach accessible, a user-friendly web-based interface has been developed, allowing users to input natural language queries, view generated and corrected Cypher queries, and verify the resulting paths for accuracy. Overall, this hybrid approach effectively addresses common issues such as data gaps and hallucinations, offering a reliable and intuitive solution for question answering systems. The source code for generating the results of this paper and for the user-interface can be found in our Git repository: https://git.zib.de/lpusch/cyphergenkg-gui",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-09-06",
+      "url": "https://doi.org/10.48550/arxiv.2409.04181",
+      "pdfUrl": "https://arxiv.org/pdf/2409.04181",
+      "citations": 4,
+      "score": 0.0517,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036602",
+      "title": "Enrich-on-Graph: Query-Graph Alignment for Complex Reasoning with LLM Enriching",
+      "authors": [
+        "Songze Li",
+        "Zhiqiang Liu",
+        "Zhengke Gui",
+        "Hua‐Jun Chen",
+        "Wen Zhang"
+      ],
+      "abstract": "Large Language Models (LLMs) exhibit strong reasoning capabilities in complex tasks.However, they still struggle with hallucinations and factual errors in knowledge-intensive scenarios like knowledge graph question answering (KGQA).We attribute this to the semantic gap between structured knowledge graphs (KGs) and unstructured queries, caused by inherent differences in their focuses and structures.Existing methods usually employ resourceintensive, non-scalable workflows reasoning on vanilla KGs, but overlook this gap.To address this challenge, we propose a flexible framework, Enrich-on-Graph (EoG), which leverages LLMs' prior knowledge to enrich KGs, bridge the semantic gap between graphs and queries.EoG enables efficient evidence extraction from KGs for precise and robust reasoning, while ensuring low computational costs, scalability, and adaptability across different methods.Furthermore, we propose three graph quality evaluation metrics to analyze query-graph alignment in KGQA task, supported by theoretical validation of our optimization objectives.Extensive experiments on two KGQA benchmark datasets indicate that EoG can effectively generate high-quality KGs and achieve the stateof-the-art performance.Our code and data are available at https://github.com/zjukg/ Enrich-on-Graph.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.390",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.390.pdf",
+      "citations": 0,
+      "score": 0.0502,
+      "titleHits": [
+        "query",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417160556",
+      "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Biomedical Question Answering",
+      "authors": [
+        "Larissa Pusch",
+        "Tim Conrad"
+      ],
+      "abstract": "Advancements in natural language processing (NLP), particularly Large Language Models (LLMs), have greatly improved how we access knowledge. However, in critical domains like biomedicine, challenges like hallucinations—where language models generate information not grounded in data—can lead to dangerous misinformation. This paper presents a hybrid approach that combines LLMs with Knowledge Graphs (KGs) to improve the accuracy and reliability of question-answering systems in the biomedical field. Our method, implemented using the LangChain framework, includes a query-checking algorithm that checks and, where possible, corrects LLM-generated Cypher queries, which are then executed on the Knowledge Graph, grounding answers in the KG and reducing hallucinations in the evaluated cases. We evaluated several LLMs, including several GPT models and Llama 3.3:70b, on a custom benchmark dataset of 50 biomedical questions. GPT-4 Turbo achieved 90% query accuracy, outperforming most other models. We also evaluated prompt engineering, but found little statistically significant improvement compared to the standard prompt, except for Llama 3:70b, which improved with few-shot prompting. To enhance usability, we developed a web-based interface that allows users to input natural language queries, view generated and corrected Cypher queries, and inspect results for accuracy. This framework improves reliability and accessibility by accepting natural language questions and returning verifiable answers directly from the knowledge graph, enabling inspection and reproducibility. The source code for generating the results of this paper and for the user-interface can be found in our Git repository: https://git.zib.de/lpusch/cyphergenkg-gui, accessed on 1 November 2025.",
+      "venue": "BioMedInformatics",
+      "publishedAt": "2025-12-09",
+      "url": "https://doi.org/10.3390/biomedinformatics5040070",
+      "pdfUrl": "https://www.mdpi.com/2673-7426/5/4/70/pdf?version=1765276818",
+      "citations": 9,
+      "score": 0.0497,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417202363",
+      "title": "Statistical Network Analysis for LLMs via Knowledge Graphs",
+      "authors": [
+        "Tang Lin",
+        "Xiaohang Zhang",
+        "Xuezhou Zhang",
+        "Xiaowei Yu",
+        "Huimin Cheng"
+      ],
+      "abstract": "Knowledge Graph (KG)-enhanced LLMs have emerged as promising approaches to address fundamental limitations in language models, including hallucinations and inconsistent reasoning. Since KGs are inherently networks, the methods of statistical network analysis provide a powerful toolkit. Yet these research areas rarely interact, hindering potential advancement in both fields. This paper bridges this gap by identifying two critical, bidirectional research directions. First, from statistics to LLM applications: while advanced statistical methods exist for community detection and network analysis, KG applications like GraphRAG predominantly use simple algorithms (e.g., Leiden), overlooking the rich statistical toolkit that could substantially improve performance. Second, from LLM applications to new statistical methods: existing statistical link prediction methods assume homogeneous edge types and cannot handle the heterogeneous relationships inherent in knowledge graphs, motivating the development of new statistical approaches tailored to KG structures. Our comprehensive review covers KG construction from text, community detection for retrieval-augmented generation, link prediction for completion, and emerging directions, including uncertainty quantification and extensions to multi-layer, hypergraph, and temporal networks. To our knowledge, this paper is the first to systematically connect a problem-rich domain (LLMs) with a solution-rich domain (statistics), unlocking significant potential new research opportunities.",
+      "venue": "Computer science Network analysis",
+      "publishedAt": "2025-12-10",
+      "url": "https://doi.org/10.36227/techrxiv.176157891.17942553/v2",
+      "pdfUrl": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176157891.17942553/v2",
+      "citations": 0,
+      "score": 0.049,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404783226",
+      "title": "Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",
+      "authors": [
+        "Bowen Zhang",
+        "Harold Soh"
+      ],
+      "abstract": "In this work, we are interested in automated methods for knowledge graph creation (KGC) from input text.Progress on large language models (LLMs) has prompted a series of recent works applying them to KGC, e.g., via zero/few-shot prompting.Despite successes on small domain-specific datasets, these models face difficulties scaling up to text common in many real-world applications.A principal issue is that, in prior methods, the KG schema has to be included in the LLM prompt to generate valid triplets; larger and more complex schemas easily exceed the LLMs' context window length.Furthermore, there are scenarios where a fixed pre-defined schema is not available and we would like the method to construct a high-quality KG with a succinct selfgenerated schema.To address these problems, we propose a three-phase framework named Extract-Define-Canonicalize (EDC): open information extraction followed by schema definition and post-hoc canonicalization.EDC is flexible in that it can be applied to settings where a pre-defined target schema is available and when it is not; in the latter case, it constructs a schema automatically and applies selfcanonicalization.To further improve performance, we introduce a trained component that retrieves schema elements relevant to the input text; this improves the LLMs' extraction performance in a retrieval-augmented generationlike manner.We demonstrate on three KGC benchmarks that EDC is able to extract highquality triplets without any parameter tuning and with significantly larger schemas compared to prior works.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.548",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-main.548.pdf",
+      "citations": 131,
+      "score": 0.0366,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4408832102",
+      "title": "Traceable LLM-based validation of statements in knowledge graphs",
+      "authors": [
+        "Daniel Adam",
+        "Tomáš Kliegr"
+      ],
+      "abstract": "",
+      "venue": "Information Processing & Management",
+      "publishedAt": "2025-03-25",
+      "url": "https://doi.org/10.1016/j.ipm.2025.104128",
+      "pdfUrl": "",
+      "citations": 20,
+      "score": 0.0321,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393277515",
+      "title": "Exploring the Potential of Large Language Models (LLMs)in Learning on Graphs",
+      "authors": [
+        "Zhikai Chen",
+        "Haitao Mao",
+        "Hang Li",
+        "Wei Jin",
+        "Hongzhi Wen",
+        "Xiaochi Wei",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Wenqi Fan",
+        "Hui Liu",
+        "Jiliang Tang"
+      ],
+      "abstract": "Learning on Graphs has attracted immense attention due to its wide real-world applications. The most popular pipeline for learning on graphs with textual node attributes primarily relies on Graph Neural Networks (GNNs), and utilizes shallow text embedding as initial node representations, which has limitations in general knowledge and profound semantic understanding. In recent years, Large Language Models (LLMs) have been proven to possess extensive common knowledge and powerful semantic comprehension abilities that have revolutionized existing workflows to handle text data. In this paper, we aim to explore the potential of LLMs in graph machine learning, especially the node classification task, and investigate two possible pipelines: LLMs-as-Enhancers and LLMs-as-Predictors. The former leverages LLMs to enhance nodes' text attributes with their massive knowledge and then generate predictions through GNNs. The latter attempts to directly employ LLMs as standalone predictors. We conduct comprehensive and systematical studies on these two pipelines under various settings. From comprehensive empirical results, we make original observations and find new insights that open new possibilities and suggest promising directions to leverage LLMs for learning on graphs. Our codes and datasets are available at: https://github.com/CurryTang/Graph-LLM .",
+      "venue": "ACM SIGKDD Explorations Newsletter",
+      "publishedAt": "2024-03-26",
+      "url": "https://doi.org/10.1145/3655103.3655110",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3655103.3655110",
+      "citations": 209,
+      "score": 0.0307,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417166767",
+      "title": "An LLM-based QA system for Chinese Painting and Calligraphy with Knowledge Graphs and external documents",
+      "authors": [
+        "Jing Wan",
+        "Xinrong Li",
+        "Hao Zhang",
+        "Ao Zou",
+        "Rumei Wang"
+      ],
+      "abstract": "Abstract Chinese Painting and Calligraphy (ChP&C), key elements of Chinese cultural heritage, hold rich historical and artistic value. Although Large Language Models (LLMs) excel in open-domain question answering (QA), they often suffer from hallucinations in domain-specific contexts. To address this, we propose a ChP&C QA method integrating LLMs with a retrieval-augmented approach using a Knowledge Graph (KG) and external documents. The method decomposes complex questions into sub-questions and entities, retrieves relevant knowledge from KG and documents, and integrates answers via a dedicated module. We constructed a QA dataset focused on ChP&C to validate the proposed method. Additionally, a QA system was developed to systematically evaluate its performance in real-world applications. Experimental results demonstrate improved semantic understanding and answer accuracy by effectively combining structured and unstructured information. This system offers a reliable tool for accessing ChP&C knowledge and serves as a reference for intelligent QA in other cultural heritage domains.",
+      "venue": "npj Heritage Science",
+      "publishedAt": "2025-12-09",
+      "url": "https://doi.org/10.1038/s40494-025-02219-3",
+      "pdfUrl": "https://www.nature.com/articles/s40494-025-02219-3.pdf",
+      "citations": 1,
+      "score": 0.0265,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390692489",
+      "title": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+      "authors": [
+        "Shirui Pan",
+        "Linhao Luo",
+        "Yufei Wang",
+        "Chen Chen",
+        "Jiapu Wang",
+        "Xindong Wu"
+      ],
+      "abstract": "Large language models (LLMs), such as ChatGPT and GPT4, are making new waves in the field of natural language processing and artificial intelligence, due to their emergent ability and generalizability. However, LLMs are black-box models, which often fall short of capturing and accessing factual knowledge. In contrast, Knowledge Graphs (KGs), Wikipedia and Huapu for example, are structured knowledge models that explicitly store rich factual knowledge. KGs can enhance LLMs by providing external knowledge for inference and interpretability. Meanwhile, KGs are difficult to construct and evolve by nature, which challenges the existing methods in KGs to generate new facts and represent unseen knowledge. Therefore, it is complementary to unify LLMs and KGs together and simultaneously leverage their advantages. In this article, we present a forward-looking roadmap for the unification of LLMs and KGs. Our roadmap consists of three general frameworks, namely,1) KG-enhanced LLMs,which incorporate KGs during the pre-training and inference phases of LLMs, or for the purpose of enhancing understanding of the knowledge learned by LLMs;2) LLM-augmented KGs,that leverage LLMs for different KG tasks such as embedding, completion, construction, graph-to-text generation, and question answering; and3) Synergized LLMs + KGs, in which LLMs and KGs play equal roles and work in a mutually beneficial way to enhance both LLMs and KGs for bidirectional reasoning driven by both data and knowledge. We review and summarize existing efforts within these three frameworks in our roadmap and pinpoint their future research directions.",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "publishedAt": "2024-01-10",
+      "url": "https://doi.org/10.1109/tkde.2024.3352100",
+      "pdfUrl": "",
+      "citations": 1365,
+      "score": 0.0203,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403582498",
+      "title": "Leveraging Knowledge Graphs and LLMs to Support and Monitor Legislative Systems",
+      "authors": [
+        "Andrea Colombo"
+      ],
+      "abstract": "Knowledge Graphs (KGs) have been used to organize large datasets into structured, interconnected information, enhancing data analytics across various fields. In the legislative context, one potential natural application of KGs is modeling the intricate set of interconnections that link laws and their articles with each other and the broader legislative context.",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "publishedAt": "2024-10-20",
+      "url": "https://doi.org/10.1145/3627673.3680268",
+      "pdfUrl": "",
+      "citations": 10,
+      "score": 0.0189,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412377053",
+      "title": "Fact Verification in Knowledge Graphs Using LLMs",
+      "authors": [
+        "Farzad Shami",
+        "Stefano Marchesin",
+        "Gianmaria Silvello"
+      ],
+      "abstract": "Automated fact-checking systems often struggle with trustworthiness, as they lack transparency in their reasoning processes and fail to handle relationships in data. This work presents FactCheck, a fact verification system topped by a web platform that shows how Large Language Models (LLMs) can be collectively used to verify facts within Knowledge Graphs (KGs). While the underlying verification engine implements a system that combines Retrieval Augmented Generation (RAG) with an ensemble of LLMs to validate KG facts, the platform focuses on making the results of this complex process as transparent and accessible as possible. Users can explore how different models interpret the same evidence, compare their reasoning patterns, and understand the factors that lead to the final verification result. The platform supports technical users who want to analyze the model behavior and general users who need to verify whether the facts in the dataset are correct.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2025-07-13",
+      "url": "https://doi.org/10.1145/3726302.3730142",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3726302.3730142",
+      "citations": 8,
+      "score": 0.0109,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404021177",
+      "title": "A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",
+      "authors": [
+        "Nourhan Ibrahim",
+        "Samar AboulEla",
+        "Ahmed A. Ibrahim",
+        "Rasha F. Kashef"
+      ],
+      "abstract": "Integrating Large Language Models (LLMs) with Knowledge Graphs (KGs) enhances the interpretability and performance of AI systems. This research comprehensively analyzes this integration, classifying approaches into three fundamental paradigms: KG-augmented LLMs, LLM-augmented KGs, and synergized frameworks. The evaluation examines each paradigm’s methodology, strengths, drawbacks, and practical applications in real-life scenarios. The findings highlight the substantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, and promoting innovation across various domains. In this paper, we also describe essential evaluation metrics and benchmarks for assessing the performance of these integrations, addressing challenges like scalability and computational overhead, and providing potential solutions. This comprehensive analysis underscores the profound impact of these integrations on improving real-time data analysis, enhancing decision-making efficiency, and fostering innovation across various domains.",
+      "venue": "Discover Artificial Intelligence",
+      "publishedAt": "2024-11-04",
+      "url": "https://doi.org/10.1007/s44163-024-00175-8",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s44163-024-00175-8.pdf",
+      "citations": 132,
+      "score": 0.0104,
+      "titleHits": [
+        "knowledge"
+      ]
+    }
+  ]
+}

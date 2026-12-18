@@ -1,0 +1,473 @@
+{
+  "query": "learning to defer human AI decision",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7132511360",
+      "title": "AI Says I’m Better: Evaluating the Effect of AI Defer on Users. A Study Protocol",
+      "authors": [
+        "Elena Sajno",
+        "Beretta A.",
+        "De Liberato S.",
+        "Giannotti F.",
+        "Pedreschi D.",
+        "Roberto Pellungrini",
+        "Andrea Pugnana",
+        "Chiara Pupillo",
+        "Repetto C.",
+        "Sansoni M.",
+        "Villani D.",
+        "Riva G."
+      ],
+      "abstract": "The integration of AI into decision support systems raises concerns about overreliance and distrust. To address this, we propose an experimental protocol combining Learning to Defer (LtD)—where AI delegates decisions to humans when appropriate—and Explainable AI (XAI), which provides users with decision rationales. Our study investigates how these approaches impact human decisionmaking, particularly in high-stakes contexts. Participants will classify noisy images from ImageNet under three between-subjects conditions: Defer (AI defers to user), Defer + XAI (AI provides an explanation), and Hidden Delegation (AI involvement is concealed). Each condition will be tested in neutral and high-stakes scenarios, the latter framed through narratives emphasizing the danger of misclassification. We will assess decision accuracy and reaction times, as well as psychological measures that explore the influence of individual differences (i.e., intolerance to uncertainty and cognitive styles), and emotions (e.g., emotion regulation, and AI-related anxiety). We hypothesize that Defer may prompt more analytical thinking, improving accuracy over Hidden Delegation, while Defer + XAI may further enhance performance. In contrast, Hidden Delegation could promote reliance on intuitive processing. We expect higher accuracy and longer response times in highstakes conditions. Findings will inform the design of human-AI systems that optimize user engagement and reliability, particularly in domains like clinical decision-making.",
+      "venue": "CINECA IRIS Institutial research information system (University of Pisa)",
+      "publishedAt": "2025-01-01",
+      "url": "https://hdl.handle.net/11568/1362132",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2406,
+      "titleHits": [
+        "defer",
+        "ai"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214081902",
+      "title": "Learning to Defer with Guidance on Real World Medical Data",
+      "authors": [
+        "Emma Sun",
+        "Joshua Strong",
+        "Alison Noble"
+      ],
+      "abstract": "Medical image interpretation is high-volume and time-consuming, and while AI interpretation can reduce workload, fully autonomous deployment carries potential safety concerns and low specificity may in practice lead to increased clinician workload. Learning to Defer (L2D) addresses this by selectively routing cases between autonomous prediction and human experts by learning from input features and AI model and human performance. While theoretical guarantees have been proven for L2D, its performance has not been validated on real-world medical datasets with human reader annotations. We evaluate the predictor-rejector formulation of two-stage L2D, where the AI predictor model is fixed and separate from the trainable routing or rejector model, on Collab-CXR, a multilabel chest X-ray dataset with multiple human annotations per case. This is the first work to look at L2D in the context of real-world medical imaging data with human annotations. We further introduce a new setup, L2D with Guidance, where the decision space is extended to three choices: predict autonomously, defer to a human expert, or defer to a human expert and provide AI guidance. We compare multiple rejector architectures and loss functions, and different input feature availabilities. This is reproduced on two larger datasets, VinDr-CXR and CheXpert. Our results show that two-stage L2D with Guidance outperforms classic two-stage learning to defer, as well as human-alone, AI-alone and AI-guided human baselines. Notably, this performance is achieved with simpler loss functions compared to formally defined L2D surrogate loss functions in current literature.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-22",
+      "url": "https://doi.org/10.48550/arxiv.2609.26384",
+      "pdfUrl": "https://arxiv.org/pdf/2609.26384",
+      "citations": 0,
+      "score": 0.229,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409250920",
+      "title": "A 2 C: A modular multi-stage collaborative decision framework for human–AI teams",
+      "authors": [
+        "Shahroz Tariq",
+        "Mohan Baruwal Chhetri",
+        "‪Surya Nepal‬",
+        "Cécile L. Paris"
+      ],
+      "abstract": "The increasing complexity of decision-making in dynamic environments, particularly in high-stakes domains like cybersecurity, demands more than automated solutions—it requires effective integration of human expertise with advanced AI capabilities. While approaches like ensemble learning and Mixture of Experts (MoE) enhance automated decision-making, they struggle with handling uncertainty and novel scenarios. Techniques such as learning to defer and learning to complement mitigate this by incorporating human input, but assume that a definitive expert is always available—an assumption that often fails in real-world settings. To bridge this gap, we introduce A 2 C , a modular, multi-stage collaborative decision-making framework that enhances adaptability and decision robustness under uncertainty by seamlessly transitioning between three decision-making modes: Automated, Augmented Deferral, and Collaborative Exploration (CoEx). A key innovation of CoEX is its ability to handle cases where both AI and human experts face uncertainty, overcoming a critical limitation of traditional deferral systems. We validate A 2 C through experiments on benchmark datasets, Large Language Model (LLM) simulations of human–AI collaboration, and real-world human–AI interaction studies with cybersecurity researchers. Results show that A 2 C consistently outperforms conventional approaches that rely solely on full automation or selective human intervention, demonstrating its potential as a practical and scalable solution for expert decision-making in complex domains. For image detection on CIFAR-10, detection rates improved from 37.8% with automation alone to 64.75% with augmented deferral, and further to 92.95% with collaborative exploration. Similarly, for intrusion detection on KDDCup, rates rose from 33.43% with automation to 35.18% with augmented deferral, and finally reached 87.04% with CoEx, highlighting its effectiveness in handling uncertainty.",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2025-04-08",
+      "url": "https://doi.org/10.1016/j.eswa.2025.127318",
+      "pdfUrl": "",
+      "citations": 20,
+      "score": 0.1825,
+      "titleHits": [
+        "human",
+        "ai",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403878272",
+      "title": "Learning to Complement and to Defer to Multiple Users",
+      "authors": [
+        "Zheng Zhang",
+        "Wenjie Ai",
+        "Kevin Wells",
+        "David Rosewarne",
+        "Thanh-Toan Do",
+        "Gustavo Carneiro"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2024-10-29",
+      "url": "https://doi.org/10.1007/978-3-031-72992-8_9",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.182,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214566395",
+      "title": "BRIDGET: A Hybrid Decision-Making System Bridging the Gap between Learning Together and Learning to Defer",
+      "authors": [
+        "VIRGINIA MARLETTA"
+      ],
+      "abstract": "As Machine Learning models become increasingly pervasive into high-stakes decision making environments, human-AI interaction evolves from complete control towards more complex, interactive collaboration. Hybrid Decision Making Systems (HDMS) based on Artificial Intelligence allow for close alignment between human expertise and machine automation. In this context, this thesis develops and implements BRIDGET, a novel phase-shifting HDMS designed to ``bridge the gap`` between two canonical frameworks: Learning to Defer, which focuses on efficient task deferral, and Learning Together, which promotes co-evolutionary collaboration between agents. BRIDGET dynamically transitions between Human-in-Command and Machine-in-Command decision making, by understanding which agent should be in charge at a certain point. By including Skeptical Learning, BRIDGET aids the user in labeling data efficiently, while budget-aware exit conditions and deferral policies address the problem of human fatigue. The proposal is tested using established benchmark datasets, while the experimental setup features synthetic experts and state-of-the-art deferral policies.",
+      "venue": "Electronic Theses and Dissertations Repository (University of Pisa)",
+      "publishedAt": "2026-05-24",
+      "url": "https://etd.adm.unipi.it/theses/available/etd-05142026-175903/",
+      "pdfUrl": "https://etd.adm.unipi.it/theses/available/etd-05142026-175903/unrestricted/tesi_virginia_marletta.pdf",
+      "citations": 0,
+      "score": 0.1766,
+      "titleHits": [
+        "learning",
+        "defer",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3033575144",
+      "title": "Consistent Estimators for Learning to Defer to an Expert",
+      "authors": [
+        "Hussein Mozannar",
+        "David Alexander Sontag"
+      ],
+      "abstract": "Learning algorithms are often used in conjunction with expert decision makers in practical scenarios, however this fact is largely ignored when designing these algorithms. In this paper we explore how to learn predictors that can either predict or choose to defer the decision to a downstream expert. Given only samples of the expert's decisions, we give a procedure based on learning a classifier and a rejector and analyze it theoretically. Our approach is based on a novel reduction to cost sensitive learning where we give a consistent surrogate loss for cost sensitive learning that generalizes the cross entropy loss. We show the effectiveness of our approach on a variety of experimental tasks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2020-06-02",
+      "url": "https://doi.org/10.48550/arxiv.2006.01862",
+      "pdfUrl": "https://arxiv.org/pdf/2006.01862",
+      "citations": 61,
+      "score": 0.1764,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7148346842",
+      "title": "Fatigue-Aware Learning to Defer via Constrained Optimisation",
+      "authors": [
+        "Zheng Zhang",
+        "Cuong C. Nguyen",
+        "David Rosewarne",
+        "Kevin Wells",
+        "Gustavo Carneiro"
+      ],
+      "abstract": "Learning to defer (L2D) enables human-AI cooperation by deciding when an AI system should act autonomously or defer to a human expert. Existing L2D methods, however, assume static human performance, contradicting well-established findings on fatigue-induced degradation. We propose Fatigue-Aware Learning to Defer via Constrained Optimisation (FALCON), which explicitly models workload-varying human performance using psychologically grounded fatigue curves. FALCON formulates L2D as a Constrained Markov Decision Process (CMDP) whose state includes both task features and cumulative human workload, and optimises accuracy under human-AI cooperation budgets via PPO-Lagrangian training. We further introduce FA-L2D, a benchmark that systematically varies fatigue dynamics from near-static to rapidly degrading regimes. Experiments across multiple datasets show that FALCON consistently outperforms state-of-the-art L2D methods across coverage levels, generalises zero-shot to unseen experts with different fatigue patterns, and demonstrates the advantage of adaptive human-AI collaboration over AI-only or human-only decision-making when coverage lies strictly between 0 and 1.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-01",
+      "url": "https://doi.org/10.48550/arxiv.2604.00904",
+      "pdfUrl": "https://arxiv.org/pdf/2604.00904",
+      "citations": 0,
+      "score": 0.1669,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391988182",
+      "title": "Learning to Defer in Congested Systems: The AI-Human Interplay",
+      "authors": [
+        "Thodoris Lykouris",
+        "Wentao Weng"
+      ],
+      "abstract": "High-stakes applications rely on combining Artificial Intelligence (AI) and humans for responsive and reliable decision making. For example, content moderation in social media platforms often employs an AI-human pipeline to promptly remove policy violations without jeopardizing legitimate content. A typical heuristic estimates the risk of incoming content and uses fixed thresholds to decide whether to auto-delete the content (classification) and whether to send it for human review (admission). This approach can be inefficient as it disregards the uncertainty in AI's estimation, the time-varying element of content arrivals and human review capacity, and the selective sampling in the online dataset (humans only review content filtered by the AI). In this paper, we introduce a model to capture such an AI-human interplay. In this model, the AI observes contextual information for incoming jobs, makes classification and admission decisions, and schedules admitted jobs for human review. During these reviews, humans observe a job's true cost and may overturn an erroneous AI classification decision. These reviews also serve as new data to train the AI but are delayed due to congestion in the human review system. The objective is to minimize the costs of eventually misclassified jobs. We propose a near-optimal learning algorithm that carefully balances the classification loss from a selectively sampled dataset, the idiosyncratic loss of non-reviewed jobs, and the delay loss of having congestion in the human review system. To the best of our knowledge, this is the first result for online learning in contextual queueing systems. Moreover, numerical experiments based on online comment datasets show that our algorithm can substantially reduce the number of misclassifications compared to existing content moderation practice.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-19",
+      "url": "https://doi.org/10.48550/arxiv.2402.12237",
+      "pdfUrl": "https://arxiv.org/pdf/2402.12237",
+      "citations": 3,
+      "score": 0.1566,
+      "titleHits": [
+        "learning",
+        "defer",
+        "human",
+        "ai"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7109598538",
+      "title": "Learning to Defer: A Survey",
+      "authors": [
+        "Strong, Joshua",
+        "Sun, Emma",
+        "Harry Rogers",
+        "Helen Higham",
+        "Noble, Alison"
+      ],
+      "abstract": "Learning to defer (L2D) enables AI systems to choose between autonomous prediction and deferral to experts. This survey consolidates the fast-growing literature through a four-branch taxonomy: methodological frameworks; optimization and theory; task generalizations; and real-world adaptations. We outline contrasts between score-based and predictor–rejector formulations; one-stage, two-stage, and post-hoc training; unify surrogate losses with theoretical guarantees; and synthesize extensions to regression, multi-task prediction, top-$k$ committees, sequential settings, and causal pipelines. Practical considerations include limited annotations, dynamic expert pools, workload/budget control, fairness, interpretability, robustness, and uncertainty handling, concluding with open challenges for reliable human–AI decision systems.Note: This is the preprint version of a manuscript currently under review. It has not undergone peer review.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2025-12-01",
+      "url": "https://doi.org/10.5281/zenodo.17843043",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1433,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204763500",
+      "title": "Too Much of the Same: From Algorithmic to Human Bias in Learning to Defer",
+      "authors": [
+        "Dario Pesenti",
+        "Alessandro Bogani",
+        "Stefano Teso",
+        "Andrea Pugnana"
+      ],
+      "abstract": "Learning to Defer (LtD) extends supervised learning by allowing a Machine Learning (ML) model to defer harder or less confident decisions to a human expert. Despite being geared for human-AI collaboration, LtD strategies neglect the potential negative interference of human cognitive biases. Our contribution is twofold. First, we demonstrate that standard LtD strategies show class-dependent sampling bias in classification tasks in practice, and thus may disproportionately defer the minority classes when applied to imbalanced datasets. Second, we show that such asymmetries in task delegation may trigger human biases, ultimately leading to poorer downstream decision making. Specifically, we conduct a user study ($N=226$) where participants complete a classification task on a set of deferred items, with conditions presenting different levels of class imbalance. Our results show that participants exposed to a highly imbalanced rejection set achieved lower classification accuracy in the majority class compared to those exposed to a more balanced set, regardless of which class constituted the majority. Exploratory analyses suggest that this may be an instance of the Test-taker's effect, which stems from a mismatch between the actual distribution of classes and the participants' expectations about that distribution. Finally, we discuss the implications of these findings for the deployment of LtD algorithms.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-28",
+      "url": "https://doi.org/10.48550/arxiv.2608.28050",
+      "pdfUrl": "https://arxiv.org/pdf/2608.28050",
+      "citations": 0,
+      "score": 0.14,
+      "titleHits": [
+        "learning",
+        "defer",
+        "human"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7137946386",
+      "title": "Coverage-Constrained Human-AI Cooperation with Multiple Experts",
+      "authors": [
+        "Zheng Zhang",
+        "Cuong C. Nguyen",
+        "Kevin Wells",
+        "Thanh-Toan Do",
+        "David Rosewarne",
+        "Gustavo Carneiro"
+      ],
+      "abstract": "Human-AI cooperative classification (HAI-CC) aims to develop hybrid intelligent systems that enhance decision-making in various high-stakes real-world scenarios by leveraging both human expertise and AI capabilities. Current HAI-CC methods primarily focus on learning-to-defer (L2D), where decisions are deferred to human experts when AI is not confident, and learning-to-complement (L2C), where AI and human experts make predictions cooperatively. However, existing research in both L2D and L2C has not effectively been explored under diverse expert knowledge to improve decision-making, particularly when constrained by the operation cost of human involvement. In this paper, we address this research gap by proposing the Coverage-constrained Learning to Defer and Complement with Specific Experts (CL2DC) method. In particular, CL2DC assesses input data before making final decisions through either AI prediction alone or by deferring to or complementing a specific human expert. Furthermore, we propose a coverage-constrained optimisation to control the cooperation cost, ensuring it approximates a target probability for AI-only selection. This approach enables an effective assessment of system performance within a specified budget. Comprehensive evaluations on both synthetic and real-world datasets demonstrate that CL2DC achieves superior performance compared to state-of-the-art HAI-CC methods.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.1609/aaai.v40i21.38866",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/38866/42828",
+      "citations": 0,
+      "score": 0.1391,
+      "titleHits": [
+        "human",
+        "ai"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4319453708",
+      "title": "Learning Complementary Policies for Human-AI Teams",
+      "authors": [
+        "Ruijiang Gao",
+        "Maytal Saar‐Tsechansky",
+        "Maria De‐Arteaga"
+      ],
+      "abstract": "This paper tackles the critical challenge of human-AI complementarity in decision-making. Departing from the traditional focus on algorithmic performance in favor of performance of the human-AI team, and moving past the framing of collaboration as classification to focus on decision-making tasks, we introduce a novel approach to policy learning. Specifically, we develop a robust solution for human-AI collaboration when outcomes are only observed under assigned actions. We propose a deferral collaboration approach that maximizes decision rewards by exploiting the distinct strengths of humans and AI, strategically allocating instances among them. Critically, our method is robust to misspecifications in both the human behavior and reward models. Leveraging the insight that performance gains stem from divergent human and AI behavioral patterns, we demonstrate, using synthetic and real human responses, that our proposed method significantly outperforms independent human and algorithmic decision-making. Moreover, we show that substantial performance improvements are achievable by routing only a small fraction of instances to human decision-makers, highlighting the potential for efficient and effective human-AI collaboration in complex management settings.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-02-06",
+      "url": "https://doi.org/10.48550/arxiv.2302.02944",
+      "pdfUrl": "https://arxiv.org/pdf/2302.02944",
+      "citations": 0,
+      "score": 0.1345,
+      "titleHits": [
+        "learning",
+        "human",
+        "ai"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4283703836",
+      "title": "Human-AI Collaboration in Decision-Making: Beyond Learning to Defer",
+      "authors": [
+        "Diogo Leitão",
+        "Pedro Saleiro",
+        "Mário A. T. Figueiredo",
+        "Pedro Bizarro"
+      ],
+      "abstract": "Human-AI collaboration (HAIC) in decision-making aims to create synergistic teaming between human decision-makers and AI systems. Learning to defer (L2D) has been presented as a promising framework to determine who among humans and AI should make which decisions in order to optimize the performance and fairness of the combined system. Nevertheless, L2D entails several often unfeasible requirements, such as the availability of predictions from humans for every instance or ground-truth labels that are independent from said humans. Furthermore, neither L2D nor alternative approaches tackle fundamental issues of deploying HAIC systems in real-world settings, such as capacity management or dealing with dynamic environments. In this paper, we aim to identify and review these and other limitations, pointing to where opportunities for future research in HAIC may lie.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-06-27",
+      "url": "https://doi.org/10.48550/arxiv.2206.13202",
+      "pdfUrl": "https://arxiv.org/pdf/2206.13202",
+      "citations": 20,
+      "score": 0.1153,
+      "titleHits": [
+        "learning",
+        "defer",
+        "human",
+        "ai",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414585637",
+      "title": "DeCoDe: Defer-and-Complement Decision-Making via Decoupled Concept Bottleneck Models",
+      "authors": [
+        "Chengbo He",
+        "Zou, Bochao",
+        "Junliang Xing",
+        "Jiansheng Chen",
+        "Yuanchun Shi",
+        "H.-K.T. Ma"
+      ],
+      "abstract": "In human-AI collaboration, a central challenge is deciding whether the AI should handle a task, be deferred to a human expert, or be addressed through collaborative effort. Existing Learning to Defer approaches typically make binary choices between AI and humans, neglecting their complementary strengths. They also lack interpretability, a critical property in high-stakes scenarios where users must understand and, if necessary, correct the model's reasoning. To overcome these limitations, we propose Defer-and-Complement Decision-Making via Decoupled Concept Bottleneck Models (DeCoDe), a concept-driven framework for human-AI collaboration. DeCoDe makes strategy decisions based on human-interpretable concept representations, enhancing transparency throughout the decision process. It supports three flexible modes: autonomous AI prediction, deferral to humans, and human-AI collaborative complementarity, selected via a gating network that takes concept-level inputs and is trained using a novel surrogate loss that balances accuracy and human effort. This approach enables instance-specific, interpretable, and adaptive human-AI collaboration. Experiments on real-world datasets demonstrate that DeCoDe significantly outperforms AI-only, human-only, and traditional deferral baselines, while maintaining strong robustness and interpretability even under noisy expert annotations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-25",
+      "url": "https://doi.org/10.48550/arxiv.2505.19220",
+      "pdfUrl": "https://arxiv.org/pdf/2505.19220",
+      "citations": 0,
+      "score": 0.1118,
+      "titleHits": [
+        "defer",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138950852",
+      "title": "Towards Robust Human–AI Decision-Making via Learning-to-Defer",
+      "authors": [
+        "Yannis Montreuil"
+      ],
+      "abstract": "AI systems often fail on challenging or out-of-distribution inputs—a critical limitation in domains such as healthcare, finance, and autonomous driving. Learning to Defer (L2D) addresses this by training models not only to predict but also to decide when to defer to external experts. This thesis develops a unified and robust framework for L2D that advances its theoretical foundations, reliability, and applicability. It characterizes Bayes-optimal routing policies, establishes surrogate-consistency guarantees, and introduces a unified adversarial framework for attacking and defending L2D with Bayes-optimal robustness. It further proposes the first top-k deferral methods in both two-stage and one-stage settings. Empirical studies validate these ideas in multi-task learning and extractive question answering with large language models. Ongoing work explores token-level routing in LLMs, online adaptation with dynamic experts, and partial deferral.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.1609/aaai.v40i48.42160",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/42160/46121",
+      "citations": 1,
+      "score": 0.1106,
+      "titleHits": [
+        "learning",
+        "defer",
+        "human",
+        "ai",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3213424792",
+      "title": "Decision Deferral in a Human-AI Joint Face-Matching Task: Effects on Human Performance and Trust",
+      "authors": [
+        "Pouria Salehi",
+        "Erin K. Chiou",
+        "Michelle V. Mancenido",
+        "Ahmadreza Mosallanezhad",
+        "Myke C. Cohen",
+        "Aksheshkumar Shah"
+      ],
+      "abstract": "This study investigates how human performance and trust are affected by the decision deferral rates of an AI-enabled decision support system in a high criticality domain such as security screening, where ethical and legal considerations prevent full automation. In such domains, deferring cases to a human agent becomes an essential process component. However, the systemic consequences of the rate of deferrals on human performance are unknown. In this study, a face-matching task with an automated face verification system was designed to investigate the effects of varying deferral rates. Results show that higher deferral rates are associated with higher sensitivity and higher workload, but lower throughput and lower trust in the AI. We conclude that deferral rates can affect performance and trust perceptions. The tradeoffs between deferral rate, sensitivity, throughput, and trust need to be considered in designing effective human-AI work systems.",
+      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "publishedAt": "2021-09-01",
+      "url": "https://doi.org/10.1177/1071181321651157",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.1073,
+      "titleHits": [
+        "human",
+        "ai",
+        "decision"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4221142770",
+      "title": "Calibrated Learning to Defer with One-vs-All Classifiers",
+      "authors": [
+        "Rajeev Verma",
+        "Eric Nalisnick"
+      ],
+      "abstract": "The learning to defer (L2D) framework has the potential to make AI systems safer. For a given input, the system can defer the decision to a human if the human is more likely than the model to take the correct action. We study the calibration of L2D systems, investigating if the probabilities they output are sound. We find that Mozannar & Sontag's (2020) multiclass framework is not calibrated with respect to expert correctness. Moreover, it is not even guaranteed to produce valid probabilities due to its parameterization being degenerate for this purpose. We propose an L2D system based on one-vs-all classifiers that is able to produce calibrated probabilities of expert correctness. Furthermore, our loss function is also a consistent surrogate for multiclass L2D, like Mozannar & Sontag's (2020). Our experiments verify that not only is our system calibrated, but this benefit comes at no cost to accuracy. Our model's accuracy is always comparable (and often superior) to Mozannar & Sontag's (2020) model's in tasks ranging from hate speech detection to galaxy classification to diagnosis of skin lesions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-02-08",
+      "url": "https://doi.org/10.48550/arxiv.2202.03673",
+      "pdfUrl": "https://arxiv.org/pdf/2202.03673",
+      "citations": 5,
+      "score": 0.1062,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392737484",
+      "title": "Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints",
+      "authors": [
+        "Jean V. Alves",
+        "Diogo Leitão",
+        "Jesus, Sérgio",
+        "Marco O. P. Sampaio",
+        "Javier Liébana",
+        "Pedro Saleiro",
+        "Mário A. T. Figueiredo",
+        "Pedro Bizarro"
+      ],
+      "abstract": "Learning to defer (L2D) aims to improve human-AI collaboration systems by learning how to defer decisions to humans when they are more likely to be correct than an ML classifier. Existing research in L2D overlooks key real-world aspects that impede its practical adoption, namely: i) neglecting cost-sensitive scenarios, where type I and type II errors have different costs; ii) requiring concurrent human predictions for every instance of the training dataset; and iii) not dealing with human work-capacity constraints. To address these issues, we propose the \\textit{deferral under cost and capacity constraints framework} (DeCCaF). DeCCaF is a novel L2D approach, employing supervised learning to model the probability of human error under less restrictive data requirements (only one expert prediction per instance) and using constraint programming to globally minimize the error cost, subject to workload limitations. We test DeCCaF in a series of cost-sensitive fraud detection scenarios with different teams of 9 synthetic fraud analysts, with individual work-capacity constraints. The results demonstrate that our approach performs significantly better than the baselines in a wide array of scenarios, achieving an average $8.4\\%$ reduction in the misclassification cost. The code used for the experiments is available at https://github.com/feedzai/deccaf",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-03-11",
+      "url": "https://doi.org/10.48550/arxiv.2403.06906",
+      "pdfUrl": "https://arxiv.org/pdf/2403.06906",
+      "citations": 3,
+      "score": 0.105,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390093012",
+      "title": "FiFAR: A Fraud Detection Dataset for Learning to Defer",
+      "authors": [
+        "Jean V. Alves",
+        "Diogo Leitão",
+        "Jesus, Sérgio",
+        "Marco O. P. Sampaio",
+        "Pedro Saleiro",
+        "Mário A. T. Figueiredo",
+        "Pedro Bizarro"
+      ],
+      "abstract": "Public dataset limitations have significantly hindered the development and benchmarking of learning to defer (L2D) algorithms, which aim to optimally combine human and AI capabilities in hybrid decision-making systems. In such systems, human availability and domain-specific concerns introduce difficulties, while obtaining human predictions for training and evaluation is costly. Financial fraud detection is a high-stakes setting where algorithms and human experts often work in tandem; however, there are no publicly available datasets for L2D concerning this important application of human-AI teaming. To fill this gap in L2D research, we introduce the Financial Fraud Alert Review Dataset (FiFAR), a synthetic bank account fraud detection dataset, containing the predictions of a team of 50 highly complex and varied synthetic fraud analysts, with varied bias and feature dependence. We also provide a realistic definition of human work capacity constraints, an aspect of L2D systems that is often overlooked, allowing for extensive testing of assignment systems under real-world conditions. We use our dataset to develop a capacity-aware L2D method and rejection learning approach under realistic data availability conditions, and benchmark these baselines under an array of 300 distinct testing scenarios. We believe that this dataset will serve as a pivotal instrument in facilitating a systematic, rigorous, reproducible, and transparent evaluation and comparison of L2D methods, thereby fostering the development of more synergistic human-AI collaboration in decision-making systems. The public dataset and detailed synthetic expert information are available at: https://github.com/feedzai/fifar-dataset",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-12-20",
+      "url": "https://doi.org/10.48550/arxiv.2312.13218",
+      "pdfUrl": "https://arxiv.org/pdf/2312.13218",
+      "citations": 1,
+      "score": 0.1041,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415316201",
+      "title": "No Need for Learning to Defer? A Training Free Deferral Framework to Multiple Experts through Conformal Prediction",
+      "authors": [
+        "Tim Bary",
+        "Benoit M. M. Macq",
+        "Petit, Louis"
+      ],
+      "abstract": "AI systems often struggle to provide reliable predictions across all inputs, motivating hybrid human-AI decision-making. Existing Learning to Defer (L2D) approaches address this by training models to selectively defer to human experts. However, these approaches require extensive training data annotated by all experts and are sensitive to changes in expert composition, necessitating costly retraining. We propose a training-free, model- and expert-agnostic framework for expert deferral based on conformal prediction. Our method leverages prediction sets from a conformal predictor to quantify label-specific uncertainty and selects the most suitable expert using a segregativity criterion, which measures how well an expert discriminates among plausible labels. Experiments across three models on CIFAR10-H and HAM10000 demonstrate that our method can reduce the number of training labels per expert by up to 91.3% while maintaining predictive accuracy in low-data regimes. Being training-free, it also reduces training time by two orders of magnitude, offering a scalable, alternative to L2D for real-world human-AI collaboration.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-09-16",
+      "url": "https://doi.org/10.48550/arxiv.2509.12573",
+      "pdfUrl": "https://arxiv.org/pdf/2509.12573",
+      "citations": 0,
+      "score": 0.0882,
+      "titleHits": [
+        "learning",
+        "defer"
+      ]
+    }
+  ]
+}

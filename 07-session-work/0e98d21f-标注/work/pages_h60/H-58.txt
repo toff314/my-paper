@@ -1,0 +1,861 @@
+URL: https://help.aliyun.com/zh/oss/user-guide/logging
+
+日志转存-对象存储(OSS)-阿里云帮助中心
+大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云
+查看 "" 全部搜索结果
+AI 助理
+文档 备案 控制台
+官方文档
+用户指南
+开发参考
+产品计费
+常见问题
+动态与公告
+首页
+对象存储
+用户指南
+日志与监控
+日志管理
+日志转存
+日志转存
+更新时间：
+复制 MD 格式
+产品详情
+我的收藏
+访问 OSS 的过程中会产生大量的访问日志。您可以通过日志转存功能将这些日志按照固定命名规则，以小时为单位生成日志文件写入您指定的存储空间（Bucket）。对于已存储的日志，您可以通过阿里云日志服务或搭建 Spark 集群等方式进行分析。
+注意事项
+如果生成日志的源 Bucket 有地域属性，则存储日志的目标 Bucket 与源 Bucket 可以相同也可以不同，但是必须属于同一账号下的相同地域。
+为源 Bucket 配置日志转存时，日志推送操作本身也会生成新的日志。如果源 Bucket 和目标 Bucket 是同一个，这些新生成的日志还会被日志功能再次记录并推送，导致日志不断循环产生。建议将日志转存的源 Bucket 和存储日志的目标 Bucket 配置为不同的 Bucket。
+如果生成日志的源 Bucket 无地域属性，则存储日志的目标 Bucket 必须与源 Bucket 为同一个 Bucket。
+日志文件预计会在 48 小时内生成。某个时段的日志文件可能不会记录该时段的所有请求，部分请求可能会出现在上一时段或下一时段的日志文件中。因此，某个时段的日志文件不能确保该时段日志记录的完整性和即时性。
+在您关闭日志转存功能前，OSS 的日志文件会每隔 1 小时生成一次。请及时清理不再需要的日志文件，以减少您的存储费用。
+您可以通过生命周期规则定期删除日志文件。更多信息，请参见 基于最后一次修改时间的生命周期规则 。
+为避免影响 OSS-HDFS 服务的正常使用或者引发数据污染的风险，在开通了 OSS-HDFS 服务的 Bucket 中设置日志转存规则时，禁止将 日志前缀 填写为 .dlsdata/ 。
+OSS 会根据需求不定期在日志的尾部追加新的字段，日志的字段列表可能随之变化。请您在开发日志处理工具时避免依赖固定的字段数量或字段顺序，确保能够兼容字段列表的变更。例如，从 2025 年 9 月 17 日起，日志内容新增 Bucket ARN 字段；此后新增 RelatedArn 和 TableId 字段。
+不建议将日志投递到已开启 对象级别保留策略（ObjectWorm） 的 Bucket。日志文件会持续产生，开启 ObjectWorm 后保留期内的日志文件无法被删除或清理，可能导致存储成本持续增长。
+目标 Bucket 授权策略配置
+目标 Bucket 必须允许 OSS 经典内网访问，以便日志文件正常写入。
+如果因安全需要必须限制指定网络 IP 地址或 VPC 访问时，所有 Deny 配置对应的 Condition 中必须添加以下条件，以确保日志转存后台服务能够通过经典网络正常写入 Bucket。
+"StringNotEquals": {
+"oss:ClassicIntranet": [
+"true"
+]
+}
+配置日志转存
+为 Bucket 配置日志转存
+控制台
+登录 OSS 管理控制台 。
+单击 Bucket 列表 ，然后单击目标 Bucket 名称。
+在左侧导航栏，选择 日志管理 > 日志转存 。
+在 日志转存 页面， 开启日志存储 ，按以下说明完成各配置项。
+配置项
+说明
+日志存储位置
+默认存储在当前 Bucket。如果您希望存储至其他 Bucket，需要下拉选择存储日志记录的 Bucket 名称，只能选择同一账号下相同地域的 Bucket。
+日志前缀
+日志文件存储的目录。如果指定此项，则日志文件将保存在目标 Bucket 的指定目录下。如果不指定此项，则日志文件将保存在目标 Bucket 的根目录下。例如，日志前缀指定为 log/ ，则日志文件将被记录在 log/ 目录下。
+授权角色
+授权 OSS 通过扮演默认角色或者自定义角色完成日志转存操作。
+默认日志转存授权（建议使用）
+选择默认日志转存授权后，会自动生成默认角色 AliyunOSSLoggingDefaultRole ，并完成角色授权。该角色支持本账号下所有 Bucket 日志转存的授权。首次使用日志转存功能时，需要单击 一键授权 自动完成默认角色创建和授权操作。
+自定义授权
+如果您只需要授权对指定 Bucket 完成日志转存，可以使用自定义角色授权的方式。使用自定义授权时，您需要完成以下步骤。
+创建普通服务角色 。创建角色过程中，信任主体类型选择 云服务 ，信任主体名称选择 对象存储 。
+通过脚本编辑模式创建自定义权限策略 。
+使用 KMS 加密方式的 Bucket
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": [
+"kms:List*",
+"kms:Describe*",
+"kms:GenerateDataKey",
+"kms:Decrypt"
+],
+"Resource": "*"
+},
+{
+"Effect": "Allow",
+"Action": [
+"oss:PutObject",
+"oss:AbortMultipartUpload"
+],
+"Resource": "acs:oss:*:*:examplebucket/*"
+}
+]
+}
+未使用 KMS 加密方式的 Bucket
+未使用 KMS 加密方式包括两种，即 Bucket 未开启服务端加密或者使用了 OSS 完全托管的加密方式。以上两种情况需按以下示例配置自定义权限策略。
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": [
+"oss:PutObject",
+"oss:AbortMultipartUpload"
+],
+"Resource": "acs:oss:*:*:examplebucket/*"
+}
+]
+}
+管理 RAM 角色的权限 。
+单击 保存 。
+ossutil
+您可以使用命令行工具 ossutil 来开启日志转存功能，ossutil 的安装请参见 安装 ossutil 。
+以下命令用于为存储空间 examplebucket 开启日志转存功能，日志文件前缀为 MyLog- ，存储访问日志的 Bucket 为 destBucket。
+ossutil api put-bucket-logging --bucket examplebucket --region <yourRegion> --bucket-logging-status "{\"LoggingEnabled\":{\"TargetBucket\":\"destBucket\",\"TargetPrefix\":\"MyLog-\"}}"
+说明
+ossutil v2.2.0 默认使用 Signature V4 签名算法，必须通过 --region 参数指定地域，否则报错 region must be set in sign version 4 。请将 <yourRegion> 替换为实际地域 ID，例如 ap-southeast-1 。
+关于该命令的更多信息，请参见 put-bucket-logging 。
+SDK
+以下仅列举常见 SDK 的设置日志转存的代码示例。关于其他 SDK 的设置日志转存的代码示例，请参见 SDK 简介 。
+Java
+import com.aliyun.oss.*;
+import com.aliyun.oss.common.auth.*;
+import com.aliyun.oss.common.comm.SignVersion;
+import com.aliyun.oss.model.SetBucketLoggingRequest;
+public class Demo {
+public static void main(String[] args) throws Exception {
+// Endpoint以华东1（杭州）为例，其它Region请按实际情况填写。
+String endpoint = "https://oss-cn-hangzhou.aliyuncs.com";
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+EnvironmentVariableCredentialsProvider credentialsProvider = CredentialsProviderFactory.newEnvironmentVariableCredentialsProvider();
+// 填写待开启日志转存功能的Bucket名称，例如examplebucket。
+String bucketName = "examplebucket";
+// 填写存放日志文件的目标Bucket。targetBucketName与bucketName可以为相同或不同的Bucket。
+String targetBucketName = "yourTargetBucketName";
+// 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。
+String targetPrefix = "log/";
+// 填写Bucket所在地域。以华东1（杭州）为例，Region填写为cn-hangzhou。
+String region = "cn-hangzhou";
+// 创建OSSClient实例。
+// 当OSSClient实例不再使用时，调用shutdown方法以释放资源。
+ClientBuilderConfiguration clientBuilderConfiguration = new ClientBuilderConfiguration();
+clientBuilderConfiguration.setSignatureVersion(SignVersion.V4);
+OSS ossClient = OSSClientBuilder.create()
+.endpoint(endpoint)
+.credentialsProvider(credentialsProvider)
+.clientConfiguration(clientBuilderConfiguration)
+.region(region)
+.build();
+try {
+SetBucketLoggingRequest request = new SetBucketLoggingRequest(bucketName);
+request.setTargetBucket(targetBucketName);
+request.setTargetPrefix(targetPrefix);
+ossClient.setBucketLogging(request);
+} catch (OSSException oe) {
+System.out.println("Caught an OSSException, which means your request made it to OSS, "
++ "but was rejected with an error response for some reason.");
+System.out.println("Error Message:" + oe.getErrorMessage());
+System.out.println("Error Code:" + oe.getErrorCode());
+System.out.println("Request ID:" + oe.getRequestId());
+System.out.println("Host ID:" + oe.getHostId());
+} catch (ClientException ce) {
+System.out.println("Caught an ClientException, which means the client encountered "
++ "a serious internal problem while trying to communicate with OSS, "
++ "such as not being able to access the network.");
+System.out.println("Error Message:" + ce.getMessage());
+} finally {
+if (ossClient != null) {
+ossClient.shutdown();
+}
+}
+}
+}
+PHP
+$provider,
+"endpoint" => $endpoint,
+"signatureVersion" => OssClient::OSS_SIGNATURE_VERSION_V4,
+"region"=> "cn-hangzhou"
+);
+$ossClient = new OssClient($config);
+// 开启日志转存。
+$ossClient->putBucketLogging($bucket, $targetBucket, $targetPrefix, $option);
+} catch (OssException $e) {
+printf(__FUNCTION__ . ": FAILED\n");
+printf($e->getMessage() . "\n");
+return;
+}
+print(__FUNCTION__ . ": OK" . "\n");" class="pre codeblock language-php"> <?php
+if (is_file(__DIR__ . '/../autoload.php')) {
+require_once __DIR__ . '/../autoload.php';
+}
+if (is_file(__DIR__ . '/../vendor/autoload.php')) {
+require_once __DIR__ . '/../vendor/autoload.php';
+}
+use OSS\Credentials\EnvironmentVariableCredentialsProvider;
+use OSS\OssClient;
+use OSS\CoreOssException;
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+$provider = new EnvironmentVariableCredentialsProvider();
+// yourEndpoint填写Bucket所在地域对应的Endpoint。以华东1（杭州）为例，Endpoint填写为https://oss-cn-hangzhou.aliyuncs.com。
+$endpoint = "yourEndpoint";
+// 填写待开启日志转存功能的Bucket名称，例如examplebucket。
+$bucket= "examplebucket";
+$option = array();
+// 设置存放日志文件的目标Bucket。
+$targetBucket = "destbucket";
+// 设置日志文件存储的目录。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。
+$targetPrefix = "log/";
+try {
+$config = array(
+"provider" => $provider,
+"endpoint" => $endpoint,
+"signatureVersion" => OssClient::OSS_SIGNATURE_VERSION_V4,
+"region"=> "cn-hangzhou"
+);
+$ossClient = new OssClient($config);
+// 开启日志转存。
+$ossClient->putBucketLogging($bucket, $targetBucket, $targetPrefix, $option);
+} catch (OssException $e) {
+printf(__FUNCTION__ . ": FAILED\n");
+printf($e->getMessage() . "\n");
+return;
+}
+print(__FUNCTION__ . ": OK" . "\n");
+Node.js
+const OSS = require('ali-oss')
+const client = new OSS({
+// yourregion填写Bucket所在地域。以华东1（杭州）为例，Region填写为oss-cn-hangzhou。
+region: 'yourregion',
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+accessKeyId: process.env.OSS_ACCESS_KEY_ID,
+accessKeySecret: process.env.OSS_ACCESS_KEY_SECRET,
+authorizationV4: true,
+// yourbucketname填写存储空间名称。
+bucket: 'yourbucketname'
+});
+async function putBucketLogging () {
+try {
+const result = await client.putBucketLogging('bucket-name', 'logs/');
+console.log(result)
+} catch (e) {
+console.log(e)
+}
+}
+putBucketLogging();
+Python
+# -*- coding: utf-8 -*-
+import oss2
+from oss2.credentials import EnvironmentVariableCredentialsProvider
+from oss2.models import BucketLogging
+# 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+auth = oss2.ProviderAuthV4(EnvironmentVariableCredentialsProvider())
+# 填写Bucket所在地域对应的Endpoint。以华东1（杭州）为例，Endpoint填写为https://oss-cn-hangzhou.aliyuncs.com。
+endpoint = "https://oss-cn-hangzhou.aliyuncs.com"
+# 填写Endpoint对应的Region信息，例如cn-hangzhou。注意，v4签名下，必须填写该参数
+region = "cn-hangzhou"
+# examplebucket填写存储空间名称。
+bucket = oss2.Bucket(auth, endpoint, "examplebucket", region=region)
+# 将日志文件保存在当前Bucket。
+# 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在Bucket的指定目录下。如果不指定此项，则日志文件将保存在Bucket的根目录下。
+# 开启日志转存功能。
+logging = bucket.put_bucket_logging(BucketLogging(bucket.bucket_name, 'log/'))
+if logging.status == 200:
+print("Enable access logging")
+else:
+print("request_id ：", logging.request_id)
+print("resp : ", logging.resp.response)
+C#
+using Aliyun.OSS;
+using Aliyun.OSS.Common;
+// 填写Bucket对应的Endpoint，以华东1（杭州）为例，填写为https://oss-cn-hangzhou.aliyuncs.com。其它Region请按实际情况填写。
+var endpoint = "https://oss-cn-hangzhou.aliyuncs.com";
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+var accessKeyId = Environment.GetEnvironmentVariable("OSS_ACCESS_KEY_ID");
+var accessKeySecret = Environment.GetEnvironmentVariable("OSS_ACCESS_KEY_SECRET");
+// 填写待开启日志转存功能的Bucket名称，例如examplebucket。
+var bucketName = "examplebucket";
+// 填写存放日志文件的目标Bucket。targetBucketName与bucketName可以为相同或不同的Bucket。
+var targetBucketName = "destbucket";
+// 填写Bucket所在地域对应的Region。以华东1（杭州）为例，Region填写为cn-hangzhou。
+const string region = "cn-hangzhou";
+// 创建ClientConfiguration实例，按照您的需要修改默认参数。
+var conf = new ClientConfiguration();
+// 设置v4签名。
+conf.SignatureVersion = SignatureVersion.V4;
+// 创建OssClient实例。
+var client = new OssClient(endpoint, accessKeyId, accessKeySecret, conf);
+client.SetRegion(region);
+try
+{
+// 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。
+var request = new SetBucketLoggingRequest(bucketName, targetBucketName, "log/");
+// 开启日志转存功能。
+client.SetBucketLogging(request);
+Console.WriteLine("Set bucket:{0} Logging succeeded ", bucketName);
+}
+catch (OssException ex)
+{
+Console.WriteLine("Failed with error info: {0}; Error info: {1}. \nRequestID:{2}\tHostID:{3}",
+ex.ErrorCode, ex.Message, ex.RequestId, ex.HostId);
+}
+catch (Exception ex)
+{
+Console.WriteLine("Failed with error info: {0}", ex.Message);
+}
+Android-Java
+");
+OSSAsyncTask task = oss.asyncPutBucketLogging(request, new OSSCompletedCallback
+() {
+@Override
+public void onSuccess(PutBucketLoggingRequest request, PutBucketLoggingResult result) {
+OSSLog.logInfo("code::"+result.getStatusCode());
+}
+@Override
+public void onFailure(PutBucketLoggingRequest request, ClientException clientException, ServiceException serviceException) {
+OSSLog.logError("error: "+serviceException.getRawMessage());
+}
+});
+task.waitUntilFinished();" class="pre codeblock language-androidjava"> PutBucketLoggingRequest request = new PutBucketLoggingRequest();
+// 指定要开启访问日志记录的源Bucket。
+request.setBucketName("yourSourceBucketName");
+// 指定存储访问日志的目标Bucket。
+// 目标Bucket和源Bucket必须属于同一地域。源Bucket和目标Bucket可以是同一个Bucket，也可以是不同的Bucket。
+request.setTargetBucketName("yourTargetBucketName");
+// 设置日志文件存放的目录。
+request.setTargetPrefix("<yourTargetPrefix>");
+OSSAsyncTask task = oss.asyncPutBucketLogging(request, new OSSCompletedCallback<PutBucketLoggingRequest, PutBucketLoggingResult>() {
+@Override
+public void onSuccess(PutBucketLoggingRequest request, PutBucketLoggingResult result) {
+OSSLog.logInfo("code::"+result.getStatusCode());
+}
+@Override
+public void onFailure(PutBucketLoggingRequest request, ClientException clientException, ServiceException serviceException) {
+OSSLog.logError("error: "+serviceException.getRawMessage());
+}
+});
+task.waitUntilFinished();
+Go
+package main
+import (
+"fmt"
+"os"
+"github.com/aliyun/aliyun-oss-go-sdk/oss"
+)
+func main() {
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+provider, err := oss.NewEnvironmentVariableCredentialsProvider()
+if err != nil {
+fmt.Println("Error:", err)
+os.Exit(-1)
+}
+// 创建OSSClient实例。
+// yourEndpoint填写Bucket对应的Endpoint，以华东1（杭州）为例，填写为https://oss-cn-hangzhou.aliyuncs.com。其它Region请按实际情况填写。
+// yourRegion填写Bucket所在地域，以华东1（杭州）为例，填写为cn-hangzhou。其它Region请按实际情况填写。
+clientOptions := []oss.ClientOption{oss.SetCredentialsProvider(&provider)}
+clientOptions = append(clientOptions, oss.Region("yourRegion"))
+// 设置签名版本
+clientOptions = append(clientOptions, oss.AuthVersion(oss.AuthV4))
+client, err := oss.New("yourEndpoint", "", "", clientOptions...)
+if err != nil {
+fmt.Println("Error:", err)
+os.Exit(-1)
+}
+// 填写待开启日志转存功能的Bucket名称，例如examplebucket。
+bucketName := "examplebucket"
+// 填写存放日志文件的目标Bucket。targetBucketName与bucketName必须处于相同地域，可以是相同或不同的Bucket。
+targetBucketName := "destbucket"
+// 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。
+targetPrefix := "log/"
+// 开启日志转存功能。
+err = client.SetBucketLogging(bucketName, targetBucketName, targetPrefix, true)
+if err != nil {
+fmt.Println("Error:", err)
+os.Exit(-1)
+}
+}
+C++
+using namespace AlibabaCloud::OSS;
+int main(void)
+{
+/* 初始化OSS账号信息。*/
+/* yourEndpoint填写Bucket所在地域对应的Endpoint。以华东1（杭州）为例，Endpoint填写为https://oss-cn-hangzhou.aliyuncs.com。*/
+std::string Endpoint = "yourEndpoint";
+/* yourRegion填写Bucket所在地域对应的Region。以华东1（杭州）为例，Region填写为cn-hangzhou。*/
+std::string Region = "yourRegion";
+/* 填写待开启日志转存功能的Bucket名称，例如examplebucket。*/
+std::string BucketName = "examplebucket";
+/* 填写存放日志文件的目标Bucket。targetBucketName与bucketName可以为相同或不同的Bucket。*/
+std::string TargetBucketName = "destbucket";
+/* 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。*/
+std::string TargetPrefix ="log/";
+/* 初始化网络等资源。*/
+InitializeSdk();
+ClientConfiguration conf;
+conf.signatureVersion = SignatureVersionType::V4;
+/* 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。*/
+auto credentialsProvider = std::make_shared ();
+OssClient client(Endpoint, credentialsProvider, conf);
+client.SetRegion(Region);
+/* 开启日志转存功能。*/
+SetBucketLoggingRequest request(BucketName, TargetBucketName, TargetPrefix);
+auto outcome = client.SetBucketLogging(request);
+if (!outcome.isSuccess()) {
+/* 异常处理。*/
+std::cout #include <alibabacloud/oss/OssClient.h>
+using namespace AlibabaCloud::OSS;
+int main(void)
+{
+/* 初始化OSS账号信息。*/
+/* yourEndpoint填写Bucket所在地域对应的Endpoint。以华东1（杭州）为例，Endpoint填写为https://oss-cn-hangzhou.aliyuncs.com。*/
+std::string Endpoint = "yourEndpoint";
+/* yourRegion填写Bucket所在地域对应的Region。以华东1（杭州）为例，Region填写为cn-hangzhou。*/
+std::string Region = "yourRegion";
+/* 填写待开启日志转存功能的Bucket名称，例如examplebucket。*/
+std::string BucketName = "examplebucket";
+/* 填写存放日志文件的目标Bucket。targetBucketName与bucketName可以为相同或不同的Bucket。*/
+std::string TargetBucketName = "destbucket";
+/* 设置日志文件存储的目录为log/。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。*/
+std::string TargetPrefix ="log/";
+/* 初始化网络等资源。*/
+InitializeSdk();
+ClientConfiguration conf;
+conf.signatureVersion = SignatureVersionType::V4;
+/* 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。*/
+auto credentialsProvider = std::make_shared<EnvironmentVariableCredentialsProvider>();
+OssClient client(Endpoint, credentialsProvider, conf);
+client.SetRegion(Region);
+/* 开启日志转存功能。*/
+SetBucketLoggingRequest request(BucketName, TargetBucketName, TargetPrefix);
+auto outcome = client.SetBucketLogging(request);
+if (!outcome.isSuccess()) {
+/* 异常处理。*/
+std::cout << "SetBucketLogging fail" <<
+",code:" << outcome.error().Code() <<
+",message:" << outcome.error().Message() <<
+",requestId:" << outcome.error().RequestId() << std::endl;
+return -1;
+}
+/* 释放网络等资源。*/
+ShutdownSdk();
+return 0;
+}
+C
+config = oss_config_create(options->pool);
+/* 用char*类型的字符串初始化aos_string_t类型。*/
+aos_str_set(&options->config->endpoint, endpoint);
+/* 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。*/
+aos_str_set(&options->config->access_key_id, getenv("OSS_ACCESS_KEY_ID"));
+aos_str_set(&options->config->access_key_secret, getenv("OSS_ACCESS_KEY_SECRET"));
+//需要额外配置以下两个参数
+aos_str_set(&options->config->region, region);
+options->config->signature_version = 4;
+/* 是否使用了CNAME。0表示不使用。*/
+options->config->is_cname = 0;
+/* 用于设置网络相关参数，比如超时时间等。*/
+options->ctl = aos_http_controller_create(options->pool, 0);
+}
+int main(int argc, char *argv[])
+{
+/* 在程序入口调用aos_http_io_initialize方法来初始化网络、内存等全局资源。*/
+if (aos_http_io_initialize(NULL, 0) != AOSE_OK) {
+exit(1);
+}
+/* 用于内存管理的内存池（pool）， 等价于apr_pool_t。其实现代码在apr库中。*/
+aos_pool_t *pool;
+/* 重新创建一个内存池，第二个参数是NULL，表示没有继承其它内存池。*/
+aos_pool_create(&pool, NULL);
+/* 创建并初始化options，该参数包括endpoint、access_key_id、acces_key_secret、is_cname、curl等全局配置信息。*/
+oss_request_options_t *oss_client_options;
+/* 在内存池中分配内存给options。*/
+oss_client_options = oss_request_options_create(pool);
+/* 初始化Client的选项oss_client_options。*/
+init_options(oss_client_options);
+/* 初始化参数 */
+aos_string_t bucket;
+oss_logging_config_content_t *content;
+aos_table_t *resp_headers = NULL;
+aos_status_t *resp_status = NULL;
+aos_str_set(&bucket, bucket_name);
+content = oss_create_logging_rule_content(pool);
+aos_str_set(&content->target_bucket, target_bucket_name);
+aos_str_set(&content->prefix, target_logging_prefix);
+/* 开启存储空间的访问日志记录。*/
+resp_status = oss_put_bucket_logging(oss_client_options, &bucket, content, &resp_headers);
+if (aos_status_is_ok(resp_status)) {
+printf("put bucket logging succeeded\n");
+} else {
+printf("put bucket logging failed, code:%d, error_code:%s, error_msg:%s, request_id:%s\n",
+resp_status->code, resp_status->error_code, resp_status->error_msg, resp_status->req_id);
+}
+/* 释放内存池，相当于释放了请求过程中各资源分配的内存。*/
+aos_pool_destroy(pool);
+/* 释放之前分配的全局资源。*/
+aos_http_io_deinitialize();
+return 0;
+}" class="pre codeblock language-c"> #include "oss_api.h"
+#include "aos_http_io.h"
+/* yourEndpoint填写Bucket所在地域对应的Endpoint。以华东1（杭州）为例，Endpoint填写为https://oss-cn-hangzhou.aliyuncs.com。*/
+const char *endpoint = "yourEndpoint";
+/* 填写Bucket名称，例如examplebucket。*/
+const char *bucket_name = "examplebucket";
+/* 填写存放日志文件的目标Bucket。targetBucketName与bucketName可以为相同或不同的Bucket。*/
+const char *target_bucket_name = "yourTargetBucketName";
+/* 设置日志文件存储的目录。如果指定此项，则日志文件将保存在目标Bucket的指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。*/
+const char *target_logging_prefix = "yourTargetPrefix";
+/* yourRegion填写Bucket所在地域对应的Region。以华东1（杭州）为例，Region填写为cn-hangzhou。*/
+const char *region = "yourRegion";
+void init_options(oss_request_options_t *options)
+{
+options->config = oss_config_create(options->pool);
+/* 用char*类型的字符串初始化aos_string_t类型。*/
+aos_str_set(&options->config->endpoint, endpoint);
+/* 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。*/
+aos_str_set(&options->config->access_key_id, getenv("OSS_ACCESS_KEY_ID"));
+aos_str_set(&options->config->access_key_secret, getenv("OSS_ACCESS_KEY_SECRET"));
+//需要额外配置以下两个参数
+aos_str_set(&options->config->region, region);
+options->config->signature_version = 4;
+/* 是否使用了CNAME。0表示不使用。*/
+options->config->is_cname = 0;
+/* 用于设置网络相关参数，比如超时时间等。*/
+options->ctl = aos_http_controller_create(options->pool, 0);
+}
+int main(int argc, char *argv[])
+{
+/* 在程序入口调用aos_http_io_initialize方法来初始化网络、内存等全局资源。*/
+if (aos_http_io_initialize(NULL, 0) != AOSE_OK) {
+exit(1);
+}
+/* 用于内存管理的内存池（pool）， 等价于apr_pool_t。其实现代码在apr库中。*/
+aos_pool_t *pool;
+/* 重新创建一个内存池，第二个参数是NULL，表示没有继承其它内存池。*/
+aos_pool_create(&pool, NULL);
+/* 创建并初始化options，该参数包括endpoint、access_key_id、acces_key_secret、is_cname、curl等全局配置信息。*/
+oss_request_options_t *oss_client_options;
+/* 在内存池中分配内存给options。*/
+oss_client_options = oss_request_options_create(pool);
+/* 初始化Client的选项oss_client_options。*/
+init_options(oss_client_options);
+/* 初始化参数 */
+aos_string_t bucket;
+oss_logging_config_content_t *content;
+aos_table_t *resp_headers = NULL;
+aos_status_t *resp_status = NULL;
+aos_str_set(&bucket, bucket_name);
+content = oss_create_logging_rule_content(pool);
+aos_str_set(&content->target_bucket, target_bucket_name);
+aos_str_set(&content->prefix, target_logging_prefix);
+/* 开启存储空间的访问日志记录。*/
+resp_status = oss_put_bucket_logging(oss_client_options, &bucket, content, &resp_headers);
+if (aos_status_is_ok(resp_status)) {
+printf("put bucket logging succeeded\n");
+} else {
+printf("put bucket logging failed, code:%d, error_code:%s, error_msg:%s, request_id:%s\n",
+resp_status->code, resp_status->error_code, resp_status->error_msg, resp_status->req_id);
+}
+/* 释放内存池，相当于释放了请求过程中各资源分配的内存。*/
+aos_pool_destroy(pool);
+/* 释放之前分配的全局资源。*/
+aos_http_io_deinitialize();
+return 0;
+}
+Ruby
+require 'aliyun/oss'
+client = Aliyun::OSS::Client.new(
+# Endpoint以华东1（杭州）为例，其它Region请按实际情况填写。
+endpoint: 'https://oss-cn-hangzhou.aliyuncs.com',
+# 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+access_key_id: ENV['OSS_ACCESS_KEY_ID'],
+access_key_secret: ENV['OSS_ACCESS_KEY_SECRET']
+)
+# 填写Bucket名称，例如examplebucket。
+bucket = client.get_bucket('examplebucket')
+# logging_bucket填写存放日志文件的目标Bucket。
+# my-log填写日志文件存储的目录，如果指定此项，则日志文件将保存在指定目录下。如果不指定此项，则日志文件将保存在目标Bucket的根目录下。
+bucket.logging = Aliyun::OSS::BucketLogging.new(
+enable: true, target_bucket: 'logging_bucket', target_prefix: 'my-log')
+API
+调用 PutBucketLogging 接口为 Bucket 开启日志转存功能。
+为向量 Bucket 配置日志转存
+控制台
+在 向量 Bucket 页面，单击目标 Bucket，在左侧导航栏选择 日志管理 > 日志转存 。
+开启 日志转存 开关，并配置以下参数：
+目标存储位置 ：选择用于存放日志文件的 Bucket（必须与向量 Bucket 在同一地域）。
+日志前缀 ：设置日志文件的目录和前缀，如 MyLog- 。
+授权角色 ：使用默认的日志服务角色 AliyunOSSLoggingDefaultRole 或选择一个自定义角色。
+ossutil
+以下示例展示了如何为名为 examplebucket 的存储空间开启日志转存功能，日志文件前缀为 MyLog- ，存储访问日志的 Bucket 为 examplebucket 。
+使用 JSON 配置文件，bucket-logging-status.json 内容如下：
+{
+"BucketLoggingStatus": {
+"LoggingEnabled": {
+"TargetBucket": "examplebucket",
+"TargetPrefix": "MyLog-",
+"LoggingRole": "AliyunOSSLoggingDefaultRole"
+}
+}
+}
+命令示例如下：
+ossutil vectors-api put-bucket-logging --bucket examplebucket --bucket-logging-status file://bucket-logging-status.json
+使用 JSON 配置参数，命令示例如下：
+ossutil vectors-api put-bucket-logging --bucket examplebucket --bucket-logging-status "{\"BucketLoggingStatus\":{\"LoggingEnabled\":{\"TargetBucket\":\"examplebucket\",\"TargetPrefix\":\"MyLog-\",\"LoggingRole\":\"AliyunOSSLoggingDefaultRole\"}}}"
+SDK
+Python
+import argparse
+import alibabacloud_oss_v2 as oss
+import alibabacloud_oss_v2.vectors as oss_vectors
+parser = argparse.ArgumentParser(description="vector put bucket logging sample")
+parser.add_argument('--region', help='The region in which the bucket is located.', required=True)
+parser.add_argument('--bucket', help='The name of the bucket.', required=True)
+parser.add_argument('--endpoint', help='The domain names that other services can use to access OSS')
+parser.add_argument('--account_id', help='The account id.', required=True)
+parser.add_argument('--target_bucket', help='The name of the target bucket.', required=True)
+def main():
+args = parser.parse_args()
+# Loading credentials values from the environment variables
+credentials_provider = oss.credentials.EnvironmentVariableCredentialsProvider()
+# Using the SDK's default configuration
+cfg = oss.config.load_default()
+cfg.credentials_provider = credentials_provider
+cfg.region = args.region
+cfg.account_id = args.account_id
+cfg.use_internal_endpoint = True # 如需通过公网访问，请将此处设置为False或删除此行
+if args.endpoint is not None:
+cfg.endpoint = args.endpoint
+vector_client = oss_vectors.Client(cfg)
+result = vector_client.put_bucket_logging(oss_vectors.models.PutBucketLoggingRequest(
+bucket=args.bucket,
+bucket_logging_status=oss_vectors.models.BucketLoggingStatus(
+logging_enabled=oss_vectors.models.LoggingEnabled(
+target_bucket=args.target_bucket,
+target_prefix='log-prefix',
+logging_role='AliyunOSSLoggingDefaultRole'
+)
+)
+))
+print(f'status code: {result.status_code},'
+f' request id: {result.request_id},'
+)
+if __name__ == "__main__":
+main()
+Go
+package main
+import (
+"context"
+"flag"
+"github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss/vectors"
+"log"
+"github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss"
+"github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss/credentials"
+)
+var (
+region string
+bucketName string
+accountId string
+)
+func init() {
+flag.StringVar(&region, "region", "", "The region in which the vector bucket is located.")
+flag.StringVar(&bucketName, "bucket", "", "The name of the vector bucket.")
+flag.StringVar(&accountId, "account-id", "", "The id of vector account.")
+}
+func main() {
+flag.Parse()
+if len(bucketName) == 0 {
+flag.PrintDefaults()
+log.Fatalf("invalid parameters, bucket name required")
+}
+if len(region) == 0 {
+flag.PrintDefaults()
+log.Fatalf("invalid parameters, region required")
+}
+if len(accountId) == 0 {
+flag.PrintDefaults()
+log.Fatalf("invalid parameters, accounId required")
+}
+cfg := oss.LoadDefaultConfig().
+WithCredentialsProvider(credentials.NewEnvironmentVariableCredentialsProvider()).
+WithRegion(region).WithAccountId(accountId).
+// 如需通过公网访问，请将此处设置为false或删除此行
+WithUseInternalEndpoint(true)
+client := vectors.NewVectorsClient(cfg)
+request := &vectors.PutBucketLoggingRequest{
+Bucket: oss.Ptr(bucketName),
+BucketLoggingStatus: &vectors.BucketLoggingStatus{
+&vectors.LoggingEnabled{
+TargetBucket: oss.Ptr("TargetBucket"),
+TargetPrefix: oss.Ptr("TargetPrefix"),
+LoggingRole: oss.Ptr("AliyunOSSLoggingDefaultRole"),
+},
+},
+}
+result, err := client.PutBucketLogging(context.TODO(), request)
+if err != nil {
+log.Fatalf("failed to put vector bucket logging %v", err)
+}
+log.Printf("put vector bucket logging result:%#v\n", result)
+}
+API
+调用 PutBucketLogging 接口为向量 Bucket 开启日志转存功能。
+日志文件命名规则
+转存后的日志文件命名规则如下：
+<TargetPrefix><SourceBucket>YYYY-mm-DD-HH-MM-SS-UniqueString
+字段
+说明
+TargetPrefix
+日志文件的文件名前缀。
+SourceBucket
+产生访问日志的源 Bucket 名称。
+YYYY-mm-DD-HH-MM-SS
+日志的时间分区。从左到右分别表示：年、月、日、小时、分钟和秒。当前转存的日志是以小时粒度存放，例如：HH 为 01 时，代表为 01 点 00 分 00 秒 - 01 点 59 分 59 秒之间的日志信息，同时 MM、SS 均会推送 00。
+UniqueString
+系统生成的字符串，是日志文件的唯一标识。
+日志的格式和示例
+日志格式
+OSS 的访问日志包含请求者和被访问资源的相关信息，格式如下：
+RemoteIP Reserved Reserved Time "RequestURL" HTTPStatus SentBytes RequestTime "Referer" "UserAgent" "HostName" "RequestID" "LoggingFlag" "RequesterAliyunID" "Operation" "BucketName" "ObjectName" ObjectSize ServerCostTime "ErrorCode" RequestLength "UserID" DeltaDataSize "SyncRequest" "StorageClass" "TargetStorageClass" "TransmissionAccelerationAccessPoint" "AccessKeyID" "BucketARN" "RelatedArn" "TableId"
+说明
+OSS 可能不定期在日志尾部追加新的字段，日志中的字段数量会随之增加。请勿依赖固定的字段数量或字段顺序解析日志，确保日志处理程序能够兼容字段列表的变更。
+字段
+示例值
+说明
+RemoteIP
+192.168.0.1
+请求者的 IP 地址。
+Reserved
+-
+保留字段，固定值为 - 。
+Reserved
+-
+保留字段，固定值为 - 。
+Time
+03/Jan/2021:14:59:49 +0800
+OSS 收到请求的时间。
+RequestURL
+GET /example.jpg HTTP/1.0
+包含 query string 的请求 URL。
+OSS 会忽略以 x- 开头的 query string 参数，但这个参数会被记录在访问日志中。所以您可以使用 x- 开头 query string 参数标记一个请求，然后使用这个标记快速查找该请求对应的日志。
+HTTPStatus
+200
+OSS 返回的 HTTP 状态码。
+SentBytes
+999131
+请求产生的下行流量。单位：Byte。
+RequestTime
+127
+完成本次请求耗费的时间。单位：ms。
+Referer
+http://www.aliyun.com/product/oss
+请求的 HTTP Referer。
+UserAgent
+curl/7.15.5
+HTTP 的 User-Agent 头。
+HostName
+examplebucket.oss-cn-hangzhou.aliyuncs.com
+请求访问的目标域名。
+RequestID
+5FF16B65F05BC932307A3C3C
+请求的 Request ID。
+LoggingFlag
+true
+是否已开启日志转存。取值如下：
+true 表示已开启日志转存。
+false 表示未开启日志转存。
+RequesterAliyunID
+16571836914537****
+请求者的用户 ID。取值 - 表示匿名访问。
+Operation
+GetObject
+请求类型。
+BucketName
+examplebucket
+请求的目标 Bucket 名称。
+ObjectName
+example.jpg
+请求的目标 Object 名称。
+ObjectSize
+999131
+目标 Object 大小。单位：Byte。
+ServerCostTime
+88
+OSS 处理本次请求所花的时间。单位：毫秒。
+ErrorCode
+-
+OSS 返回的错误码。取值 - 表示未返回错误码。
+RequestLength
+302
+请求的长度。单位：Byte。
+UserID
+16571836914537****
+Bucket 拥有者 ID。
+DeltaDataSize
+-
+Object 大小的变化量。取值 - 表示此次请求不涉及 Object 的写入操作。
+SyncRequest
+-
+请求类型。取值如下：
+- ：一般请求。
+cdn ：CDN 回源请求。
+lifecycle ：通过生命周期规则转储或者删除数据的请求。
+StorageClass
+Standard
+目标 Object 的存储类型。取值如下：
+Standard ：标准存储。
+IA ：低频访问存储。
+Archive ：归档存储。
+Cold Archive ：冷归档存储。
+DeepCold Archive ：深度冷归档存储。
+- ：未获取到 Object 存储类型。
+TargetStorageClass
+-
+是否通过生命周期规则或 CopyObject 转换了 Object 的存储类型。取值如下：
+Standard ：转换为标准存储。
+IA ：转换为低频访问存储。
+Archive ：转换为归档存储。
+Cold Archive ：转换为冷归档存储。
+DeepCold Archive ：转换为深度冷归档存储。
+- ：不涉及 Object 存储类型转换操作。
+TransmissionAccelerationAccessPoint
+-
+通过传输加速域名访问目标 Bucket 时使用的传输加速接入点。例如请求者通过华东 1（杭州）的接入点访问目标 Bucket 时，值为 cn-hangzhou 。
+取值 - 表示未使用传输加速域名或传输加速接入点与目标 Bucket 所在地域相同。
+AccessKeyID
+LTAI****************
+请求者的 AccessKey ID。
+通过控制台的方式发起请求时，日志字段中会显示为以 TMP 开头的临时 AccessKey ID。
+通过工具、SDK 以长期密钥的方式发起请求时，日志字段中显示为常见的 AccessKey ID，示例值为 LTAI**************** 。
+通过 STS 临时访问凭证发起请求时，显示为以 STS 开头的临时 AccessKey ID。
+说明
+AccessKey ID 字段显示为 - ，表示匿名请求。
+BucketArn
+acs:oss***************
+Bucket 的全局唯一资源描述符。
+RelatedArn
+acs:osstables:cn-hangzhou:123456789****:bucket/exampletable
+本次请求相关联的 ARN。如果本次请求为 oss-table 请求，该字段为 Table Bucket 的 ARN。
+TableId
+acs:osstables:cn-hangzhou:123456789****:bucket/exampletable/table/0954a4b2-****-****-****-************
+oss-table 请求中的 TableId，取值为目标 Table 的 ARN。
+日志示例
+192.168.0.1 - - [03/Jan/2021:14:59:49 +0800] "GET /example.jpg HTTP/1.0" 200 999131 127 "http://www.aliyun.com/product/oss" "curl/7.15.5" "examplebucket.oss-cn-hangzhou.aliyuncs.com" "5FF16B65F05BC932307A3C3C" "true" "16571836914537****" "GetObject" "examplebucket" "example.jpg" 999131 88 "-" 302 "16571836914537****" - "cdn" "standard" "-" "-" "LTAI****************" "acs:oss***************" "acs:osstables:cn-hangzhou:184850557709****:bucket/exampletable" "acs:osstables:cn-hangzhou:184850557709****:bucket/exampletable/table/0954a4b2-****-****-****-************"
+日志文件转存到 OSS 指定 Bucket 后，您可以通过日志服务对日志文件进行分析。对日志文件进行分析前，您需要通过数据导入方式将 OSS 日志文件导入到日志服务。有关数据导入的具体操作，请参见 导入 OSS 数据 。有关日志服务分析功能的更多信息，请参见 查询与分析概述 。
+常见问题
+中断的请求能否在 OSS 访问日志中查询？
+OSS 访问日志目前不会记录中断的请求。如果您是通过 SDK 发起的请求，可以根据 SDK 的返回值判断请求中断的原因。
+上一篇：使用CloudLens for OSS 下一篇：设置日志记录请求头或查询参数
+该文章对您有帮助吗？
+反馈
+为什么选择阿里云
+什么是云计算 全球基础设施 技术领先 稳定可靠 安全合规 分析师报告
+大模型
+大模型服务平台 千问大模型 模型市场
+产品和定价
+全部产品 免费试用 产品动态 产品定价 配置报价器 云上成本管理
+技术内容
+技术解决方案 帮助文档 开发者社区 天池大赛 阿里云认证
+权益
+免费试用 解决方案免费试用 高校计划 推荐返现计划
+服务
+基础服务 企业增值服务 迁云服务 官网公告 健康看板 信任中心
+关注阿里云
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+联系我们：4008013260
+法律声明 Cookies 政策 廉正举报 安全举报 联系我们 加入我们
+友情链接
+阿里巴巴集团 淘宝网 千问AI平台 千问办公 天猫 全球速卖通 阿里巴巴国际交易市场 1688 阿里妈妈 飞猪 阿里云计算 万网 高德 UC 友盟 优酷 钉钉 支付宝 达摩院 淘宝海外 阿里云盘
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： 浙B2-20080101 域名注册服务机构许可： 浙D3-20210002
+浙公网安备 33010602009975号

@@ -1,0 +1,98 @@
+{
+  "chunk_id": 50,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p16_t29",
+      "type": "paragraph",
+      "text": "1 · 𝐾= 1",
+      "zh": "1 · (1/𝐾) = 1/𝐾（公式碎片，保留原文）"
+    },
+    {
+      "id": "p16_t30",
+      "type": "paragraph",
+      "text": "Now, since (𝐾−1)𝑢is positive and −𝑢is negative, 𝑒(𝐾−1)𝑢−𝑒−𝑢≥0 >",
+      "zh": "现在，由于 (𝐾−1)𝑢 为正而 −𝑢 为负，𝑒^{(𝐾−1)𝑢} − 𝑒^{−𝑢} ≥ 0 >"
+    },
+    {
+      "id": "p16_t31",
+      "type": "paragraph",
+      "text": "𝐾",
+      "zh": "𝐾（公式碎片，保留原文）"
+    },
+    {
+      "id": "p16_t32",
+      "type": "paragraph",
+      "text": "and therefore 𝜙′(𝑢) ≥0. In turn, since 𝜙is non-decreasing with Since this holds for all Δ∗> 0, no pure strategy profile ®Δ∗can boundary 𝜙(0) = 0, we get 𝜙(𝑢) ≥0 for all 𝑢.",
+      "zh": "因此 𝜙′(𝑢) ≥ 0。进而，由于 𝜙 非递减且边界 𝜙(0) = 0，我们得到对所有 𝑢 都有 𝜙(𝑢) ≥ 0。由于这对所有 Δ* > 0 都成立，没有任何纯策略组合 ⃗Δ* 能"
+    },
+    {
+      "id": "p16_t33",
+      "type": "paragraph",
+      "text": "be a Nash equilibrium. This establishes uniqueness of the honest",
+      "zh": "构成纳什均衡。这确立了 ⃗0 处诚实均衡的唯一性，并完成证明。□"
+    },
+    {
+      "id": "p16_t34",
+      "type": "paragraph",
+      "text": "Now, we show that the second inequality is just a simple rear- equilibrium at ®0 and completes the proof. □",
+      "zh": "现在，我们证明第二个不等式只是所给 MEV 条件的简单整理。"
+    },
+    {
+      "id": "p16_t35",
+      "type": "paragraph",
+      "text": "ranging of the given MEV condition. Observe that we can rewrite",
+      "zh": "（承上）所给条件的整理。"
+    },
+    {
+      "id": "p16_t36",
+      "type": "paragraph",
+      "text": "the given condition as A.3.2 Joint Proposal Designs. We only provide brief intuition here.",
+      "zh": "注意我们可以把所给条件重写为 A.3.2 联合提议设计。我们这里只给出简要直觉。"
+    },
+    {
+      "id": "p16_t37",
+      "type": "paragraph",
+      "text": "First, consider the uniqueness analysis from the proof of TheoeM(Δ) −eM(0) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ −1 rem 5.1. Under the profile ®Δ∗, the conditions under which a player",
+      "zh": "首先，考虑定理 5.1 证明中的唯一性分析。在组合 ⃗Δ* 下，玩家想要偏离的条件与之前完全相同——它将收到相同的"
+    },
+    {
+      "id": "p16_t38",
+      "type": "paragraph",
+      "text": "eM(0) wants to deviate are exactly as before—it will receive the same",
+      "zh": "eM(0) 偏离到 0 的奖励，并且不关心联合提议中其他玩家捕获的剩余 MEV。"
+    },
+    {
+      "id": "p16_t39",
+      "type": "paragraph",
+      "text": "Rearranging, we get reward for deviating to 0 and does not care about leftover MEV",
+      "zh": "整理后，我们得到"
+    },
+    {
+      "id": "p16_t40",
+      "type": "paragraph",
+      "text": "reward captured by other players in a joint proposal. This means",
+      "zh": "（承上：相同的偏离奖励，且不关心其他玩家捕获的剩余 MEV）"
+    },
+    {
+      "id": "p16_t41",
+      "type": "paragraph",
+      "text": "eM(Δ) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ = 𝐾−(𝐾−1)𝑒−𝑐ΨΔ that the same MEV condition from Theorem 5.1 will also establish eM(0) here, the non-existence of equilibrium at ®Δ∗≠®0.",
+      "zh": "eM(Δ) < 𝐾 − 𝐾𝑒^{−𝑐Ψ} + 𝑒^{−𝑐ΨΔ} = (𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ})/eM(0)。这意味着定理 5.1 中相同的 MEV 条件也将确立 ⃗Δ* ≠ ⃗0 处均衡的不存在性。"
+    },
+    {
+      "id": "p16_t42",
+      "type": "paragraph",
+      "text": "However, the condition for ®0 itself to be an equilibrium is stricter.",
+      "zh": "然而，⃗0 本身成为均衡的条件更严格。"
+    },
+    {
+      "id": "p16_t43",
+      "type": "paragraph",
+      "text": "To see why, consider the profile ®0 and suppose that player 1 wishes",
+      "zh": "要看出原因，考虑组合 ⃗0，并假设玩家 1 想要"
+    }
+  ]
+}

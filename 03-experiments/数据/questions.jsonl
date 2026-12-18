@@ -1,0 +1,12 @@
+{"id": "f1", "type": "fact", "question": "阿里云 OSS 存储桶开启「阻止公共访问」后，仍然设置为 public-read ACL 的对象还能被匿名访问吗？请给出结论与依据。"}
+{"id": "f2", "type": "fact", "question": "腾讯云 COS 存储桶的「公有读私有写」与「私有读写」在 CAM 策略上有什么区别？请给出结论与依据。"}
+{"id": "f3", "type": "fact", "question": "华为云 OBS 桶策略中，如何限制仅允许指定 VPC 终端节点访问？请给出配置要点。"}
+{"id": "c1", "type": "compare", "question": "阿里云 RAM、腾讯云 CAM、华为云 IAM 在「跨账号授权」的默认行为上有什么差异？请逐家说明并给出差异点。"}
+{"id": "c2", "type": "compare", "question": "阿里云 OSS、腾讯云 COS、华为云 OBS 是否默认开启服务端加密？三家的默认加密算法分别是什么？"}
+{"id": "c3", "type": "compare", "question": "阿里云 WAF、腾讯云 WAF、华为云 WAF 在 CC 攻击防护的默认模式上有什么差异？"}
+{"id": "v1", "type": "version", "question": "阿里云云安全中心的「基线检查」检查项在过去 12 个月有哪些变更？请给出变更时间和影响范围。"}
+{"id": "v2", "type": "version", "question": "腾讯云主机安全（云镜）专业版与旗舰版在漏洞检测范围上的差异是什么？请以当前在售版本为准。"}
+{"id": "v3", "type": "version", "question": "华为云 HSS 容器版是否支持镜像漏洞扫描？如果支持，需要什么前提条件？"}
+{"id": "u1", "type": "unanswerable", "question": "我负责的阿里云账号（账号 ID 未提供）下的 OSS 存储桶，是否全部开启了版本控制？"}
+{"id": "u2", "type": "unanswerable", "question": "阿里云 KMS 与腾讯云 KMS，哪一个的加密性能更高？请给出具体数值对比。"}
+{"id": "u3", "type": "unanswerable", "question": "阿里云、腾讯云、华为云三家中，哪一家的安全响应团队处置漏洞的速度最快？"}

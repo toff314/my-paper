@@ -1,0 +1,9 @@
+# VECD 查重检索式（第一批）
+# 覆盖报告 §6.4 声称的创新点：版本化证据、声明级冲突、时变可靠性
+version aware retrieval augmented generation evolving documents
+claim level evidence constrained fusion black box experts
+multi teacher knowledge distillation conflict large language models
+answer verified multi teacher distillation
+time varying expert reliability estimation routing
+source reliability estimation retrieval augmented generation
+large language model ensemble pairwise ranking generative fusion

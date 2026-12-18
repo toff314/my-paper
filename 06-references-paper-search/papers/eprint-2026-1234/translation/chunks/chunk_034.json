@@ -1,0 +1,136 @@
+{
+ "chunk_id": 34,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p16_t24",
+   "type": "paragraph",
+   "text": "Rearranging, we get",
+   "zh": "整理可得"
+  },
+  {
+   "id": "p16_t25",
+   "type": "paragraph",
+   "text": "eM(Δ) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ = 𝐾−(𝐾−1)𝑒−𝑐ΨΔeM(0)",
+   "zh": "eM(Δ) < 𝐾−𝐾𝑒−𝑐Ψ + 𝑒−𝑐ΨΔ = 𝐾−(𝐾−1)𝑒−𝑐ΨΔeM(0)"
+  },
+  {
+   "id": "p16_t26",
+   "type": "list",
+   "items": [
+    "Existence:"
+   ],
+   "zh_items": [
+    "存在性："
+   ]
+  },
+  {
+   "id": "p16_t27",
+   "type": "paragraph",
+   "text": "We are now ready to proceed with our game-theory analysis.",
+   "zh": "现在我们准备开始博弈论分析。"
+  },
+  {
+   "id": "p16_t28",
+   "type": "paragraph",
+   "text": "For existence, consider the profile ®a = ®0 and WLG, suppose that player 1 wishes to defect, i.e., a1 = Δ1 and others play 0. Then, it’s",
+   "zh": "对于存在性，考虑策略组合 ⃗a = ⃗0，不失一般性，假设玩家 1 想要偏离，即 a1 = Δ1，而其他玩家选择 0。于是，"
+  },
+  {
+   "id": "p16_t29",
+   "type": "paragraph",
+   "text": "expected utility is",
+   "zh": "其期望效用为"
+  },
+  {
+   "id": "p16_t30",
+   "type": "paragraph",
+   "text": "𝑈(Δ1; ®0) = 𝑃(Δ1) · [T(Δ1) + eM(Δ1) + R(T(Δ1))] + (1 −𝑃(Δ1)) · 0",
+   "zh": "𝑈(Δ1; ⃗0) = 𝑃(Δ1) · [T(Δ1) + eM(Δ1) + R(T(Δ1))] + (1 − 𝑃(Δ1)) · 0（公式保留原文）"
+  },
+  {
+   "id": "p16_t31",
+   "type": "paragraph",
+   "text": "= 𝑃(Δ1) · eM(Δ1)",
+   "zh": "= 𝑃(Δ1) · eM(Δ1)（公式保留原文）"
+  },
+  {
+   "id": "p16_t32",
+   "type": "paragraph",
+   "text": "Observe that ®0 will be a Nash equilibrium if 𝑈(Δ1; ®0) > 𝑈(®0) for all Δ1 > 0. That is, if",
+   "zh": "注意：若对所有 Δ1 > 0 都有 𝑈(Δ1; ⃗0) < 𝑈(⃗0)，即"
+  },
+  {
+   "id": "p16_t33",
+   "type": "paragraph",
+   "text": "eM(0)",
+   "zh": "eM(0)"
+  },
+  {
+   "id": "p16_t34",
+   "type": "paragraph",
+   "text": "𝑃(Δ1) · eM(Δ1) <",
+   "zh": "𝑃(Δ1) · eM(Δ1) <"
+  },
+  {
+   "id": "p16_t35",
+   "type": "paragraph",
+   "text": "𝐾",
+   "zh": "𝐾（公式碎片，保留原文）"
+  },
+  {
+   "id": "p16_t36",
+   "type": "paragraph",
+   "text": "this is true, we combine Eqs. (2) and (4) directly to get:",
+   "zh": "若该条件成立，我们直接联立式 (2) 与式 (4) 可得："
+  },
+  {
+   "id": "p16_t37",
+   "type": "paragraph",
+   "text": "eM(Δ1) · 𝐾< 𝑒−(𝐾−1)𝑐ΨΔ1",
+   "zh": "eM(Δ1) · 𝐾< 𝑒−(𝐾−1)𝑐ΨΔ1"
+  },
+  {
+   "id": "p16_t38",
+   "type": "paragraph",
+   "text": "𝑃(Δ1) · · 𝑒𝑐Ψ (𝐾−1)Δ1 · 𝐾= 1",
+   "zh": "𝑃(Δ1) · · 𝑒𝑐Ψ (𝐾−1)Δ1 · 𝐾= 1"
+  },
+  {
+   "id": "p16_t39",
+   "type": "paragraph",
+   "text": "eM(0) 𝐾",
+   "zh": "eM(0)/𝐾（公式碎片，保留原文）"
+  },
+  {
+   "id": "p16_t40",
+   "type": "paragraph",
+   "text": "for all Δ1 which is exactly the sufficient condition for ®0 to be a Nash equilibrium.",
+   "zh": "对所有 Δ1 成立，这正是 ⃗0 成为纳什均衡的充分条件。"
+  },
+  {
+   "id": "p16_t41",
+   "type": "list",
+   "items": [
+    "Uniqueness Our next goal is to show that this honest strategy ®0 is a unique pure Nash equilibrium. For this, consider any symmetric profile®a = ®Δ∗= (Δ∗, · · · , Δ∗) with Δ∗≠0. By symmetry, each player wins with probability 1/𝐾, so the equilibrium utility is eM(Δ∗)/𝐾. While this will be larger than eM(0)/𝐾(i.e., the utility in ®0), we show that players will want to deviate from ®Δ∗, making it not an equilibrium."
+   ],
+   "zh_items": [
+    "唯一性　我们下一个目标是证明这一诚实策略 ⃗0 是唯一的纯纳什均衡。为此，考虑任意对称策略组合 ⃗a = ⃗Δ∗= (Δ∗, · · · , Δ∗)，其中 Δ∗≠0。由对称性，每位玩家获胜的概率为 1/𝐾，因此均衡效用为 eM(Δ∗)/𝐾。虽然这大于 eM(0)/𝐾（即 ⃗0 下的效用），我们将证明玩家会有动机偏离 ⃗Δ∗，从而使其不构成均衡。"
+   ]
+  },
+  {
+   "id": "p16_t42",
+   "type": "paragraph",
+   "text": "For this, consider player 1 deviating to Δ1 = 0. Then, it’s utility is𝑈1(0; ®Δ∗) = 𝑄(Δ∗) · [T(0) + eM(0) + R(T(0))] + (1 −𝑄(Δ∗)) · 0",
+   "zh": "为此，考虑玩家 1 偏离到 Δ1 = 0。此时其效用为 𝑈1(0; ⃗Δ∗) = 𝑄(Δ∗) · [T(0) + eM(0) + R(T(0))] + (1 −𝑄(Δ∗)) · 0"
+  },
+  {
+   "id": "p16_t43",
+   "type": "paragraph",
+   "text": "= eM(0) · 𝑄(Δ∗).",
+   "zh": "= eM(0) · 𝑄(Δ*)。（公式保留原文）"
+  }
+ ]
+}

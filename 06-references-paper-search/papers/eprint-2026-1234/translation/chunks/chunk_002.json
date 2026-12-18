@@ -1,0 +1,57 @@
+{
+ "chunk_id": 2,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p2_t9",
+   "type": "paragraph",
+   "text": "tion (but restricted to a specific class), but state it here as a concrete function for clarity. Leveraging multiple leaders (Section 3.4). We show how a multi-leader design allows us to not only circumvent the previous impossibility, but also do so with zero budget! The core idea is to make leaders race with each other—only the earliest leader’s proposal receives any utility from the block. In practice, this will be the leader whose proposal gets e.g., enough attestations earliest and is confirmed by the consensus protocol. Within our simple two-choice model, suppose that a leader who plays early will always have its proposal chosen ahead of another leader who plays late. Then, under a suitable MEV bound, we show that for all leaders, proposing early is the strictly dominant strategy—i.e., the strongest-possible justification for choosing a given strategy. Notably, our mechanism needs no budget for rewarding or penalizing leaders, and makes no assumptions on being able to detect leader actions. We take advantage of a prisoner’s dilemma structure in our favor—while leaders would prefer to coordinate to the “all late” state where they would receive higher MEV, the incentives encourage each leader to deviate and propose early. Concretely, we show that our mechanism works as long as the ratio M(late)/M(early) is bounded by the number of leaders 𝐾.",
+   "zh": "（但被限定在某个特定类别中），此处为清晰起见将其表述为具体函数。利用多个领导者（第 3.4 节）。我们展示了多领导者设计如何不仅绕开前述不可能性，而且以零预算做到这一点！核心思想是让领导者彼此竞争——只有最早出块的领导者的提案能从区块中获取效用。在实践中，这将是其提案最早获得足够证明、并被共识协议确认的那位领导者。在我们的简单二选模型中，假设提前出块的领导者，其提案总会排在出块较晚的另一位领导者之前被选中。于是，在适当的 MEV 上界下，我们证明对所有领导者而言，提前提议都是严格占优策略——即选择某一策略所能给出的最强理由。值得注意的是，我们的机制不需要任何用于奖励或惩罚领导者的预算，也不对能否检测领导者行为作任何假设。我们利用囚徒困境结构为己所用——尽管领导者们宁愿协调到「所有人都延迟」的状态以获得更高的 MEV，但激励促使每个领导者偏离并提前提议。具体而言，我们证明只要比值 M(late)/M(early) 被领导者数量 𝐾 所界定，我们的机制就有效。"
+  },
+  {
+   "id": "p2_t10",
+   "type": "paragraph",
+   "text": "This also means that it is always possible to make early the strictly dominant strategy simply by increasing the number of leaders. 1.1.2 General Model (Sections 4 and 5). We extend our results to a more general model where the leader can choose to delay its block by any Δ ≥0. Our goal is to design mechanisms to incentivize honest behavior, i.e., Δ = 0, or at least Δ ≤𝛿for some small 𝛿.",
+   "zh": "这也意味着，只需增加领导者数量，就总能令提前提议成为严格占优策略。1.1.2 一般模型（第 4 节与第 5 节）。我们将结果推广到更一般的模型：领导者可以选择将区块延迟任意 Δ ≥0。我们的目标是设计机制以激励诚实行为，即 Δ = 0，或至少使 Δ ≤𝛿，其中 𝛿 足够小。"
+  },
+  {
+   "id": "p2_t11",
+   "type": "paragraph",
+   "text": "A budget lower bound for single-leader mechanisms (Section 4.3). We prove a general lower bound (Theorem 4.3) on the budget required for incentivizing responsiveness with a single leader. This lower bound increases with larger MEV and decreases as a function of how well the protocol can detect the leader’s chosen delay (as measured by the total variation distance (TVD) between the observation distributions induced by a chosen delay of 0 vs. Δ).",
+   "zh": "单领导者机制的预算下界（第 4.3 节）。我们证明了用单个领导者激励响应性所需预算的一般下界（定理 4.3）。该下界随 MEV 增大而上升，并随协议检测领导者所选延迟的能力而下降（后者以所选延迟为 0 与为 Δ 时诱导出的观测分布之间的全变差距离（TVD）度量）。"
+  },
+  {
+   "id": "p2_t12",
+   "type": "paragraph",
+   "text": "Concrete responsive mechanisms (Section 4.4). We construct several concrete mechanisms to incentivize responsiveness under different assumptions about the distribution Ψ of network latency.",
+   "zh": "具体的响应式机制（第 4.4 节）。我们构造了若干具体机制，在网络时延分布 Ψ 的不同假设下激励响应性。"
+  },
+  {
+   "id": "p2_t13",
+   "type": "paragraph",
+   "text": "First, we show that if only the mean of Ψ is known, no responsive mechanism with finite budget exists. Next, assuming bounded variance of Ψ, we construct a concrete 0-responsive mechanism(i.e., incentivizing Δ = 0). Finally, when the exact distribution of Ψis known, we construct a 0-responsive mechanism whose budget matches our lower bound—this shows its tightness. As part of our mechanism, we use techniques that network observers (e.g., other consensus nodes) can use to detect the leader’s behavior. We show how to make this detection robust to any minority fraction of observers colluding with the leader.",
+   "zh": "首先，我们证明若仅知 Ψ 的均值，则不存在预算有限的响应式机制。其次，在假定 Ψ 方差有界的情况下，我们构造了一个具体的 0-响应式机制（即激励 Δ = 0）。最后，当 Ψ 的确切分布已知时，我们构造了一个预算与我们的下界相吻合的 0-响应式机制——这表明该下界是紧的。作为机制的一部分，我们使用了网络观测者（例如其他共识节点）可用于检测领导者行为的技术。我们展示了如何使这种检测对任意少数派观测者与领导者串谋的情形保持稳健。"
+  },
+  {
+   "id": "p2_t14",
+   "type": "paragraph",
+   "text": "Multi-leader designs (Section 5). We design a responsive multileader mechanism as follows: first, each leader 𝑖proposes its block with a chosen delay Δ𝑖≥0. Only the leader whose proposal is confirmed by consensus the earliest (e.g., after some network latency 𝜓𝑖∼Ψ) obtains any utility. We find that, under appropriate incentivizes all leaders to play the honest strategy of Δ𝑖= 0. While there is no strictly dominant strategy in this game, we show that all leaders choosing Δ𝑖= 0 is the unique pure Nash equilibrium.",
+   "zh": "多领导者设计（第 5 节）。我们按如下方式设计响应式多领导者机制：首先，每个领导者 𝑖 以其选定的延迟 Δ𝑖≥0 提议其区块。只有其提案最早被共识确认的领导者（例如在经过某个网络时延 𝜓𝑖∼Ψ 之后）才能获得效用。我们发现，在适当条件下，这会激励所有领导者采取 Δ𝑖= 0 的诚实策略。虽然该博弈中不存在严格占优策略，但我们证明所有领导者都选择 Δ𝑖= 0 是唯一的纯纳什均衡。"
+  },
+  {
+   "id": "p3_t1",
+   "type": "paragraph",
+   "text": "Further, unlike with single-leader designs, our mechanism requires no sophisticated detection techniques, and works with zero budget.",
+   "zh": "此外，与单领导者设计不同，我们的机制不需要复杂的检测技术，并且可在零预算下运行。"
+  },
+  {
+   "id": "p3_t2",
+   "type": "heading",
+   "level": 2,
+   "text": "1.2 Related Work",
+   "zh": "1.2 相关工作"
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+  "query": "prompt injection tool-using LLM agent security",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7213546035",
+      "title": "Bringing the Dual-LLM pattern to practice in Google ADK for deterministic AI agent security against prompt injection",
+      "authors": [
+        "Shuo Huang",
+        "Shin-Jie Lee"
+      ],
+      "abstract": "",
+      "venue": "Artificial Life and Robotics",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.1007/s10015-026-01152-3",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1665,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "agent",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212364162",
+      "title": "Prompt Injection and the Security of LLM Applications and Agents",
+      "authors": [
+        "Rasmi M"
+      ],
+      "abstract": "Large language models are increasingly wired to external tools, retrieval systems, and untrusted third-party content, which turns a conversational component into a control point for whole applications. This shift creates a security problem with no close analogue in classical software: the model reads instructions and data through the same natural-language channel and cannot reliably tell one from the other. Prompt injection exploits exactly this gap. In direct injection a user overrides the developer intent, while in indirect injection an attacker plants instructions inside a web page, document, or email that the model later retrieves and obeys on the user behalf. This survey organizes the field for practitioners and researchers. It reviews the background of instruction-following models, retrieval-augmented generation, and tool-using agents, then presents a taxonomy of threats spanning direct injection and jailbreaks, indirect injection, data exfiltration, tool misuse, insecure output handling, training-data poisoning, and denial of service. It maps these threats onto the OWASP Top 10 for LLM Applications and summarizes concrete attack mechanisms and case studies. It then surveys defenses, from input and output filtering and spotlighting to dual-LLM privilege separation, instruction hierarchy, structured queries, agent sandboxing, and human oversight, alongside evaluation benchmarks and red-teaming methods. Representative reported numbers are labelled as such. The survey concludes that prompt injection remains fundamentally open because no clean separation of instructions and data exists, and it argues for defense in depth, by-design capability control, and governance.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-09",
+      "url": "https://doi.org/10.5281/zenodo.22720681",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.161,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221404771",
+      "title": "A Deep Learning Framework for Evaluating and Mitigating Prompt Injection in LLM Agents",
+      "authors": [
+        "Najda Malik",
+        "Muhammad Hassan Ghulam Muhammad",
+        "Tahir Alyas",
+        "Wajahat Mahmood Qazi",
+        "Nadia Tabassum",
+        "Adeela Hayat"
+      ],
+      "abstract": "In the world of large language models (LLMs), prompt injection attacks are a severe security risk that can circumvent the instructions given to AI agents and potentially cause damage. In agentic architectures, the vulnerabilities are magnified because of the increased attack surfaces which are present in the use of tools, APIs and chains of reasoning. The vulnerabilities are compounded in agentic architectures as the tools used, APIs called, and chains of reasoning become a larger attack surface, resulting in an increased sense of unreliability. Paraphrased, adaptive, and context-aware attacks are not thwarted by rule-based and static prompt engineering defenses. This paper introduces a deep learning-based approach to detecting and thwarting prompt injection attacks in LLM agent systems. Uses a hybrid model of known and customer-generated adversarial prompts to combine transformer-based classification, semantic risk-scoring and adaptive mitigation procedures. Stratified data splits are used in the experiments, as are synthetic attack generation and rule-based, BERT and zero-shot LLM classifiers. In terms of precision, recall, F1 score and AUC, the proposed framework is found to be better than all the baselines. Attack of instruction override, data extraction and tool misuse are greatly enhanced and resistant to adversarial scenarios that are not seen and adaptable. The mitigation module achieves high task utility; low false positive rates and the high success rate of the attacks is significantly reduced. Overall, the framework demonstrates that it is possible to integrate detection, risk estimation, and mitigation in a single pipeline, resulting in a great improvement in the security of LLM agents, while not burdening them with significant computing costs. It further highlights the importance of security layers before deploying LLM agents to the real world as the input they receive can be adversarial and continuously change, requiring a mixture of machine learning and structured control to ensure they remain safe and reliable across different application areas. Scalable AI systems deployment safety improvements involve multi-agent security, real-time learning, and multimodal prompt injection detection in the future.",
+      "venue": "Journal of Computing & Biomedical Informatics",
+      "publishedAt": "2026-10-08",
+      "url": "https://doi.org/10.56979/1201/2026/1552",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1316,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212673673",
+      "title": "Prompt Injection and Unauthorized Tool Usage Detection In AI Agents With a Context-Aware Security Framework",
+      "authors": [
+        "Shivam Rai",
+        "Dr. Sandeep Kumar Soni",
+        "Kshama Rani Sahu"
+      ],
+      "abstract": "AI agents with large language models (LLMs) can handle user requests, fetch external data, understand external tools' responses, and execute actions on external tools. These are features that enhance automation but also create security concerns. Malicious instructions in a user prompt, web page, document, or tool output can cause an agent to act in an inappropriate way, rather than following the user's intent [1] and [2]. This study introduces a straightforward security framework to mitigate the threat of prompt injection tampering on AI tools that are used by people. This study suggests a simple security framework for decreasing the risk of prompt injection affecting people using tools with AI. The framework consists of four functions: the collection of contexts, the analysis of context, the detection of prompt, and the validation of tools. The suspected trust and suspicious attributes of input elements and proposed tool requests are classified based on their content, and the original user goal is checked for relevance, for suspected influence from suspicious context, and for action sensitivity. The framework makes one of four decisions based on these checks: Allow, Monitor, Require Confirmation, and Block. The paper also provides a reproducible experimental methodology based on comparison with the approach without any security mechanism and with basic prompt filtering. At this point no experimental results are claimed. This contribution is a practical approach that maps context analysis and pre-execution validation of agent tool requests.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-09-14",
+      "url": "https://doi.org/10.5281/zenodo.22746625",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1309,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403884175",
+      "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+      "authors": [
+        "Hanrong Zhang",
+        "Huang, Jingyuan",
+        "Kai Mei",
+        "Yifei Yao",
+        "Zhenting Wang",
+        "Chenlu Zhan",
+        "Wang, Hongwei",
+        "Zhang, Yongfeng"
+      ],
+      "abstract": "Although LLM-based agents, powered by Large Language Models (LLMs), can use external tools and memory mechanisms to solve complex real-world tasks, they may also introduce critical security vulnerabilities. However, the existing literature does not comprehensively evaluate attacks and defenses against LLM-based agents. To address this, we introduce Agent Security Bench (ASB), a comprehensive framework designed to formalize, benchmark, and evaluate the attacks and defenses of LLM-based agents, including 10 scenarios (e.g., e-commerce, autonomous driving, finance), 10 agents targeting the scenarios, over 400 tools, 27 different types of attack/defense methods, and 7 evaluation metrics. Based on ASB, we benchmark 10 prompt injection attacks, a memory poisoning attack, a novel Plan-of-Thought backdoor attack, 4 mixed attacks, and 11 corresponding defenses across 13 LLM backbones. Our benchmark results reveal critical vulnerabilities in different stages of agent operation, including system prompt, user prompt handling, tool usage, and memory retrieval, with the highest average attack success rate of 84.30\\%, but limited effectiveness shown in current defenses, unveiling important works to be done in terms of agent security for the community. We also introduce a new metric to evaluate the agents' capability to balance utility and security. Our code can be found at https://github.com/agiresearch/ASB.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-10-03",
+      "url": "https://doi.org/10.48550/arxiv.2410.02644",
+      "pdfUrl": "https://arxiv.org/pdf/2410.02644",
+      "citations": 8,
+      "score": 0.1287,
+      "titleHits": [
+        "llm",
+        "agent",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164889658",
+      "title": "SkillVetBench: LLM-as-Judge for Multi-Dimensional Security Risk Evaluation in Open-Source LLM Agent Skills",
+      "authors": [
+        "Ismail Hossain",
+        "Sai Puppala",
+        "Md Jahangir Alam",
+        "Tanzim Ahad",
+        "Sajedul Karim Talukder"
+      ],
+      "abstract": "Open-source LLM agent ecosystems are growing rapidly, yet the security of community-contributed skills - modular tool definitions that extend agent capabilities - remains largely unvetted. The gap we fill: existing scanners operate at the code layer and are structurally blind to instruction-layer and multi-agent risk - natural-language directives that hijack an agent, exfiltrate data through encoded side channels, or chain harm across pipelines - so what is needed is a semantic, multi-dimensional vetting system rather than another signature matcher. We present SKILLVETBENCH, a live public leaderboard on Hugging Face that uses an LLM-as-Judge to vet agent skills. What is new: SARS (Skill Agentic Risk Score), a five-dimensional agentic-risk metric with a principled weighted formula for instruction-following systems. What is integrated: full CVSS v4.0 vector decomposition and a ClawHub dual-view that places our LLM-generated review beside the official marketplace verdict. What is demonstrated: drawing on our companion benchmark paper [ 1], the LLM-as-Judge stage achieves zero false negatives across 78 confirmed-malicious skills and zero false positives across 22 benign controls, while the best static baseline (SKILLSIEVE) still misses 15%; for instruction-layer categories such as Prompt Injection and Memory Poisoning, conventional tools miss between 89% and 100% of threats (e.g., CODEBERT detects none of nine memory-poisoning skills). Detection rates vary from 35% to 95% across four LLM evaluators, motivating ensemble scoring in production deployments.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-14",
+      "url": "https://doi.org/10.48550/arxiv.2606.15899",
+      "pdfUrl": "https://arxiv.org/pdf/2606.15899",
+      "citations": 0,
+      "score": 0.1237,
+      "titleHits": [
+        "llm",
+        "agent",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7207557644",
+      "title": "Beyond Prompt Injection: Trust-Boundary Security Assurance for LLM-Integrated and Agentic Applications",
+      "authors": [
+        "Nazar Waheed"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-09-03",
+      "url": "https://doi.org/10.21203/rs.3.rs-10798245/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-10798245/latest.pdf",
+      "citations": 0,
+      "score": 0.1229,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403363860",
+      "title": "Prompt Infection: LLM-to-LLM Prompt Injection within Multi-agent Systems",
+      "authors": [
+        "Dong-Hyun Lee",
+        "Mo Tiwari",
+        "Brando Miranda"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1007/978-3-032-16092-8_28",
+      "pdfUrl": "",
+      "citations": 20,
+      "score": 0.1148,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "agent"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166194161",
+      "title": "Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents",
+      "authors": [
+        "Praneeth Narisetty",
+        "Shiva Nagendra Babu Kore",
+        "Uday Kumar Reddy Kattamanchi",
+        "Jayaram Kumarapu"
+      ],
+      "abstract": "Recent work (2024 to 2026) has converged on a strategy for defending tool-using LLM agents against indirect prompt injection: rather than training the model to refuse malicious instructions, enforce security outside the model with a deterministic policy that mediates the agent's actions. Systems such as CaMeL, FIDES, Progent, RTBAS, and FORGE realize this with capabilities, information-flow labels, and reference monitors, and several report near-elimination of attacks on the AgentDojo benchmark. We make two contributions. First, we organize these out-of-band defenses as instances of classical integrity protection (Biba), reference monitoring, and least privilege, yielding a structured comparison of what they do and do not cover. Second, we warn that every one of them is validated only on static benchmarks (a fixed set of injection attempts), the same methodology that made in-band defenses look strong until adaptive, defense-aware attacks broke twelve of them at over 90% success; we specify the threat model and protocol an adaptive evaluation requires. We then run that protocol as an independent reproduction and extension of Progent's own adaptive-attack analysis, on AgentDojo, with an open-weight agent (Qwen2.5-7B) self-hosted on a single H200, a setting its authors did not test. Averaged over three runs, the defense held: Progent cut mean attack success roughly sixfold (25.8% to 4.2%), and a hand-crafted adaptive attack did not raise it (2.6%). This is one small-scale data point on a weak model with a single black-box attack template; a stronger optimized (white-box GCG) attack remains open. The result is consistent with, but does not establish, the hypothesis that deterministic out-of-band enforcement is a harder target for an adaptive attacker than in-band detection.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-25",
+      "url": "https://doi.org/10.48550/arxiv.2606.26479",
+      "pdfUrl": "https://arxiv.org/pdf/2606.26479",
+      "citations": 0,
+      "score": 0.113,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4380353722",
+      "title": "Prompt Injection attack against LLM-integrated Applications",
+      "authors": [
+        "Yi Liu",
+        "Gelei Deng",
+        "Yuekang Li",
+        "Kailong Wang",
+        "Zihao Wang",
+        "Xiaofeng Wang",
+        "Tianwei Zhang",
+        "Yepang Liu",
+        "Wang, Haoyu",
+        "Yan Zheng",
+        "Zhang, Leo Yu",
+        "Yang Liu"
+      ],
+      "abstract": "Large Language Models (LLMs), renowned for their superior proficiency in language comprehension and generation, stimulate a vibrant ecosystem of applications around them. However, their extensive assimilation into various services introduces significant security risks. This study deconstructs the complexities and implications of prompt injection attacks on actual LLM-integrated applications. Initially, we conduct an exploratory analysis on ten commercial applications, highlighting the constraints of current attack strategies in practice. Prompted by these limitations, we subsequently formulate HouYi, a novel black-box prompt injection attack technique, which draws inspiration from traditional web injection attacks. HouYi is compartmentalized into three crucial elements: a seamlessly-incorporated pre-constructed prompt, an injection prompt inducing context partition, and a malicious payload designed to fulfill the attack objectives. Leveraging HouYi, we unveil previously unknown and severe attack outcomes, such as unrestricted arbitrary LLM usage and uncomplicated application prompt theft. We deploy HouYi on 36 actual LLM-integrated applications and discern 31 applications susceptible to prompt injection. 10 vendors have validated our discoveries, including Notion, which has the potential to impact millions of users. Our investigation illuminates both the possible risks of prompt injection attacks and the possible tactics for mitigation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-06-08",
+      "url": "https://doi.org/10.48550/arxiv.2306.05499",
+      "pdfUrl": "https://arxiv.org/pdf/2306.05499",
+      "citations": 100,
+      "score": 0.1111,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7156812600",
+      "title": "AgentVisor: Defending LLM Agents Against Prompt Injection via Semantic Virtualization",
+      "authors": [
+        "Zonghao Ying",
+        "Haozheng Wang",
+        "J.H. Liu",
+        "Quanchen Zou",
+        "Aishan Liu",
+        "Jian Yang",
+        "Yaodong Yang",
+        "Xianglong Liu"
+      ],
+      "abstract": "Large Language Model (LLM) agents are increasingly used to automate complex workflows, but integrating untrusted external data with privileged execution exposes them to severe security risks, particularly direct and indirect prompt injection. Existing defenses face significant challenges in balancing security with utility, often encountering a trade-off where rigorous protection leads to over-defense, or where subtle indirect injections bypass detection. Drawing inspiration from operating system virtualization, we propose AgentVisor, a novel defense framework that enforces semantic privilege separation. AgentVisor treats the target agent as an untrusted guest and intercepts tool calls via a trusted semantic visor. Central to our approach is a rigorous audit protocol grounded in classic OS security primitives, designed to systematically mitigate both direct and indirect injection attacks. Furthermore, we introduce a one-shot self-correction mechanism that transforms security violations into constructive feedback, enabling agents to recover from attacks. Extensive experiments show that AgentVisor reduces the attack success rate to 0.65%, achieving this strong defense while incurring only a 1.45% average decrease in utility relative to the No Defense scenario, demonstrating superior performance compared to existing defense methods.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-27",
+      "url": "https://doi.org/10.48550/arxiv.2604.24118",
+      "pdfUrl": "https://arxiv.org/pdf/2604.24118",
+      "citations": 0,
+      "score": 0.1048,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204931828",
+      "title": "Evaluating Indirect Prompt Injection Defenses in Tool-Using LLM Agents: Security, Utility, and Replication",
+      "authors": [
+        "Adil R. Khan",
+        "Khaled AlKhanbashi",
+        "Azza Abdel Monem"
+      ],
+      "abstract": "Large language model (LLM) agents that retrieve external content and use tools are vulnerable to indirect prompt injection, in which untrusted content contains instructions intended to influence agent behavior. We evaluated four defenses and an undefended control across GPT-5.4, GPT-5.4-mini, and Claude Sonnet 4.6 on the AgentDojo banking benchmark (Tool Filter was evaluated only for the OpenAI models), reporting attack success rate (ASR), benign utility, utility under attack, operational measures, and two independent benchmark replications. Raw undefended ASR was 0/288 for GPT-5.4, 11/288 for GPT-5.4-mini, and 1/288 for Claude Sonnet 4.6; these cross-model differences require cautious interpretation because benchmark goals were not equally reachable across models. For GPT-5.4-mini, the Prompt Injection Detector and Tool Filter were associated with lower observed ASRs but also lower benign utility, and Tool Filter restricted available actions. None of the four paired GPT-5.4-mini comparisons reached significance after Holm correction; only Tool Filter had an unadjusted p-value below 0.05. Benign utility was more stable across runs than individual low-frequency attack outcomes. The findings show that defense evaluation should report attack outcomes, goal feasibility, legitimate-task utility, action availability, operational measures, and run-to-run variation. Results are limited to the evaluated benchmark, models, defenses, and conditions.",
+      "venue": "Computers",
+      "publishedAt": "2026-08-31",
+      "url": "https://doi.org/10.3390/computers15090570",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1022,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "tool-using",
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172250210",
+      "title": "Balancing Security and Performance in LLM Agents: Spotlight-Guard, a Layered Defense Against Indirect Prompt Injection",
+      "authors": [
+        "Doygun Demirol",
+        "Murat Aydoğan"
+      ],
+      "abstract": "Large Language Model (LLM)-based agents automate complex tasks by integrating external tools such as web browsers, e-mail clients, file readers, and APIs, but this same integration exposes them to indirect prompt injection (IPI) attacks, in which malicious instructions hidden in tool content hijack the agent. A central but often overlooked question is how defending against such attacks affects the LLM and its own task performance and computational efficiency. In this study, we design a comprehensive testbed and a layered defense, Spotlight-Guard, that combines spotlighting-based input isolation, an LLM detection-and-quarantine pipeline, and instruction integrity based on a Hash-based Message Authentication Code (HMAC) into a single framework, and we evaluate it jointly along two axes: security and LLM performance. Experiments on locally hosted 7B-class open-weight models (Qwen-2.5-7B, Mistral-7B, and DeepSeek-Coder) use Attack Success Rate (ASR) for security and benign-task success rate together with confusion-matrix-based metrics (precision, recall, and F1) for task performance, all with bootstrap 95% confidence intervals. Across a stratified, fixed-seed benchmark of 250 adversarial and 250 benign cases per configuration, the full system reduces the ASR from 36.0% to 17.2% while preserving a 97.2% benign-task success rate and raising the detection F1 from 0.749 to 0.892, demonstrating that strong protection need not degrade the model’s task performance. A component ablation isolates each layer’s contribution, an adaptive-attack evaluation confirms a low ASR (6.7%) under attacks crafted to target the pipeline, and an analysis of computational cost (model invocations per request) quantifies the efficiency overhead, characterizing the security–performance trade-off of layered defenses on open-weight LLMs.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2026-08-02",
+      "url": "https://doi.org/10.3390/app16157662",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/16/15/7662/pdf?version=1785655316",
+      "citations": 0,
+      "score": 0.0985,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7135407659",
+      "title": "Prompt Injection Detection in LLM-Based Security Assistants: A Dataset and Framework",
+      "authors": [
+        "Adharsh C S, Sanjith Rana H S, Dr.Kavitha V, Uthra V"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly embedded into security tools – for example, browser-based vulnerability scanners, email malware triagers, and general cybersecurity chatbots – to assist analysts in daily tasks. However, these AI-based assistants can be subverted through prompt injection attacks, in which malicious inputs (either direct user prompts or hidden in retrieved content) cause the model to ignore its intended instructions and execute an attacker’s commands. In this paper, we present a theoretical framework and evaluation design for prompt injection detection in LLM-based security assistants. We survey existing datasets (e.g. LLMail-Inject for email, GenTel-Bench, BrowseSafe-Bench) and injection taxonomies, and propose a model-agnostic, layered detection architecture that operates across use cases (web browsing tools, email agents, conversational bots). Our framework combines static filters, semantic classifiers, and consistency checks (inspired by multi-agent and output-validation schemes) to flag malicious instructions. We describe how this approach addresses direct, indirect, multi-turn, and jailbreak attacks, and outline an evaluation plan using precision/recall, attack success rate, and usability metrics. While no implementation is provided, our conceptual design lays the groundwork for future empirical studies. By unifying diverse security contexts under a single detection paradigm, this work aims to advance safety practices for AI-powered security applications.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.5281/zenodo.19016746",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.098,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm",
+        "security"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416258150",
+      "title": "LLMZ+: Contextual Prompt Whitelist Principles for Agentic LLMs",
+      "authors": [
+        "Tom Pawelek",
+        "Raj Patel",
+        "Charlotte Crowell",
+        "Noorbakhsh Amiri Golilarz",
+        "Sudip Mittal",
+        "Shahram Rahimi",
+        "Andy Perkins"
+      ],
+      "abstract": "Compared to traditional models, agentic AI represents a highly valuable target for potential attackers as they possess privileged access to data sources and API tools, which are traditionally not incorporated into classical agents. Unlike a typical software application residing in a Demilitarized Zone (DMZ), agentic LLMs consciously rely on nondeterministic behavior of the AI (only defining a final goal, leaving the path selection to LLM). This characteristic introduces substantial security risk to both operational security and information security. Most common existing defense mechanism rely on detection of malicious intent and preventing it from reaching the LLM agent, thus protecting against jailbreak attacks such as prompt injection. In this paper, we present an alternative approach, LLMZ+, which moves beyond traditional detection-based approaches by implementing prompt whitelisting. Through this method, only contextually appropriate and safe messages are permitted to interact with the agentic LLM. By leveraging the specificity of context, LLMZ+ guarantees that all exchanges between external users and the LLM conform to predefined use cases and operational boundaries. Our approach streamlines the security framework, enhances its long-term resilience, and reduces the resources required for sustaining LLM information security. Our empirical evaluation demonstrates that LLMZ+ provides strong resilience against the most common jailbreak prompts. At the same time, legitimate business communications are not disrupted, and authorized traffic flows seamlessly between users and the agentic LLM. We measure the effectiveness of approach using false positive and false negative rates, both of which can be reduced to 0 in our experimental setting.",
+      "venue": "International Conference on Machine Learning and Applications",
+      "publishedAt": "2025-12-03",
+      "url": "https://doi.org/10.1109/icmla66185.2025.00213",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0899,
+      "titleHits": [
+        "prompt"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161032443",
+      "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+      "authors": [
+        "Jiawen Shi",
+        "Zenghui Yuan",
+        "Guiyao Tie",
+        "Pan Zhou",
+        "Neil Gong",
+        "Lichao Sun"
+      ],
+      "abstract": "Tool selection is a key component of LLM agents.A popular approach follows a two-step processretrieval and selection -to pick the most appropriate tool from a tool library for a given task.In this work, we introduce ToolHijacker, a novel prompt injection attack targeting tool selection in no-box scenarios.ToolHijacker injects a malicious tool document into the tool library to manipulate the LLM agent's tool selection process, compelling it to consistently choose the attacker's malicious tool for an attacker-chosen target task.Specifically, we formulate the crafting of such tool documents as an optimization problem and propose a two-phase optimization strategy to solve it.Our extensive experimental evaluation shows that ToolHijacker is highly effective, significantly outperforming existing manualbased and automated prompt injection attacks when applied to tool selection.Moreover, we explore various defenses, including prevention-based defenses (StruQ and SecAlign) and detectionbased defenses (known-answer detection, DataSentinel, perplexity detection, and perplexity windowed detection).Our experimental results indicate that these defenses are insufficient, highlighting the urgent need for developing new defense strategies.",
+      "venue": "Network and Distributed System Security Symposium",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.14722/ndss.2026.230675",
+      "pdfUrl": "https://doi.org/10.14722/ndss.2026.230675",
+      "citations": 16,
+      "score": 0.0889,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117387429",
+      "title": "Weaponizing Words: Direct & Indirect Prompt Injection Attacks on LLM",
+      "authors": [
+        "PJ Reddy"
+      ],
+      "abstract": "As AI systems—particularly LLM applications—proliferate across products and workflows, security has not kept pace. Prompt injection is the failure mode most likely to turn well-intentioned LLM applications into unsafe systems [4]. This 75-minute, code-first tutorial focuses exclusively on the two forms that matter in practice: direct injection through trusted input channels and indirect injection via retrieved or linked content. Using two reproducible demos—EmailGPT (direct) and EchoLeak (indirect)—participants will reproduce end-to-end attacks that override system instructions, exfiltrate secrets, and trigger unauthorized actions, then harden the pipelines step by step. Labs run on free notebooks with small open models and mock tools; no API keys required. We distill why guardrails and “better prompts” alone are insufficient—instruction-following bias, collapsed trust boundaries, and tool autopilot—and build a deployable defense-in-depth stack: input canonicalization, instruction/data separation, untrusted-context labeling, structured I/O contracts, provenance and taint tracking, deny-by-default tool policies, and red-team regression tests. Attendees leave with working intuition, tested code, and a practical checklist they can drop into RAG flows, agents, and email assistants the same day.",
+      "venue": "Conference on Information Technology Education",
+      "publishedAt": "2025-11-06",
+      "url": "https://doi.org/10.1145/3769694.3771165",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0859,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411119880",
+      "title": "Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents",
+      "authors": [
+        "Qiusi Zhan",
+        "Richard Fang",
+        "Henil Shalin Panchal",
+        "Daniel D. Kang"
+      ],
+      "abstract": "Large Language Model (LLM) agents exhibit remarkable performance across diverse applications by using external tools to interact with environments.However, integrating external tools introduces security risks, such as indirect prompt injection (IPI) attacks.Despite defenses designed for IPI attacks, their robustness remains questionable due to insufficient testing against adaptive attacks.In this paper, we evaluate eight different defenses and bypass all of them using adaptive attacks, consistently achieving an attack success rate of over 50%.This reveals critical vulnerabilities in current defenses.Our research underscores the need for adaptive attack evaluation when designing defenses to ensure robustness and reliability.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.395",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.395.pdf",
+      "citations": 28,
+      "score": 0.0808,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160448311",
+      "title": "ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection",
+      "authors": [
+        "Shihao Weng",
+        "Yang Feng",
+        "Jinrui Zhang",
+        "Xiaofei Xie",
+        "Jiongchi Yu",
+        "Jia Liu"
+      ],
+      "abstract": "Large Language Model (LLM) agents are increasingly deployed as task-oriented software systems that use runtime context to decide and act on behalf of users. This delegation model makes prompt injection especially dangerous: an attacker can hide a context-aware instruction inside evidence the agent must use to decide what to do. Existing benchmarks and defenses largely miss this setting. Benchmarks often use context-insensitive tasks where the user prompt already specifies the intended action, together with generic attack payloads independent of context. Existing defenses also do not capture the causal support from runtime evidence to concrete actions, which makes them incomplete and ineffective for context-dependent tasks. We present AgentLure, a benchmark for context-dependent tasks under context-aware prompt injection. AgentLure spans four agentic domains and eight attack vectors across six attack surfaces. To defend this setting, we propose ARGUS, a causal-provenance auditor for LLM agents. Instead of relying only on tool authorization or suspicious-context detection, ARGUS verifies whether each proposed action has a complete benign causal justification. It builds an influence-provenance graph, labels runtime spans, grounds action arguments in supporting evidence, and releases an action only when benign evidence entails it and task invariants hold. On AgentLure, ARGUS reduces attack success rate from 28.8% to 3.8% while preserving 87.5% clean utility, significantly outperforming existing defenses in the security-utility tradeoff.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-05",
+      "url": "https://doi.org/10.48550/arxiv.2605.03378",
+      "pdfUrl": "https://arxiv.org/pdf/2605.03378",
+      "citations": 0,
+      "score": 0.074,
+      "titleHits": [
+        "prompt",
+        "injection",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415948577",
+      "title": "MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents",
+      "authors": [
+        "Dongsen Zhang",
+        "Zichan Li",
+        "Luo, Xu",
+        "Xuannan Liu",
+        "Peipei Li",
+        "Xu, Wenjun"
+      ],
+      "abstract": "The Model Context Protocol (MCP) standardizes how large language model (LLM) agents discover, describe, and call external tools. While MCP unlocks broad interoperability, it also enlarges the attack surface by making tools first-class, composable objects with natural-language metadata, and standardized I/O. We present MSB (MCP Security Benchmark), the first end-to-end evaluation suite that systematically measures how well LLM agents resist MCP-specific attacks throughout the full tool-use pipeline: task planning, tool invocation, and response handling. MSB contributes: (1) a taxonomy of 12 attacks including name-collision, preference manipulation, prompt injections embedded in tool descriptions, out-of-scope parameter requests, user-impersonating responses, false-error escalation, tool-transfer, retrieval injection, and mixed attacks; (2) an evaluation harness that executes attacks by running real tools (both benign and malicious) via MCP rather than simulation; and (3) a robustness metric that quantifies the trade-off between security and performance: Net Resilient Performance (NRP). We evaluate nine popular LLM agents across 10 domains and 405 tools, producing 2,000 attack instances. Results reveal the effectiveness of attacks against each stage of MCP. Models with stronger performance are more vulnerable to attacks due to their outstanding tool calling and instruction following capabilities. MSB provides a practical baseline for researchers and practitioners to study, compare, and harden MCP agents. Code: https://github.com/dongsenzhang/MSB",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-10-14",
+      "url": "https://doi.org/10.48550/arxiv.2510.15994",
+      "pdfUrl": "https://arxiv.org/pdf/2510.15994",
+      "citations": 0,
+      "score": 0.0693,
+      "titleHits": [
+        "llm",
+        "security"
+      ]
+    }
+  ]
+}

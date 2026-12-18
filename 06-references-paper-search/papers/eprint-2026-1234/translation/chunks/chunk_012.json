@@ -1,0 +1,129 @@
+{
+  "chunk_id": 12,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t23",
+      "type": "paragraph",
+      "text": "As a corollary, for a fixed Γ, there exists a large enough 𝐾∗number of leaders, such that for each leader, playing early is again a strictly dominant strategy.",
+      "zh": "作为推论，对于固定的 Γ，存在足够大的领导者数量 𝐾∗，使得对每个领导者而言，提前行动（playing early）仍然是一个严格占优策略。"
+    },
+    {
+      "id": "p7_t24",
+      "type": "paragraph",
+      "text": "Proof. Consider a reward R(𝑡) = −𝑡that is given only to the chosen leader. We will show that R incentivizes early proposal.",
+      "zh": "证明。考虑仅给予被选中领导者的奖励 R(𝑡) = −𝑡。我们将证明 R 能激励提前提议。"
+    },
+    {
+      "id": "p7_t25",
+      "type": "paragraph",
+      "text": "Our first goal is to show that when eMΓ < 𝐾, playing early is the strictly dominant strategy3. For this, first recall from standard",
+      "zh": "我们的第一个目标是证明：当 eMΓ < 𝐾 时，提前行动是严格占优策略3。为此，首先回顾标准的"
+    },
+    {
+      "id": "p7_t26",
+      "type": "paragraph",
+      "text": "game-theory results, that it is sufficient to only show dominance w.r.t. any pure strategy profile—if early is dominant w.r.t. late, then",
+      "zh": "博弈论结果：只需证明相对于任意纯策略组合的占优性——若提前行动相对于迟到行动占优，那么"
+    },
+    {
+      "id": "p7_t27",
+      "type": "paragraph",
+      "text": "due to linearity of expectation, it is also dominant w.r.t. any mixing.",
+      "zh": "则由期望的线性性，它相对于任何混合策略也占优。"
+    },
+    {
+      "id": "p7_t28",
+      "type": "term",
+      "text": "3The boundary eMΓ = 𝐾results in playing early being at least weakly dominant.",
+      "zh": "当 eMΓ = 𝐾 的边界情形下，提前行动至少是弱占优策略。",
+      "explain": "脚注：在 eMΓ = 𝐾 的临界点，提前行动由严格占优退化为弱占优。"
+    },
+    {
+      "id": "p7_t29",
+      "type": "paragraph",
+      "text": "®s = (s1, . . . , s𝐾) where all players play some pure strategy and 𝑖plays late. That is, s𝑗≠𝑖∈{s(early), s(late)} and s𝑖= s(late). We will show that it is strictly better for 𝑖to switch to s(early). Let ®s′ denote the strategy profile identical to ®s except that𝑖now plays s′ 𝑖= s(early).",
+      "zh": "⃗s = (s1, . . . , s𝐾)，其中所有参与者都采用某个纯策略，而 𝑖 采用迟到策略。即 s𝑗≠𝑖∈{s(early), s(late)} 且 s𝑖= s(late)。我们将证明 𝑖 改选 s(early) 会严格更优。令 ⃗s′ 表示与 ⃗s 相同、只是 𝑖 现在采用 s′ 𝑖= s(early) 的策略组合。"
+    },
+    {
+      "id": "p7_t30",
+      "type": "paragraph",
+      "text": "Let 𝑈®s 𝑖and 𝑈®s′ denote the utility of 𝑖in ®s and ®s′ respectively.",
+      "zh": "令 𝑈⃗s_𝑖 与 𝑈⃗s′_𝑖 分别表示 𝑖 在 ⃗s 和 ⃗s′ 中的效用。"
+    },
+    {
+      "id": "p7_t31",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    },
+    {
+      "id": "p7_t32",
+      "type": "paragraph",
+      "text": "Suppose that 𝐸players play early in ®s. If 𝐸≠0, then 𝑖has 0 utility in ®s since it plays late, i.e., 𝑈®s 𝑖= 0. In this case, switching to playing early already gives it positive utility. On the other hand, if 𝐸= 0, this means that all leaders are playing late. In this case,",
+      "zh": "假设在 ⃗s 中有 𝐸 个参与者提前行动。若 𝐸≠0，则 𝑖 在 ⃗s 中的效用为 0，因为它采取迟到策略，即 𝑈⃗s_𝑖= 0。此时，改选提前行动已能为其带来正效用。另一方面，若 𝐸= 0，这意味着所有领导者都在采取迟到策略。在这种情况下，"
+    },
+    {
+      "id": "p7_t33",
+      "type": "paragraph",
+      "text": "𝑈®s 𝑖= 1 𝐾· EM∈M [M(late)].",
+      "zh": "𝑈®s 𝑖= 1 𝐾· EM∈M [M(late)]。"
+    },
+    {
+      "id": "p7_t34",
+      "type": "paragraph",
+      "text": "Now, if 𝑖switches to early as in ®s′, it will be the only one playing early. This means that 𝑖will receive utility",
+      "zh": "现在，如果 𝑖 如 ⃗s′ 中那样改选提前行动，它将是唯一采取提前行动的人。这意味着 𝑖 将获得效用"
+    },
+    {
+      "id": "p7_t35",
+      "type": "paragraph",
+      "text": "𝑈®s′ = EM∈M [M(early)].",
+      "zh": "𝑈⃗s′_𝑖 = E_{M∈M}[M(early)]。（公式保留原文）"
+    },
+    {
+      "id": "p7_t36",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    },
+    {
+      "id": "p7_t37",
+      "type": "paragraph",
+      "text": "Observe that 𝑖will prefer playing early exactly when 𝑈®s′ > 𝑈®s",
+      "zh": "可以看到，𝑖 偏好提前行动，当且仅当 𝑈⃗s′ > 𝑈⃗s"
+    },
+    {
+      "id": "p7_t38",
+      "type": "paragraph",
+      "text": "𝑖. In",
+      "zh": "𝑖。换言之，"
+    },
+    {
+      "id": "p7_t39",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    },
+    {
+      "id": "p7_t40",
+      "type": "paragraph",
+      "text": "other words, when eMΓ < 𝐾holds, playing early is strictly dominant for 𝑖, and consequently for all leaders.",
+      "zh": "换言之，当 eMΓ < 𝐾 成立时，提前行动对 𝑖 严格占优，因而对所有领导者都严格占优。"
+    },
+    {
+      "id": "p7_t41",
+      "type": "paragraph",
+      "text": "As a corollary, it is also easy to see that increasing the number of leaders to above the ratio eMΓ will always allow us to recover the strict dominance of playing early. Now, for the second part of the result, it is easy to see that ®s(early) is always a Nash equilibrium regardless of eMΓ. This is because playing early has strictly positive utility while individually switching to late from ®s(early) will always result in 0 utility.",
+      "zh": "作为推论，也很容易看出，把领导者数量增加到超过比值 eMΓ 之上，总能恢复提前行动的严格占优性。至于该结果的第二部分，容易看出 ⃗s(early) 无论 eMΓ 取值如何始终是纳什均衡。这是因为提前行动具有严格正效用，而单方面从 ⃗s(early) 改选迟到总会导致 0 效用。"
+    },
+    {
+      "id": "p7_t42",
+      "type": "paragraph",
+      "text": "When eMΓ > 𝐾, there is another equilibrium where everyone plays late that dominates the pure early equilibrium. The proof for this is a direct consequence of the 𝐸= 0 case from the first part.",
+      "zh": "当 eMΓ > 𝐾 时，还存在另一个所有人均采取迟到策略的均衡，它占优于纯提前均衡。其证明可由第一部分中 𝐸= 0 的情形直接得出。"
+    }
+  ]
+}

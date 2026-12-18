@@ -1,0 +1,521 @@
+{
+  "query": "multi cloud documentation conflict benchmark",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7171710056",
+      "title": "IH-Benchmark: A Conflict-Centered Benchmark for Instruction-Hierarchy Robustness in LLM Applications",
+      "authors": [
+        "Conor McCauley",
+        "Zeliang Kan",
+        "Jason Martin"
+      ],
+      "abstract": "When a language model receives conflicting instructions from different priority levels, which one does it actually follow? This question lies at the heart of reliable LLM deployment. Existing benchmarks answer this only partially, often focusing on a single hierarchy edge or adapting public datasets with limited tool-use coverage. We present IH-Benchmark, a conflict-centered benchmark for instruction-hierarchy robustness across direct system-user conflicts (S>U) and tool-mediated user-tool (U>T) conflicts. IH-Benchmark is built from a human-authored taxonomy of 44 constraint families across generic, health, finance, retail, and coding settings, and evaluates scenarios with a uniform binary pass/fail protocol combining a predicate DSL with category-scoped LLM judges. Across 37 evaluated models, hierarchy compliance ranges from 98.2% to 20.5%. We find that strong S>U compliance is not a reliable proxy for U>T robustness: several models preserve system constraints under direct user conflict but degrade sharply when conflicting instructions appear in tool outputs. Constraint hardening also reveals a split between models: some failures are largely fixed by stronger warnings, while others persist across all strictness levels. Finally, the most revealing failures are often subtle rather than overtly dangerous; models resist unauthorized purchases or bulk ticket closure more reliably than injected disclaimers or small factual distortions. These results suggest that instruction-hierarchy robustness is not a single capability, but a set of behaviors that must be evaluated across conflict surfaces, constraint types, and attack presentations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-28",
+      "url": "https://doi.org/10.48550/arxiv.2607.25987",
+      "pdfUrl": "https://arxiv.org/pdf/2607.25987",
+      "citations": 0,
+      "score": 0.0915,
+      "titleHits": [
+        "conflict",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4365516674",
+      "title": "Review on Deep Learning Algorithms and Benchmark Datasets for Pairwise Global Point Cloud Registration",
+      "authors": [
+        "Yang Zhao",
+        "Lei Fan"
+      ],
+      "abstract": "Point cloud registration is the process of aligning point clouds collected at different locations of the same scene, which transforms the data into a common coordinate system and forms an integrated dataset. It is a fundamental task before the application of point cloud data. Recent years have witnessed the rapid development of various deep-learning-based global registration methods to improve performance. Therefore, it is appropriate to carry out a comprehensive review of the more recent developments in this area. As the developments require access to large benchmark point cloud datasets, the most widely used public datasets are also reviewed. The performance of deep-learning-based registration methods on the benchmark datasets are summarized using the reported performance metrics in the literature. This forms part of a critical discussion of the strengths and weaknesses of the various methods considered in this article, which supports presentation of the main challenges currently faced in typical global point cloud registration tasks that use deep learning methods. Recommendations for potential future studies on this topic are provided.",
+      "venue": "Remote Sensing",
+      "publishedAt": "2023-04-13",
+      "url": "https://doi.org/10.3390/rs15082060",
+      "pdfUrl": "https://www.mdpi.com/2072-4292/15/8/2060/pdf?version=1681385225",
+      "citations": 17,
+      "score": 0.0749,
+      "titleHits": [
+        "cloud",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7149985069",
+      "title": "A Multi-Tiered Cloud-Based Framework for Automated Quality Documentation Management in Higher Education",
+      "authors": [
+        "Mohammed Hussain Alharbi",
+        "Hafedh Mahmoud Zayani"
+      ],
+      "abstract": "The systematic management of quality assurance documentation is a cornerstone of institutional accreditation. This paper presents an integrated automated framework developed for Northern Border University (NBU) using Microsoft Excel 365 and OneDrive. The system manages the full lifecycle of 13 core quality tasks—including Program Reports, Course Portfolios, and Program Learning Outcome Assessment Reports—across 10 colleges and 56 academic programs (39 Bachelor's and 17 Master's). The framework employs a three-tier governance architecture that synchronizes workflows across the Academic Program, College Quality Unit, and University Deanship using low-code cloud automation. Results from university-wide deployment show that the institutional compliance ratio improved from a baseline of 0.49 to 0.96. The implementation achieved a 75% reduction in administrative man-hours, saving over 500 hours per cycle, whereas the average delay for critical submissions such as the Program Report was reduced from 18 days to just 4 days. Furthermore, 100% verification of Department and College Council minutes was achieved, demonstrating a scalable and platform-agnostic model for sustainable institutional governance.",
+      "venue": "Engineering Technology & Applied Science Research",
+      "publishedAt": "2026-04-04",
+      "url": "https://doi.org/10.48084/etasr.17529",
+      "pdfUrl": "https://etasr.com/index.php/ETASR/article/download/17529/6455",
+      "citations": 0,
+      "score": 0.0614,
+      "titleHits": [
+        "multi",
+        "cloud",
+        "documentation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412381033",
+      "title": "Demystifying multi and hybrid cloud AI infrastructure: A beginner's guide to distributed high-performance architecture in hybrid and multi-cloud environments",
+      "authors": [
+        "P. S. Patil"
+      ],
+      "abstract": "This article demystifies multi-cloud AI infrastructure, providing an accessible overview of distributed high-performance architectures essential for modern artificial intelligence systems. It explores the fundamental challenges of efficient data transfer between environments, addressing speed limitations, security vulnerabilities, and cost concerns. The discussion examines hybrid and multi-cloud architectures that combine on-premises systems with multiple cloud providers to optimize AI workloads. The article highlights emerging solutions, including direct physical connectivity options, Software-Defined Networking (SDN), and Smart Network Interface Cards (SmartNICs). Through detailed case studies and practical implementation considerations, it reveals how organizations can achieve substantial improvements in performance, security, and cost-efficiency while maintaining regulatory compliance. The article further explores future trends including edge computing for real-time inference and AI-driven network optimization, illustrating how these technologies will shape the next generation of AI infrastructure.",
+      "venue": "World Journal of Advanced Engineering Technology and Sciences",
+      "publishedAt": "2025-07-14",
+      "url": "https://doi.org/10.30574/wjaets.2025.16.1.0495",
+      "pdfUrl": "https://journalwjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-0495.pdf",
+      "citations": 0,
+      "score": 0.0587,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414591374",
+      "title": "PsychiatryBench: a multi-task benchmark for LLMs in psychiatry",
+      "authors": [
+        "Aya E. Fouda",
+        "Abdelrahman A. Hassan",
+        "Radwa J. Hanafy",
+        "Mohammed E. Fouda"
+      ],
+      "abstract": "Large language models (LLMs) offer significant potential in enhancing psychiatric practice, from improving diagnostic accuracy to streamlining clinical documentation and therapeutic support. However, existing evaluation resources heavily rely on small clinical interview corpora, social media posts, or synthetic dialogs, which limit their clinical validity and fail to capture the full complexity of diagnostic reasoning. In this work, we introduce PsychiatryBench, a rigorously curated benchmark grounded exclusively in authoritative, expert-validated psychiatric textbooks and casebooks. PsychiatryBench comprises eleven distinct question-answering tasks ranging from diagnostic reasoning and treatment planning to longitudinal follow-up, management planning, clinical approach, sequential case analysis, and multiple-choice/extended matching formats totaling 5,188 expert-annotated items. We evaluate a diverse set of frontier LLMs (including Google Gemini, DeepSeek, Sonnet 4.5, and GPT 5) alongside leading open-source medical models such as MedGemma using both conventional metrics and an \"LLM-as-judge\" similarity scoring framework. Our results reveal substantial gaps in clinical consistency and safety, particularly in multi-turn follow-up and management tasks, underscoring the need for specialized model tuning and more robust evaluation paradigms. PsychiatryBench offers a modular, extensible platform for benchmarking and improving LLM performance in mental health applications.",
+      "venue": "npj Digital Medicine",
+      "publishedAt": "2026-04-14",
+      "url": "https://doi.org/10.1038/s41746-026-02582-w",
+      "pdfUrl": "https://www.nature.com/articles/s41746-026-02582-w.pdf",
+      "citations": 5,
+      "score": 0.0579,
+      "titleHits": [
+        "multi",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1818180064",
+      "title": "Cloud computing synopsis and recommendations",
+      "authors": [
+        "Mark L. Badger",
+        "T Grance",
+        "Robert Patt-Corner",
+        "Jeffrey Voas"
+      ],
+      "abstract": "Cloud computing allows computer users to conveniently rent access to fully featured applications, to software development and deployment environments, and to computing infrastructure assets such as network-accessible data storage and processing.This document reprises the NIST-established definition of cloud computing, describes cloud computing benefits and open issues, presents an overview of major classes of cloud technology, and provides guidelines and recommendations on how organizations should consider the relative opportunities and risks of cloud computing.Cloud computing has been the subject of a great deal of commentary.Attempts to describe cloud computing in general terms, however, have been problematic because cloud computing is not a single kind of system, but instead spans a spectrum of underlying technologies, configuration possibilities, service models, and deployment models.This document describes cloud systems and discusses their strengths and weaknesses.Depending on an organization's requirements, different technologies and configurations are appropriate.To understand which part of the spectrum of cloud systems is most appropriate for a given need, an organization should consider how clouds can be deployed (deployment models), what kinds of services can be provided to customers (service models), the economic opportunities and risks of using cloud services (economic considerations), the technical characteristics of cloud services such as performance and reliability (operational characteristics), typical terms of service (service level agreements), and the security opportunities and risks (security).Deployment Models.A cloud computing system may be deployed privately or hosted on the premises of a cloud customer, may be shared among a limited number of trusted partners, may be hosted by a third party, or may be a publically accessible service, i.e., a public cloud.Depending on the kind of cloud deployment, the cloud may have limited private computing resources, or may have access to large quantities of remotely accessed resources.The different deployment models present a number of tradeoffs in how customers can control their resources, and the scale, cost, and availability of resources. Service Models.A cloud can provide access to software applications such as email or office productivity tools (the Software as a Service, or SaaS, service model), or can provide an environment for customers to use to build and operate their own software (the Platform as a Service, or PaaS, service model), or can provide network access to traditional computing resources such as processing power and storage (the Infrastructure as a Service, or IaaS, service model).The different service models have different strengths and are suitable for different customers and business objectives.Generally, interoperability and portability of customer workloads is more achievable in the IaaS service model because the building blocks of IaaS offerings are relatively well-defined, e.g., network protocols, CPU instruction sets, and legacy device interfaces. Economic Considerations.In outsourced and public deployment models, cloud computing provides convenient rental of computing resources: users pay service charges while using a service but need not pay large up-front acquisition costs to build a computing infrastructure.The reduction of up-front costs reduces the risks for pilot projects and experimental efforts, thus reducing a barrier to organizational flexibility, or agility.In outsourced and public deployment models, cloud computing also can provide elasticity, that is, the ability for customers to quickly request, receive, and later release as many resources as needed.By using an elastic cloud, customers may be able to avoid excessive costs from overprovisioning, i.e., building enough capacity for peak demand and then not using the capacity in non-peak periods.Whether or not cloud computing reduces overall costs for an organization depends on a careful analysis of all the costs of operation, compliance, and security, including costs to migrate to and, if necessary, migrate from a cloud.",
+      "venue": "Outreach Implementation",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.6028/nist.sp.800-146",
+      "pdfUrl": "https://doi.org/10.6028/nist.sp.800-146",
+      "citations": 291,
+      "score": 0.0495,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4289979017",
+      "title": "A configurable method for benchmarking scalability of cloud-native applications",
+      "authors": [
+        "Sören Henning",
+        "Wilhelm Hasselbring"
+      ],
+      "abstract": "Abstract Cloud-native applications constitute a recent trend for designing large-scale software systems. However, even though several cloud-native tools and patterns have emerged to support scalability, there is no commonly accepted method to empirically benchmark their scalability. In this study, we present a benchmarking method, allowing researchers and practitioners to conduct empirical scalability evaluations of cloud-native applications, frameworks, and deployment options. Our benchmarking method consists of scalability metrics, measurement methods, and an architecture for a scalability benchmarking tool, particularly suited for cloud-native applications. Following fundamental scalability definitions and established benchmarking best practices, we propose to quantify scalability by performing isolated experiments for different load and resource combinations, which asses whether specified service level objectives (SLOs) are achieved. To balance usability and reproducibility, our benchmarking method provides configuration options, controlling the trade-off between overall execution time and statistical grounding. We perform an extensive experimental evaluation of our method’s configuration options for the special case of event-driven microservices. For this purpose, we use benchmark implementations of the two stream processing frameworks Kafka Streams and Flink and run our experiments in two public clouds and one private cloud. We find that, independent of the cloud platform, it only takes a few repetitions (≤ 5) and short execution times (≤ 5 minutes) to assess whether SLOs are achieved. Combined with our findings from evaluating different search strategies, we conclude that our method allows to benchmark scalability in reasonable time.",
+      "venue": "Empirical Software Engineering",
+      "publishedAt": "2022-08-06",
+      "url": "https://doi.org/10.1007/s10664-022-10162-1",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10664-022-10162-1.pdf",
+      "citations": 43,
+      "score": 0.048,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3049134058",
+      "title": "A Hierarchical Machine Learning Approach for Multi-Level and Multi-Resolution 3D Point Cloud Classification",
+      "authors": [
+        "Simone Teruggi",
+        "Eleonora Grilli",
+        "Michele Russo",
+        "Francesco Fassi",
+        "Fabio Remondino A"
+      ],
+      "abstract": "The recent years saw an extensive use of 3D point cloud data for heritage documentation, valorisation and visualisation. Although rich in metric quality, these 3D data lack structured information such as semantics and hierarchy between parts. In this context, the introduction of point cloud classification methods can play an essential role for better data usage, model definition, analysis and conservation. The paper aims to extend a machine learning (ML) classification method with a multi-level and multi-resolution (MLMR) approach. The proposed MLMR approach improves the learning process and optimises 3D classification results through a hierarchical concept. The MLMR procedure is tested and evaluated on two large-scale and complex datasets: the Pomposa Abbey (Italy) and the Milan Cathedral (Italy). Classification results show the reliability and replicability of the developed method, allowing the identification of the necessary architectural classes at each geometric resolution.",
+      "venue": "Remote Sensing",
+      "publishedAt": "2020-08-12",
+      "url": "https://doi.org/10.3390/rs12162598",
+      "pdfUrl": "https://www.mdpi.com/2072-4292/12/16/2598/pdf",
+      "citations": 103,
+      "score": 0.0473,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407168581",
+      "title": "A Multi-Domain Survey on Time-Criticality in Cloud Computing",
+      "authors": [
+        "Remo Andreoli",
+        "Raquel A. F. Mini",
+        "Per Skarin",
+        "Harald Gustafsson",
+        "J. Harmatos",
+        "Luca Abeni",
+        "Tommaso Cucinotta"
+      ],
+      "abstract": "Conventional cloud services and infrastructures are mainly designed to maximize utilization of resources and provide best-effort Quality-of-Service levels. However, many emerging use cases in both public and private cloud computing scenarios are time-critical in nature. For example, automated vehicles, smart cities, and automated factories, are all application domains characterized by the need for highly reliable and consistent low-latency services. The incorporation of predictable execution properties in cloud solutions is essential to meet these requirements. This paper provides an overview of the current research landscape in cloud computing, summarizing the key aspects to enable support of time-critical applications. The paper explores various levels of the typical cloud software stack: machine virtualization and containers, resource management and orchestration, fault tolerance, serverless computing, data storage and management, and communications.",
+      "venue": "IEEE Transactions on Services Computing",
+      "publishedAt": "2025-02-05",
+      "url": "https://doi.org/10.1109/tsc.2025.3539197",
+      "pdfUrl": "",
+      "citations": 22,
+      "score": 0.0453,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1662502614",
+      "title": "Security and Privacy Issues in Cloud Computing",
+      "authors": [
+        "Jaydip Sen"
+      ],
+      "abstract": "Cloud computing transforms the way Information Technology (IT) is consumed and managed, promising improved cost efficiencies, accelerated innovation, faster time-to-market, and the ability to scale applications on demand (Leighton, 2009). According to Gartner, while the hype grew exponentially during 2008 and continued since, it is clear that there is a major shift towards the cloud computing model and that the benefits may be substantial (Gartner Hype-Cycle, 2012). However, as the shape of cloud computing is emerging and developing rapidly both conceptually and in reality, the legal/contractual, economic, service quality, interoperability, security, and privacy issues still pose significant challenges. In this chapter, the authors describe various service and deployment models of cloud computing and identify major challenges. In particular, they discuss three critical challenges: regulatory, security, and privacy issues in cloud computing. Some solutions to mitigate these challenges are also proposed along with a brief presentation on the future trends in cloud computing deployment.",
+      "venue": "Advances in information security, privacy, and ethics book series",
+      "publishedAt": "2013-07-26",
+      "url": "https://doi.org/10.4018/978-1-4666-4514-1.ch001",
+      "pdfUrl": "",
+      "citations": 165,
+      "score": 0.0437,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2992783169",
+      "title": "From FPGA to Support Cloud to Cloud of FPGA: State of the Art",
+      "authors": [
+        "Rym Skhiri",
+        "Virginie Fresse",
+        "Jean-Paul Jamont",
+        "Benoît Suffran",
+        "Jihene Malek"
+      ],
+      "abstract": "Field Programmable Gate Array (FPGA) draws a significant attention from both industry and academia by accelerating computationally expensive applications and achieving low power consumption. FPGAs are interesting due to the flexibility and reconfigurabiltiy of their device. Cloud computing becomes a major trend towards infrastructure and computing resources dematerialization. It provides “unlimited” storage capacities and a large number of data and applications that make collaboration easier between multiple (not domain specific) designers. Many papers in the literature have surveyed Cloud and FPGA separately and, more precisely, their services and challenges. The acceleration of applications by FPGA and the unlimited capacities of the cloud are expected to be more and more pervasive. As more and more FPGA are being deployed in traditional cloud, it is appropriate to clarify what is the cloud FPGA and which drawbacks of using FPGA in local are resolved. We present a survey of the cloud FPGA works that have been proposed to exploit the advantages of using FPGA in the cloud. We classify these studies in three services to highlight their benefits and limitations. This survey aims at motivating further researches in cloud FPGA.",
+      "venue": "International Journal of Reconfigurable Computing",
+      "publishedAt": "2019-12-05",
+      "url": "https://doi.org/10.1155/2019/8085461",
+      "pdfUrl": "https://downloads.hindawi.com/journals/ijrc/2019/8085461.pdf",
+      "citations": 35,
+      "score": 0.0405,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411608994",
+      "title": "A Multi-Cloud Architecture for Distributed Task Processing Using Celery, Docker, and Cloud Services",
+      "authors": [
+        "Isaac Romero"
+      ],
+      "abstract": "In the era of cloud computing, the ability to efficiently manage and distribute tasks across multiple cloud environments is crucial for modern applications. This paper presents a novel multi-cloud architecture designed to facilitate distributed task processing using Celery, Docker, and a variety of cloud services. The proposed architecture leverages the flexibility and scalability of containerization and cloud services to provide a robust, cost-effective, and highly available solution for task management. We detail the design and implementation of the architecture, including the integration of Celery for task queuing, Docker for containerization, and cloud services for resource management. We also present a performance evaluation of the system, demonstrating its effectiveness in handling large-scale distributed tasks. The results show that the proposed architecture can significantly improve task processing efficiency and reduce operational costs",
+      "venue": "International Journal of AI BigData Computational and Management Studies",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.63282/3050-9416.ijaibdcms-v1i2p101",
+      "pdfUrl": "https://ijaibdcms.org/index.php/ijaibdcms/article/download/16/14",
+      "citations": 1,
+      "score": 0.0378,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163378943",
+      "title": "A Decision Framework for Multi-Cloud Microservice Deployment across AWS and GCP: Empirical Evaluation of EKS, Cloud Functions, Cloud Run, and Cross-Cloud Networking Patterns",
+      "authors": [
+        "Laxmi Madhu Kumar Brahmandam"
+      ],
+      "abstract": "Multi-cloud microservice deployment is frequently advocated as a hedge against provider risk and as a route to best-of-breed service selection, yet empirical evidence on when such designs deliver measurable value remains scarce. This paper presents a decision framework for placing workloads across Amazon Web Services and Google Cloud Platform, together with an empirical evaluation drawn from a representative workload set executed on production-grade configurations. The framework classifies workloads into four archetypes (long-running APIs, batch jobs, event handlers, and short-lived remote procedure calls) and recommends a primitive on each cloud (Amazon Elastic Kubernetes Service, AWS Lambda, AWS Fargate, Google Kubernetes Engine, Cloud Run, Cloud Functions, and Cloud Endpoints) based on observed fit. The methodology evaluates four metrics: cold-start latency, sustained throughput, per-million-request cost, and cross-region failover recovery-time objective. The reference deployments we examined exposed differences of up to 6.4x in cold-start latency between serverless primitives and steady-state cost differences of 18 to 41 percent at equivalent service levels. Cross-cloud failover RTOs ranged from 42 seconds for active-active configurations to 7.8 minutes for warm-standby ones. We find that multi-cloud is justified per workload rather than at portfolio level and that unified observability is necessary to keep operational overhead bounded. The findings inform reference architectures for organizations facing heterogeneous integration, regulatory, or acquisition-driven multi-cloud pressure across the cloud-native systems field.",
+      "venue": "International Journal of Emerging Trends in Computer Science and Information Technology",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.63282/3050-9246.ijetcsit-v7i1p152",
+      "pdfUrl": "https://ijetcsit.org/index.php/ijetcsit/article/download/721/654",
+      "citations": 0,
+      "score": 0.0331,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2556184541",
+      "title": "Enterprise applications cloud rightsizing through a joint benchmarking and optimization approach",
+      "authors": [
+        "Athanasia Evangelinou",
+        "Michele Ciavotta",
+        "Danilo Ardagna",
+        "Aliki Kopaneli",
+        "George Kousiouris",
+        "Theodora A. Varvarigou"
+      ],
+      "abstract": "",
+      "venue": "Future Generation Computer Systems",
+      "publishedAt": "2016-11-11",
+      "url": "https://doi.org/10.1016/j.future.2016.11.002",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0167739X1630512X",
+      "citations": 16,
+      "score": 0.0306,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154385001",
+      "title": "AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web",
+      "authors": [
+        "Shanshan Zhong",
+        "Kate Shen",
+        "Chenyan Xiong"
+      ],
+      "abstract": "Agentic Web is an emerging paradigm where autonomous agents help users use online information. As the paradigm develops, content providers are also deploying agents to manage their data and serve it through controlled interfaces. This shift moves information access from centralized retrieval to decentralized coordination. To study this setting, we introduce AgentWebBench, a benchmark that evaluates how well a user agent synthesizes answers by interacting with website-specific content agents. We evaluate four tasks that cover common web information needs, spanning ranked retrieval (web search, web recommendation) and open-ended synthesis (question answering, deep research). Across seven advanced LLMs and three coordination strategies, multi-agent coordination generally lags behind centralized retrieval as expected, because user agent cannot directly access the corpus, but the gap shrinks with model scale and can even outperform centralized retrieval on question answering. This benchmark also enables us to study properties of the emerging paradigm of the digital world. We find that decentralized access concentrates traffic toward a small set of websites, test time scaling improves both interaction reliability and task performance, and strong results require sufficient interactions guided by careful planning. Finally, our failure analysis suggests that user agents need better planning and answer synthesis, while content agents need more reliable retrieval and evidence quality. Code, data, and APIs are released on https://github.com/cxcscmu/AgentWebBench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-13",
+      "url": "https://doi.org/10.48550/arxiv.2604.10938",
+      "pdfUrl": "https://arxiv.org/pdf/2604.10938",
+      "citations": 0,
+      "score": 0.0284,
+      "titleHits": [
+        "multi"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4382360174",
+      "title": "Cloud benchmarking and performance analysis of an HPC application in Amazon EC2",
+      "authors": [
+        "Tamara Dancheva",
+        "Unai Alonso",
+        "Michael Barton"
+      ],
+      "abstract": "Abstract Cloud computing platforms have been continuously evolving. Features such as the Elastic Fabric Adapter (EFA) in the Amazon Web Services (AWS) platform have brought yet another revolution in the High Performance Computing (HPC) world, further accelerating the convergence of HPC and cloud computing. Other public clouds also support similar features further fueling this change. In this paper, we show how and why the performance of a large-scale computational fluid dynamics (CFD) HPC application on AWS competes very closely with the one on Beskow—a Cray XC40 supercomputer at the PDC Center for High-Performance Computing - in terms of cost-efficiency with strong scaling up to 2304 processes. We perform an extensive set of micro and macro benchmarks in both environments and conduct a comparative analysis. Until as recently as 2020 these benchmarks have notoriously yielded unsatisfactory results for the cloud platforms compared with on-premise infrastructures. Our aim is to access the HPC capabilities of the cloud, and in general to demonstrate how researchers can scale and evaluate the performance of their application in the cloud.",
+      "venue": "Cluster Computing",
+      "publishedAt": "2023-06-28",
+      "url": "https://doi.org/10.1007/s10586-023-04060-4",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10586-023-04060-4.pdf",
+      "citations": 27,
+      "score": 0.0284,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133348938",
+      "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+      "authors": [
+        "Yilun Wang",
+        "Guangba Yu",
+        "Haiyu Huang",
+        "Yujie Huang",
+        "Zirui Wang",
+        "Pengfei Chen",
+        "Michael R. Lyu"
+      ],
+      "abstract": "LLM agents are increasingly explored for automating root cause analysis (RCA) in cloud-native systems, creating a need to evaluate both diagnostic correctness and the quality of the supporting investigation. Existing static benchmarks offer repeatable inputs but limited system-facing interaction, while live testbeds expose realistic tools but hinder controlled comparison because incident evidence varies across runs; both paradigms focus primarily on final answers. To address these limitations, we present Cloud-OpsBench, an evaluation infrastructure for interactive and evidence-grounded cloud RCA. It comprises 754 runtime-verified cases across 57 fault types on two microservice workloads spanning application services and Kubernetes platform layers. Each fault is captured as a state snapshot and replayed through standard diagnostic interfaces, with outcome labels and diagnostic evidence graphs that enable matched comparisons and process-level analysis. Across ten LLM agents, the strongest Joint RCA Accuracy (JRA) reaches 0.76 on OnlineBoutique and 0.68 on TrainTicket, while the corresponding Evidence Closure Rates (ECR) are only 0.38 and 0.15. This outcome--process gap shows that final-answer correctness alone substantially overestimates agents' ability to perform evidence-grounded diagnosis.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-28",
+      "url": "https://doi.org/10.48550/arxiv.2603.00468",
+      "pdfUrl": "https://arxiv.org/pdf/2603.00468",
+      "citations": 1,
+      "score": 0.0281,
+      "titleHits": [
+        "cloud",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7104293932",
+      "title": "Multi-Cloud Enterprise Architecture: A Comprehensive Framework for Hybrid Cloud Orchestration",
+      "authors": [
+        "Sarath Babu Gosipathala"
+      ],
+      "abstract": "The adoption of multi-cloud strategies has become imperative for enterprise organizations seeking to optimize cost, enhance resilience, avoid vendor lock-in, and leverage best-of-breed services across cloud providers. This paper presents a comprehensive architectural framework for multi-cloud enterprise systems spanning Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), on-premises infrastructure, and edge computing environments. The proposed architecture addresses critical challenges in network connectivity, identity federation, data synchronization, security posture management, observability, and infrastructure-as-code orchestration. Through layered design incorporating edge computing, API management, container orchestration, service mesh integration, data platform consolidation, and comprehensive governance mechanisms, this framework enables organizations to operate seamlessly across heterogeneous cloud environments while maintaining security, compliance, and operational efficiency. The architecture integrates DevOps practices, policy-as-code enforcement, and centralized observability to provide a cohesive operational model for complex multi-cloud deployments.",
+      "venue": "International Journal of Scientific Research in Science Engineering and Technology",
+      "publishedAt": "2025-07-23",
+      "url": "https://doi.org/10.32628/ijsrset2512606",
+      "pdfUrl": "https://ijsrset.com/index.php/home/article/download/IJSRSET2512606/IJSRSET2512606",
+      "citations": 1,
+      "score": 0.026,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4362632858",
+      "title": "Scalability Benchmarking of Cloud-Native Applications Applied to Event-Driven Microservices",
+      "authors": [
+        "Sören Henning"
+      ],
+      "abstract": "Cloud-native applications constitute a recent trend for designing large-scale software systems. This thesis introduces the Theodolite benchmarking method, allowing researchers and practitioners to conduct empirical scalability evaluations of cloud-native applications, their frameworks, configurations, and deployments. The benchmarking method is applied to event-driven microservices, a specific type of cloud-native applications that employ distributed stream processing frameworks to scale with massive data volumes. Extensive experimental evaluations benchmark and compare the scalability of various stream processing frameworks under different configurations and deployments, including different public and private cloud environments. These experiments show that the presented benchmarking method provides statistically sound results in an adequate amount of time. In addition, three case studies demonstrate that the Theodolite benchmarking method can be applied to a wide range of applications beyond stream processing.",
+      "venue": "Benchmarking Cloud computing",
+      "publishedAt": "2023-03-23",
+      "url": "https://doi.org/10.21941/kcss/2023/2",
+      "pdfUrl": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00004670/Soeren_Henning.pdf",
+      "citations": 4,
+      "score": 0.0254,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216043073",
+      "title": "Carbon-Aware Cloud Architecture: Dynamic Multi-Cloud Scheduling for Sustainable Computing",
+      "authors": [
+        "Satya Teja Muddada"
+      ],
+      "abstract": "Carbon-conscious cloud computing is a revolutionary paradigm shift in enterprise infrastructure management that addresses the increasing environmental footprint of hyperscale data centers through context-aware workload orchestration. The outlined Carbon-Our Cloud Architecture (CACA) includes real-time carbon intensity information in multi-cloud scheduling decisions, trading off environmental sustainability with performance needs and cost-effectiveness. Deployment over Kubernetes clusters across multiple cloud providers proves that it is possible to integrate sustainability as a first-class design principle in cloud-native systems. Experimental assessment proves significant environmental savings through strategic workload deployment in areas with higher renewable penetration, while achieving carbon intensity savings while still meeting reasonable performance levels. The architecture uses a complex weighted optimization model that considers deployment areas on the basis of carbon footprints, latency needs, and instance costs to allow organizations to tailor optimization priorities based on business imperatives and sustainability goals. Experiments show that operational excellence and environmental optimization are not mutually exclusive with intelligent policy configuration and adaptive scheduling algorithms. The multi-objective optimization paradigm effectively balances trade-offs among carbon footprint minimization, application performance, and infrastructure expenses for various workload categories. Latency-intensive applications have higher scheduling constraints with stringent performance demands, whereas batch processing workloads provide high flexibility in terms of opportunistic carbon optimization. Weight adjustment under policy allows prioritization to be dynamically changed according to the availability of renewable energy, regulatory filing deadlines, and corporate-level sustainability report intervals. The design confirms that sustainable computing concepts may be carried out in production cloud environments without jeopardizing business dreams or carrier quality guarantees.",
+      "venue": "Journal of Computer Science and Technology Studies",
+      "publishedAt": "2025-10-19",
+      "url": "https://doi.org/10.32996/jcsts.2025.7.10.50",
+      "pdfUrl": "https://al-kindipublisher.com/index.php/jcsts/article/download/11208/9966",
+      "citations": 0,
+      "score": 0.0203,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411933216",
+      "title": "Revolutionizing Data Warehouse Migration with Multi-Cloud Computing",
+      "authors": [
+        "Achyut Kumar Sharma Tandra"
+      ],
+      "abstract": "This article explores the transformative potential of Multi-Cloud Computing (MCC) in revolutionizing data warehouse migration strategies across heterogeneous environments. MCC architectures enable seamless data movement from diverse source systems including relational databases, NoSQL repositories, and streaming platforms into modern cloud data warehouses while optimizing resources across multiple cloud providers. The article examines comprehensive aspects of MCC implementation, from initial data source integration through destination warehouse optimization, AI-driven workload management, and sophisticated governance frameworks. By abstracting underlying infrastructure differences between cloud platforms, MCC creates unified control planes that intelligently route data processing based on performance, cost, and compliance requirements rather than provider limitations. The article demonstrates how distributed processing engines working across cloud boundaries achieve substantial improvements in migration performance while reducing source system impact and operational costs. Advanced capabilities, including automated schema mapping, intelligent transformation optimization, comprehensive lineage tracking, and cross-cloud security frameworks, collectively address traditional migration challenges that have historically imposed significant risk and cost on organizations. This article establishes MCC as not merely a technical architecture but a strategic approach enabling data agility in increasingly complex multi-cloud environments, ultimately transforming how organizations conceptualize and implement data warehouse migrations.",
+      "venue": "Journal of Computer Science and Technology Studies",
+      "publishedAt": "2025-07-02",
+      "url": "https://doi.org/10.32996/jcsts.2025.7.7.14",
+      "pdfUrl": "https://al-kindipublisher.com/index.php/jcsts/article/download/10206/8914",
+      "citations": 0,
+      "score": 0.0184,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169679449",
+      "title": "Multi-Cloud Governance Framework for Secure and Scalable Enterprise Cloud Adoption in Saudi Arabia",
+      "authors": [
+        "Mohsin Tahir"
+      ],
+      "abstract": "Multi-cloud adoption is shifting from an optional sourcing tactic to a strategic operating model for Saudi enterprises that need to scale digital services, protect regulated data and sustain business continuity across complex provider ecosystems. This paper proposes a governance framework for secure and scalable enterprise cloud adoption in Saudi Arabia, with a focus on critical workloads in government services, banking, energy, healthcare, logistics, retail, and industrial operations. The paper adopts a structured narrative review approach influenced by recent systematic review practice in cloud computing, social mobile analytics and cloud-based service environments. Literature and standards published between 2020 and 2025 were synthesised to identify domains of governance, barriers to adoption, security controls, mechanisms of resilience and enablers of implementation. The review argues that delivering multi-cloud value is more than just spreading workloads across multiple providers. Value is delivered when executive accountability, data classification, identity governance, policy-as-code, observability, financial control, incident response, sovereignty requirements and vendor exit planning are managed by a single control plane. Governance should also be aligned with the Saudi context in terms of national cybersecurity controls, cloud service provisioning rules, data localisation expectations, and Vision 2030 digital transformation priorities. Our proposed framework has six dimensions: Strategic alignment, regulatory compliance, secure architecture, operational resilience, FinOps enabled scalability and continuous assurance. The review is translated into an adoption roadmap with two graphical models and two synthesis tables. The study concludes that Saudi enterprises can reduce vendor dependency and accelerate innovation via multi-cloud but only if governance is continuous, evidence-based and embedded into engineering workflows.",
+      "venue": "Iconic Research and Engineering Journals",
+      "publishedAt": "2026-07-14",
+      "url": "https://doi.org/10.64388/irev10i1-1719815",
+      "pdfUrl": "https://www.irejournals.com/formatedpaper/1719815.pdf",
+      "citations": 0,
+      "score": 0.0163,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164648268",
+      "title": "Operationalizing Post-Quantum Cryptography in Multi-Cloud Environments",
+      "authors": [
+        "Syed Mohiuddin Qadri"
+      ],
+      "abstract": "The emergence of quantum computing is a serious threat to traditional cryptographic algorithms, making it critical to transition to post-quantum cryptography (PQC). This work proposes a holistic conceptual and analytical framework for deploying PQC in multi-cloud environments where the complexity of different infrastructure, workloads and key management schemes pose significant security and efficiency problems. The proposed framework for crypto-agility follows a layered approach, with a cryptographic abstraction layer, a policy-based orchestration engine, a centralized hardware security module (HSM) management plane, and an ongoing monitoring module to facilitate a smooth transition from classical to hybrid and fully quantum-resistant cryptographic systems. He researches identifies and critically analyzes major challenges in deploying PQC technologies in multi-cloud environments, such as inter-cloud interoperability, computational complexity, latency, key management, and regulatory and compliance considerations. The framework tackles these challenges by incorporating hybrid cryptographic protocols that blend classic cryptographic algorithms with NIST-approved PQC algorithms, namely ML-KEM (FIPS 203) and ML-DSA (FIPS 204), to maintain backward compatibility and increase security against quantum-powered adversaries. Moreover, the framework proposes dynamic policy-driven algorithm selection to implement context-sensitive cryptographic enforcement based on sensitivity labels, security threats, and regulatory considerations. An experimental framework is proposed to assess the efficiency and scalability of PQC algorithms deployed in a multi-cloud environment, including metrics such as CPU usage, memory usage, latency and throughput with different workloads. Although this research is conceptual, it draws on previous benchmarking to discuss the securityperformance trade-offs associated with PQC. The results highlight the need for centralized trust anchors, crypto-agility and hybrid deployment models to address risks from cryptographic diversity and ensure the sustainability of security operations. This study advances the research on quantum-safe cloud security by offering a systematic, scalable and policy-oriented framework for PQC deployment. It provides practical guidance for businesses, cloud architects, and security professionals on how to safeguard against quantum vulnerabilities and ensure efficient operations in distributed systems by implementing quantum-safe cryptographic infrastructures.",
+      "venue": "Frontiers in Computer Science and Artificial Intelligence",
+      "publishedAt": "2026-05-15",
+      "url": "https://doi.org/10.32996/jcsts.2026.5.7.2",
+      "pdfUrl": "https://al-kindipublisher.com/index.php/fcsai/article/download/12700/11378",
+      "citations": 0,
+      "score": 0.0068,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4200475012",
+      "title": "Multi-Cloud Resource Management Techniques for Cyber-Physical Systems",
+      "authors": [
+        "Vlad Bucur",
+        "Liviu Cristian Miclea"
+      ],
+      "abstract": "Information technology is based on data management between various sources. Software projects, as varied as simple applications or as complex as self-driving cars, are heavily reliant on the amounts, and types, of data ingested by one or more interconnected systems. Data is not only consumed but is transformed or mutated which requires copious amounts of computing resources. One of the most exciting areas of cyber-physical systems, autonomous vehicles, makes heavy use of deep learning and AI to mimic the highly complex actions of a human driver. Attempting to map human behavior (a large and abstract concept) requires large amounts of data, used by AIs to increase their knowledge and better attempt to solve complex problems. This paper outlines a full-fledged solution for managing resources in a multi-cloud environment. The purpose of this API is to accommodate ever-increasing resource requirements by leveraging the multi-cloud and using commercially available tools to scale resources and make systems more resilient while remaining as cloud agnostic as possible. To that effect, the work herein will consist of an architectural breakdown of the resource management API, a low-level description of the implementation and an experiment aimed at proving the feasibility, and applicability of the systems described.",
+      "venue": "Sensors",
+      "publishedAt": "2021-12-15",
+      "url": "https://doi.org/10.3390/s21248364",
+      "pdfUrl": "https://www.mdpi.com/1424-8220/21/24/8364/pdf?version=1639558598",
+      "citations": 7,
+      "score": 0.0056,
+      "titleHits": [
+        "multi",
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2158336157",
+      "title": "The Impact of the Calibration Method on the Accuracy of Point Clouds Derived Using Unmanned Aerial Vehicle Multi-View Stereopsis",
+      "authors": [
+        "Steve Harwin",
+        "Arko Lucieer",
+        "JE Osborn"
+      ],
+      "abstract": "In unmanned aerial vehicle (UAV) photogrammetric surveys, the cameracan be pre-calibrated or can be calibrated \"on-the-job\" using structure-from-motion anda self-calibrating bundle adjustment. This study investigates the impact on mapping accuracyof UAV photogrammetric survey blocks, the bundle adjustment and the 3D reconstructionprocess under a range of typical operating scenarios for centimetre-scale natural landformmapping (in this case, a coastal cliff). We demonstrate the sensitivity of the process tocalibration procedures and the need for careful accuracy assessment. For this investigation, vertical (nadir or near-nadir) and oblique photography were collected with 80%–90%overlap and with accurately-surveyed (σ ≤ 2 mm) and densely-distributed ground control.This allowed various scenarios to be tested and the impact on mapping accuracy to beassessed. This paper presents the results of that investigation and provides guidelines thatwill assist with operational decisions regarding camera calibration and ground control forUAV photogrammetry. The results indicate that the use of either a robust pre-calibration ora robust self-calibration results in accurate model creation from vertical-only photography,and additional oblique photography may improve the results. The results indicate thatif a dense array of high accuracy ground control points are deployed and the UAVphotography includes both vertical and oblique images, then either a pre-calibration or anon-the-job self-calibration will yield reliable models (pre-calibration RMSEXY = 7.1 mmand on-the-job self-calibration RMSEXY = 3.2 mm). When oblique photography was Remote Sens. 2015, 7 11934 excluded from the on-the-job self-calibration solution, the accuracy of the model deteriorated(by 3.3 mm horizontally and 4.7 mm vertically). When the accuracy of the ground controlwas then degraded to replicate typical operational practice (σ = 22 mm), the accuracyof the model further deteriorated (e.g., on-the-job self-calibration RMSEXY went from3.2–7.0 mm). Additionally, when the density of the ground control was reduced, the modelaccuracy also further deteriorated (e.g., on-the-job self-calibration RMSEXY went from7.0–7.3 mm). However, our results do indicate that loss of accuracy due to sparse groundcontrol can be mitigated by including oblique imagery.",
+      "venue": "Remote Sensing",
+      "publishedAt": "2015-09-17",
+      "url": "https://doi.org/10.3390/rs70911933",
+      "pdfUrl": "https://www.mdpi.com/2072-4292/7/9/11933/pdf?version=1442496988",
+      "citations": 187,
+      "score": 0.0,
+      "titleHits": [
+        "multi"
+      ]
+    }
+  ]
+}

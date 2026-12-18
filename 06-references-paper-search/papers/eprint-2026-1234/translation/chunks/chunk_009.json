@@ -1,0 +1,128 @@
+{
+ "chunk_id": 9,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p6_t5",
+   "type": "paragraph",
+   "text": "0 < 𝑡0 < 𝑡1 < 𝜖and 0 < 𝑚0 < 𝑚1 < 𝜖. Next, define the world𝑤(T,M) in which the distributions T and M are point distributions at (T, M). The setting Γ contains all such worlds 𝑤(T,M). The vision",
+   "zh": "0 < 𝑡0 < 𝑡1 < 𝜖 且 0 < 𝑚0 < 𝑚1 < 𝜖。接下来，定义世界 𝑤(T,M)，其中分布 T 与 M 是位于 (T, M) 处的点分布。设定 Γ 包含所有这样的世界 𝑤(T,M)。其设想"
+  },
+  {
+   "id": "p6_t6",
+   "type": "paragraph",
+   "text": "for considering such point-wise distributions is to effectively reduce",
+   "zh": "（承上）把问题化归为逐点情形的论证。"
+  },
+  {
+   "id": "p6_t7",
+   "type": "paragraph",
+   "text": "the problem to showing that there is no always responsive R.",
+   "zh": "多个领导者的优势。"
+  },
+  {
+   "id": "p6_t8",
+   "type": "paragraph",
+   "text": "Suppose now for contradiction that some R is responsive w.r.t.",
+   "zh": "现在，为了导出矛盾，假设存在某个 R 关于"
+  },
+  {
+   "id": "p6_t9",
+   "type": "paragraph",
+   "text": "Γ. Since the distributions are point masses, for any 𝑤(T,M) ∈Γ, and action a, we have",
+   "zh": "Γ 是响应式的。由于这些分布都是点质量（点分布），对任意 𝑤(T,M) ∈ Γ 以及任意行动 a，我们有"
+  },
+  {
+   "id": "p6_t10",
+   "type": "paragraph",
+   "text": "EUleader (a) = Uleader (T,M) (a).",
+   "zh": "EUleader(a) = Uleader_{(T,M)}(a)。（公式保留原文）"
+  },
+  {
+   "id": "p6_t11",
+   "type": "note",
+   "text": "𝑤",
+   "zh": "𝑤（公式碎片，保留原文）"
+  },
+  {
+   "id": "p6_t12",
+   "type": "paragraph",
+   "text": "The responsiveness condition therefore collapses to the point-wise",
+   "zh": "因此，响应性条件化归为如下的逐点"
+  },
+  {
+   "id": "p6_t13",
+   "type": "paragraph",
+   "text": "condition below:",
+   "zh": "如下条件："
+  },
+  {
+   "id": "p6_t14",
+   "type": "paragraph",
+   "text": "𝑡0 + 𝑚0 + R(𝑡0) > 𝑡1 + 𝑚1 + R(𝑡1).",
+   "zh": "𝑡0 + 𝑚0 + R(𝑡0) > 𝑡1 + 𝑚1 + R(𝑡1)。"
+  },
+  {
+   "id": "p6_t15",
+   "type": "paragraph",
+   "text": "Now, define 𝑔(𝑡) = R(𝑡) + 𝑡and rewrite the above inequality as",
+   "zh": "现在定义 𝑔(𝑡) = R(𝑡) + 𝑡，并把上述不等式改写为"
+  },
+  {
+   "id": "p6_t16",
+   "type": "paragraph",
+   "text": "𝑔(𝑡0) > (𝑚1 −𝑚0) + 𝑔(𝑡1).",
+   "zh": "𝑔(𝑡0) > (𝑚1 − 𝑚0) + 𝑔(𝑡1)。"
+  },
+  {
+   "id": "p6_t17",
+   "type": "paragraph",
+   "text": "Note that this needs to hold for all worlds i.e., all (𝑡0,𝑡1,𝑚0,𝑚1).",
+   "zh": "注意，这对所有世界（即所有 (𝑡0, 𝑡1, 𝑚0, 𝑚1)）都必须成立。"
+  },
+  {
+   "id": "p6_t18",
+   "type": "paragraph",
+   "text": "Further, it is easy to see that 𝑔must be strictly decreasing since the",
+   "zh": "此外，容易看出 𝑔 必须严格递减，因为"
+  },
+  {
+   "id": "p6_t19",
+   "type": "paragraph",
+   "text": "inequality needs to hold for arbitrarily small (𝑚1 −𝑚0). Such a 𝑔",
+   "zh": "该不等式需要对任意小的 (𝑚1 − 𝑚0) 都成立。这样的 𝑔"
+  },
+  {
+   "id": "p6_t20",
+   "type": "paragraph",
+   "text": "can be discontinuous only at countably many points. Now, choose arbitrary 𝑡′ 0 < 𝜖/2 where 𝑔is continuous. This means that we can find positive 𝜏,𝜈smaller than 𝜖/2 such that",
+   "zh": "只能在可数多个点上不连续。现在，任取 𝑔 连续的点 𝑡′0 < 𝜖/2。这意味着我们可以找到小于 𝜖/2 的正数 𝜏、𝜈，使得"
+  },
+  {
+   "id": "p6_t21",
+   "type": "paragraph",
+   "text": "𝑔(𝑡′ 0) −𝑔(𝑡′ 0 + 𝜏) < 𝜈.",
+   "zh": "𝑔(𝑡′0) − 𝑔(𝑡′0 + 𝜏) < 𝜈。（公式保留原文）"
+  },
+  {
+   "id": "p6_t22",
+   "type": "paragraph",
+   "text": "Now, set 𝑡′ 1 = 𝑡′ 0 + 𝜏, and any (𝑚′ 0,𝑚′ 1) with 𝜈< 𝑚′ 1 −𝑚′ 0 < 𝜖.",
+   "zh": "现在令 𝑡′1 = 𝑡′0 + 𝜏，并任取满足 𝜈 < 𝑚′1 − 𝑚′0 < 𝜖 的 (𝑚′0, 𝑚′1)。"
+  },
+  {
+   "id": "p6_t23",
+   "type": "paragraph",
+   "text": "Consider T′ = (𝑡′ 0,𝑡′ 1) and M′ = (𝑚′ 0,𝑚′ 1). Observe that, Uleader (T′,M′) (late) −Uleader (T′,M′) (early) = 𝑚′ 1 + 𝑔(𝑡′ 0 + 𝜏) −𝑚′ 0 −𝑔(𝑡′ 0)",
+   "zh": "考虑 T′ = (𝑡′0, 𝑡′1) 与 M′ = (𝑚′0, 𝑚′1)。注意到 Uleader_{(T′,M′)}(late) − Uleader_{(T′,M′)}(early) = 𝑚′1 + 𝑔(𝑡′0 + 𝜏) − 𝑚′0 − 𝑔(𝑡′0)"
+  },
+  {
+   "id": "p6_t24",
+   "type": "paragraph",
+   "text": "= (𝑚′ 1 −𝑚′ 0) + (𝑔(𝑡′ 0 + 𝜏) −𝑔(𝑡′ 0))> 𝜈−𝜈= 0.",
+   "zh": "= (𝑚′1 − 𝑚′0) + (𝑔(𝑡′0 + 𝜏) − 𝑔(𝑡′0)) > 𝜈 − 𝜈 = 0。"
+  }
+ ]
+}

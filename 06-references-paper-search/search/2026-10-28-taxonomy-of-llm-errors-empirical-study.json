@@ -1,0 +1,566 @@
+{
+  "query": "taxonomy of llm errors empirical study",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7162297225",
+      "title": "LLM Code Smells: A Taxonomy and Detection Approach",
+      "authors": [
+        "Zacharie Chenail-Larcher",
+        "Brahim Mahmoudi",
+        "Naouel Moha",
+        "Quentin Stiévenart",
+        "Florent Avellaneda"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly integrated into software systems for diverse purposes, due to their versatility, flexibility, and ability to simulate human reasoning to some extent. However, poor integration of LLM inference in source code can undermine software system quality. Therefore, inadequate LLM integration coding practices must be documented to help developers mitigate such issues. Following our earlier work on LLM code smells, this paper consolidates and refines the concept by presenting a self-contained taxonomy and a catalog of nine LLM code smells. We also create SpecDetect4LLM, a static source code analysis tool for their detection, and conduct extensive empirical evaluations of its detection effectiveness (precision and recall) as well as the prevalence of LLM code smells across 692 open-source software projects (171,194 source files). Our results show that LLM code smells affect 73.5% of the analyzed systems, with a detection precision of 91.3% and a recall of 71.8%.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-21",
+      "url": "https://doi.org/10.48550/arxiv.2605.22976",
+      "pdfUrl": "https://arxiv.org/pdf/2605.22976",
+      "citations": 0,
+      "score": 0.172,
+      "titleHits": [
+        "taxonomy",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416932930",
+      "title": "Demystifying Errors in LLM Reasoning Traces: An Empirical Study of Code Execution Simulation",
+      "authors": [
+        "Mohammad Reza Abdollahi",
+        "Khandaker Rifah Tasnia",
+        "Soumit Kanti Saha",
+        "Jinqiu Yang",
+        "Song Wang",
+        "Hadi Hemmati"
+      ],
+      "abstract": "Understanding a program’s runtime reasoning behavior, i.e., how intermediate states and control flows lead to final execution results, is essential for reliable code generation, debugging, and automated reasoning. While large language models (LLMs) have demonstrated impressive capabilities in predicting program outputs, most prior studies have focused on output accuracy and performance comparisons, treating reasoning as a black box. As a result, models often struggle with complex control logic or subtle semantic nuances, and little is known about the structure, quality, or failure modes of their reasoning traces. Recent advances in reasoning LLMs, which explicitly generate intermediate reasoning steps before producing final answers, raise the expectation that models could not only produce correct code but also explain their reasoning in ways consistent with program semantics. This ability is particularly critical for tasks involving runtime behavior, where reasoning must capture both control flow and state changes. However, the lack of systematic evaluation of reasoning traces leaves open fundamental questions about how reasoning errors arise and how they influence execution correctness. To address this gap, we conduct the first empirical study on reasoning runtime behavior inference with reasoning LLMs to systematically uncover and characterize the errors in their reasoning traces. For our research, we curate an augmented benchmark constructed from three widely used datasets (i.e., HumanEval+, LiveCodeBench, and REPOEXEC), containing 477 code snippets. For each code snippet, we experiment with three different types of inputs, i.e., regular, edge, and invalid inputs. A total of 12 input values are selected per snippet, each paired with its ground-truth execution outcome. We evaluate four state-of-the-art reasoning LLMs, i.e., DeepSeek-R1, OpenAI o4-mini, Gemini 2.5 Flash, and Claude 4 Sonnet, and our experiment results show that the examined reasoning LLMs can achieve high accuracies ranging from 62% to 98% across all three input types. Additionally, we analyzed the errors in reasoning traces produced by LLMs and developed a comprehensive taxonomy that groups nine specific categories of inference errors under four high-level parent categories for code output inference tasks. We further investigate whether a tool-augmented reasoning approach can enhance the reasoning ability of LLMs. Using failures in the Computation Errors category as a case study, our experiments show that this method successfully corrects 69% of such errors, underscoring the promise of tool augmentation in improving LLM reasoning.",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "publishedAt": "2026-06-02",
+      "url": "https://doi.org/10.1145/3819239",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1653,
+      "titleHits": [
+        "llm",
+        "errors",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406738283",
+      "title": "An Empirical Study on Challenges for LLM Application Developers",
+      "authors": [
+        "Xiang Chen",
+        "Chaoyang Gao",
+        "Chunyang Chen",
+        "Guangbei Zhang",
+        "Yong Liu"
+      ],
+      "abstract": "In recent years, large language models (LLMs) have seen rapid advancements, significantly impacting various fields such as computer vision, natural language processing, and software engineering. These LLMs, exemplified by OpenAI's ChatGPT, have revolutionized the way we approach language understanding and generation tasks. However, in contrast to traditional software development practices, LLM development introduces new challenges for AI developers in design, implementation, and deployment. These challenges span different areas (such as prompts, APIs, and plugins), requiring developers to navigate unique methodologies and considerations specific to LLM application development. Despite the profound influence of LLMs, to the best of our knowledge, these challenges have not been thoroughly investigated in previous empirical studies. To fill this gap, we present the first comprehensive study on understanding the challenges faced by LLM developers. Specifically, we crawl and analyze 29,057 relevant questions from a popular OpenAI developer forum. We first examine their popularity and difficulty. After manually analyzing 2,364 sampled questions, we construct a taxonomy of challenges faced by LLM developers. Based on this taxonomy, we summarize a set of findings and actionable implications for LLM-related stakeholders, including developers and providers (especially the OpenAI organization).",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "publishedAt": "2025-01-23",
+      "url": "https://doi.org/10.1145/3715007",
+      "pdfUrl": "",
+      "citations": 33,
+      "score": 0.1547,
+      "titleHits": [
+        "llm",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166715299",
+      "title": "Missingness as Meaning: Absence-Interpretation Errors in Clinical LLM Copilots",
+      "authors": [
+        "Pranav Masariya"
+      ],
+      "abstract": "Large language model (LLM) copilots are being deployed on longitudinal electronic health records (EHRs), but the clinical semantics of missing data have not been systematically evaluated in this setting. In clinical records, absence of a measurement is rarely random: an unordered lactate typically reflects the clinical team's prior that sepsis is unlikely, not an unknown. Treating absence as \"no information\" therefore risks copilots that echo team priors as patient state and produce confidently benign outputs in genuinely ambiguous cases. This study empirically characterizes how four frontier LLMs interpret clinically-informative absence in MIMIC-IV, develops an annotation taxonomy for absence-interpretation errors, and evaluates two lightweight prompt-level interventions.",
+      "venue": "Missing data Annotation",
+      "publishedAt": "2026-04-18",
+      "url": "https://doi.org/10.17605/osf.io/gqw8y",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1401,
+      "titleHits": [
+        "llm",
+        "errors"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4408077546",
+      "title": "Exploring the potential of general purpose LLMs in automated software refactoring: an empirical study",
+      "authors": [
+        "Bo Liu",
+        "Yanjie Jiang",
+        "Yuxia Zhang",
+        "Nan Niu",
+        "Guangjie Li",
+        "Hui Liu"
+      ],
+      "abstract": "",
+      "venue": "Automated Software Engineering",
+      "publishedAt": "2025-03-01",
+      "url": "https://doi.org/10.1007/s10515-025-00500-0",
+      "pdfUrl": "",
+      "citations": 31,
+      "score": 0.108,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389523721",
+      "title": "TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks",
+      "authors": [
+        "Shubhra Kanti Karmaker Santu",
+        "Dongji Feng"
+      ],
+      "abstract": "While LLMs have shown great success in understanding and generating text in traditional conversational settings, their potential for performing ill-defined complex tasks is largely under-studied and yet to be benchmarked.However, conducting such benchmarking studies is challenging because of the large variations in LLMs' performance when different prompt types/styles are used and different degrees of detail are provided in the prompts.To address this issue, this paper proposes a general taxonomy that can be used to design prompts with specific properties in order to perform a wide range of complex tasks.This taxonomy will allow future benchmarking studies to report the specific categories of prompts used as part of the study, enabling meaningful comparisons across different studies.Also, by establishing a common standard through this taxonomy, researchers will be able to draw more accurate conclusions about LLMs' performance on a specific complex task.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.946",
+      "pdfUrl": "https://aclanthology.org/2023.findings-emnlp.946.pdf",
+      "citations": 47,
+      "score": 0.1036,
+      "titleHits": [
+        "taxonomy",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416037043",
+      "title": "Too Consistent to Detect: A Study of Self-Consistent Errors in LLMs",
+      "authors": [
+        "Hexiang Tan",
+        "Fei Sun",
+        "Sha Liu",
+        "Di Su",
+        "Qi Ping Cao",
+        "Xin Chen",
+        "Jingang Wang",
+        "Xunliang Cai",
+        "Yuanzhuo Wang",
+        "Huawei Shen",
+        "Xueqi Cheng"
+      ],
+      "abstract": "Hexiang Tan, Fei Sun, Sha Liu, Du Su, Qi Cao, Xin Chen, Jingang Wang, Xunliang Cai, Yuanzhuo Wang, Huawei Shen, Xueqi Cheng. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.238",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.238.pdf",
+      "citations": 3,
+      "score": 0.1012,
+      "titleHits": [
+        "errors",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164006297",
+      "title": "Empirical Study for Structured Output Control in LLMs for Software Engineering",
+      "authors": [
+        "Yewei Song",
+        "Prateek Rajput",
+        "Tiezhu Sun",
+        "Saad Ezzini",
+        "Tegawendé François Bissyandé",
+        "Jacques Klein"
+      ],
+      "abstract": "LLM-generated outputs in software engineering rarely exist in isolation. They must plug into toolchains, APIs, and data pipelines that impose strict, often organization-specific structural contracts. A semantically correct output that violates the expected format is, from the consuming system's perspective, indistinguishable from a wrong answer, making structural fidelity an operational prerequisite for deploying LLMs in practice. Yet current models routinely produce syntactically invalid or structurally non-compliant outputs. Unlike encoders, autoregressive decoders generate text token-by-token with a local rather than global focus, amplifying structural fragility whenever the target format deviates from familiar training distributions. We present a systematic evaluation of structural reliability across four representative SE tasks, categorizing failures into syntax, structural, and semantic errors. We benchmark ways of mitigation targeting the decoder: grammar-constrained decoding, regex-based validation, and a strict template-driven control (Template Token Match Generation, TTMG) to isolate the sources of these failures. TTMG nearly eliminates syntax errors, yet substantial structural and semantic errors persist, demonstrating that the core bottleneck lies beyond syntax formatting. A detailed case study further illustrates how residual errors cascade in downstream workflows. Our findings show that current structure-enforcing tools are necessary but insufficient, and highlight the need for approaches that jointly ensure structural fidelity and semantic correctness in LLM-driven workflows.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-08",
+      "url": "https://doi.org/10.48550/arxiv.2606.09395",
+      "pdfUrl": "https://arxiv.org/pdf/2606.09395",
+      "citations": 0,
+      "score": 0.1003,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169516707",
+      "title": "Bugs in Modern LLM Agent Frameworks: An Empirical Study",
+      "authors": [
+        "Xinxue Zhu",
+        "Jiacong Wu",
+        "Xiaoyu Zhang",
+        "Tianlin Li",
+        "Yanzhou Mu",
+        "Juan Zhai",
+        "Chao Qun Shen",
+        "Chunrong Fang",
+        "Yang Liu"
+      ],
+      "abstract": "LLM agents have been widely adopted in real-world applications, relying on agent frameworks for lifecycle execution and multiagent coordination. As these systems scale, understanding bugs in the underlying agent frameworks becomes critical. However, existing work mainly focuses on agent-level failures, overlooking framework-level bugs. To address this gap, we conduct an empirical study of 998 issue reports from CrewAI and LangGraph, and construct a taxonomy of 15 root causes and seven observable symptoms across five agent lifecycle stages: 'Agent Initialization', 'Perception', 'Self-Action', 'Mutual Interaction' and 'Evolution'. Our findings show that agent framework bugs mainly arise from 'API Misuse', 'API Incompatibility', and 'Documentation Desync', largely concentrated in the 'Self-Action' stage. Symptoms typically appear as 'Functional Error', 'Crash', and 'Build Failure', reflecting disruptions to task progression and control flow.",
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "publishedAt": "2026-07-05",
+      "url": "https://doi.org/10.1145/3803437.3805536",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0989,
+      "titleHits": [
+        "llm",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212081179",
+      "title": "Uncertainty Quantification for LLM Agents: A Taxonomy, an Evaluation Protocol, and an Empirical Study",
+      "authors": [
+        "Moule Lin",
+        "Qizhen Lan",
+        "Shuhao Guan",
+        "Weipeng Jing",
+        "Jiexin Fan",
+        "David Gregg",
+        "Goetz Botterweck"
+      ],
+      "abstract": "Large language models (LLMs) are no longer deployed only for single-turn conversation but increasingly act as agents that plan, call tools, retrieve evidence, maintain memory, and interact over long horizons, often together with other agents through multi-turn conversations. Therefore, knowing when to trust the agentic system is a prerequisite for safe deployment. However, existing work on quantifying uncertainty for LLMs was built almost entirely for single-turn question answering. This paper argues that errors and uncertainty arise from multi-turn conversations, environments, and tools rather than from a single-turn question answering setting. It comes late, however, and is compounded in a single score that is too coarse to represent the unreliability. We organize the literature with a three-axis taxonomy, (1) what the uncertainty is, (2) how it is estimated, and (3) where uncertainty arises during an agent pipeline. We investigate step-level and trajectory-level calibration and show with a simple counterexample that the first does not imply the second. Experiments on real agent traces across four models and up to a 50-step budget show that the proposed metric and reporting protocol (Trajectory-Checkpoint Expected Calibration Error, TC-ECE) can be computed and that step errors are coupled along a trajectory. We find that confidence estimates from the agent's own responses do not consistently outperform a simple baseline. The experiments also show that averaging all trajectories together can hide overconfidence at later stages, which becomes visible when results are analyzed across different horizons. In simpler terms, this paper identifies where the uncertainty comes from in the agentic system pipeline, how to teach agents to know when they are wrong, and why one confidence number is not enough.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-07",
+      "url": "https://doi.org/10.48550/arxiv.2609.07395",
+      "pdfUrl": "https://arxiv.org/pdf/2609.07395",
+      "citations": 0,
+      "score": 0.0969,
+      "titleHits": [
+        "taxonomy",
+        "llm",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151812956",
+      "title": "When Models Meet Users: An Empirical Study of Perceptions of General LLMs and Multimodal LLMs on Hugging Face",
+      "authors": [
+        "Yujian Liu",
+        "Xiao Yu",
+        "Jacky Keung",
+        "Xing Hu",
+        "Xin Xia",
+        "Xiaoxue Ma"
+      ],
+      "abstract": "Large language models (LLMs) have rapidly evolved from general-purpose systems to multimodal models capable of processing text, images, and audio. As both general-purpose LLMs (GLLMs) and multimodal LLMs (MLLMs) gain widespread adoption, understanding user perceptions in real-world settings becomes increasingly important. However, existing studies often rely on surveys or platform-specific data (e.g., Reddit or GitHub issues), which either constrain user feedback through predefined questions or overemphasize failure-driven, debugging-oriented discussions, thus failing to capture diverse, experience-driven, and cross-model user perspectives in practice. To address this issue, we conduct an empirical study of user discussions on Hugging Face, a major model hub with diverse models and active communities. We collect and manually annotate 662 discussion threads from 38 representative models (21 GLLMs and 17 MLLMs), and develop a three-level taxonomy to systematically characterize user concerns. Our analysis reveals that LLM access barriers, generation quality, and deployment and invocation complexity are the most prominent concerns, alongside issues such as documentation limitations and resource constraints. Based on these findings, we derive actionable implications for improving LLM ecosystem.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-07",
+      "url": "https://doi.org/10.48550/arxiv.2604.05782",
+      "pdfUrl": "https://arxiv.org/pdf/2604.05782",
+      "citations": 0,
+      "score": 0.089,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412171747",
+      "title": "A Framework for Using LLMs for Repository Mining Studies in Empirical Software Engineering",
+      "authors": [
+        "Vincenzo De Martino",
+        "Joel Castaño",
+        "Fabio Palomba",
+        "Xavier Franch",
+        "Silverio Martínez‐Fernández"
+      ],
+      "abstract": "Context: The emergence of Large Language Mod-els (LLMs) has significantly transformed Software Engineering (SE) by providing innovative methods for analyzing software repositories. Objectives: Our objective is to establish a practical framework for future SE researchers needing to enhance the data collection and dataset while conducting software repository mining studies using LLMs. Method: This experience report shares insights from two previous repository mining studies, focusing on the methodologies used for creating, refining, and validating prompts that enhance the output of LLMs, particularly in the context of data collection in empirical studies. Results: Our research packages a framework, coined Prompt Refinement and Insights for Mining Empirical Software repositories (PRIMES), consisting of a checklist that can improve LLM usage performance, enhance output quality, and minimize errors through iterative processes and comparisons among different LLMs. We also emphasize the significance of reproducibility by implementing mechanisms for tracking model results. Conclusion: Our findings indicate that standardizing prompt engineering and using PRIMES can enhance the reliability and reproducibility of studies utilizing LLMs. Ultimately, this work calls for further research to address challenges like hallucinations, model biases, and cost-effectiveness in integrating LLMs into workflows.",
+      "venue": "Computer science Data science",
+      "publishedAt": "2025-05-03",
+      "url": "https://doi.org/10.1109/wsese66602.2025.00008",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.0706,
+      "titleHits": [
+        "empirical"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417144639",
+      "title": "LLM Harms: A Taxonomy and Discussion",
+      "authors": [
+        "Chen, Kevin",
+        "Saleh Afroogh",
+        "Murali, Abhejay",
+        "Atkinson, David",
+        "Amit Dhurandhar",
+        "Junfeng Jiao"
+      ],
+      "abstract": "This study addresses categories of harm surrounding Large Language Models (LLMs) in the field of artificial intelligence. It addresses five categories of harms addressed before, during, and after development of AI applications: pre-development, direct output, Misuse and Malicious Application, and downstream application. By underscoring the need to define risks of the current landscape to ensure accountability, transparency and navigating bias when adapting LLMs for practical applications. It proposes mitigation strategies and future directions for specific domains and a dynamic auditing system guiding responsible development and integration of LLMs in a standardized proposal.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-05",
+      "url": "https://doi.org/10.48550/arxiv.2512.05929",
+      "pdfUrl": "https://arxiv.org/pdf/2512.05929",
+      "citations": 0,
+      "score": 0.0677,
+      "titleHits": [
+        "taxonomy",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223308866",
+      "title": "Tracing Hallucinations in LLM Reasoning for UML Class Diagram Generation: An Empirical Taxonomy and Mitigation Study",
+      "authors": [
+        "Mojdeh Rahmanian",
+        "Foutse Khomh",
+        "Ashkan Sami",
+        "Yanchao Yu"
+      ],
+      "abstract": "Large Language Models (LLMs) can generate UML class diagrams from natural language requirements, but hallucinations may compromise the correctness and completeness of the resulting diagrams. Existing evaluations mostly assess the final diagram, without examining the intermediate traces of reasoning-capable LLMs, which can reveal where these hallucinations arise. We develop an empirical taxonomy of eleven hallucination sub-types organised into three dimensions: Prompt Faithfulness (deviations between requirements and reasoning), Code Faithfulness (discrepancies between reasoning and generated PlantUML code), and Reasoning Quality (problems within the reasoning). The taxonomy was derived from 60 manually annotated DeepSeek-R1 traces, applied to 120 further DeepSeek-R1 traces through a dual-LLM annotation pipeline, and examined on 20 DeepSeek-V4-Pro traces. Code Faithfulness was the most frequent dimension for DeepSeek-R1 in both datasets, whereas Prompt Faithfulness dominated for DeepSeek-V4-Pro, suggesting model-dependent failure patterns. In the manually annotated traces, reasoning-trace length showed no significant monotonic association with hallucination frequency, whereas requirement complexity was negatively associated with it, particularly for Prompt Faithfulness errors. In a mitigation experiment on 13 Golden UML ModelSet cases with three Qwen3-based models, adding Prompt Faithfulness and Reasoning Quality constraints to the generation prompt raised the pooled mean F1 score by 4.0 percentage points, whereas a post-hoc Code Faithfulness review provided no consistent further benefit. Relationship modelling remained the lowest-scoring element throughout. These results suggest that localising hallucinations within the generation process can inform targeted, prompt-based mitigation. Whether these findings generalise beyond the DeepSeek and Qwen3 model families remains to be tested.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-22",
+      "url": "https://doi.org/10.48550/arxiv.2610.30946",
+      "pdfUrl": "https://arxiv.org/pdf/2610.30946",
+      "citations": 0,
+      "score": 0.0655,
+      "titleHits": [
+        "taxonomy",
+        "llm",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409510011",
+      "title": "Do LLMs consider security? an empirical study on responses to programming questions",
+      "authors": [
+        "Amirali Sajadi",
+        "Binh Le",
+        "Anh Nguyen",
+        "Kostadin Damevski",
+        "Preetha Chatterjee"
+      ],
+      "abstract": "Abstract The widespread adoption of conversational LLMs for software development has raised new security concerns regarding the safety of LLM-generated content. Our motivational study outlines ChatGPT’s potential in volunteering context-specific information to the developers, promoting safe coding practices. Motivated by this finding, we conduct a study to evaluate the degree of security awareness exhibited by three prominent LLMs: Claude 3, GPT-4, and Llama 3. We prompt these LLMs with Stack Overflow questions that contain vulnerable code to evaluate whether they merely provide answers to the questions or if they also warn users about the insecure code, thereby demonstrating a degree of security awareness. Further, we assess whether LLM responses provide information about the causes, exploits, and the potential fixes of the vulnerability, to help raise users’ awareness. Our findings show that all three models struggle to accurately detect and warn users about vulnerabilities, achieving a detection rate of only 12.6% to 40% across our datasets. We also observe that the LLMs tend to identify certain types of vulnerabilities related to sensitive information exposure and improper input neutralization much more frequently than other types, such as those involving external control of file names or paths. Furthermore, when LLMs do issue security warnings, they often provide more information on the causes, exploits, and fixes of vulnerabilities compared to Stack Overflow responses. Finally, we provide an in-depth discussion on the implications of our findings, and demonstrated a CLI-based prompting tool that can be used to produce more secure LLM responses.",
+      "venue": "Empirical Software Engineering",
+      "publishedAt": "2025-04-16",
+      "url": "https://doi.org/10.1007/s10664-025-10658-6",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10664-025-10658-6.pdf",
+      "citations": 19,
+      "score": 0.0628,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415108185",
+      "title": "From Empirical Evaluation to Context-Aware Enhancement: Repairing Regression Errors with LLMs",
+      "authors": [
+        "Ho, Anh",
+        "Thanh Le-Cong",
+        "Le, Bach",
+        "Christine Rizkallah"
+      ],
+      "abstract": "[...] Since then, various APR approaches, especially those leveraging the power of large language models (LLMs), have been rapidly developed to fix general software bugs. Unfortunately, the effectiveness of these advanced techniques in the context of regression bugs remains largely unexplored. This gap motivates the need for an empirical study evaluating the effectiveness of modern APR techniques in fixing real-world regression bugs. In this work, we conduct an empirical study of APR techniques on regression bugs. To facilitate our study, we introduce RegressionBug4APR, a high-quality benchmark of Java and Python regression bugs integrated into a framework designed to facilitate APR research. The current benchmark includes 200 regression bugs collected from widely used real-world GitHub repositories. We begin by conducting an in-depth analysis of the benchmark, demonstrating its diversity and quality. Building on this foundation, we empirically evaluate the capabilities of APR to regression bugs by assessing both traditional APR tools and advanced LLM-based APR approaches. Our experimental results show that classical APR tools fail to repair any bugs, while LLM-based APR approaches exhibit promising potential. Motivated by these results, we investigate impact of incorporating bug-inducing change information into LLM-based APR approaches for fixing regression bugs. We further conduct an ablation study to disaggregate the contribution of each contextual element within the bug-inducing change information. Our results highlight that this context-aware enhancement significantly improves the performance of LLM-based APR, yielding 1.6x more successful repairs compared to using LLM-based APR without such context. Moreover, our findings are consistent across both Java and Python benchmarks, providing preliminary evidence for the generalizability of our findings.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-16",
+      "url": "https://doi.org/10.48550/arxiv.2506.13182",
+      "pdfUrl": "https://arxiv.org/pdf/2506.13182",
+      "citations": 0,
+      "score": 0.0598,
+      "titleHits": [
+        "errors",
+        "empirical"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402410226",
+      "title": "An Empirical Study on Usage and Perceptions of LLMs in a Software Engineering Project",
+      "authors": [
+        "Sanka Rasnayaka",
+        "G. X. Wang",
+        "Ridwan Shariffdeen",
+        "Ganesh Neelakanta Iyer"
+      ],
+      "abstract": "Large Language Models (LLMs) represent a leap in artificial intelligence, excelling in tasks using human language(s). Although the main focus of general-purpose LLMs is not code generation, they have shown promising results in the domain. However, the usefulness of LLMs in an academic software engineering project has not been fully explored yet. In this study, we explore the usefulness of LLMs for 214 students working in teams consisting of up to six members. Notably, in the academic course through which this study is conducted, students were encouraged to integrate LLMs into their development tool-chain, in contrast to most other academic courses that explicitly prohibit the use of LLMs.",
+      "venue": "Empirical research Perception",
+      "publishedAt": "2024-04-20",
+      "url": "https://doi.org/10.1145/3643795.3648379",
+      "pdfUrl": "",
+      "citations": 75,
+      "score": 0.0593,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7125978464",
+      "title": "LLM-based Vulnerability Detection at Project Scale: An Empirical Study",
+      "authors": [
+        "Fengjie Li",
+        "Jiajun Jiang",
+        "Dongchi Chen",
+        "Yingfei Xiong"
+      ],
+      "abstract": "As software complexity grows, automated vulnerability detection becomes increasingly important. Recent LLM-based detectors combine semantic reasoning with static analysis for project-scale scanning, but their practical effectiveness and failure causes remain unclear. We present the first comprehensive empirical study of specialized LLM-based detectors at project scale, evaluating five specialized methods, two general-purpose agents, and four traditional static analyzers on 265 known C/C++ and Java vulnerabilities and 24 active open-source projects/modules. Using Codex-assisted labeling with stratified manual validation, we analyze 6,442 sampled warnings and classify 5,896 false positives using a taxonomy derived from 355 manually inspected reports. Our study yields three findings. First, general-purpose agents achieve the highest recall but struggle with complex code, while both LLM-based and traditional methods suffer from incomplete API modeling. Second, many tools exhibit high false discovery rates on real-world projects/modules. Truncated interprocedural context and incorrect program-point classification are the dominant false-positive causes, with LLM-based tools exhibiting additional reasoning and prompt-compliance failures. Third, LLM-based methods incur substantial costs: hundreds of thousands to hundreds of millions of tokens, API charges exceeding $1,000 per project/module, and runtimes ranging from hours to days. These findings reveal limitations in the robustness, reliability, and scalability of current detectors and inform directions for more effective and practical project-scale vulnerability detection.",
+      "venue": "IEEE Transactions on Software Engineering",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/tse.2026.3742453",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0569,
+      "titleHits": [
+        "llm",
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412164313",
+      "title": "Towards Evaluation Guidelines for Empirical Studies Involving LLMs",
+      "authors": [
+        "Stefan Wagner",
+        "Marvin Muñoz Barón",
+        "Davide Falessi",
+        "Sebastian Baltes"
+      ],
+      "abstract": "In the short period since the release of ChatGPT, large language models (LLMs) have changed the software engineering research landscape. While there are numerous opportunities to use LLMs for supporting research or software engineering tasks, solid science needs rigorous empirical evaluations. However, so far, there are no specific guidelines for conducting and assessing studies involving LLMs in software engineering research. Our focus is on empirical studies that either use LLMs as part of the research process or studies that evaluate existing or new tools that are based on LLMs. This paper contributes the first set of holistic guidelines for such studies. Our goal is to start a discussion in the software engineering research community to reach a common understanding of our standards for high-quality empirical studies involving LLMs.",
+      "venue": "Computer science Empirical research",
+      "publishedAt": "2025-05-03",
+      "url": "https://doi.org/10.1109/wsese66602.2025.00011",
+      "pdfUrl": "",
+      "citations": 18,
+      "score": 0.0468,
+      "titleHits": [
+        "empirical"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417172226",
+      "title": "An empirical study on the capability of LLMs in decomposing bug reports",
+      "authors": [
+        "Zhiyuan Chen",
+        "Vanessa Nava-Camal",
+        "Ahmad D. Suleiman",
+        "Yiming Tang",
+        "Daqing Hou",
+        "Weiyi Shang"
+      ],
+      "abstract": "Bug reports are essential to the software development life cycle. They help developers track and resolve issues, but are often difficult to process due to their complexity, which can delay resolution and affect software quality. This study investigates whether large language models (LLMs) can assist developers in automatically decomposing complex bug reports into smaller, self-contained units, making them easier to understand and address. We first conducted an empirical study using 127 resolved privacy-related bug reports collected from Apache Jira. We evaluated ChatGPT-4o and DeepSeek-V1 using zero-shot and few-shot prompting. Under zero-shot prompting, the models correctly decomposed only 10 and 11 reports, respectively. Few-shot prompting increased their true decomposition rates by 140% (10 vs. 24) and 163.64% (11 vs. 29), respectively, although the overall accuracy remained limited. To examine whether the findings generalize beyond privacy-related reports and to expand the dataset size, we further analyzed 127 security-related bug reports using GPT-5.5 and DeepSeek-V4-Pro. We compared zero-shot, few-shot, chain-of-thought, and persona prompting. Few-shot prompting achieved the best performance for both models, correctly decomposing 89 reports with GPT-5.5 and 51 reports with DeepSeek-V4-Pro. Across the experiments, we identify a concrete failure taxonomy for LLM-based bug report decomposition, including over-decomposition, over-analysis, incorrect interpretation of solutions, lacking key information, and empty output. Over-decomposition is the most common failure mode, suggesting that LLMs often struggle to distinguish independent bug units from supporting information such as logs, code snippets, background context, and proposed fixes. Overall, LLMs show potential for automated bug report decomposition, but their reliability, prompt sensitivity, and adherence to decomposition instructions still require improvement.",
+      "venue": "Science of Computer Programming",
+      "publishedAt": "2026-08-22",
+      "url": "https://doi.org/10.1016/j.scico.2026.103556",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S016764232600122X/pdf",
+      "citations": 0,
+      "score": 0.0427,
+      "titleHits": [
+        "empirical",
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7136043004",
+      "title": "A Geometric Taxonomy of Hallucinations in LLMs",
+      "authors": [
+        "Javier Marin"
+      ],
+      "abstract": "The term “hallucination” converge different failure modes with specific geometric signatures in embedding space. We propose a taxonomy identifying three types: unfaithfulness (Type I: ignoring provided context), confabulation (Type II: inventing semantically foreign content), and factual error (Type III: wrong details within correct conceptual frames). We introduce two detection methods grounded in this taxonomy: the Semantic Grounding Index (SGI) for Type I, which measures whether a response moves toward provided context on the unit hypersphere, and the Directional Grounding Index (\\(\\Gamma\\)) for Type II, which measures displacement geometry in context-free settings. \\(\\Gamma\\) achieves AUROC \\(0.958 \\pm 0.034\\) on human-crafted confabulations with 3.8% cross-domain degradation. External validation on three independently collected human-annotated benchmarks—WikiBio GPT-3 [1], FELM [2], and ExpertQA [3]—yields domain-specific AUROC 0.581–0.695, with \\(\\Gamma\\) outperforming an NLI CrossEncoder baseline by \\(\\Delta = 0.243\\) on expert-domain data where surface entailment operates at chance. On LLM-generated benchmarks, detection is domain-local. We examine the Type III boundary through TruthfulQA [4], where apparent classifier signal (LR AUROC 0.731) is traced to a stylistic annotation confound: false answers are geometrically closer to queries than truthful ones, a pattern incompatible with factual-error detection. This identifies a theoretical constraint from a methodological limitation.",
+      "venue": "Qeios",
+      "publishedAt": "2026-03-15",
+      "url": "https://doi.org/10.32388/qyjyru",
+      "pdfUrl": "https://www.qeios.com/read/QYJYRU/pdf",
+      "citations": 0,
+      "score": 0.0376,
+      "titleHits": [
+        "taxonomy"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221132529",
+      "title": "SoK: Are LLMs Reliable at Source Code Recovery? A Taxonomy and Empirical Evaluation",
+      "authors": [
+        "Varun Kohli",
+        "Lee Bing Cheng",
+        "Nur Hazim Ghazali",
+        "Yuze Gao",
+        "Daryl Poon",
+        "Dinil Mon Divakaran"
+      ],
+      "abstract": "Effective source recovery is critical to security applications such as malware analysis, vulnerability assessment, and legacy maintenance. Large Language Models (LLMs) are reshaping this field, shifting the paradigm away from rule-based heuristics to probabilistic and high fidelity semantic recovery of source code from assembly or classical decompiler-derived pseudo-C. However, despite rapid progress, the field suffers from fragmentation across numerous approaches as well as their non-unified evaluations, limiting objective comparisons. Further, existing works have limited coverage of embedded, IoT architectures and source languages beyond C/C++. In this work, we present the first Systematization of Knowledge (SoK) focused specifically on LLM-assisted binary-to-source recovery. We provide a granular design-centric taxonomy of LLM-assisted source recovery methods and systematic evaluations using seven key metrics along six evaluation dimensions. We evaluate state-of-the-art methods on 45,000 test samples derived from four standard and five embedded architectures, five optimization levels, and symbol stripping. We ablate the impact of design choices on recovery performance, including input representation, contextual enrichment, model scale, iteration and review roles using controlled in-house recovery pipelines and three off-the-shelf models. Finally, we test same-language and cross-language recovery capability covering four mature and two legacy languages. Our systematization and comprehensive evaluations provide key insights that guide future directions in this field.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-08",
+      "url": "https://doi.org/10.48550/arxiv.2610.11556",
+      "pdfUrl": "https://arxiv.org/pdf/2610.11556",
+      "citations": 0,
+      "score": 0.0323,
+      "titleHits": [
+        "taxonomy",
+        "empirical"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401720547",
+      "title": "Using LLMs in Software Requirements Specifications: An Empirical Evaluation",
+      "authors": [
+        "Madhava Krishna",
+        "Bhagesh Gaur",
+        "Arsh Verma",
+        "Pankaj Jalote"
+      ],
+      "abstract": "The creation of a Software Requirements Specification (SRS) document is important for any software development project. Given the recent prowess of Large Language Models (LLMs) in answering natural language queries and generating sophisticated textual outputs, our study explores their capability to produce accurate, coherent, and structured drafts of these documents to accelerate the software development lifecycle. We assess the performance of GPT-4 and CodeLlama in drafting an SRS for a university club management system and compare it against human benchmarks using eight distinct criteria. Our results suggest that LLMs can match the output quality of an entry-level software engineer to generate an SRS, delivering complete and consistent drafts. We also evaluate the capabilities of LLMs to identify and rectify problems in a given requirements document. Our experiments indicate that GPT-4 is capable of identifying issues and giving constructive feedback for rectifying them, while CodeLlama's results for validation were not as encouraging. We repeated the generation exercise for four distinct use cases to study the time saved by employing LLMs for SRS generation. The experiment demonstrates that LLMs may facilitate a significant reduction in development time for entry-level software engineers. Hence, we conclude that the LLMs can be gainfully used by software engineers to increase productivity by saving time and effort in generating, validating and rectifying software requirements.",
+      "venue": "IEEE International Requirements Engineering Conference (RE)",
+      "publishedAt": "2024-06-24",
+      "url": "https://doi.org/10.1109/re59067.2024.00056",
+      "pdfUrl": "",
+      "citations": 80,
+      "score": 0.029,
+      "titleHits": [
+        "empirical"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406460001",
+      "title": "Code LLMs: A Taxonomy-based Survey",
+      "authors": [
+        "Nishat Raihan",
+        "Christian D. Newman",
+        "Marcos Zampieri"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across various NLP tasks and have recently expanded their impact to coding tasks, bridging the gap between natural languages (NL) and programming languages (PL). This taxonomy-based survey provides a comprehensive analysis of LLMs in the NL-PL domain, investigating how these models are utilized in coding tasks and examining their methodologies, architectures, and training processes. We propose a taxonomy-based framework that categorizes relevant concepts, providing a unified classification system to facilitate a deeper understanding of this rapidly evolving field. This survey offers insights into the current state and future directions of LLMs in coding tasks, including their applications and limitations.",
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "publishedAt": "2024-12-15",
+      "url": "https://doi.org/10.1109/bigdata62323.2024.10826108",
+      "pdfUrl": "",
+      "citations": 8,
+      "score": 0.0,
+      "titleHits": [
+        "taxonomy"
+      ]
+    }
+  ]
+}

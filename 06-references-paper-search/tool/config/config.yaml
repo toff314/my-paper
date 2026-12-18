@@ -1,0 +1,73 @@
+# papers 全局配置
+
+# 联系邮箱：合规要求，User-Agent 中必须携带（请替换为真实邮箱）
+contact_email: papers@example.com
+
+http:
+  timeout_seconds: 30
+  # arXiv 官方建议请求间隔 >= 3 秒
+  interval_seconds: 3
+
+arxiv:
+  endpoint: https://export.arxiv.org/api/query
+  max_results_per_category: 50
+  categories:
+    - cs.CR
+    - cs.AI
+    - cs.LG
+    - cs.CL
+    - cs.DC
+    - cs.NI
+    - cs.SE
+    - cs.DB
+    - cs.AR
+
+eprint:
+  rss_url: https://eprint.iacr.org/rss/rss.xml
+
+hf:
+  daily_url: https://huggingface.co/api/daily_papers
+  limit: 50
+
+search:
+  # 检索模式（python -m src search）：论文查重与选题调研，不写日报、不入库
+  arxiv:
+    max_results: 25
+    # 短语检索无命中时，降级为分词 AND 检索（避免长 query 直接 0 结果）
+    fallback_split: true
+  openalex:
+    endpoint: https://api.openalex.org/works
+    per_page: 25
+    # 留空时复用 contact_email；OpenAlex polite pool 要求带联系方式
+    mailto: ""
+
+weather:
+  # 日报「今日天气」分档阈值（质量好=暴雨，无新论文=天晴）
+  storm: { highlights: 10, total: 50 }
+  rain: { total: 20 }
+  drizzle: { total: 5 }
+  overcast: { total: 1 }
+
+signal:
+  # 重点论文阈值：signalScore >= 70 进入 output/papers/<slug>/
+  threshold: 70
+  # 来源权重（调研报告 §3.2：eprint 密码学权威源 > arxiv > hf 精选榜）
+  source_weights:
+    eprint: 1.0
+    arxiv: 0.8
+    hf: 0.6
+  # 分数合成：source_weight * (base + code_bonus + upvotes 热度分)，满分 100
+  # eprint 有代码可达 70+，arXiv 约 56，HF 靠点赞补，权重差即来源权威度差
+  base: 50
+  code_bonus: 20
+  upvotes_full: 30
+  upvotes_cap: 50
+
+paths:
+  cache_dir: cache
+  db_file: cache/papers.db
+  output_dir: output
+  daily_dir: output/daily
+  papers_dir: output/papers
+  search_dir: output/search
+  logs_dir: logs

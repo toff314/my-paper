@@ -1,0 +1,57 @@
+URL: https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html
+
+Flow logs basics - Amazon Virtual Private Cloud
+View a markdown version of this page
+Flow logs basics - Amazon Virtual Private Cloud
+Documentation Amazon VPC User Guide
+Flow logs basics
+You can create a flow log for a VPC, a subnet, or a network interface. If you create a
+flow log for a subnet or VPC, each network interface in that subnet or VPC is monitored.
+Flow log data for a monitored network interface is recorded as flow log
+records , which are log events consisting of fields that describe the
+traffic flow. For more information, see Flow log records .
+To create a flow log, you specify:
+The resource for which to create the flow log
+The type of traffic to capture (accepted traffic, rejected traffic, or all
+traffic)
+The destinations to which you want to publish the flow log data
+In the following example, you create a flow log that captures
+accepted traffic for the network interface for one of the EC2 instances in a private subnet and publishes the flow log
+records to an Amazon S3 bucket.
+In the following example, a flow log captures all traffic for
+a subnet and publishes the flow log records to Amazon CloudWatch Logs. The flow log captures traffic for all network interfaces in the subnet.
+After you create a flow log, it can take several minutes to begin collecting and
+publishing data to the chosen destinations. Flow logs do not capture real-time log
+streams for your network interfaces. For more information, see 2. Create a flow log .
+If you launch an instance into your subnet after creating a flow log for your
+subnet or VPC, we create a log stream (for CloudWatch Logs) or log file object (for Amazon S3)
+for the new network interface. The log stream or file object is created as soon as
+network traffic occurs on the interface.
+You can create flow logs for network interfaces that are created by other AWS
+services, such as:
+Elastic Load Balancing
+Amazon RDS
+Amazon ElastiCache
+Amazon Redshift
+Amazon WorkSpaces
+NAT gateways
+Transit gateways
+Regardless of the type of network interface, you must use the Amazon EC2 console or the
+Amazon EC2 API to create a flow log for a network interface.
+You can apply tags to your flow logs. Each tag consists of a key and an optional value,
+both of which you define. Tags can help you organize your flow logs, for example by
+purpose or owner.
+If you no longer require a flow log, you can delete it. Deleting a flow log disables
+the flow log service for the resource, so that no new flow log records are created or
+published. Deleting a flow log does not delete any existing flow log data. After you
+delete a flow log, you can delete the flow log data directly from the destination when
+you are finished with it. For more information, see 4. Delete a flow log .
+Document Conventions
+VPC Flow Logs
+Flow log records
+Did this page help you? - Yes
+Thanks for letting us know we're doing a good job!
+If you've got a moment, please tell us what we did right so we can do more of it.
+Did this page help you? - No
+Thanks for letting us know this page needs work. We're sorry we let you down.
+If you've got a moment, please tell us how we can make the documentation better.

@@ -1,0 +1,1213 @@
+URL: https://support.huaweicloud.com/api-dew/DeleteKey.html
+
+计划删除密钥 - DeleteKey_密钥生命周期管理_管理加密密钥_API_API参考_密码安全中心 DEW-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+密码安全中心 DEW
+密码安全中心 DEW
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+产品介绍
+图解密码安全中心DEW
+什么是密码安全中心
+密钥管理
+产品功能
+产品优势
+使用场景
+凭据管理
+产品功能
+产品优势
+使用场景
+密钥对管理
+产品功能
+产品优势
+使用场景
+专属加密
+图解专属加密
+产品功能
+产品优势
+使用场景
+版本说明
+云平台密码系统服务
+产品功能
+产品优势
+使用场景
+个人数据保护机制
+安全
+资产识别与管理
+身份认证与访问控制
+数据保护技术
+审计与日志
+服务韧性
+认证证书
+权限管理
+与其他云服务的关系
+约束与限制
+基本概念
+计费说明
+计费概述
+计费模式
+计费模式概述
+包年/包月
+按需计费
+计费项
+计费样例
+续费
+续费概述
+手动续费
+自动续费
+费用账单
+欠费说明
+停止计费
+成本管理
+计费FAQ
+密码安全中心如何收费和计费？
+如何为密码安全中心续费？
+如何退订密码安全中心？
+密钥被禁用后是否还计费？
+计划删除的凭据是否还计费？
+计划删除的密钥是否还计费？
+开通密钥轮转如何收费？
+RDS服务加密如何计费？
+副本密钥如何收费？
+快速入门
+创建密钥进行云服务加密
+创建凭据进行数据存储轮转
+绑定密钥对并使用私钥登录弹性云服务器
+使用密钥进行OBS服务端加密
+入门实践
+用户指南
+密钥管理标准版
+购买密钥管理标准版
+密钥空间概述
+创建密钥空间
+接入点管理
+密钥策略
+密钥管理
+密钥管理概述
+创建密钥
+创建自定义密钥
+导入外部密钥
+使用密钥
+如何使用KMS加密
+使用自定义密钥在线加解密小数据
+管理密钥
+查看密钥详细信息
+为自定义密钥创建别名
+为自定义密钥添加标签
+为自定义密钥创建副本密钥
+为自定义密钥创建授权
+将自定义密钥迁入企业项目
+查看密钥计费请求次数
+开启密钥轮换
+创建专属密钥库
+凭据管理
+凭据管理概述
+创建凭据
+管理凭据版本
+管理凭据
+轮转凭据
+为凭据添加标签
+为凭据关联事件
+密钥对管理
+密钥对概述
+创建密钥对
+使用密钥对
+为弹性云服务器绑定密钥对
+使用私钥登录Linux ECS
+使用私钥获取Windows ECS的登录密码
+管理密钥对
+将私有密钥对升级为账号密钥对
+管理公钥和私钥
+专属加密
+专属加密概述
+购买专属加密实例
+购买标准版
+购买铂金版
+激活并使用专属加密实例
+激活专属加密实例
+使用专属加密实例
+管理专属加密实例
+查看专属加密实例
+退订专属加密实例
+为专属加密实例添加标签
+添加专属加密实例到专属加密集群
+云平台密码系统服务
+购买密码服务集群
+使用密码服务集群
+查看总览
+标签与配额
+标签管理
+标签概述
+创建标签策略
+创建标签
+通过标签搜索自定义密钥
+修改标签值
+删除标签
+调整配额
+监控与审计
+使用CES监控DEW
+DEW服务支持的指标说明
+DEW服务支持的事件说明
+创建指标和事件监控告警规则
+查看指标和事件监控数据
+使用CTS审计DEW
+支持云审计的操作列表
+在CTS事件列表查看云审计事件
+使用Config审计DEW
+权限管理
+通过IAM授予使用DEW的权限
+通过IAM角色或策略授予使用DEW的权限
+通过IAM身份策略授予使用DEW的权限
+敏感操作保护
+通过RAM共享DEW资源
+共享概述
+共享KMS
+共享CSMS
+使用共享VPC激活专属加密实例
+更新共享
+退出共享
+最佳实践
+密钥管理
+如何使用KMS加密保护线下数据
+对称加解密
+敏感信息加解密（小量数据加解密）
+信封加解密（大量数据加解密）
+非对称加解密
+方案概述
+RSA非对称数据加解密
+云服务使用KMS加解密数据
+概述
+ECS服务端加密
+EVS服务端加密
+IMS服务端加密
+OBS服务端加密
+SFS服务端加密
+RDS数据库加密
+DDS数据库加密
+DWS数据库加密
+使用加密SDK进行加解密
+使用数据密钥进行本地文件加解密
+使用密钥胶囊进行加解密
+跨Region容灾加解密
+如何使用KMS对文件进行完整性保护
+使用KMS进行Secret落盘加密
+使用ECS实例委托安全访问KMS
+凭据管理
+如何使用凭据管理服务替换硬编码的数据库账号密码
+如何使用凭据管理服务解决AK&SK泄露问题
+如何使用凭据管理服务自动轮转安全密码
+如何轮换凭据
+概述
+单用户凭据轮换策略
+双用户凭据轮换策略
+通过函数工作流轮转IAM凭证
+云服务使用凭据管理服务
+CCE服务端使用凭据管理服务
+通过凭据管理服务免AK/SK硬编码访问OBS服务
+Flink Opensource SQL使用DEW管理访问凭据
+在CCE集群中使用容器组身份获取IAM凭证
+通用
+使用指数退避方法对DEW服务请求错误进行重试
+API参考
+使用前必读
+如何调用API
+构造请求
+认证鉴权
+返回结果
+API概览
+API
+管理加密密钥
+密钥生命周期管理
+创建密钥 - CreateKey
+启用密钥 - EnableKey
+禁用密钥 - DisableKey
+计划删除密钥 - DeleteKey
+取消计划删除密钥 - CancelKeyDeletion
+修改密钥别名 - UpdateKeyAlias
+修改密钥描述 - UpdateKeyDescription
+数据密钥管理
+创建随机数 - CreateRandom
+创建数据密钥 - CreateDatakey
+创建不含明文数据密钥 - CreateDatakeyWithoutPlaintext
+创建RSA数据密钥对 - CreateRsaDatakeyPair
+创建EC数据密钥对 - CreateEcDatakeyPair
+加密数据密钥 - EncryptDatakey
+解密数据密钥 - DecryptDatakey
+创建PIN码 - CreatePin
+导入密钥管理
+按需轮转密钥 - RotateOnDemand
+获取密钥导入参数 - CreateParametersForImport
+导入密钥材料 - ImportKeyMaterial
+删除密钥材料 - DeleteImportedKeyMaterial
+密钥授权管理
+创建授权 - CreateGrant
+撤销授权 - CancelGrant
+退役授权 - CancelSelfGrant
+查询授权列表 - ListGrants
+查询可退役授权列表 - ListRetirableGrants
+小数据加解密
+加密数据 - EncryptData
+解密数据 - DecryptData
+重加密 - ReEncrypt
+签名验签
+签名数据 - Sign
+验证签名 - ValidateSignature
+密钥派生
+派生共享密钥 - DeriveSharedSecret
+密钥轮换管理
+开启密钥轮换 - EnableKeyRotation
+关闭密钥轮换 - DisableKeyRotation
+修改密钥轮换周期 - UpdateKeyRotationInterval
+查询密钥轮换状态 - ShowKeyRotationStatus
+密钥标签管理
+查询密钥实例 - ListKmsByTags
+查询密钥标签 - ShowKmsTags
+添加密钥标签 - CreateKmsTag
+查询项目标签 - ListKmsTags
+批量添加删除密钥标签 - BatchCreateKmsTags
+删除密钥标签 - DeleteTag
+密钥查询
+查询密钥列表 - ListKeys
+查询密钥信息 - ListKeyDetail
+查询公钥信息 - ShowPublicKey
+查询实例数 - ShowUserInstances
+查询配额 - ShowUserQuotas
+查询密钥API版本信息
+查询版本信息列表 - ShowVersions
+查询指定版本信息 - ShowVersion
+专属密钥库管理
+创建专属密钥库 - CreateKeyStore
+查询专属密钥库列表 - ListKeyStores
+获取专属密钥库 - ShowKeyStore
+删除专属密钥库 - DeleteKeyStore
+启用专属密钥库 - EnableKeyStore
+禁用专属密钥库 - DisableKeyStore
+多区域密钥
+修改密钥所属的主区域 - UpdatePrimaryRegion
+复制密钥到指定区域 - ReplicateKey
+查询跨区域密钥所支持的区域 - ListSupportRegions
+消息验证码
+生成消息验证码 - GenerateMac
+校验消息验证码 - VerifyMac
+别名管理
+关联密钥别名 - AssociateAlias
+查询密钥关联的别名 - ListAliases
+创建密钥别名 - CreateAlias
+删除密钥别名 - DeleteAlias
+密钥空间
+创建接入点 - CreateAccessPoint
+查询接入点列表 - ListAccessPoint
+启用接入点 - EnableAccessPoint
+禁用接入点 - DisableAccessPoint
+删除接入点 - DeleteAccessPoint
+创建密钥策略 - CreateKeyPolicy
+查询密钥策略列表 - ListKeyPolicy
+查询密钥策略 - ShowKeyPolicy
+删除密钥策略 - DeleteKeyPolicy
+更新密钥策略 - UpdateKeyPolicy
+创建密钥胶囊 - CreateDatakeyCapsule
+解密密钥胶囊 - DecryptDatakeyCapsule
+管理SSH密钥对
+密钥对管理
+创建和导入SSH密钥对 - CreateKeypair
+清除私钥 - ClearPrivateKey
+查询SSH密钥对列表 - ListKeypairs
+查询SSH密钥对详细信息 - ListKeypairDetail
+删除SSH密钥对 - DeleteKeypair
+更新SSH密钥对描述 - UpdateKeypairDescription
+导入私钥 - ImportPrivateKey
+导出私钥 - ExportPrivateKey
+批量导入SSH密钥对 - BatchImportKeypair
+批量导出密钥对私钥 - BatchExportPrivateKey
+密钥对任务管理
+绑定SSH密钥对 - AssociateKeypair
+解绑SSH密钥对 - DisassociateKeypair
+批量绑定SSH密钥对 - BatchAssociateKeypair
+查询任务信息 - ListKeypairTask
+查询正在处理的任务信息 - ListRunningTask
+查询失败的任务信息 - ListFailedTask
+删除所有失败的任务 - DeleteAllFailedTask
+删除失败的任务 - DeleteFailedTask
+密钥对标签管理
+查询密钥对实例 - ListResourceInstancesFilter
+查询密钥对实例数量 - ListResourceInstancesCount
+批量添加密钥对标签 - BatchCreateTags
+批量删除密钥对标签 - BatchDeleteTags
+添加密钥对标签 - CreateKeypairTag
+查询密钥对标签 - ListKeypairTags
+查询项目标签 - ListProjectKeypairTags
+删除密钥对标签 - DeleteKeypairTag
+凭据管理服务
+生命周期管理
+创建凭据 - CreateSecret
+更新凭据 - UpdateSecret
+查询凭据列表 - ListSecrets
+查询凭据 - ShowSecret
+立即删除凭据 - DeleteSecret
+创建凭据的定时删除任务 - DeleteSecretForSchedule
+批量删除凭据 - BatchDeleteSecrets
+恢复凭据对象 - UploadSecretBlob
+下载凭据备份 - DownloadSecretBlob
+取消凭据的定时删除任务 - RestoreSecret
+轮转凭据 - RotateSecret
+凭据版本管理
+创建凭据版本 - CreateSecretVersion
+查询凭据的版本列表 - ListSecretVersions
+查询凭据的版本与凭据值 - ShowSecretVersion
+更新凭据版本信息 - UpdateVersion
+批量查询明文凭据值 - BatchShowSecretVersion
+凭据版本状态管理
+创建凭据的版本状态 - CreateSecretStage
+更新凭据的版本状态 - UpdateSecretStage
+查询凭据的版本状态 - ShowSecretStage
+删除凭据的版本状态 - DeleteSecretStage
+凭据标签管理
+查询凭据实例 - ListResourceInstances
+批量添加或删除凭据标签 - BatchCreateOrDeleteTags
+查询凭据标签 - ListSecretTags
+添加凭据标签 - CreateSecretTag
+删除凭据标签 - DeleteSecretTag
+查询项目标签 - ListProjectSecretsTags
+事件管理
+创建事件 - CreateSecretEvent
+查询事件 - ShowSecretEvent
+查询事件列表 - ListSecretEvents
+更新事件 - UpdateSecretEvent
+立即删除事件 - DeleteSecretEvent
+查询已触发的事件通知记录 - ListNotificationRecords
+凭据轮转管理
+查询任务列表 - ListSecretTask
+创建服务委托 - CreateAgency
+查看是否有服务委托 - ShowAgency
+获取凭据轮转函数模板 - ShowSecretFunctionTemplates
+凭据检测管理
+检测传入凭据的凭据强度 - CheckSecrets
+凭据密码管理
+生成随机密码 - GenerateRandomPassword
+凭据多区域管理
+复制凭据副本到指定区域 - CreateSecretReplica
+查询多区域凭据支持的区域 - ListSupportRegions
+删除指定区域的凭据副本 - DeleteSecretReplica
+云平台密码系统服务
+鉴权相关
+AK/SK 换取Cpcs token - SwitchCpcsToken
+镜像管理
+查询密码服务的镜像 - ListCcspTenantImages
+资源监控
+查询租户的资源分布信息 - ShowResourceInfo
+密码资源指标监控 - ShowVmMonitor
+获取证书详情 - ShowResourceDetailCertificate
+获取AK详情 - ShowResourceDetailAccessKey
+获取应用状态监控 - ShowStatusApp
+获取服务监控信息 - ShowStatusService
+获取集群监控信息 - ShowStatusCluster
+获取实例监控信息 - ShowStatusInstance
+获取密钥分布统计信息 - ShowStatisticSecretKey
+获取证书分布统计信息 - ShowStatisticCertificate
+获取接口调用统计信息 - ShowStatisticInterface
+获取资源总量统计信息 - ShowStatisticResource
+访问密钥管理
+启用应用的访问密钥 - BatchEnableAccessKeys
+停用应用的访问密钥 - BatchDisableAccessKeys
+创建访问密钥 - CreateAppAccessKey
+查询应用的访问密钥列表 - ShowAppAccessKeyList
+下载访问密钥 - ShowAccessKey
+删除应用的访问密钥 - DeleteAccessKey
+应用集群关联
+查询密码服务集群与应用的绑定关系列表 - ShowAssociationList
+创建密码服务集群与应用绑定关系 - AssociateApps
+解除密码服务集群与应用绑定关系 - DisassociateApps
+应用管理
+删除应用 - DeleteApp
+查询应用列表 - ShowAppList
+创建应用 - CreateApp
+集群认证
+密码服务集群授予应用访问密钥的访问权限 - AuthorizeAccessKeys
+密码服务集群解除对访问密钥的授权 - CancelAuthorizeAccessKeys
+查询密码服务集群已授权的访问密钥列表 - ShowClusterAccessKeyList
+集群管理
+查询密码服务集群列表 - ShowCcspClusterList
+查询密码服务集群详情 - ShowCcspCluster
+删除密码服务集群 - DeleteCcspCluster
+查询可创建密码服务集群的可用区列表 - ShowAvailableAz
+创建密码服务集群 - CreateCluster
+查询平台审计日志 - ShowAuditLog
+集群实例管理
+查询密码服务实例列表 - ShowCcspInstanceInfo
+启用密码服务实例的业务功能 - EnableCcspInstance
+停用密码服务实例的业务功能 - DisableCcspInstance
+集群跳转
+获取密码服务管理界面URL - ShowClusterUri
+集群端口管理
+创建集群模式端口 - AddClusterPort
+查询集群模式端口列表 - ListClusterPort
+检测集群模式端口是否正常 - CheckClusterPort
+删除集群模式端口 - DeleteClusterPort
+历史API
+管理SSH密钥对(V2.1)
+查询SSH密钥对列表(V2.1)
+查询SSH密钥对详情(V2.1)
+创建及导入SSH密钥对(V2.1)
+删除SSH密钥对(V2.1)
+修改密钥对描述信息(V2.1)
+管理SSH密钥对(V2)
+查询SSH密钥对列表(V2)
+查询SSH密钥对详情(V2)
+创建及导入SSH密钥对(V2)
+删除SSH密钥对(V2)
+复制SSH密钥对(V2)
+应用示例
+示例1：加解密小量数据
+示例2：加解密大量数据
+示例3：查询密钥相关信息
+权限和授权项
+权限及授权项说明
+策略授权参考
+身份策略授权参考
+身份策略授权参考
+身份策略授权参考（KPS）
+身份策略授权参考（CSMS）
+身份策略授权参考（DHSM）
+身份策略授权参考（CPCS）
+附录
+状态码
+错误码
+错误码
+获取项目ID
+SDK参考
+SDK概述
+CLI参考
+如何使用CLI
+CLI命令参考
+管理加密密钥
+CLI命令参考
+管理SSH密钥对
+CLI命令参考
+凭据管理服务
+CLI命令参考
+云平台密码系统服务
+CLI命令参考
+场景代码示例
+密钥管理
+密钥对管理
+常见问题
+产品咨询
+DEW采用的是什么加解密算法？
+DEW服务资源分配的机制是什么？
+什么是区域和可用区？
+密码安全中心是否可跨账号使用？
+密码安全中心支持通过哪些方式进行使用？
+为什么配置了密码安全中心的权限没有立即生效？
+密钥管理
+KMS为哪些云服务提供了默认密钥？
+自定义密钥与默认密钥有什么区别？
+如何使用数据加密密钥？
+为什么不能立即删除用户主密钥？
+哪些云服务使用KMS加密数据？
+华为云服务如何使用KMS加密数据？
+信封加密方式有什么优势？
+在KMS中创建的自定义密钥的个数是否有限制？
+是否可以从KMS中导出用户主密钥？
+如果自定义密钥被彻底删除，用户数据是否还可以解密？
+是否可以更新KMS管理的密钥？
+在什么场景下推荐使用导入的密钥？
+密钥材料被意外删除时如何处理？
+默认密钥如何生成？
+没有权限操作KMS，该如何处理？
+如何修补OpenSSL以使用-id-aes256-wrap-pad包装非对称密钥？
+如何修补GmSSL以使用-sms4-wrap-pad包装非对称密钥？
+KMS支持的密钥算法类型
+请求KMS异常，错误码401，应该如何处理？
+进行SM2签名时，如何计算SM3摘要?
+调用encrypt-data接口，返回的密文和明文有什么关系？
+KMS如何保护创建的密钥？
+如何使用非对称密钥对公钥对签名结果进行验签？
+外部导入的密钥支持轮转吗？
+密钥管理服务支持离线加解密数据吗？
+为什么SM2算法签名结果不是64字节？
+如何将原始EC私钥转换成PKCS8格式的私钥对象？
+如何将原始SM2私钥转换成PKCS8格式的私钥对象？
+密钥管理服务如何使用SM2进行离线加密数据？
+如何使用union-sdk增强代码的灵活度和兼容性？
+KMS生成的数据密钥的最大长度是多少？
+凭据管理
+TaurusDB凭据是新增的轮转凭据类型吗？
+为什么凭据版本状态不能删除？
+RDS凭据设置轮转周期为什么与实际轮转周期不一致？
+轮转TaurusDB凭据时，失败记录提示“The API does not exist or has not been published in the environment”如何处理？
+为什么不推荐通过事件网格（EG）配置凭据相关的消息通知？
+密钥对管理
+密钥对的配额是多少？
+导入通过PuTTYgen工具创建的密钥对失败如何处理？
+使用IE9浏览器无法导入密钥对如何处理？
+绑定密钥对失败如何处理？
+替换密钥对失败如何处理？
+重置密钥对失败如何处理？
+解绑密钥对失败如何处理？
+替换密钥对后，服务器需要重启吗？
+关闭弹性云服务器的密码登录方式后如何重新开启？
+解绑密钥对后用户无法登录ECS时如何处理？
+私钥不慎遗失怎么办？
+如何转换私钥文件格式？
+密钥对在创建主机成功之后可以更改吗？
+密钥对是否支持多用户共享？
+如何获取密钥对的私钥或公钥文件？
+账号密钥首次创建、首次升级时系统报错如何处理？
+私有密钥对升级账号密钥对后，会占用账号密钥对配额吗？
+用户联邦身份登录时，私有密钥对升级账号密钥对之后，为什么私有密钥对会不可见？
+专属加密
+如何获取身份识别卡（Ukey）？
+加密机是否支持明文通信？
+专属加密如何保障密钥生成的安全性？
+机房管理员是否有超级管理权限，在机房插入特权Ukey窃取信息？
+专属加密采用的是什么云加密机？
+专属加密是否支持切换密码机？
+专属加密的设备是哪个厂商的？
+专属加密支持哪些接口？
+如何开通公网访问专属加密实例？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+功能介绍
+调用方法
+授权信息
+URI
+请求参数
+响应参数
+请求示例
+响应示例
+SDK代码示例
+状态码
+错误码
+展开导读
+0/0
+文档首页 / 密码安全中心 DEW / API参考 / API / 管理加密密钥 / 密钥生命周期管理 / 计划删除密钥 - DeleteKey
+链接复制成功！
+计划删除密钥 - DeleteKey
+更新时间： 2026-09-24 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+功能介绍
+功能介绍：计划多少天后删除密钥，可设置7天～1096天内删除密钥。
+调用方法
+请参见 如何调用API 。
+授权信息
+账号具备所有API的调用权限，如果使用账号下的IAM用户调用当前API，该IAM用户需具备调用API所需的权限。
+如果使用角色与策略授权，具体权限要求请参见 权限和授权项 。
+如果使用身份策略授权，需具备如下身份策略权限。
+授权项
+访问级别
+资源类型（*为必须）
+条件键
+别名
+依赖的授权项
+kms:cmk:scheduleKeyDeletion
+Write
+KeyId *
+kms:KeyOrigin
+kms:KeySpec
+kms:KeyUsage
+kms:MultiRegionKeyType
+g:EnterpriseProjectId
+g:ResourceTag/<tag-key>
+kms:cmk:update
+-
+-
+kms:ScheduleKeyDeletionPendingWindowInDays
+URI
+POST /v1.0/{project_id}/kms/schedule-key-deletion
+表1 路径参数
+参数
+是否必选
+参数类型
+描述
+project_id
+是
+String
+参数解释：
+项目ID，用于唯一标识用户项目。可参考 获取项目ID 获取，以IAM服务接口返回值为准
+约束限制：
+不涉及
+取值范围：
+字符长度32-32。
+默认取值：
+不涉及
+请求参数
+表2 请求Header参数
+参数
+是否必选
+参数类型
+描述
+X-Auth-Token
+是
+String
+参数解释：
+用户Token。 通过调用IAM服务查询用户Token接口获取（响应消息头中X-Subject-Token的值），以IAM服务查询用户Token接口为准
+约束限制：
+不涉及
+取值范围：
+不涉及
+默认取值：
+不涉及
+表3 请求Body参数
+参数
+是否必选
+参数类型
+描述
+key_id
+是
+String
+参数解释：
+待删除密钥ID，可通过创建密钥或查询密钥列表接口获取
+约束限制：
+不涉及
+取值范围：
+36字节ID
+满足正则匹配“^[0-9a-z]{8}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{12}$”
+默认取值：
+不涉及
+pending_days
+是
+String
+参数解释：
+密钥计划删除的等待天数，单位为天
+约束限制：
+不涉及
+取值范围：
+取值为7~1096的整数字符串
+默认取值：
+不涉及
+sequence
+否
+String
+参数解释：
+请求消息序列号，36字节序列号，例如：919c82d4-8046-4722-9094-35c3c6524cff
+约束限制：
+不涉及
+取值范围：
+不涉及
+默认取值：
+不涉及
+响应参数
+状态码：200
+表4 响应Body参数
+参数
+参数类型
+描述
+key_id
+String
+参数解释：
+密钥ID
+取值范围：
+36字节ID
+满足正则匹配“^[0-9a-z]{8}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{4}-[0-9a-z]{12}$”
+key_state
+String
+参数解释：
+密钥状态
+取值范围：
+2为启用状态
+3为禁用状态
+4为计划删除状态
+5为等待导入状态
+7为冻结状态
+请求示例
+计划删除ID为“0d0466b0-e727-4d9c-b35d-f84bb474a37f”的密钥，延期删除7天。
+{
+"key_id" : "0d0466b0-e727-4d9c-b35d-f84bb474a37f" ,
+"pending_days" : "7"
+}
+响应示例
+状态码：200
+{
+"key_id" : "bb6a3d22-dc93-47ac-b5bd-88df7ad35f1e" ,
+"key_state" : "4"
+}
+SDK代码示例
+SDK代码示例如下。
+Java
+Python
+Go
+更多
+计划删除ID为“0d0466b0-e727-4d9c-b35d-f84bb474a37f”的密钥，延期删除7天。
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+package com.huaweicloud.sdk.test;
+import com.huaweicloud.sdk.core.auth.ICredential;
+import com.huaweicloud.sdk.core.auth.BasicCredentials;
+import com.huaweicloud.sdk.core.exception.ConnectionException;
+import com.huaweicloud.sdk.core.exception.RequestTimeoutException;
+import com.huaweicloud.sdk.core.exception.ServiceResponseException;
+import com.huaweicloud.sdk.kms.v2.region.KmsRegion;
+import com.huaweicloud.sdk.kms.v2.*;
+import com.huaweicloud.sdk.kms.v2.model.*;
+public class DeleteKeySolution {
+public static void main (String[] args) {
+// The AK and SK used for authentication are hard-coded or stored in plaintext, which has great security risks. It is recommended that the AK and SK be stored in ciphertext in configuration files or environment variables and decrypted during use to ensure security.
+// In this example, AK and SK are stored in environment variables for authentication. Before running this example, set environment variables CLOUD_SDK_AK and CLOUD_SDK_SK in the local environment
+String ak = System.getenv( "CLOUD_SDK_AK" );
+String sk = System.getenv( "CLOUD_SDK_SK" );
+String projectId = "{project_id}" ;
+ICredential auth = new BasicCredentials ()
+.withProjectId(projectId)
+.withAk(ak)
+.withSk(sk);
+KmsClient client = KmsClient.newBuilder()
+.withCredential(auth)
+.withRegion(KmsRegion.valueOf( "<YOUR REGION>" ))
+.build();
+DeleteKeyRequest request = new DeleteKeyRequest ();
+ScheduleKeyDeletionRequestBody body = new ScheduleKeyDeletionRequestBody ();
+body.withPendingDays( "7" );
+body.withKeyId( "0d0466b0-e727-4d9c-b35d-f84bb474a37f" );
+request.withBody(body);
+try {
+DeleteKeyResponse response = client.deleteKey(request);
+System.out.println(response.toString());
+} catch (ConnectionException e) {
+e.printStackTrace();
+} catch (RequestTimeoutException e) {
+e.printStackTrace();
+} catch (ServiceResponseException e) {
+e.printStackTrace();
+System.out.println(e.getHttpStatusCode());
+System.out.println(e.getRequestId());
+System.out.println(e.getErrorCode());
+System.out.println(e.getErrorMsg());
+}
+}
+}
+计划删除ID为“0d0466b0-e727-4d9c-b35d-f84bb474a37f”的密钥，延期删除7天。
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+# coding: utf-8
+import os
+from huaweicloudsdkcore.auth.credentials import BasicCredentials
+from huaweicloudsdkkms.v2.region.kms_region import KmsRegion
+from huaweicloudsdkcore.exceptions import exceptions
+from huaweicloudsdkkms.v2 import *
+if __name__ == "__main__" :
+# The AK and SK used for authentication are hard-coded or stored in plaintext, which has great security risks. It is recommended that the AK and SK be stored in ciphertext in configuration files or environment variables and decrypted during use to ensure security.
+# In this example, AK and SK are stored in environment variables for authentication. Before running this example, set environment variables CLOUD_SDK_AK and CLOUD_SDK_SK in the local environment
+ak = os.environ[ "CLOUD_SDK_AK" ]
+sk = os.environ[ "CLOUD_SDK_SK" ]
+projectId = "{project_id}"
+credentials = BasicCredentials(ak, sk, projectId)
+client = KmsClient.new_builder() \
+.with_credentials(credentials) \
+.with_region(KmsRegion.value_of( "<YOUR REGION>" )) \
+.build()
+try :
+request = DeleteKeyRequest()
+request.body = ScheduleKeyDeletionRequestBody(
+pending_days= "7" ,
+key_id= "0d0466b0-e727-4d9c-b35d-f84bb474a37f"
+)
+response = client.delete_key(request)
+print (response)
+except exceptions.ClientRequestException as e:
+print (e.status_code)
+print (e.request_id)
+print (e.error_code)
+print (e.error_msg)
+计划删除ID为“0d0466b0-e727-4d9c-b35d-f84bb474a37f”的密钥，延期删除7天。
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+package main
+import (
+"fmt"
+"github.com/huaweicloud/huaweicloud-sdk-go-v3/core/auth/basic"
+kms "github.com/huaweicloud/huaweicloud-sdk-go-v3/services/kms/v2"
+"github.com/huaweicloud/huaweicloud-sdk-go-v3/services/kms/v2/model"
+region "github.com/huaweicloud/huaweicloud-sdk-go-v3/services/kms/v2/region"
+)
+func main () {
+// The AK and SK used for authentication are hard-coded or stored in plaintext, which has great security risks. It is recommended that the AK and SK be stored in ciphertext in configuration files or environment variables and decrypted during use to ensure security.
+// In this example, AK and SK are stored in environment variables for authentication. Before running this example, set environment variables CLOUD_SDK_AK and CLOUD_SDK_SK in the local environment
+ak := os.Getenv( "CLOUD_SDK_AK" )
+sk := os.Getenv( "CLOUD_SDK_SK" )
+projectId := "{project_id}"
+auth, err := basic.NewCredentialsBuilder().
+WithAk(ak).
+WithSk(sk).
+WithProjectId(projectId).
+SafeBuild()
+if err != nil {
+fmt.Println(err)
+return
+}
+hcClient, err := kms.KmsClientBuilder().
+WithRegion(region.ValueOf( "<YOUR REGION>" )).
+WithCredential(auth).
+SafeBuild()
+if err != nil {
+fmt.Println(err)
+return
+}
+client := kms.NewKmsClient(hcClient)
+request := &model.DeleteKeyRequest{}
+request.Body = &model.ScheduleKeyDeletionRequestBody{
+PendingDays: "7" ,
+KeyId: "0d0466b0-e727-4d9c-b35d-f84bb474a37f" ,
+}
+response, err := client.DeleteKey(request)
+if err == nil {
+fmt.Printf( "%+v\n" , response)
+} else {
+fmt.Println(err)
+}
+}
+更多编程语言的SDK代码示例，请参见 API Explorer 的代码示例页签，可生成自动对应的SDK代码示例。
+状态码
+状态码
+描述
+200
+请求已成功
+错误码
+请参见 错误码 。
+父主题： 密钥生命周期管理
+上一篇：禁用密钥 - DisableKey
+下一篇：取消计划删除密钥 - CancelKeyDeletion
+相关文档
+最新动态
+图解密码安全中心DEW
+什么是密码安全中心
+产品功能
+产品优势
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

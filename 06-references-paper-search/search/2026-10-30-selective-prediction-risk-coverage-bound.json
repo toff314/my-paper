@@ -1,0 +1,452 @@
+{
+  "query": "selective prediction risk coverage bound",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4417452382",
+      "title": "Selective Conformal Risk Control",
+      "authors": [
+        "Yunpeng Xu",
+        "Wenge Guo",
+        "Wei, Zhi"
+      ],
+      "abstract": "Reliable uncertainty quantification is essential for deploying machine learning systems in high-stakes domains. Conformal prediction provides distribution-free coverage guarantees but often produces overly large prediction sets, limiting its practical utility. To address this issue, we propose \\textit{Selective Conformal Risk Control} (SCRC), a unified framework that integrates conformal prediction with selective classification. The framework formulates uncertainty control as a two-stage problem: the first stage selects confident samples for prediction, and the second stage applies conformal risk control on the selected subset to construct calibrated prediction sets. We develop two algorithms under this framework. The first, SCRC-T, preserves exchangeability by computing thresholds jointly over calibration and test samples, offering exact finite-sample guarantees. The second, SCRC-I, is a calibration-only variant that provides PAC-style probabilistic guarantees while being more computational efficient. Experiments on two public datasets show that both methods achieve the target coverage and risk levels, with nearly identical performance, while SCRC-I exhibits slightly more conservative risk control but superior computational practicality. Our results demonstrate that selective conformal risk control offers an effective and efficient path toward compact, reliable uncertainty quantification.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-14",
+      "url": "https://doi.org/10.48550/arxiv.2512.12844",
+      "pdfUrl": "https://arxiv.org/pdf/2512.12844",
+      "citations": 0,
+      "score": 0.2019,
+      "titleHits": [
+        "selective",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7134959935",
+      "title": "Cross-Domain Uncertainty Quantification for Selective Prediction: A Comprehensive Bound Ablation with Transfer-Informed Betting",
+      "authors": [
+        "Abhinaba Basu"
+      ],
+      "abstract": "We present a comprehensive ablation of nine finite-sample bound families for selective prediction with risk control, combining concentration inequalities (Hoeffding, Empirical Bernstein, Clopper-Pearson, Wasserstein DRO, CVaR) with multiple-testing corrections (union bound, Learn Then Test fixed-sequence) and betting-based confidence sequences (WSR). Our main theoretical contribution is Transfer-Informed Betting (TIB), which warm-starts the WSR wealth process using a source domain's risk profile, achieving tighter bounds in data-scarce settings with a formal dominance guarantee. We prove that the TIB wealth process remains a valid supermartingale under all source-target divergences, that TIB dominates standard WSR when domains match, and that no data-independent warm-start can achieve better convergence. The combination of betting-based confidence sequences, LTT monotone testing, and cross-domain transfer is, to our knowledge, a three-way novelty not present in the literature. We evaluate all nine bound families on four benchmarks-MASSIVE (n=1,102), NyayaBench (n=280), CLINC-150 (n=22.5K), and Banking77 (n=13K)-across 18 (alpha, delta) configurations. On MASSIVE at alpha=0.10, LTT eliminates the ln(K) union-bound penalty, achieving 94.0% guaranteed coverage versus 73.8% for Hoeffding-a 27% relative improvement. On NyayaBench, where the small calibration set makes Hoeffding-family bounds infeasible below alpha=0.20, Transfer-Informed Betting achieves 18.5% coverage at alpha=0.10, a 5.4x improvement over LTT + Hoeffding. We additionally compare with split-conformal prediction, showing that conformal methods produce prediction sets (avg. 1.67 classes) whereas selective prediction provides single-prediction risk guarantees. We apply these methods to agentic caching systems, formalizing a progressive trust model where the guarantee determines when cached responses can be served autonomously.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-09",
+      "url": "https://doi.org/10.48550/arxiv.2603.08907",
+      "pdfUrl": "https://arxiv.org/pdf/2603.08907",
+      "citations": 0,
+      "score": 0.1953,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "bound"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7141740085",
+      "title": "Conformal Selective Prediction with General Risk Control",
+      "authors": [
+        "Tian Bai",
+        "Ying Jin"
+      ],
+      "abstract": "In deploying artificial intelligence (AI) models, selective prediction offers the option to abstain from making a prediction when uncertain about model quality. To fulfill its promise, it is crucial to enforce strict and precise error control over cases where the model is trusted. We propose Selective Conformal Risk control with E-values (SCoRE), a new framework for deriving such decisions for any trained model and any user-defined, bounded and continuously-valued risk. SCoRE offers two types of guarantees on the risk among ``positive'' cases in which the system opts to trust the model. Built upon conformal inference and hypothesis testing ideas, SCoRE first constructs a class of (generalized) e-values, which are non-negative random variables whose product with the unknown risk has expectation no greater than one. Such a property is ensured by data exchangeability without requiring any modeling assumptions. Passing these e-values on to hypothesis testing procedures, we yield the binary trust decisions with finite-sample error control. SCoRE avoids the need of uniform concentration, and can be readily extended to settings with distribution shifts. We evaluate the proposed methods with simulations and demonstrate their efficacy through applications to error management in drug discovery, health risk prediction, and large language models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-25",
+      "url": "https://doi.org/10.48550/arxiv.2603.24704",
+      "pdfUrl": "https://arxiv.org/pdf/2603.24704",
+      "citations": 0,
+      "score": 0.1425,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202299142",
+      "title": "Certify or Refuse: A Cross-Model Map for Selective Risk Control with Coverage Floors under Covariate Shift",
+      "authors": [
+        "Jiamiao Liu",
+        "Dewen Qiao",
+        "Yu Zhang",
+        "Xuetao Chen"
+      ],
+      "abstract": "Certified selective predictors attain whatever coverage they attain; operators impose an automation floor: answer at least a $β$-fraction of shifted target traffic with at most an $α$-fraction of answers wrong. Under bounded-ratio covariate shift we prove the Floor Certification Map: once that floor must be certified alongside the selection-conditioned risk $α$, certification acquires a feasibility frontier and a two-resource complexity map, additive up to constants: risk in labeled source, the floor in unlabeled target samples. The rates are local, needing a regular frontier margin, slack below the local-regime threshold, and lattice conditions: pre-registered with a lattice margin for the upper bounds, compatible per-slack for the lower. The displayed split is the operational route; oracle weights also allow a labeled-source floor estimate. Three model-tagged results: a lower bound (Model-B), a matching oracle-weight upper bound (Model-A), and an implementable upper bound (Model-B') valid under a pre-registered exact stratified-shift model with nuisance cost priced explicitly. The match is across these models rather than a single-model minimax theorem, and necessarily so: over the full bounded-ratio class no unknown-weight procedure matches at any sample size (Model-B is inconsistent, witnessed at $α=β=1/2$). The nuisance's necessity is only partially settled. Complexity tracks a localized accepted-region functional, not global effective sample size (ESS), on both sides, though a fixed-ESS separation theorem is left open; both lower-bound axes vanish as $β\\to0$, so the floor creates the map. Empirically, the registered bite family diverges with log-log slope $-2.002$ within its pre-registered band; a 1,024-cell audit records 0 violations where the formal certificates fire; and a single-corpus SQuAD-to-NewsQA feasibility audit returns honest refusal.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-11",
+      "url": "https://doi.org/10.48550/arxiv.2608.10893",
+      "pdfUrl": "https://arxiv.org/pdf/2608.10893",
+      "citations": 0,
+      "score": 0.1357,
+      "titleHits": [
+        "selective",
+        "risk",
+        "coverage"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4281784576",
+      "title": "Selective Prediction via Training Dynamics",
+      "authors": [
+        "Stephan Rabanser",
+        "Anvith Thudi",
+        "Kimia Hamidieh",
+        "Adam Dziedzic",
+        "Bahceci, Israfil",
+        "Sediq, Akram Bin",
+        "Sokun, Hamza",
+        "Papernot, Nicolas"
+      ],
+      "abstract": "Selective Prediction is the task of rejecting inputs a model would predict incorrectly on. This involves a trade-off between input space coverage (how many data points are accepted) and model utility (how good is the performance on accepted data points). Current methods for selective prediction typically impose constraints on either the model architecture or the optimization objective; this inhibits their usage in practice and introduces unknown interactions with pre-existing loss functions. In contrast to prior work, we show that state-of-the-art selective prediction performance can be attained solely from studying the (discretized) training dynamics of a model. We propose a general framework that, given a test input, monitors metrics capturing the instability of predictions from intermediate models (i.e., checkpoints) obtained during training w.r.t. the final model's prediction. In particular, we reject data points exhibiting too much disagreement with the final prediction at late stages in training. The proposed rejection mechanism is domain-agnostic (i.e., it works for both discrete and real-valued prediction) and can be flexibly combined with existing selective prediction approaches as it does not require any train-time modifications. Our experimental evaluation on image classification, regression, and time series problems shows that our method beats past state-of-the-art accuracy/utility trade-offs on typical selective prediction benchmarks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-05-26",
+      "url": "https://doi.org/10.48550/arxiv.2205.13532",
+      "pdfUrl": "https://arxiv.org/pdf/2205.13532",
+      "citations": 2,
+      "score": 0.1339,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399511957",
+      "title": "Confidence-aware Contrastive Learning for Selective Classification",
+      "authors": [
+        "Yuchang Wu",
+        "Shen-Huan Lyu",
+        "Haopu Shang",
+        "Xiangyu Wang",
+        "Chao Qian"
+      ],
+      "abstract": "Selective classification enables models to make predictions only when they are sufficiently confident, aiming to enhance safety and reliability, which is important in high-stakes scenarios. Previous methods mainly use deep neural networks and focus on modifying the architecture of classification layers to enable the model to estimate the confidence of its prediction. This work provides a generalization bound for selective classification, disclosing that optimizing feature layers helps improve the performance of selective classification. Inspired by this theory, we propose to explicitly improve the selective classification model at the feature level for the first time, leading to a novel Confidence-aware Contrastive Learning method for Selective Classification, CCL-SC, which similarizes the features of homogeneous instances and differentiates the features of heterogeneous instances, with the strength controlled by the model's confidence. The experimental results on typical datasets, i.e., CIFAR-10, CIFAR-100, CelebA, and ImageNet, show that CCL-SC achieves significantly lower selective risk than state-of-the-art methods, across almost all coverage degrees. Moreover, it can be combined with existing methods to bring further improvement.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-07",
+      "url": "https://doi.org/10.48550/arxiv.2406.04745",
+      "pdfUrl": "https://arxiv.org/pdf/2406.04745",
+      "citations": 0,
+      "score": 0.1296,
+      "titleHits": [
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138933066",
+      "title": "COIN: Uncertainty-Guarding Selective Question Answering for Foundation Models with Provable Risk Guarantees",
+      "authors": [
+        "Zhiyuan Wang",
+        "Jinhao Duan",
+        "Qingni Wang",
+        "Xiaofeng Zhu",
+        "Tianlong Chen",
+        "Xiaoshuang Shi",
+        "Kaidi Xu"
+      ],
+      "abstract": "Uncertainty quantification (UQ) in foundation models is crucial for identifying and mitigating hallucinations in automatically generated text. However, heuristic UQ approaches lack statistical guarantees for key metrics such as the false discovery rate (FDR) in selective prediction tasks. Previous research adopts the split conformal prediction (SCP) framework to ensure desired coverage of admissible answers by constructing data-driven prediction sets, yet these sets typically contain incorrect candidates, undermining their practical effectiveness. To address this, we introduce COIN, an uncertainty-guarding selection framework that calibrates statistically valid uncertainty thresholds to filter a single generated answer per question under user-specified FDR constraints. COIN estimates the empirical error rate on the calibration set and applies confidence interval methods such as Clopper–Pearson to establish a high-probability upper bound on the true error rate (i.e., FDR). This enables the selection of the largest threshold that ensures FDR control on test data while significantly increasing sample retention. We demonstrate COIN's robustness in risk control, strong test-time power in retaining admissible answers, and predictive efficiency under limited calibration data across both general and multimodal text generation tasks. Furthermore, we show that employing alternative UQ and upper bound construction strategies can further boost COIN's power performance, which underscores its extensibility and adaptability to diverse application scenarios.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.1609/aaai.v40i40.40667",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1281,
+      "titleHits": [
+        "selective",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164932030",
+      "title": "False Sense of Safety in Selective Signal Classification: Auditing Bound Tightness and Exchangeability for Risk Control",
+      "authors": [
+        "Jingwen Zhou",
+        "Mingzhe Wang"
+      ],
+      "abstract": "Selective prediction with distribution-free risk control promises that, with confidence 1-delta over the calibration draw, the error rate of accepted inputs stays below a user budget alpha. We audit this promise on signal-domain detectors -- machine anomalous-sound detection (ASD) and AI-generated-image forensics -- for four calibration rules: uncertified empirical thresholding (NAIVE) and certified Hoeffding, Clopper-Pearson (CP), and betting (WSR) upper confidence bounds. We report three findings. (i) NAIVE thresholding, common in practice, exceeds its declared budget in 49-73% of synthetic trials (n=200 calibration points) and in up to 68% of real-data splits: a false sense of safety rather than a broken theorem, since the rule never had a certificate. (ii) Tightness matters: CP and WSR certify substantial coverage where Hoeffding certifies none, with zero observed budget overruns under exchangeable splits. (iii) Under grouped deployment (unseen machine types or generators), certified rules overrun in 9-30% of trials -- far above delta -- showing the failure lies in the broken exchangeability premise, not in the bounds; a conservative per-group threshold restores validity at a severe coverage cost.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-13",
+      "url": "https://doi.org/10.48550/arxiv.2606.15153",
+      "pdfUrl": "https://arxiv.org/pdf/2606.15153",
+      "citations": 0,
+      "score": 0.1165,
+      "titleHits": [
+        "selective",
+        "risk",
+        "bound"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223233646",
+      "title": "The Price of Choice in Selective Prediction",
+      "authors": [
+        "Daniel Cieślak",
+        "Andrzej Czyżewski"
+      ],
+      "abstract": "A selective classifier may be claimed to satisfy a risk-coverage contract if some rule from a predeclared menu (a threshold or a union of $K$ score intervals) attains coverage at least $κ$ and error at most $α$. Refuting this existential claim requires ruling out every permitted rule. The intersection-union test (IUT) achieves validity without a multiplicity correction, but its sample cost can increase with menu richness. We characterize this cost and compare it with the optimal audit. For a fixed interior risk target $α$ and gap $γ$, the minimax sample size for K-interval menus at coverage floor $κ$ is $K(1-κ)/(κγ^2)$, up to logarithmic factors, in the stated small-gap, large-menu regime; exact IUT attains this rate. The lower bound holds even with a known score distribution, while the upper bound extends to menus of VC dimension $d$. Procedures that refuse to reject whenever any rule appears feasible on the audit sample can pay a linear $K$ cost even when a square-root rate is possible. Reference-free testing reaches a smaller scale under constant-risk alternatives, whereas unknown heterogeneous risks can make the linear cost unavoidable. In simulations with $K=4$, the raw menu cost varies 7.7-fold between $κ=.5$ and $κ=.95$; after theorem-motivated normalization the endpoint values differ by approximately 5%. Held-out experiments with three VLM judges show positive exact-hiding windows in all 60 split-specific confidence-gate families, with 28/30 contracts chosen on audit-A remaining hidden on untouched audit-B. On a cleaner multi-annotator target, hiding is weaker and transfers in 3/10 resplits. Frozen image and multimodal classifiers show boundary behavior consistent with the IUT guarantee and strong power relative to practical certificates.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-21",
+      "url": "https://doi.org/10.48550/arxiv.2610.29067",
+      "pdfUrl": "https://arxiv.org/pdf/2610.29067",
+      "citations": 0,
+      "score": 0.1077,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416966054",
+      "title": "LEC: Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems",
+      "authors": [
+        "Zhiyuan Wang",
+        "Aniri",
+        "Chen, Tianlong",
+        "Yue Zhang",
+        "Heng Tao Shen",
+        "Xiaoshuang Shi",
+        "Kan Xu"
+      ],
+      "abstract": "Foundation models often generate unreliable answers, while heuristic uncertainty estimators fail to fully distinguish correct from incorrect outputs, causing users to accept erroneous answers without any statistical guarantee. We address this problem through selection-conditioned risk control, aiming to ensure that an accepted prediction has an error probability no larger than a user-specified risk level. To this end, we propose LEC, a principled framework that reframes selective prediction as a decision problem governed by a linear expectation constraint over selection and error indicators. This formulation directly controls the ratio between the expected number of accepted errors and the expected number of accepted predictions, which corresponds to the marginal error probability conditioned on selection. Under exchangeability, we derive a finite-sample sufficient condition that relies only on a held-out calibration set, enabling the computation of a risk-constrained, retention-maximizing threshold. Furthermore, we extend LEC to two-model routing systems: if the primary model's uncertainty exceeds its calibrated threshold, the input is delegated to a subsequent model, while maintaining system-level selection-conditioned error control. Experiments on both closed-ended and open-ended question answering (QA) and vision question answering (VQA) demonstrate that LEC maintains the prescribed risk level in accepted predictions and substantially improves sample retention compared to baselines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-01",
+      "url": "https://doi.org/10.48550/arxiv.2512.01556",
+      "pdfUrl": "https://arxiv.org/pdf/2512.01556",
+      "citations": 0,
+      "score": 0.1029,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7158231876",
+      "title": "SIEVES: Selective Prediction Generalizes through Visual Evidence Scoring",
+      "authors": [
+        "Hector G. Rodriguez",
+        "Marcus Rohrbach"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) achieve ever-stronger performance on visual-language tasks. Even as traditional visual question answering (VQA) benchmarks approach saturation, reliable deployment requires satisfying low error tolerances in real-world, out-of-distribution (OOD) scenarios. Precisely, selective prediction aims to improve coverage, i.e. the share of inputs the system answers, while adhering to a user-defined risk level. This is typically achieved by assigning a confidence score to each answer and abstaining on those that fall below a certain threshold. Existing selective prediction methods estimate implicit confidence scores, relying on model internal signals like logits or hidden representations, which are not available for frontier closed-sourced models. To enable reliable generalization in VQA, we require reasoner models to produce localized visual evidence while answering, and design a selector that explicitly learns to estimate the quality of the localization provided by the reasoner using only model inputs and outputs. We show that SIEVES (Selective Prediction through Visual Evidence Scoring) improves coverage by up to three times on challenging OOD benchmarks (V* Bench, HR-Bench-8k, MME-RealWorld-Lite, VizWiz, and AdVQA), compared to non-grounding baselines. Beyond better generalization to OOD tasks, the design of the SIEVES selector enables transfer to proprietary reasoners without access to their weights or logits, such as o3 and Gemini-3-Pro, providing coverage boosts beyond those attributable to accuracy alone. We highlight that SIEVES generalizes across all tested OOD benchmarks and reasoner models (Pixel-Reasoner, o3, and Gemini-3-Pro), without benchmark- or reasoner-specific training or adaptation. Code is publicly available at https://github.com/hector-gr/SIEVES .",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-28",
+      "url": "https://doi.org/10.48550/arxiv.2604.25855",
+      "pdfUrl": "https://arxiv.org/pdf/2604.25855",
+      "citations": 0,
+      "score": 0.0995,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402684006",
+      "title": "Selective “Selective Prediction”: Reducing Unnecessary Abstention in Vision-Language Reasoning",
+      "authors": [
+        "Tejas Srinivasan",
+        "Jack Hessel",
+        "Tanmay Gupta",
+        "Bill Yuchen Lin",
+        "Yejin Choi",
+        "Jesse Thomason",
+        "Khyathi Raghavi Chandu"
+      ],
+      "abstract": "Selective prediction minimizes incorrect predictions from vision-language models (VLMs) by allowing them to abstain from answering when uncertain.However, when deploying a vision-language system with low tolerance for inaccurate predictions, selective prediction may be over-cautious and abstain too frequently, even on many correct predictions.We introduce ReCoVERR, an inference-time algorithm to reduce the over-abstention of a selective vision-language system without increasing the error rate of the system's predictions.When the VLM makes a low-confidence prediction, instead of abstaining ReCoVERR tries to find relevant clues in the image that provide additional evidence for the prediction.ReCoVERR uses an LLM to pose related questions to the VLM, collects high-confidence evidences, and if enough evidence confirms the prediction the system makes a prediction instead of abstaining.ReCoVERR enables three VLMs (BLIP2, InstructBLIP and LLaVA-1.5) to answer up to 20% more questions on the VQAv2 and A-OKVQA tasks without decreasing system accuracy, thus improving overall system reliability.Our code is available at https://github. com/tejas1995/ReCoVERR.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.767",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.767.pdf",
+      "citations": 6,
+      "score": 0.0941,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3092786690",
+      "title": "Selective Classification via One-Sided Prediction",
+      "authors": [
+        "Aditya Gangrade",
+        "Anil Kag",
+        "Venkatesh Saligrama"
+      ],
+      "abstract": "We propose a novel method for selective classification (SC), a problem which allows a classifier to abstain from predicting some instances, thus trading off accuracy against coverage (the fraction of instances predicted). In contrast to prior gating or confidence-set based work, our proposed method optimises a collection of class-wise decoupled one-sided empirical risks, and is in essence a method for explicitly finding the largest decision sets for each class that have few false positives. This one-sided prediction (OSP) based relaxation yields an SC scheme that attains near-optimal coverage in the practically relevant high target accuracy regime, and further admits efficient implementation, leading to a flexible and principled method for SC. We theoretically derive generalization bounds for SC and OSP, and empirically we show that our scheme strongly outperforms state of the art methods in coverage at small error levels.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2020-10-15",
+      "url": "https://doi.org/10.48550/arxiv.2010.07853",
+      "pdfUrl": "https://arxiv.org/pdf/2010.07853",
+      "citations": 3,
+      "score": 0.0931,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203947193",
+      "title": "Coverage-Constrained Selective Prediction for Short-Horizon Cryptocurrency Event Contracts via Adaptive Quantile Thresholds",
+      "authors": [
+        "Zehui Hao",
+        "Hang Chen",
+        "Rui Qi"
+      ],
+      "abstract": "A fixed-odds contract on short-horizon price direction has a positive expected value only when its win probability exceeds the break-even rate implied by the payout ratio. A deployable predictor must also produce signals at a sufficiently stable rate. We formulate this setting as selective prediction with a coverage constraint and combine a five-seed gradient-boosting ensemble over a 90-dimensional causal feature panel with daily adaptive quantile thresholds, each estimated from the preceding 14 to 28 days of model scores, with parameters selected on training data alone. Configurations are frozen after three chronological pseudo-out-of-sample folds and evaluated on a held-out period from 1 January to 10 June 2026, and the whole procedure is then repeated on a quarterly re-freezing cadence over seven successive windows. Across BTC and ETH at 5- and 10-min horizons, with a payout of 0.8 and a 55.56% break-even rate, the models execute 10.4 to 11.0 trades per day, and all four selective win rates exceed break-even. Under a dependence-aware block bootstrap, three of four remain significant, and within a 32-test confirmatory family, two survive Holm–Bonferroni correction. Coverage stays inside the operational band in 26 of 28 re-frozen windows. Compared under one execution protocol, a fixed calibration slice drifts out of band while a trailing window does not, and adaptive conformal inference (ACI) matches the proposed rule on coverage when its step size is tuned but not otherwise, whereas an outcome-driven conformal controller reduces coverage by more than an order of magnitude. The expected value is insensitive to exchange fees, which consume under 5% of the measured edge, and sensitive to the payout term. Under matched feature sets, training pools, and coverage, most of the apparent cross-asset difference does not persist. This paper presents a proof of concept for the framework rather than making any claim about cryptocurrency predictability.",
+      "venue": "Algorithms",
+      "publishedAt": "2026-08-21",
+      "url": "https://doi.org/10.3390/a19080704",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.0928,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "coverage"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140166157",
+      "title": "Entropy Alone is Insufficient for Safe Selective Prediction in LLMs",
+      "authors": [
+        "Edward Phillips",
+        "Fredrik Gustafsson",
+        "Sean Wu",
+        "Anshul Thakur",
+        "David Andrew Clifton"
+      ],
+      "abstract": "Selective prediction systems can mitigate harms resulting from language model hallucinations by abstaining from answering in high-risk cases. Uncertainty quantification techniques are often employed to identify such cases, but are rarely evaluated in the context of the wider selective prediction policy and its ability to operate at low target error rates. We identify a model-dependent failure mode of entropy-based uncertainty methods that leads to unreliable abstention behaviour, and address it by combining entropy scores with a correctness probe signal. We find that across three QA benchmarks (TriviaQA, BioASQ, MedicalQA) and four model families, the combined score generally improves both the risk--coverage trade-off and calibration performance relative to entropy-only baselines. Our results highlight the importance of deployment-facing evaluation of uncertainty methods, using metrics that directly reflect whether a system can be trusted to operate at a stated risk level.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-22",
+      "url": "https://doi.org/10.48550/arxiv.2603.21172",
+      "pdfUrl": "https://arxiv.org/pdf/2603.21172",
+      "citations": 0,
+      "score": 0.0883,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3089462142",
+      "title": "Risk-Controlled Selective Prediction for Regression Deep Neural Network Models",
+      "authors": [
+        "Wenming Jiang",
+        "Ying Zhao",
+        "Zehan Wang"
+      ],
+      "abstract": "Regression deep neural network (DNN) models have been successfully utilized in numerous fields. In real-world applications, large regression errors on individual samples may result in severe consequences. Selective techniques, also known as reject options, have been used to reject predictions with high uncertainty. However, they have yet been mainly considered in classification neural networks (NNs), in comparison to the limited work in regression NNs. In this paper, we considered the selective regression problem from a risk-coverage point of view, and proposed a method to construct a selective regression model given a trained regression DNN model and a desired regression error risk. Then, we proposed to utilize blending variance to quantify uncertainty in regression NNs. We evaluated both the proposed uncertainty function and selective regression models for two real-world applications, the tropical cyclone (TC) intensity estimation problem and the apparent age estimation problem. Our proposed methods achieved promising results. For example, for the TC intensity estimation problem, our selective regression model guaranteed a risk bound (in terms of the root mean squared error (RMSE)) of 9.5 knots for 75% test coverage with a guided confidence level of 0.05, whereas the RMSE value achieved by the state-of-the-art model without selection was 10.5 knots.",
+      "venue": "International Joint Conference on Neural Networks (IJCNN)",
+      "publishedAt": "2020-07-01",
+      "url": "https://doi.org/10.1109/ijcnn48605.2020.9207676",
+      "pdfUrl": "",
+      "citations": 5,
+      "score": 0.0868,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171550621",
+      "title": "Hierarchical Group-Conditional Conformal Risk Control for Selective Prediction in Language Models",
+      "authors": [
+        "Murilo Salem",
+        "Luísa Böhm",
+        "Daniel Pontes",
+        "Anderson Priebe Ferrugem"
+      ],
+      "abstract": "Large language models serve heterogeneous populations structured by domain, topic difficulty, and linguistic style. Conformal risk control (CRC) gives rigorous marginal risk guarantees for selective prediction with abstention, but marginal guarantees do not imply per-group ones: a model can meet the population budget while systematically over-exposing subgroups to errors. Under mild shift in group composition, standard CRC violates the budget in up to 47% of trials. We propose HG-CRC (Hierarchical Group-Conditional CRC), a post-hoc calibration framework enforcing simultaneous risk guarantees across all nodes of a user-defined group hierarchy. It applies a Bonferroni correction over nodes and a leaf-first policy that uses the most specific applicable threshold, falling back to coarser nodes when a finer one is uncertified or rejects the example. It needs only a held-out calibration set, with no retraining. We evaluate on three models (Qwen3-4B, Llama-3.1-8B-Instruct, Gemma-3-4B) and two benchmarks (ARC Challenge, MMLU-Pro) across eight configurations probing IID generalization, heterogeneity, mixture/domain/prompt/difficulty shift, label noise, and quantization. Main result: HG-CRC reaches an empirical 0% violation rate and WGER=0 on ARC Challenge for high-accuracy models (Qwen3-4B, Llama-3.1-8B). At 500 bootstrap trials these zeros are empirical upper bounds (true rate up to 0.6%), not certified. Results are benchmark-specific: on MMLU-Pro these models abstain entirely or (Llama) retain WGER=0.014. Gemma-3-4B, poorly calibrated here, degrades gracefully by abstaining. Participation cost vs. global CRC is 22 to 37 points. Ablations show hierarchical depth clears the budget: removing difficulty level returns violations to about 11%. Bonferroni is needed for the theoretical guarantee, though its empirical effect matters only with many nodes.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-27",
+      "url": "https://doi.org/10.48550/arxiv.2607.24562",
+      "pdfUrl": "https://arxiv.org/pdf/2607.24562",
+      "citations": 0,
+      "score": 0.0759,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "risk"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213517206",
+      "title": "How Many Labels Does Model Choice Need? Certificates and Budgets for Selective Prediction",
+      "authors": [
+        "Tetsuji Kuboyama"
+      ],
+      "abstract": "Classifiers can make identical predictions yet require labels to compare their selective performance: confidence ranks weight the same errors differently. We quantify this requirement for the area under the generalized risk-coverage curve (AUGRC). A prelabel lower bound rules out insufficient budgets. With all labels known, a covering linear program bounds the minimum number of labels sufficient to fix the winner (the certificate size) within $K-1$ labels for $K$ candidates. For fixed $K$, independent uniform orders and identical predictions, the prelabel bound approaches one quarter of the pool. With iid Bernoulli errors independent of the orders, every exact acquisition policy reads almost all labels asymptotically, although a two-candidate certificate needs only half. Across 108 feature-panel comparisons on nine datasets, disagreement labels settle every accuracy choice but no AUGRC choice. A 20% budget is ruled out in 96 conditions; certificates need 56-57% on average. On ten conditions with pretrained image classifiers, confidence-score choice reads 68-91% of 10,000 labels for exact selection and 50-67% with AUGRC tolerance $5\\times10^{-4}$. An exact stopping test works with any acquisition order. Together, these results link confidence ranks to label budgets and certified model comparison.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-16",
+      "url": "https://doi.org/10.48550/arxiv.2609.18622",
+      "pdfUrl": "https://arxiv.org/pdf/2609.18622",
+      "citations": 0,
+      "score": 0.0654,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213871946",
+      "title": "Available Guardrails: Certifying Selective Prediction across ML Systems",
+      "authors": [
+        "Parivesh Priye",
+        "Yufeng Wang",
+        "Haibin Ling",
+        "Michael Chaykowsky"
+      ],
+      "abstract": "A selective predictor acts as a safety gate: it returns an output only when the prediction appears sufficiently trustworthy. Deployments increasingly require this reliability to be certified at a target precision for every reporting unit of interest, such as a tool, policy label, or patient subgroup. The main difficulty is often not whether a granted certificate is valid, but whether finite calibration data can produce one at all. As the gate becomes safer or more fine-grained, some units may receive too little evidence to certify. We make this notion of availability computable through classical exact-binomial inversion and formulate reporting-partition selection, under a fixed group order, as a dynamic program that exposes the trade-off among safety, granularity, and served traffic. The resulting frontier reveals a large population opportunity that finite-sample estimation nearly erases: a truth-informed planner gains $0.157$ mean coverage over support balancing, whereas a naive estimator recovers only $0.005$, making recovery from finite data the central challenge. Constructing candidate partitions on one planning split and selecting among them on another recovers part of this gap, improving mean coverage over support balancing by $0.060$, with the direction reproduced in $59$ of $60$ model effects across three intent-routing datasets and two architectures. A complementary validity-preserving lever, reallocating the familywise error budget across reporting units, recovers additional coverage both with population quantities and noisy estimates. The same frontier recurs, with predictor-specific ceilings, across LLM tool-calling, content moderation, lesion classification, and recommendation. Certified availability is therefore a plannable deployment resource that determines when a safety gate can be certified, at what granularity, and over how much traffic.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.48550/arxiv.2609.22048",
+      "pdfUrl": "https://arxiv.org/pdf/2609.22048",
+      "citations": 0,
+      "score": 0.0647,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386566485",
+      "title": "Selective-LAMA: Selective Prediction for Confidence-Aware Evaluation of Language Models",
+      "authors": [
+        "Hiyori Yoshikawa",
+        "Naoaki Okazaki"
+      ],
+      "abstract": "Recent studies have suggested that neural language models learn and store a large amount of facts and commonsense knowledge from training data.The ability of language models to restore such knowledge is often evaluated via zero-shot cloze-style QA tasks.However, such evaluations rely only on prediction accuracy without punishing the systems for their mistakes, e.g., simply guessing or hallucinating likely answers.Selective prediction is a more informative evaluation framework that takes the confidence of predictions into account.Under the selective prediction setting, a model is evaluated not only by the number of correct predictions, but also by the ability to filter out dubious predictions by estimating the confidence of individual predictions.Such confidence-aware evaluation is crucial for determining whether to trust zero-shot predictions of language models.In this paper, we apply the selective prediction setting to an existing benchmark, LAMA probe, and conduct extensive experiments with recent neural language models and different confidence functions.We empirically show that our Selective-LAMA evaluation is more robust to the effect of simple guesses than the conventional accuracy-based evaluation.Our evaluation reveals the importance of the choice of confidence functions by showing that simply relying on token probabilities is not always the best choice.Further analysis shows that various confidence functions exhibit different preferences over predicted tokens for a given context.",
+      "venue": "Findings of the Association for Computational Linguistics: EACL",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.findings-eacl.150",
+      "pdfUrl": "https://aclanthology.org/2023.findings-eacl.150.pdf",
+      "citations": 8,
+      "score": 0.0623,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    }
+  ]
+}

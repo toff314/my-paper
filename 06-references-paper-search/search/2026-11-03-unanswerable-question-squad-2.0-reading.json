@@ -1,0 +1,198 @@
+{
+  "query": "unanswerable question SQuAD 2.0 reading comprehension",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W2949961827",
+      "title": "Learning to Ask Unanswerable Questions for Machine Reading Comprehension",
+      "authors": [
+        "Haichao Zhu",
+        "Li Dong",
+        "Furu Wei",
+        "Wenhui Wang",
+        "Bing Qin",
+        "Ting Liu"
+      ],
+      "abstract": "Machine reading comprehension with unanswerable questions is a challenging task.In this work, we propose a data augmentation technique by automatically generating relevant unanswerable questions according to an answerable question paired with its corresponding paragraph that contains the answer.We introduce a pair-to-sequence model for unanswerable question generation, which effectively captures the interactions between the question and the paragraph.We also present a way to construct training data for our question generation models by leveraging the existing reading comprehension dataset.Experimental results show that the pair-to-sequence model performs consistently better compared with the sequence-to-sequence baseline.We further use the automatically generated unanswerable questions as a means of data augmentation on the SQuAD 2.0 dataset, yielding 1.9 absolute F1 improvement with BERT-base model and 1.7 absolute F1 improvement with BERT-large model.",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2019-01-01",
+      "url": "https://doi.org/10.18653/v1/p19-1415",
+      "pdfUrl": "https://www.aclweb.org/anthology/P19-1415.pdf",
+      "citations": 47,
+      "score": 0.2579,
+      "titleHits": [
+        "unanswerable",
+        "reading",
+        "comprehension"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386566620",
+      "title": "The Impacts of Unanswerable Questions on the Robustness of Machine Reading Comprehension Models",
+      "authors": [
+        "Son Quoc Tran",
+        "Phong Nguyen-Thuan",
+        "Uyen Le",
+        "Matt Kretchmar"
+      ],
+      "abstract": "Pretrained language models have achieved super-human performances on many Machine Reading Comprehension (MRC) benchmarks.Nevertheless, their relative inability to defend against adversarial attacks has spurred skepticism about their natural language understanding.In this paper, we ask whether training with unanswerable questions in SQuAD 2.0 can help improve the robustness of MRC models against adversarial attacks.To explore that question, we fine-tune three state-of-theart language models on either SQuAD 1.1 or SQuAD 2.0 and then evaluate their robustness under adversarial attacks.Our experiments reveal that current models fine-tuned on SQuAD 2.0 do not initially appear to be any more robust than ones fine-tuned on SQuAD 1.1, yet they reveal a measure of hidden robustness that can be leveraged to realize actual performance gains.Furthermore, we find that the robustness of models fine-tuned on SQuAD 2.0 extends to additional out-of-domain datasets.Finally, we introduce a new adversarial attack to reveal artifacts of SQuAD 2.0 that current MRC models are learning.1",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.eacl-main.113",
+      "pdfUrl": "https://aclanthology.org/2023.eacl-main.113.pdf",
+      "citations": 2,
+      "score": 0.2293,
+      "titleHits": [
+        "unanswerable",
+        "reading",
+        "comprehension"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154512507",
+      "title": "The Role of Reasoning in LLMs: A Comparative Study on Machine Reading Comprehension Using the SQuAD 2.0 and AdversarialQA Datasets",
+      "authors": [
+        "Mahaman Sanoussi Yahaya Alassan",
+        "El Hassane Ettifouri",
+        "Walid Dahhane"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in networks and systems",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1007/978-3-032-18716-1_3",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2204,
+      "titleHits": [
+        "squad",
+        "2.0",
+        "reading",
+        "comprehension"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4313173258",
+      "title": "A Framework for Evaluating MRC Approaches with Unanswerable Questions",
+      "authors": [
+        "Hung Du",
+        "Srikanth Thudumu",
+        "Sankhya Singh",
+        "Scott Barnett",
+        "Irini Logothetis",
+        "Rajesh Vasa",
+        "Kon Mouzakis"
+      ],
+      "abstract": "Machine reading comprehension (MRC) is a challenging task in natural language processing that demonstrates the language understanding of the machine. An approach to tackle this challenge requires the machine to answer the question about the given context when needed and abstain from answering when there is no answer. Recent works attempted to solve this challenge with various comprehensive neural network architectures for sequences such as SAN, U-Net, EQuANt, and others that were trained on the SQuAD 2.0 dataset containing unanswerable questions. However, the robustness of these approaches has not been evaluated. In this paper, we propose a data augmentation approach that converts answerable questions to unanswerable questions in the SQuAD 2.0 dataset by altering the entities in the question to its antonym from ConceptNet which is a semantic network. The augmented data is, then, fitted into the U-Net question answering model to evaluate the robustness of the model.",
+      "venue": "IEEE International Conference on eScience",
+      "publishedAt": "2022-10-01",
+      "url": "https://doi.org/10.1109/escience55777.2022.00075",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1981,
+      "titleHits": [
+        "unanswerable"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2894490436",
+      "title": "Stochastic Answer Networks for SQuAD 2.0",
+      "authors": [
+        "Xiaodong Liu",
+        "Wei Li",
+        "Yuwei Fang",
+        "Aerin Kim",
+        "Kevin Duh",
+        "Jianfeng Gao"
+      ],
+      "abstract": "This paper presents an extension of the Stochastic Answer Network (SAN), one of the state-of-the-art machine reading comprehension models, to be able to judge whether a question is unanswerable or not. The extended SAN contains two components: a span detector and a binary classifier for judging whether the question is unanswerable, and both components are jointly optimized. Experiments show that SAN achieves the results competitive to the state-of-the-art on Stanford Question Answering Dataset (SQuAD) 2.0. To facilitate the research on this field, we release our code: https://github.com/kevinduh/san_mrc.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2018-09-24",
+      "url": "https://doi.org/10.48550/arxiv.1809.09194",
+      "pdfUrl": "https://arxiv.org/pdf/1809.09194",
+      "citations": 17,
+      "score": 0.1972,
+      "titleHits": [
+        "squad",
+        "2.0"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2897076808",
+      "title": "U-Net: Machine Reading Comprehension with Unanswerable Questions",
+      "authors": [
+        "Sun Fu",
+        "Linyang Li",
+        "Xipeng Qiu",
+        "Liu, Yang"
+      ],
+      "abstract": "Machine reading comprehension with unanswerable questions is a new challenging task for natural language processing. A key subtask is to reliably predict whether the question is unanswerable. In this paper, we propose a unified model, called U-Net, with three important components: answer pointer, no-answer pointer, and answer verifier. We introduce a universal node and thus process the question and its context passage as a single contiguous sequence of tokens. The universal node encodes the fused information from both the question and passage, and plays an important role to predict whether the question is answerable and also greatly improves the conciseness of the U-Net. Different from the state-of-art pipeline models, U-Net can be learned in an end-to-end fashion. The experimental results on the SQuAD 2.0 dataset show that U-Net can effectively predict the unanswerability of questions and achieves an F1 score of 71.7 on SQuAD 2.0.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2018-10-12",
+      "url": "https://doi.org/10.48550/arxiv.1810.06638",
+      "pdfUrl": "https://arxiv.org/pdf/1810.06638",
+      "citations": 35,
+      "score": 0.1915,
+      "titleHits": [
+        "unanswerable",
+        "reading",
+        "comprehension"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2934929010",
+      "title": "Modified VS3-NET for Reading Comprehension and Question Answering with No-Answers",
+      "authors": [
+        "Cheoneum Park",
+        "Changki Lee"
+      ],
+      "abstract": "Span-based machine reading comprehension of question answering (MRQA) is basically composed of an encoding module for the question and passage respectively, and a question-passage matching module to locate the answer in the passage using an attention mechanism. Recently, the newly published SQuAD 2.0 is a span-based MRQA for dealing with unanswerable questions. In this paper, we solve three issues of current practices in SQuAD 2.0: (1) modules that encode slowly, (2) type-unaware questions encoding module with unanswerable questions, and (3) a non-compositional matching module. We propose a modified VS3-NET model. This modified model is based on co-attention with contextual embedding using simple recurrent unit (SRU) instead of other recurrent neural network (RNN) to speed up training and test while retaining the recurrency of the model. Moreover, it uses variational inference to infer the question type with the unanswerable questions, uses a hierarchical matching and scoring module, and uses a gated module for features and a context vector. Experiments show that the modified VS3-NET provides outstanding improvements over the base model performance and produces performances competitive with the state-of-the-art models on SQuAD v2.0.",
+      "venue": "IEEE International Conference on Big Data and Smart Computing (BigComp)",
+      "publishedAt": "2019-02-01",
+      "url": "https://doi.org/10.1109/bigcomp.2019.8679299",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.1818,
+      "titleHits": [
+        "question",
+        "reading",
+        "comprehension"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3191230274",
+      "title": "APER: AdaPtive Evidence-driven Reasoning Network for machine reading comprehension with unanswerable questions",
+      "authors": [
+        "Wei Peng",
+        "Yue Hu",
+        "Jing Yu",
+        "Luxi Xing",
+        "Yuqiang Xie"
+      ],
+      "abstract": "",
+      "venue": "Knowledge-Based Systems",
+      "publishedAt": "2021-08-08",
+      "url": "https://doi.org/10.1016/j.knosys.2021.107364",
+      "pdfUrl": "",
+      "citations": 24,
+      "score": 0.1649,
+      "titleHits": [
+        "unanswerable",
+        "reading",
+        "comprehension"
+      ]
+    }
+  ]
+}

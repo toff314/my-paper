@@ -1,0 +1,167 @@
+{
+  "query": "mixture of agents error correlation audit",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7162749298",
+      "title": "Beyond Consensus: Trace-Level Synthesis in Mixture of Agents",
+      "authors": [
+        "Shreyas Fadnavis",
+        "Praitayini Kanakaraj",
+        "Felix Wyss"
+      ],
+      "abstract": "When multiple LLM agents solve the same problem, standard practice compresses each agent's reasoning into a majority vote or layered synthesis, treating agreement as the finish line. We show this is unnecessarily lossy: an LLM aggregator that reads complete reasoning traces recovers correct solutions even when agents unanimously agree, with beneficial corrections consistently outweighing harmful ones -- the \\emph{aggregation paradox}. Majority voting has a ceiling that perturbation diversity does not raise (error correlations are identical); the aggregator's gain comes from trace-level complementarity, assembling correct intermediate steps from minority chains that voting discards. These findings motivate Self-Consistent Mixture of Agents which generates trace diversity through semantic-preserving input perturbations, safeguards the majority via anchored refinement with provable non-degradation guarantees, and always synthesizes -- never gates on consensus. A single model with perturbation-induced trace variation outperforms heterogeneous model pools across structured reasoning, PhD-level science, competition mathematics, and competitive programming. The unit of aggregation should be the reasoning trace, not the answer.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-27",
+      "url": "https://doi.org/10.48550/arxiv.2605.29116",
+      "pdfUrl": "https://arxiv.org/pdf/2605.29116",
+      "citations": 0,
+      "score": 0.19,
+      "titleHits": [
+        "mixture",
+        "agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171983756",
+      "title": "One Human, $N$ Agents: Audit-Budget Allocation for LLM Agent Fleets under Miscalibrated, Correlated Confidence",
+      "authors": [
+        "Cesare Zavattari",
+        "Alessandro Tommasi",
+        "Giuseppe Prencipe"
+      ],
+      "abstract": "A single human must audit $N$ LLM agents under a budget of $B \\ll N$ audits per round, guided by self-reported confidence that may be adversarially miscalibrated and by correlated errors. We model this as budgeted noisy inspection over a two-level Gaussian copula and locate the miscalibration threshold $δ^*$ past which confidence-ranked auditing is \\emph{worse} than random. Two a-priori expectations reverse: $δ^*$ \\emph{rises} as the budget shrinks, and cross-family correlation is not low---shared difficulty dominates lineage. Five open-weight LLMs show operationally useless (near-constant) confidence, point estimates at or beyond the flip though CIs straddle it; a proprietary model is informative and lands below it. We give a quantitative criterion for \\emph{vacuous} oversight, and replaying policies on recorded traces confirms the ordering.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-30",
+      "url": "https://doi.org/10.48550/arxiv.2607.28317",
+      "pdfUrl": "https://arxiv.org/pdf/2607.28317",
+      "citations": 0,
+      "score": 0.0908,
+      "titleHits": [
+        "agents",
+        "audit"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215081569",
+      "title": "Perspectives Without Independence: Multi-Agent and Multi-Persona Reasoning Under Compute-Normalised Comparison, Why the Gains That Survive Are Not the Ones Diversity Predicts, and the Controls That Would Tell Them Apart",
+      "authors": [
+        "Pranay M. Mahendrakar"
+      ],
+      "abstract": "Life of Research (c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Multi-agent debate, multi-persona prompting and related schemes are usually justified by diversity of viewpoint: several perspectives err differently, so their combination is more reliable than any one of them. That justification is a claim about independent errors, and a scheme that samples all of its perspectives from one model has to earn the independence it needs. This paper contributes an audit of the published results that hold inference compute constant, an analysis of the six cost units those results use, and a procedure for attributing a matched-cost gain to one mechanism. Where debate or persona schemes are compared with self-consistency or majority voting at a matched number of calls, tokens or generations, most of the reported gain disappears, and voting over the agents' independent first answers accounts for most of what remains; in one replication, self-consistency with nine samples scored 88.2 percent on GSM8K against 83.0 for debate at the same count. Against that, a 2026 study reports mixture-of-agents and debate ahead of self-consistency at equal compute, and a controlled agentic study reports gains of up to 80.8 percent on decomposable tasks. The paper argues that these positive results do not rest on diversity of viewpoint: the strongest one uses a single model in every role, and the agentic gains track whether the task decomposes. It separates four mechanisms that \"multi-agent\" names (voting, synthesis by an aggregator, decomposition, and viewpoint diversity) and shows that the compute-normalised comparisons with self-consistency isolate the fourth almost nowhere for single-model personas, where the few matched tests give small and mixed results. Model heterogeneity is different: at equal numbers of calls, mixed-model debate beats single-model debate, and a clone-controlled study on estimation and forecasting tasks found that deliberation among different models improved on their own pooled answers where deliberation among copies of one model did not. Two controls are still missing: a heterogeneous vote at matched cost on a reasoning benchmark, and a measurement of conditional error correlation among persona agents, including how often they agree on the same wrong answer.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.5281/zenodo.23072847",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0676,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4293425172",
+      "title": "Audit Tenure, Audit Independence, Audit Committee Independence, Board Independence, and Audit Quality in the Listed Deposit Money Banks in Nigeria: The Moderating Effect of Institutional Ownership",
+      "authors": [
+        "Saratu Yakubu Haruna",
+        "Hussaini Bala",
+        "Muhammad Sani Bello"
+      ],
+      "abstract": "The study examined the moderating effect of institutional ownership on relationship between audit tenure, audit independence, board independence and audit quality of listed deposit money banks (LDMBs) in Nigeria. The study population comprises 14 LDMBs on the Nigerian Stock Exchange as at 31st December, 2020. 13 LDMBs were used as sample of the study. Logit regression technique was used as a tool of data analysis. Findings of the study revealed that, in the direct relationship, audit independence, board independence and institutional ownership have significant effect on the audit quality of LDMBs in Nigeria. The finding of the moderated model of the study reveals that institutional ownership has a significant negative moderating role on the relationship between audit tenure, audit independence, board independence and audit quality of LDMBs. It is therefore recommended among others that listed deposit money banks in Nigeria should ensure that they consider long-term institutional shareholding since those with a long-term stake have the motivation to monitor management and thereby, requesting a better audit quality through BIG4 auditors.",
+      "venue": "Jurnal Dinamika Akuntansi dan Bisnis",
+      "publishedAt": "2022-04-19",
+      "url": "https://doi.org/10.24815/jdab.v9i1.23618",
+      "pdfUrl": "http://jurnal.unsyiah.ac.id/JDAB/article/download/23618/pdf",
+      "citations": 3,
+      "score": 0.0662,
+      "titleHits": [
+        "audit"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223220750",
+      "title": "Better Policies, Worse Verifier Audits",
+      "authors": [
+        "Daniel Cieślak",
+        "Jacek Łubiński"
+      ],
+      "abstract": "Verifier stacks increasingly sit inside post-training and test-time compute loops. We study a specific control loop: a component verifier is evaluated on fresh policy outputs against the full success label and refreshed when that aggregate score falls. For a conjunctive target $y = F \\wedge M$, its on-policy AUC is $(1-q)A_{\\mathrm{own}} + qA_{\\mathrm{cross}}$, where $q = \\Pr[F=1 \\mid y=0]$. As the policy masters $F$, $q$ can rise toward one, removing weight from $F$-failures and rewarding information about $M$. We call this on-policy audit collapse. We derive a sharp identified set, a complete-erasure threshold, and the exact point at which the audit can prefer a worse component verifier; its population optimum is the full-outcome predictor, not the component oracle. An exact oracle exhibits the collapse, a natural multi-label text control shows inversion can select a head with lower canonical $F$-AUC at the observed failure mixture, and a prediction-registered ECG study shows that acting on the audit can reduce off-policy $F$-AUC, transfer the damage to an unseen generator, and increase downstream constraint violations. Preserving own-failure support prevents the damage. Matching label-complexity bounds and a controlled-mixture audit give the corresponding repair: audit the component on its own failures, and keep those failures in the refresh distribution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-21",
+      "url": "https://doi.org/10.48550/arxiv.2610.29029",
+      "pdfUrl": "https://arxiv.org/pdf/2610.29029",
+      "citations": 0,
+      "score": 0.0604,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3107760433",
+      "title": "Do Abnormal IPO Audit Fees Signal IPO Audit Quality and Post-IPO Performance? A Principal-Agent Analysis Based on Evidence from China",
+      "authors": [
+        "Koon Hung Chan",
+        "Phyllis Lai Lan Mo",
+        "Weiyin Zhang"
+      ],
+      "abstract": "ABSTRACT We assess the unexplained information content of abnormal audit fees using a sample of initial public offering (IPO) audits in China. We find that abnormal IPO audit fees are positively associated with manipulation of pre-IPO real activities, suggesting lower audit quality for IPO financial statements. We further find that abnormal IPO audit fees are negatively associated with post-IPO financial performance. These results suggest a strong alignment of interests between the principal (pre-IPO shareholders), whose main interest is to gain listing status, and its agent (the auditor), who is willing to cooperate with the principal for extra economic rents (abnormal audit fees). Our findings that abnormal IPO audit fees are associated with lower audit quality and can help predict post-IPO financial performance have important implications for audit regulators, IPO market participants, and the applicability of agency theory in the context of IPO audits. JEL Classifications: M43; M49.",
+      "venue": "Journal of International Accounting Research",
+      "publishedAt": "2020-11-30",
+      "url": "https://doi.org/10.2308/jiar-2020-054",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.0538,
+      "titleHits": [
+        "audit"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154507511",
+      "title": "The Verification Tax: Fundamental Limits of AI Auditing in the Rare-Error Regime",
+      "authors": [
+        "Jason T. L. Wang"
+      ],
+      "abstract": "The most cited calibration result in deep learning -- post-temperature-scaling ECE of 0.012 on CIFAR-100 (Guo et al., 2017) -- is below the statistical noise floor. We prove this is not a failure of the experiment but a law: the minimax rate for estimating calibration error with model error rate epsilon is Theta((Lepsilon/m)^{1/3}), and no estimator can beat it. This \"verification tax\" implies that as AI models improve, verifying their calibration becomes fundamentally harder -- with the same exponent in opposite directions. We establish four results that contradict standard evaluation practice: (1) self-evaluation without labels provides exactly zero information about calibration, bounded by a constant independent of compute; (2) a sharp phase transition at mepsilon approx 1 below which miscalibration is undetectable; (3) active querying eliminates the Lipschitz constant, collapsing estimation to detection; (4) verification cost grows exponentially with pipeline depth at rate L^K. We validate across five benchmarks (MMLU, TruthfulQA, ARC-Challenge, HellaSwag, WinoGrande; ~27,000 items) with 6 LLMs from 5 families (8B-405B parameters, 27 benchmark-model pairs with logprob-based confidence), 95% bootstrap CIs, and permutation tests. Self-evaluation non-significance holds in 80% of pairs. Across frontier models, 23% of pairwise comparisons are indistinguishable from noise, implying that credible calibration claims must report verification floors and prioritize active querying once gains approach benchmark resolution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-14",
+      "url": "https://doi.org/10.48550/arxiv.2604.12951",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12951",
+      "citations": 0,
+      "score": 0.0481,
+      "titleHits": [
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215062659",
+      "title": "Agent Error Dataset: Scaling 50,000 Error--Diagnosis Pairs for Failure Analysis and Error-Aware Post-Training",
+      "authors": [
+        "Kunlun Zhu",
+        "Xuyan Ye",
+        "Yibo Li",
+        "Cheng Qian",
+        "Beibin Li",
+        "Heng Ji"
+      ],
+      "abstract": "An unsuccessful LLM agent rollout contains more information than its final reward: the observations available to the agent, the actions it chose, and the environment's responses. Reusing this experience for learning requires identifying a decision to revise and testing a concrete alternative. We introduce the Agent Error Dataset (AED), comprising 50,228 error-diagnosis pairs from 9,961 source tasks across 33 environments, 19 harness families, and 23 policy models in text-based agent systems. We retain source traces and execution metadata to support cross-setting failure analysis and re-diagnosis without repeating the original rollout. Our five-stage Agentic Error-to-Training (AET) pipeline collects natural failures, generates diagnoses and proposed corrections, and checks them against recorded evidence. Where replay is supported, we compare corrections with original-action retries from the same checkpoint under matched execution settings. We then construct separate training views for diagnosis and actor recovery. Across 3,062 matched replay pairs, first-proposal corrections raise verifier pass rates from 18.4% to 51.1%, a gain of 32.7 percentage points. Using a separately frozen diagnosis release, full-diagnosis fine-tuning on 1,656 source tasks raises Qwen3-8B's exact-step agreement with internal teacher labels from 47.2% to 63.6%, averaged over three seeds on a 943-case holdout. The strongest prompted reference in this comparison scores 54.7%, and mean agreement improves at each of four increasing training-set sizes. In a single-seed comparison of actor-training recipes, action-only repair training scores 6.67 percentage points higher on WebShop-lite than success-only training.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.48550/arxiv.2609.40111",
+      "pdfUrl": "https://arxiv.org/pdf/2609.40111",
+      "citations": 0,
+      "score": 0.0471,
+      "titleHits": [
+        "error"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "query": "teacher reliability estimation black box ensemble",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 26,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7220905673",
+      "title": "Assessment of uncertainty estimation and distillation for reliable 3D dental mesh segmentation in orthodontics",
+      "authors": [
+        "Lucas Krenmayr",
+        "Reinhold von Schwerin",
+        "Daniel Schaudt"
+      ],
+      "abstract": "Abstract The integration of deep learning into computer-aided orthodontic treatment planning has enabled automated tasks such as tooth segmentation from 3D dental models. However, the reliability of these systems remains a concern due to their black-box nature and tendency toward overconfident predictions. In this work, we present a comprehensive evaluation of uncertainty estimation methods for tooth segmentation on 3D intraoral scans. We investigate several state-of-the-art neural network architectures combined with uncertainty estimation techniques including predictive entropy, Monte Carlo dropout, test-time augmentation, deep ensembles, and evidential deep learning. Evaluation on the Teeth3DS benchmark, supplemented with synthetically incomplete scans and a custom out-of-distribution dataset, shows that sampling-based approaches, particularly deep ensembles, provide the most reliable uncertainty estimates. In contrast, entropy-based methods and evidential deep learning often produce overconfident predictions and fail to identify major segmentation errors. We further demonstrate that uncertainty estimation can detect out-of-distribution samples such as scans with artifacts or missing regions. Although deep ensembles provide the most reliable uncertainty estimates, their computational cost limits practical deployment. We therefore investigate uncertainty distillation and show that a single student model can achieve ensemble-like uncertainty quality with only one forward pass.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2026-10-08",
+      "url": "https://doi.org/10.1038/s41598-026-73371-4",
+      "pdfUrl": "https://www.nature.com/articles/s41598-026-73371-4.pdf",
+      "citations": 0,
+      "score": 0.1229,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391408853",
+      "title": "Knowledge Distillation with Ensemble Calibration",
+      "authors": [
+        "Ishan Mishra",
+        "Riyanshu Jain",
+        "Dhruv Viradiya",
+        "Divyam Patel",
+        "Deepak Mishra"
+      ],
+      "abstract": "Knowledge Distillation is a transfer learning and compression technique that aims to transfer hidden knowledge from a teacher model to a student model. However, this transfer often leads to poor calibration in the student model. This can be problematic for high-risk applications that require well-calibrated models to capture prediction uncertainty. To address this issue, we propose a simple and novel technique that enhances the calibration of the student network by using an ensemble of well-calibrated teacher models. We train multiple teacher models using various data-augmentation techniques such as cutout, mixup, CutMix, and AugMix and use their ensemble for knowledge distillation. We evaluate our approach on different teacher-student combinations using CIFAR-10 and CIFAR-100 datasets. Our results demonstrate that our technique improves calibration metrics (such as expected calibration and overconfidence errors) while also increasing the accuracy of the student network.",
+      "venue": "Calibration Distillation",
+      "publishedAt": "2023-12-15",
+      "url": "https://doi.org/10.1145/3627631.3627647",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3627631.3627647",
+      "citations": 0,
+      "score": 0.1133,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2323318543",
+      "title": "Teacher Evaluation and Music Education",
+      "authors": [
+        "Corin T. Overland"
+      ],
+      "abstract": "Between 2009 and 2014, thirty-seven states in the United States have adopted or significantly amended their teacher evaluation laws, mostly shifting toward using measurements of student growth on achievement tests. Yet, the processes to evaluate core subjects have not always transitioned smoothly to nontested or artistic content, causing some music teachers to be evaluated on factors other than pedagogical skills or student achievement. This article provides a starting point for music educators interested in joining the national conversation on teacher evaluation, beginning with a contextual discussion of the history and previous policies of teacher evaluation in the arts. It explores strengths and weaknesses of several popular models of teacher evaluation, including value-added growth systems, and presents emerging research in teacher evaluation and how new innovations in professional evaluation could potentially be applied to arts education.",
+      "venue": "Music Educators Journal",
+      "publishedAt": "2014-08-25",
+      "url": "https://doi.org/10.1177/0027432114534448",
+      "pdfUrl": "https://journals.sagepub.com/doi/pdf/10.1177/0027432114534448",
+      "citations": 6,
+      "score": 0.1091,
+      "titleHits": [
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414670772",
+      "title": "Research on Capacity Prediction and Interpretability of Dense Gas Pressure Based on Ensemble Learning",
+      "authors": [
+        "Xuanyu Liu",
+        "Zhiwei Yu",
+        "Chao Zhou",
+        "Yu Wang",
+        "Yujie Bai"
+      ],
+      "abstract": "Data-driven modeling methods have been preliminarily applied in the development of tight-gas reservoirs, demonstrating unique advantages in post-fracturing productivity prediction. However, most of the established predictive models are “black-box” models, which provide productivity predictions based on a set of input parameters without revealing the internal prediction mechanisms. This lack of transparency reduces the credibility and practical utility of such models. To address the challenges of poor performance and low trustworthiness of “black-box” machine learning models, this study explores a data-driven approach to “black-box” predictive modeling by integrating ensemble learning with interpretability methods. The results indicate the following: The post-fracturing productivity prediction model for tight-gas reservoirs developed in this study, based on ensemble learning, achieves a goodness of fit of 0.923, representing a 26.09% improvement compared to the best-performing individual machine learning model. The stacking ensemble model predicts post-fracturing productivity for horizontal wells more accurately and effectively mitigates the prediction biases of individual machine learning models. An interpretability method for the “black-box” ensemble learning-based productivity prediction model was established, revealing the ranked importance of factors influencing post-fracturing productivity: reservoir properties, controllable operational parameters, and rock mechanics. This ranking aligns with the results of orthogonal experiments from mechanism-driven numerical models, providing mutual validation and enhancing the credibility of the ensemble learning-based productivity prediction model. In conclusion, this study integrates mechanistic numerical models and data-driven models to explore the influence of various factors on post-fracturing productivity. The cross-validation of results from both approaches underscores the reliability of the findings, offering theoretical and methodological support for the design of fracturing schemes and the iterative advancement of fracturing technologies in tight-gas reservoirs.",
+      "venue": "Processes",
+      "publishedAt": "2025-09-29",
+      "url": "https://doi.org/10.3390/pr13103132",
+      "pdfUrl": "https://www.mdpi.com/2227-9717/13/10/3132/pdf?version=1759160101",
+      "citations": 2,
+      "score": 0.0906,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7119206146",
+      "title": "Beyond the Black Box: A Survey on the Theory and Mechanism of Large Language Models",
+      "authors": [
+        "Zeyu Gan",
+        "Ruifeng Ren",
+        "Wei Yao",
+        "Xiaolin Hu",
+        "Gengze Xu",
+        "Chen Qian",
+        "Huayi Tang",
+        "Zixuan Gong",
+        "Xinhao Yao",
+        "Peng Tang",
+        "Z. L. Dou",
+        "Yong Liu"
+      ],
+      "abstract": "The rapid emergence of Large Language Models (LLMs) has precipitated a profound paradigm shift in Artificial Intelligence, delivering monumental engineering successes that increasingly impact modern society. However, a critical paradox persists within the current field: despite the empirical efficacy, our theoretical understanding of LLMs remains disproportionately nascent, forcing these systems to be treated largely as ``black boxes''. To address this theoretical fragmentation, this survey proposes a unified lifecycle-based taxonomy that organizes the research landscape into six distinct stages: Data Preparation, Model Preparation, Training, Alignment, Inference, and Evaluation. Within this framework, we provide a systematic review of the foundational theories and internal mechanisms driving LLM performance. Specifically, we analyze core theoretical issues such as the mathematical justification for data mixtures, the representational limits of various architectures, and the optimization dynamics of alignment algorithms. Moving beyond current best practices, we identify critical frontier challenges, including the theoretical limits of synthetic data self-improvement, the mathematical bounds of safety guarantees, and the mechanistic origins of emergent intelligence. By connecting empirical observations with rigorous scientific inquiry, this work provides a structured roadmap for transitioning LLM development from engineering heuristics toward a principled scientific discipline.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-06",
+      "url": "https://doi.org/10.48550/arxiv.2601.02907",
+      "pdfUrl": "https://arxiv.org/pdf/2601.02907",
+      "citations": 0,
+      "score": 0.0811,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117988260",
+      "title": "Uncertainty-aware Semi-supervised Ensemble Teacher Framework for Multilingual Depression Detection",
+      "authors": [
+        "Mohammad Zia Ur Rehman",
+        "Velpuru Navya",
+        "Sanskar",
+        "Shuja Uddin Qureshi",
+        "Nagendra Kumar"
+      ],
+      "abstract": "Detecting depression from social media text is still a challenging task. This is due to different language styles, informal expression, and the lack of annotated data in many languages. To tackle these issues, we propose, Semi-SMDNet, a strong Semi-Supervised Multilingual Depression detection Network. It combines teacher-student pseudo-labelling, ensemble learning, and augmentation of data. Our framework uses a group of teacher models. Their predictions come together through soft voting. An uncertainty-based threshold filters out low-confidence pseudo-labels to reduce noise and improve learning stability. We also use a confidence-weighted training method that focuses on reliable pseudo-labelled samples. This greatly boosts robustness across languages. Tests on Arabic, Bangla, English, and Spanish datasets show that our approach consistently beats strong baselines. It significantly reduces the performance gap between settings that have plenty of resources and those that do not. Detailed experiments and studies confirm that our framework is effective and can be used in various situations. This shows that it is suitable for scalable, cross-language mental health monitoring where labelled resources are limited.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-31",
+      "url": "https://doi.org/10.48550/arxiv.2512.24772",
+      "pdfUrl": "https://arxiv.org/pdf/2512.24772",
+      "citations": 0,
+      "score": 0.0744,
+      "titleHits": [
+        "teacher",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390664235",
+      "title": "Selective knowledge sharing for privacy-preserving federated distillation without a good teacher",
+      "authors": [
+        "Jiawei Shao",
+        "Fangzhao Wu",
+        "Jun Zhang"
+      ],
+      "abstract": "While federated learning (FL) is promising for efficient collaborative learning without revealing local data, it remains vulnerable to white-box privacy attacks, suffers from high communication overhead, and struggles to adapt to heterogeneous models. Federated distillation (FD) emerges as an alternative paradigm to tackle these challenges, which transfers knowledge among clients instead of model parameters. Nevertheless, challenges arise due to variations in local data distributions and the absence of a well-trained teacher model, which leads to misleading and ambiguous knowledge sharing that significantly degrades model performance. To address these issues, this paper proposes a selective knowledge sharing mechanism for FD, termed Selective-FD, to identify accurate and precise knowledge from local and ensemble predictions, respectively. Empirical studies, backed by theoretical insights, demonstrate that our approach enhances the generalization capabilities of the FD framework and consistently outperforms baseline methods. We anticipate our study to enable a privacy-preserving, communication-efficient, and heterogeneity-adaptive federated training framework.",
+      "venue": "Nature Communications",
+      "publishedAt": "2024-01-08",
+      "url": "https://doi.org/10.1038/s41467-023-44383-9",
+      "pdfUrl": "https://www.nature.com/articles/s41467-023-44383-9.pdf",
+      "citations": 85,
+      "score": 0.0551,
+      "titleHits": [
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222847836",
+      "title": "Unveiling the Black Box: Counterfactual Analysis for Transparent and Robust Reinforcement Learning in Algorithmic Trading",
+      "authors": [
+        "Abdelmounim Lefrayah",
+        "Badr Hirchoua",
+        "Mustapha Hain"
+      ],
+      "abstract": "Reinforcement learning (RL) has emerged as a powerful paradigm for developing adaptive trading agents;however, the “black-box” nature of these models remains a persistent barrier to institutional trust and regulatory acceptance.This paper introduces a novel framework that integrates Counterfactual Analysis (CFA) into the evaluation of RL tradingtrajectories to provide granular, causal interpretations of agent behavior. By identifying high-entropy decision points andsimulating alternative “what-if” scenarios through a learned market environment model, our approach quantifies the PolicyRegret of specific actions.The counterfactual engine reveals a 9.56% validation rate, identifying a learned “Strategic Conservatism” where the agentprioritizes capital preservation over high-regret aggressive strategies. This framework establishes counterfactual analysis asa vital tool for bridging the gap between algorithmic trading and practical deployment, promoting transparency, causality,and robustness in automated financial decision-making systems.We validate this framework using daily historical trading data of the SPY ETF (2022–2023). Our results demonstratethat the PPO-based agent significantly outperforms conventional benchmarks, achieving a 14.32% total return and a 1.32Sharpe Ratio, while maintaining a superior risk profile with a 9.4% maximum drawdown.",
+      "venue": "Statistics Optimization & Information Computing",
+      "publishedAt": "2026-09-17",
+      "url": "https://doi.org/10.19139/soic-2310-5070-4109",
+      "pdfUrl": "https://iapress.org/index.php/soic/article/download/4109/2142",
+      "citations": 0,
+      "score": 0.0522,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402346595",
+      "title": "Improving Machine Reliability with Recurrent Neural Networks",
+      "authors": [
+        "Madan Mohan Tito Ayyalasomayajula",
+        "Sailaja Ayyalasomayajula"
+      ],
+      "abstract": "This study explores the application of recurrent neural networks (RNNs) to enhance machine reliability in industrial settings, specifically in predictive maintenance systems. Predictive maintenance uses previous sensor data to identify abnormalities and forecast machine breakdowns before they occur, lowering downtime and maintenance costs. RNNs are ideal with their unique capacity to handle sequential input while capturing temporal relationships. RNN-based models may reliably foresee machine breakdowns and detect early malfunction indicators, allowing for appropriate interventions. The paper investigates key RNN architectures, such as Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU), that have proven effective in addressing the limitations of traditional machine learning models, particularly in dealing with long-term dependencies and avoiding the vanishing gradient issue. LSTMs and GRUs are noted for their excellent performance in predictive maintenance, which requires precise failure predictions. However, obstacles persist, notably regarding data quality—sensor data is often noisy, missing, or inconsistent—and model interpretability since RNNs' \"black-box\" nature makes comprehending predictions challenging. Addressing these difficulties is critical for effective adoption in industrial settings. Future directions include integrating domain knowledge to improve model accuracy and creating hybrid models that combine RNNs with machine learning techniques, such as convolutional neural networks (CNNs) or support vector machines (SVMs), to improve predictive maintenance systems' robustness and scalability. These developments might considerably impact equipment dependability and operational efficiency in production.",
+      "venue": "International Journal for Research Publication and Seminars",
+      "publishedAt": "2020-12-31",
+      "url": "https://doi.org/10.36676/jrps.v11.i4.1500",
+      "pdfUrl": "https://jrps.shodhsagar.com/index.php/j/article/download/1500/1519",
+      "citations": 24,
+      "score": 0.0441,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2608.23538",
+      "title": "Interpretable AI with Local Distillation",
+      "authors": [
+        "Erin Craig",
+        "Yiling Huang",
+        "Snigdha Panigrahi"
+      ],
+      "abstract": "Modern AI models such as tabular foundation models and gradient-boosted ensembles can outpredict classical methods, but provide little basis for reasoning about their predictions. High-stakes decisions call for models that are both accurate and interpretable as built. Local linear modeling offers a path forward: a smooth regression function is locally well approximated by a linear one, allowing a linear fit near each query point to achieve high accuracy without sacrificing transparency. The challenges lie in learning what is \"local\" and developing statistical tools for interpretation. Here, we propose local distillation, in which a black-box \"teacher\" guides a regularized linear \"student\" model at each query point. The teacher (1) defines locality by upweighting training observations with similar predicted outcomes, and (2) anchors the fit with its prediction at the query point, included as a pseudo-observation whose weight is estimated from the data. For interpretation, we add a small amount of Gaussian randomization to the local objective and use refits to assess stability: selection frequencies identify reliable features at a query point, and clustering the randomized fits identifies stable subgroups across the data. Under the lasso penalty, we prove that this randomization yields feature-selection probabilities that are stable under small perturbations of the training responses. Across 17 benchmark datasets, local distillation nearly matches its AI teacher's accuracy while producing a sparse linear model at each test point. In a high-dimensional cancer gene expression example, the framework identifies patient subgroups whose local models use different genes; this heterogeneity is invisible to a global linear model, and difficult to surface in a black-box model.",
+      "venue": "stat.ME cs.LG",
+      "publishedAt": "2026-08-24",
+      "url": "http://arxiv.org/abs/2608.23538v2",
+      "pdfUrl": "https://arxiv.org/pdf/2608.23538",
+      "citations": 0,
+      "score": 0.0398,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7170172139",
+      "title": "From Black Box to Clarity: A Systematic Review of Explainability Methods in Deep Convolutional Neural Networks",
+      "authors": [
+        "Zina tayari",
+        "Mourad Zaied"
+      ],
+      "abstract": "Deep neural networks (DNNs) have significantly advanced machine perception and reasoning; however, their lack of transparency in decision-making continues to pose a major challenge, particularly in high-stakes domains such as healthcare, finance, and law. This is especially concerning with the black-box nature of convolutional neural networks (CNNs), where the rationale for making a decision can be as important as the decision itself. This paper is driven by a question that is easier to ask than to answer: how can CNNs be made to explain themselves? To answer the question, we wrote a PRISMA-compliant systematic review of 154 studies published between 2017 and 2025. These studies were selected from 4421 studies retrieved through Web of Science, Scopus, IEEE Xplore, and ACM Digital Library. CNN-specific taxonomy was developed. This taxonomy organizes explainable artificial intelligence (XAI) methods on four axes: explanation timing, model dependency, output type, and target component. We found that there is a huge bias in the field regarding post hoc visual methods. Grad-CAM is the most widely cited visual explanation methodology, and within the model-agnostic framework, LIME and SHAP prevail. This research was also the first to analyze standard assessment methods. It was found that out of the 154 studies in the review, 98 used objective methods to evaluate fidelity, stability, or sensitivity. Conversely, fewer than ten of them used human-centered methods to evaluate how tasks were performed, how the users trusted the method, or how the users were prepared to interact with the system. We argue for a dual-reporting convention under which metrics should be reported together at least once, as per the family of metrics. The third contribution is an evidence-based challenge map, where we outline four issues: absence of standardized benchmarks, post hoc mechanism scalability limitations, vulnerability to adversarial perturbations, and the persistent gap between the technical descriptions and human understanding. For each challenge, we propose concrete directions: integrating causal reasoning, adopting participatory evaluation design, and building hybrid transparent architectures. We offer this review as a practical roadmap for researchers and practitioners working toward more explainable deep neural networks.",
+      "venue": "Machine Learning and Knowledge Extraction",
+      "publishedAt": "2026-07-23",
+      "url": "https://doi.org/10.3390/make8080220",
+      "pdfUrl": "https://www.mdpi.com/2504-4990/8/8/220/pdf?version=1784800560",
+      "citations": 0,
+      "score": 0.0384,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W22241623",
+      "title": "Ensemble control of robotic systems",
+      "authors": [
+        "Aaron T. Becker"
+      ],
+      "abstract": "In this dissertation, we apply the framework of ensemble control theory to derive an approximate steering algorithm for two classical robotic systems---the nonholonomic unicycle and the plate-ball manipulator---in the presence of model perturbation that scales all inputs by an unknown but bounded constant. The basic idea is to maintain the set of all possible configurations and to select inputs that reduce the size of this set and drive it toward some goal configuration. The key insight is that the evolution of this set can be described by a family of control systems that depend continuously on the unknown constant. Ensemble control theory provides conditions under which it is possible to steer this entire family to a neighborhood of the goal configuration with a single open-loop input trajectory. For both the nonholonomic unicycle and the plate-ball manipulator, we show how to construct this trajectory using piecewise-constant inputs. We also validate our approach with hardware experiments, where the nonholonomic unicycle is a differential-drive robot with unknown wheel size, and the plate-ball manipulator is a planar motion stage that uses magnetic actuation to orient a sphere of unknown radius. We conclude by showing how the same framework can be applied to feedback control of multi-robot systems under the constraint that every robot receives exactly the same control input. We focus on the nonholonomic unicycle, instantiated in experiment by a collection of differential-drive robots. Assuming that each robot has a unique wheel size, we derive a globally asymptotically stabilizing feedback control policy. We show that this policy is robust to standard models of noise and scales to an arbitrary number of robots. These results suggest that our approach may have possible future application to control of micro- and nano-scale robotic systems, which are often subject to similar constraints.",
+      "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+      "publishedAt": "2012-09-18",
+      "url": "http://hdl.handle.net/2142/34221",
+      "pdfUrl": "https://www.ideals.illinois.edu/items/34495/bitstreams/110339/data.pdf",
+      "citations": 9,
+      "score": 0.035,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220675382",
+      "title": "Proxy Confidence: Auditing Black-Box LLM Agents with a Surrogate's Log-Probabilities",
+      "authors": [
+        "Yikai Zhao",
+        "Saurabh Pandey",
+        "Pradeep Kumar Misra"
+      ],
+      "abstract": "A deployed LLM agent emits tool calls, queries, and code that can be silently wrong -- by the time the error surfaces, the action has run. Frontier chat APIs hide the model's token probabilities; the agent's stated confidence barely beats chance on the mistakes that matter; and resampling does not help, since frontier models are highly repetitive, reproducing the same call across samples. We recover the missing signal from a low-cost open-weight surrogate run in parallel. It reads the same context, schema, and proposed action as the agent, then scores the call from its own log-probabilities through a family of complementary readouts: teacher forcing and request-PMI weigh the likelihood of each argument value, a discriminative verdict judges the call as a whole, and tool-choice competition tests the function against its siblings. One principle says which to trust: a generative likelihood localizes wrong argument values, while the verdict catches holistically wrong calls. When the error type is unknown, an ensemble is the low-regret default. The readout is training-free, needs no access to the agent's internals, and costs one prefill pass alongside the tool call. On difficult coding tasks it reaches AUROC 0.825 where the actor's stated confidence is near chance (0.598), and the generative readouts beat it by +0.07 to +0.28 across three further actors. Against self-consistency it gains +0.14 to +0.19 on near-deterministic actors, at 1/K the cost. The signal drives two deployment modes: a real-time gate escalating the least-trustworthy calls for review (+0.05 to +0.30 accepted-action accuracy at 50% coverage), and confidence feedback, returning the tool result with the score so the agent adapts its next step -- lifting task success on live-execution benchmarks (+0.119 and +0.137, p <= 1e-4) and beating a random-value control where step errors are silent (+0.078, p = 0.003).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.48550/arxiv.2610.03894",
+      "pdfUrl": "https://arxiv.org/pdf/2610.03894",
+      "citations": 0,
+      "score": 0.024,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2963215553",
+      "title": "Predictive Uncertainty Estimation via Prior Networks",
+      "authors": [
+        "Andrey Malinin",
+        "Mark Gales"
+      ],
+      "abstract": "Estimating how uncertain an AI system is in its predictions is important to improve the safety of such systems. Uncertainty in predictive can result from uncertainty in model parameters, irreducible data uncertainty and uncertainty due to distributional mismatch between the test and training data distributions. Different actions might be taken depending on the source of the uncertainty so it is important to be able to distinguish between them. Recently, baseline tasks and metrics have been defined and several practical methods to estimate uncertainty developed. These methods, however, attempt to model uncertainty due to distributional mismatch either implicitly through model uncertainty or as data uncertainty. This work proposes a new framework for modeling predictive uncertainty called Prior Networks (PNs) which explicitly models distributional uncertainty. PNs do this by parameterizing a prior distribution over predictive distributions. This work focuses on uncertainty for classification and evaluates PNs on the tasks of identifying out-of-distribution (OOD) samples and detecting misclassification on the MNIST dataset, where they are found to outperform previous methods. Experiments on synthetic and MNIST data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "venue": "Apollo (University of Cambridge)",
+      "publishedAt": "2018-12-31",
+      "url": "https://doi.org/10.17863/cam.35237",
+      "pdfUrl": "https://www.repository.cam.ac.uk/handle/1810/287924",
+      "citations": 163,
+      "score": 0.024,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415132438",
+      "title": "MISLEADER: Defending against Model Extraction with Ensembles of Distilled Models",
+      "authors": [
+        "Xueqi Cheng",
+        "Zheng, Minxing",
+        "Shixiang Zhu",
+        "Yushun Dong"
+      ],
+      "abstract": "Model extraction attacks aim to replicate the functionality of a black-box model through query access, threatening the intellectual property (IP) of machine-learning-as-a-service (MLaaS) providers. Defending against such attacks is challenging, as it must balance efficiency, robustness, and utility preservation in the real-world scenario. Despite the recent advances, most existing defenses presume that attacker queries have out-of-distribution (OOD) samples, enabling them to detect and disrupt suspicious inputs. However, this assumption is increasingly unreliable, as modern models are trained on diverse datasets and attackers often operate under limited query budgets. As a result, the effectiveness of these defenses is significantly compromised in realistic deployment scenarios. To address this gap, we propose MISLEADER (enseMbles of dIStiLled modEls Against moDel ExtRaction), a novel defense strategy that does not rely on OOD assumptions. MISLEADER formulates model protection as a bilevel optimization problem that simultaneously preserves predictive fidelity on benign inputs and reduces extractability by potential clone models. Our framework combines data augmentation to simulate attacker queries with an ensemble of heterogeneous distilled models to improve robustness and diversity. We further provide a tractable approximation algorithm and derive theoretical error bounds to characterize defense effectiveness. Extensive experiments across various settings validate the utility-preserving and extraction-resistant properties of our proposed defense strategy. Our code is available at https://github.com/LabRAI/MISLEADER.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-03",
+      "url": "https://doi.org/10.48550/arxiv.2506.02362",
+      "pdfUrl": "https://arxiv.org/pdf/2506.02362",
+      "citations": 0,
+      "score": 0.0156,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162783883",
+      "title": "Training Deliberative Monitors for Black-Box Scheming Detection",
+      "authors": [
+        "Aditya Sinha",
+        "Akshat Naik",
+        "Victor Gillioz",
+        "Simon Storf",
+        "Kilian Merkelbach",
+        "Rich Barton-Cooper",
+        "Axel Højmark",
+        "Marius Hobbhahn"
+      ],
+      "abstract": "As autonomous agents become more capable of performing real-world tasks, distinguishing scheming behavior from benign task pursuit may become a central AI control problem. Existing monitors often rely on chain-of-thought access or internal activations, or use prompted frontier models, all of which can be unavailable, unreliable or expensive in deployment. In this work, we study action-only deliberative monitors: smaller open-weight models trained to detect scheming and sabotage from agentic trajectories without accessing the monitored agent's reasoning or model internals. Our method, inspired by deliberative alignment, uses a scheming specification to elicit structured rationales from a frontier teacher, filters them with a separate judge, and distills the highest-quality rationales into open-weight monitors with supervised fine-tuning and reinforcement learning. We train on five datasets, and evaluate across six out-of-distribution agentic misalignment benchmarks. We show that applying our method to Qwen3.5-27B yields higher performance than all low-cost frontier models as prompted monitors (Gemini 3.1 Flash-Lite, GPT-5.4 Nano, and Claude Haiku 4.5) and than Gemini 2.5 Pro, while also achieving lower marginal inference cost (token-metered USD per 1,000 evaluations). Stronger prompted frontier monitors (Gemini 3.1 Pro, GPT-5.4, Claude Sonnet 4.6, and Claude Opus 4.6) achieve higher performance but at roughly $16$--$34\\times$ higher marginal inference cost. Several of our trained monitors are positioned on the empirical cost--performance Pareto frontier among the monitors we evaluate, providing practical low-cost, low-FPR alternatives to prompted frontier models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-28",
+      "url": "https://doi.org/10.48550/arxiv.2605.29601",
+      "pdfUrl": "https://arxiv.org/pdf/2605.29601",
+      "citations": 0,
+      "score": 0.0115,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386142022",
+      "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+      "authors": [
+        "Vikas Hassija",
+        "Vinay Chamola",
+        "Atmesh Mahapatra",
+        "Abhinandan Singal",
+        "Divyansh Goel",
+        "Kaizhu Huang",
+        "Simone Scardapane",
+        "Indro Spinelli",
+        "Mufti Mahmud",
+        "Amir Hussain"
+      ],
+      "abstract": "Abstract Recent years have seen a tremendous growth in Artificial Intelligence (AI)-based methodological development in a broad range of domains. In this rapidly evolving field, large number of methods are being reported using machine learning (ML) and Deep Learning (DL) models. Majority of these models are inherently complex and lacks explanations of the decision making process causing these models to be termed as 'Black-Box'. One of the major bottlenecks to adopt such models in mission-critical application domains, such as banking, e-commerce, healthcare, and public services and safety, is the difficulty in interpreting them. Due to the rapid proleferation of these AI models, explaining their learning and decision making process are getting harder which require transparency and easy predictability. Aiming to collate the current state-of-the-art in interpreting the black-box models, this study provides a comprehensive analysis of the explainable AI (XAI) models. To reduce false negative and false positive outcomes of these back-box models, finding flaws in them is still difficult and inefficient. In this paper, the development of XAI is reviewed meticulously through careful selection and analysis of the current state-of-the-art of XAI research. It also provides a comprehensive and in-depth evaluation of the XAI frameworks and their efficacy to serve as a starting point of XAI for applied and theoretical researchers. Towards the end, it highlights emerging and critical issues pertaining to XAI research to showcase major, model-specific trends for better explanation, enhanced transparency, and improved prediction accuracy.",
+      "venue": "Cognitive Computation",
+      "publishedAt": "2023-08-24",
+      "url": "https://doi.org/10.1007/s12559-023-10179-8",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s12559-023-10179-8.pdf",
+      "citations": 2122,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2981836045",
+      "title": "Black-Box vs. White-Box: Understanding Their Advantages and Weaknesses From a Practical Point of View",
+      "authors": [
+        "Octavio Loyola‐González"
+      ],
+      "abstract": "Nowadays, in the international scientific community of machine learning, there exists an enormous discussion about the use of black-box models or explainable models; especially in practical problems. On the one hand, a part of the community defends that black-box models are more accurate than explainable models in some contexts, like image preprocessing. On the other hand, there exist another part of the community alleging that explainable models are better than black-box models because they can obtain comparable results and also they can explain these results in a language close to a human expert by using patterns. In this paper, advantages and weaknesses for each approach are shown; taking into account a state-of-the-art review for both approaches, their practical applications, trends, and future challenges. This paper shows that both approaches are suitable for solving practical problems, but experts in machine learning need to understand the input data, the problem to solve, and the best way for showing the output data before applying a machine learning model. Also, we propose some ideas for fusing both, explainable and black-box, approaches to provide better solutions to experts in real-world domains. Additionally, we show one way to measure the effectiveness of the applied machine learning model by using expert opinions jointly with statistical methods. Throughout this paper, we show the impact of using explainable and black-box models on the security and medical applications.",
+      "venue": "IEEE Access",
+      "publishedAt": "2019-01-01",
+      "url": "https://doi.org/10.1109/access.2019.2949286",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08882211.pdf",
+      "citations": 559,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2998732348",
+      "title": "Cronus: Robust and Heterogeneous Collaborative Learning with Black-Box Knowledge Transfer",
+      "authors": [
+        "Hongyan Chang",
+        "Virat Shejwalkar",
+        "Reza Shokri",
+        "Amir Houmansadr"
+      ],
+      "abstract": "Collaborative (federated) learning enables multiple parties to train a model without sharing their private data, but through repeated sharing of the parameters of their local models. Despite its advantages, this approach has many known privacy and security weaknesses and performance overhead, in addition to being limited only to models with homogeneous architectures. Shared parameters leak a significant amount of information about the local (and supposedly private) datasets. Besides, federated learning is severely vulnerable to poisoning attacks, where some participants can adversarially influence the aggregate parameters. Large models, with high dimensional parameter vectors, are in particular highly susceptible to privacy and security attacks: curse of dimensionality in federated learning. We argue that sharing parameters is the most naive way of information exchange in collaborative learning, as they open all the internal state of the model to inference attacks, and maximize the model's malleability by stealthy poisoning attacks. We propose Cronus, a robust collaborative machine learning framework. The simple yet effective idea behind designing Cronus is to control, unify, and significantly reduce the dimensions of the exchanged information between parties, through robust knowledge transfer between their black-box local models. We evaluate all existing federated learning algorithms against poisoning attacks, and we show that Cronus is the only secure method, due to its tight robustness guarantee. Treating local models as black-box, reduces the information leakage through models, and enables us using existing privacy-preserving algorithms that mitigate the risk of information leakage through the model's output (predictions). Cronus also has a significantly lower sample complexity, compared to federated learning, which does not bind its security to the number of participants.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2019-12-24",
+      "url": "https://doi.org/10.48550/arxiv.1912.11279",
+      "pdfUrl": "https://arxiv.org/pdf/1912.11279",
+      "citations": 94,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3176743688",
+      "title": "Deep Epidemiological Modeling by Black-box Knowledge Distillation: An Accurate Deep Learning Model for COVID-19",
+      "authors": [
+        "Dongdong Wang",
+        "Shunpu Zhang",
+        "Liqiang Wang"
+      ],
+      "abstract": "An accurate and efficient forecasting system is imperative to the prevention of emerging infectious diseases such as COVID-19 in public health. This system requires accurate transient modeling, lower computation cost, and fewer observation data. To tackle these three challenges, we propose a novel deep learning approach using black-box knowledge distillation for both accurate and efficient transmission dynamics prediction in a practical manner. First, we leverage mixture models to develop an accurate, comprehensive, yet impractical simulation system. Next, we use simulated observation sequences to query the simulation system to retrieve simulated projection sequences as knowledge. Then, with the obtained query data, sequence mixup is proposed to improve query efficiency, increase knowledge diversity, and boost distillation model accuracy. Finally, we train a student deep neural network with the retrieved and mixed observation-projection sequences for practical use. The case study on COVID-19 justifies that our approach accurately projects infections with much lower computation cost when observation data are limited.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2021-05-18",
+      "url": "https://doi.org/10.1609/aaai.v35i17.17812",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/17812/17619",
+      "citations": 20,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404070917",
+      "title": "Interpretability as Approximation: Understanding Black-Box Models by Decision Boundary",
+      "authors": [
+        "Hangcheng Dong",
+        "Bingguo Liu",
+        "Dong Ye",
+        "Guodong Liu"
+      ],
+      "abstract": "Currently, interpretability methods focus more on less objective human-understandable semantics. To objectify and standardize interpretability research, in this study, we provide notions of interpretability based on approximation theory. We first define explainable models in terms of explicitness and then use completeness to define interpretability, thereby turning interpretability into the process of approximating black-box models with interpretable models. In particular, we think that the decision boundary of a classification model is equivalent to its interpretability. Next, we implement this approximation interpretation on multilayer perceptrons (MLPs) and then propose to use the MLP as a universal interpreter to explain other complex black-box models. Compared to the LIME method, which can only extract local linear features, our method is global and therefore termed as GIME. Extensive experiments demonstrate the effectiveness of our approaches.",
+      "venue": "Electronics",
+      "publishedAt": "2024-11-05",
+      "url": "https://doi.org/10.3390/electronics13224339",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/13/22/4339/pdf?version=1730802653",
+      "citations": 5,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403753367",
+      "title": "SemiAdv: Query-Efficient Black-Box Adversarial Attack with Unlabeled Images",
+      "authors": [
+        "Mingyuan Fan",
+        "Yang Liu",
+        "Cen Chen",
+        "Ximeng Liu"
+      ],
+      "abstract": "Adversarial attack has garnered considerable attention due to its profound implications for the secure deployment of robots in sensitive security scenarios. To potentially push for advances in the field, this paper studies the adversarial attack in the black-box setting and proposes an unlabeled data-driven adversarial attack method, called SemiAdv. Specifically, SemiAdv achieves the following breakthroughs compared with previous works. First, by introducing the semi-supervised learning technique into the adversarial attack, SemiAdv substantially decreases the number of queries required for generating adversarial samples. On average, SemiAdv only needs to query a few hundred times to launch an effective attack with more than 90% success rate. Second, many existing black-box adversarial attacks require massive labeled data to mitigate the difference between the local substitute model and the remote target model for a good attack performance. While SemiAdv relaxes this limitation and is capable of utilizing unlabeled raw data to launch an effective attack. Finally, our experiments show that SemiAdv saves up to 12x query accesses for generating adversarial samples while maintaining a competitive attack success rate compared with state-of-the-art attacks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-07-13",
+      "url": "https://doi.org/10.48550/arxiv.2407.11073",
+      "pdfUrl": "https://arxiv.org/pdf/2407.11073",
+      "citations": 1,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165622610",
+      "title": "Reliability-Guided Adaptive Ensembling for Robust Test-Time Adaptation",
+      "authors": [
+        "Adam Koziak",
+        "Yi Guo"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-09-06",
+      "url": "https://doi.org/10.1007/978-3-032-37667-1_25",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "reliability"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405033973",
+      "title": "R.I.P.: A Simple Black-box Attack on Continual Test-time Adaptation",
+      "authors": [
+        "Trung-Hieu Hoang",
+        "Duc Minh Vo",
+        "Minh N. Do"
+      ],
+      "abstract": "Test-time adaptation (TTA) has emerged as a promising solution to tackle the continual domain shift in machine learning by allowing model parameters to change at test time, via self-supervised learning on unlabeled testing data. At the same time, it unfortunately opens the door to unforeseen vulnerabilities for degradation over time. Through a simple theoretical continual TTA model, we successfully identify a risk in the sampling process of testing data that could easily degrade the performance of a continual TTA model. We name this risk as Reusing of Incorrect Prediction (RIP) that TTA attackers can employ or as a result of the unintended query from general TTA users. The risk posed by RIP is also highly realistic, as it does not require prior knowledge of model parameters or modification of testing samples. This simple requirement makes RIP as the first black-box TTA attack algorithm that stands out from existing white-box attempts. We extensively benchmark the performance of the most recent continual TTA approaches when facing the RIP attack, providing insights on its success, and laying out potential roadmaps that could enhance the resilience of future continual TTA systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-02",
+      "url": "https://doi.org/10.48550/arxiv.2412.01154",
+      "pdfUrl": "https://arxiv.org/pdf/2412.01154",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128675676",
+      "title": "Deep Learning-based Method for Expressing Knowledge Boundary of Black-Box LLM",
+      "authors": [
+        "Haotian Sheng",
+        "Heyong Wang",
+        "Ming Hong",
+        "Hongman He",
+        "Junqiu Liu"
+      ],
+      "abstract": "Large Language Models (LLMs) have achieved remarkable success, however, the emergence of content generation distortion (hallucination) limits their practical applications. The core cause of hallucination lies in LLMs' lack of awareness regarding their stored internal knowledge, preventing them from expressing their knowledge state on questions beyond their internal knowledge boundaries, as humans do. However, existing research on knowledge boundary expression primarily focuses on white-box LLMs, leaving methods suitable for black-box LLMs which offer only API access without revealing internal parameters-largely unexplored. Against this backdrop, this paper proposes LSCL (LLM-Supervised Confidence Learning), a deep learning-based method for expressing the knowledge boundaries of black-box LLMs. Based on the knowledge distillation framework, this method designs a deep learning model. Taking the input question, output answer, and token probability from a black-box LLM as inputs, it constructs a mapping between the inputs and the model' internal knowledge state, enabling the quantification and expression of the black-box LLM' knowledge boundaries. Experiments conducted on diverse public datasets and with multiple prominent black-box LLMs demonstrate that LSCL effectively assists black-box LLMs in accurately expressing their knowledge boundaries. It significantly outperforms existing baseline models on metrics such as accuracy and recall rate. Furthermore, considering scenarios where some black-box LLMs do not support access to token probability, an adaptive alternative method is proposed. The performance of this alternative approach is close to that of LSCL and surpasses baseline models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-11",
+      "url": "https://doi.org/10.48550/arxiv.2602.10801",
+      "pdfUrl": "https://arxiv.org/pdf/2602.10801",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155004563",
+      "title": "Adapting in the Dark: Efficient and Stable Test-Time Adaptation for Black-Box Models",
+      "authors": [
+        "Yunbei Zhang",
+        "Shuaicheng Niu",
+        "Chengyi Cai",
+        "Feng Liu",
+        "Jihun Hamm"
+      ],
+      "abstract": "Test-Time Adaptation (TTA) for black-box models accessible only via APIs remains a largely unexplored challenge. Existing approaches such as post-hoc output refinement offer limited adaptive capacity, while Zeroth-Order Optimization (ZOO) enables input-space adaptation but faces high query costs and optimization challenges in the unsupervised TTA setting. We introduce BETA (Black-box Efficient Test-time Adaptation), a framework that addresses these limitations by employing a lightweight, local white-box steering model to create a tractable gradient pathway. Through a prediction harmonization technique combined with consistency regularization and prompt learning-oriented filtering, BETA enables stable adaptation with no additional API calls and negligible latency beyond standard inference. On ImageNet-C, BETA achieves a +7.1% accuracy gain on ViT-B/16 and +3.4% on CLIP, surpassing strong white-box and gray-box methods including TENT and TPT. On a commercial API, BETA achieves comparable performance to ZOO at 250x lower cost while maintaining real-time inference speed, establishing it as a practical and efficient solution for real-world black-box TTA.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-17",
+      "url": "https://doi.org/10.48550/arxiv.2604.15609",
+      "pdfUrl": "https://arxiv.org/pdf/2604.15609",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    }
+  ]
+}

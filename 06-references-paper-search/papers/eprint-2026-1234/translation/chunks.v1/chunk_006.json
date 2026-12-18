@@ -1,0 +1,98 @@
+{
+  "chunk_id": 6,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p3_t29",
+      "type": "paragraph",
+      "text": "∫",
+      "zh": "∫（积分号，公式碎片，保留原文）"
+    },
+    {
+      "id": "p3_t30",
+      "type": "paragraph",
+      "text": "aggregated by the protocol into a single timeliness measure. [34] TVD(D1, D2) = 𝑓1(𝑥) −𝑓2(𝑥) 𝑑𝑥.",
+      "zh": "由协议聚合成单一的时效性度量。[34] TVD(D1, D2) = ∫|𝑓1(𝑥) − 𝑓2(𝑥)| d𝑥。"
+    },
+    {
+      "id": "p3_t31",
+      "type": "note",
+      "text": "𝑓1>𝑓2",
+      "zh": "积分区域为 𝑓1 > 𝑓2（公式注记，保留原文）"
+    },
+    {
+      "id": "p3_t32",
+      "type": "paragraph",
+      "text": "and [38] propose to decrease the leader’s share of transaction fees",
+      "zh": "和 [38] 提出降低领导者的交易费份额，"
+    },
+    {
+      "id": "p3_t33",
+      "type": "paragraph",
+      "text": "(for the current block, and potentially also in the future), but nei-",
+      "zh": "（针对当前区块，也可能包括未来区块），但两者都没有"
+    },
+    {
+      "id": "p3_t34",
+      "type": "paragraph",
+      "text": "Game-theoretic notions. Actions are denoted by a. Strategy",
+      "zh": "博弈论概念。行动用 a 表示。策略"
+    },
+    {
+      "id": "p3_t35",
+      "type": "paragraph",
+      "text": "ther makes formal incentive-based arguments. Moreover, as we",
+      "zh": "给出正式的基于激励的论证。而且，正如我们"
+    },
+    {
+      "id": "p3_t36",
+      "type": "paragraph",
+      "text": "s𝑖of a player 𝑖is a distribution over the support of its actions.",
+      "zh": "玩家 𝑖 的策略 s𝑖 是其行动支撑上的一个分布。"
+    },
+    {
+      "id": "p3_t37",
+      "type": "paragraph",
+      "text": "show, MEV rather than observable transaction fees is ultimately",
+      "zh": "所示，最终应为时机博弈负责的"
+    },
+    {
+      "id": "p3_t38",
+      "type": "paragraph",
+      "text": "responsible for timing games. Pure strategies are identified with the actions they place unit mass",
+      "zh": "是 MEV 而非可观察的交易费。纯策略与其赋予单位质量（概率 1）的行动视为等同。"
+    },
+    {
+      "id": "p3_t39",
+      "type": "paragraph",
+      "text": "on. A strategy profile ®s is a vector of strategies (s1, . . . , s𝑛) of 𝑛",
+      "zh": "策略组合 ⃗s 是 𝑛 个玩家的策略 (s1, . . . , sn) 构成的向量。"
+    },
+    {
+      "id": "p3_t40",
+      "type": "paragraph",
+      "text": "A different strategy, albeit without formal analysis, considered by [22] is to elect leaders for a fixed time interval rather than a fixed players. Utility of a player 𝑖given a strategy profile ®s is denoted by",
+      "zh": "另一种策略（虽无正式分析）由 [22] 提出：按固定时间区间而非固定区块数来选举领导者。在策略组合 ⃗s 下玩家 𝑖 的效用记为"
+    },
+    {
+      "id": "p3_t41",
+      "type": "paragraph",
+      "text": "𝑈𝑖(®s). A strategy profile ®s is a Nash equilibrium if E [𝑈𝑖(s𝑖, ®s−𝑖)] ≥",
+      "zh": "𝑈𝑖(⃗s)。若对每位 𝑖∈[𝑛] 和每个备选策略 s′，都有 E[𝑈𝑖(s𝑖, ⃗s−𝑖)] ≥"
+    },
+    {
+      "id": "p3_t42",
+      "type": "paragraph",
+      "text": "number of blocks. The intuition is to incentivize them to propose as",
+      "zh": "其直觉是在分配给他们的窗口期内激励领导者提出尽可能多的区块。然而，实践中协议层面的区块奖励通常小于 MEV"
+    },
+    {
+      "id": "p3_t43",
+      "type": "paragraph",
+      "text": "\u0002 𝑈𝑖(s′ 𝑖, ®s−𝑖) \u0003 for every 𝑖∈[𝑛] and every alternative strategy s′",
+      "zh": "E[𝑈𝑖(s′𝑖, ⃗s−𝑖)]，则称策略组合 ⃗s 为纳什均衡。（原文两栏交错，按版面顺序照译）"
+    }
+  ]
+}

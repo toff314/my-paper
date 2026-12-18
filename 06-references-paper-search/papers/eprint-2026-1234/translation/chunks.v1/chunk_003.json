@@ -1,0 +1,98 @@
+{
+  "chunk_id": 3,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p2_t31",
+      "type": "paragraph",
+      "text": "delay (as measured by the total variation distance (TVD) between",
+      "zh": "延迟的程度（以延迟为 0 与延迟为 Δ 时"
+    },
+    {
+      "id": "p2_t32",
+      "type": "paragraph",
+      "text": "ward/penalty (R) from the mechanism. R is the only lever available",
+      "zh": "ward/penalty（奖励/惩罚）（R）由机制给予。R 是机制设计者唯一可用的杠杆，"
+    },
+    {
+      "id": "p2_t33",
+      "type": "paragraph",
+      "text": "the observation distributions induced by a chosen delay of 0 vs. Δ).",
+      "zh": "所选延迟所诱导的观察分布之间的全变差距离（TVD）衡量）。"
+    },
+    {
+      "id": "p2_t34",
+      "type": "paragraph",
+      "text": "to the mechanism designer to incentivize responsiveness (i.e., early proposal) by ensuring that U(early) > U(late). We give our main Concrete responsive mechanisms (Section 4.4). We construct",
+      "zh": "供机制设计者用来激励响应性（即尽早提议），做法是确保 U(early) > U(late)。我们在该模型中给出主要结果如下： 具体的响应式机制（第 4.4 节）。我们构造了若干具体机制，在关于网络延迟分布 Ψ 的不同假设下激励响应性。"
+    },
+    {
+      "id": "p2_t35",
+      "type": "paragraph",
+      "text": "results in this model below: several concrete mechanisms to incentivize responsiveness under Fee revenue does not affect responsiveness. We find that trans- different assumptions about the distribution Ψ of network latency.",
+      "zh": "交易费收入不影响响应性。我们发现，交易费不影响响应性。直观上，由于交易费是"
+    },
+    {
+      "id": "p2_t36",
+      "type": "paragraph",
+      "text": "First, we show that if only the mean of Ψ is known, no responaction fees do not affect responsiveness. Intuitively, since fees are observable, they can always be burned. As a consequence, early pro- sive mechanism with finite budget exists. Next, assuming bounded",
+      "zh": "首先，我们证明：若仅知道 Ψ 的均值，则不存在任何预算有限的响应式机制（原文此处截断）。可观察的，因此总可以被销毁（销毁处理）。由此，即使领导者"
+    },
+    {
+      "id": "p2_t37",
+      "type": "paragraph",
+      "text": "variance of Ψ, we construct a concrete 0-responsive mechanism",
+      "zh": "在假设 Ψ 方差有界时，我们构造了一个具体的 0-响应式机制，"
+    },
+    {
+      "id": "p2_t38",
+      "type": "paragraph",
+      "text": "posal can be incentivized even when the leader makes arbitrarily larger fee revenue from proposing late. (i.e., incentivizing Δ = 0). Finally, when the exact distribution of ΨResponsiveness in the presence of MEV requires detection. is known, we construct a 0-responsive mechanism whose budget",
+      "zh": "通过晚提议获得任意更高的交易费收入，尽早提议也能被激励（即激励 Δ = 0）。最后，当 Ψ 的精确分布已知时，"
+    },
+    {
+      "id": "p2_t39",
+      "type": "paragraph",
+      "text": "matches our lower bound—this shows its tightness.",
+      "zh": "其预算与我们的下界相匹配——这证明了该下界的紧性。"
+    },
+    {
+      "id": "p2_t40",
+      "type": "paragraph",
+      "text": "On the other hand, even a slight presence of MEV, since it is unob-",
+      "zh": "另一方面，即使 MEV 仅有轻微的存在，由于它是不可观察的，"
+    },
+    {
+      "id": "p2_t41",
+      "type": "paragraph",
+      "text": "As part of our mechanism, we use techniques that network observable, creates problems for responsiveness. In a setting where",
+      "zh": "ob-……network（网络观察者）……可观察的，就会给响应性带来问题。在协议无法检测领导者所选行为的环境中，（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p2_t42",
+      "type": "paragraph",
+      "text": "servers (e.g., other consensus nodes) can use to detect the leader’s",
+      "zh": "定理 3.5 表明：即使 MEV 任意小，也没有任何机制可以"
+    },
+    {
+      "id": "p2_t43",
+      "type": "paragraph",
+      "text": "the protocol cannot detect the leader’s chosen action, Theorem 3.5",
+      "zh": "网络观察者（例如其他共识节点）可用于检测领导者行为的技巧。我们展示了如何使这种检测对"
+    },
+    {
+      "id": "p2_t44",
+      "type": "paragraph",
+      "text": "behavior. We show how to make this detection robust to any mishows that even with arbitrarily small MEV, no mechanism can",
+      "zh": "（同时表明）即使只有任意小的 MEV，也没有机制能"
+    },
+    {
+      "id": "p2_t45",
+      "type": "paragraph",
+      "text": "nority fraction of observers colluding with the leader.",
+      "zh": "任何少数比例的观察者与领导者合谋都具有鲁棒性。"
+    }
+  ]
+}

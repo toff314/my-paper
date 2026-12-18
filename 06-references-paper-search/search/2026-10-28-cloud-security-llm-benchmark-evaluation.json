@@ -1,0 +1,566 @@
+{
+  "query": "cloud security llm benchmark evaluation",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4413349786",
+      "title": "Automated LLM Deployment and Evaluation: A Cloud-Native Approach Using LLM-as-a-Judge",
+      "authors": [
+        "Ansar Rafique",
+        "Brian D. Marsden"
+      ],
+      "abstract": "The rapid advancement of LLMs has led to widespread adoption across various domains, but it has also raised concerns about data security and privacy, particularly with publicly available and commercially operated platforms. Given their high computational demands, cloud environments are the obvious choice for deployment. As a result, organizations are increasingly deploying LLMs in confined cloud environments to protect sensitive data while leverazing scalable cloud resources. However, deploying LLMs in cloud environments remains a complex and time-consuming process that requires specialized skills and expertise in various areas, such as infrastructure management, resource allocation, and model setup. Testing and comparing LLMs to select the appropriate one is particularly challenging as different models are trained for different purposes, making the direct comparison nontrivial. Furthermore, differences in model architectures, training data, and fine-tuning strategies make objective evaluation difficult, limiting the effectiveness of traditional benchmarking approaches. To address these challenges, we present a cloud-native system that automates both the deployment and evaluation of LLMs. Our contributions are twofold: (i) we automate the provisioning and deployment of LLMs on various cloud platforms to stream-line infrastructure setup, and (ii) we develop a lightweight evaluation framework that leverages the LLM-as-a-Judge approach, where an independent LLM systematically assesses and compares different models based on predefined evaluation criteria. Our ongoing work aims to optimize LLM deployment by selecting cost-efficient cloud resources. We are also enhancing the evaluation framework with diverse prompts, broader metrics, and cross-model validation for fair, reproducible benchmarking.",
+      "venue": "IEEE ... International Conference on Cloud Computing",
+      "publishedAt": "2025-07-07",
+      "url": "https://doi.org/10.1109/cloud67622.2025.00053",
+      "pdfUrl": "",
+      "citations": 4,
+      "score": 0.2047,
+      "titleHits": [
+        "cloud",
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216417037",
+      "title": "P064: LLM routing across clouds and models: Google Cloud study",
+      "authors": [
+        "Sonu Kumar Singh"
+      ],
+      "abstract": "LLM routing across clouds and models: Google Cloud study Author: Sonu Kumar Singh (Senior Consultant — Cloud & AI Solutions Architecture, Capgemini US LLC) Professional Credential: Member, IEEE (Membership # 102728576) | ORCID: 0009-0002-9180-4946 Abstract Enterprise generative AI becomes dependable only when retrieval, tools, identity, policy, provenance, evaluation, and human oversight are engineered as a system around the model. Against this backdrop, the paper examines lLM routing across clouds and models in Google Cloud. It asks a focused question: How should lLM routing across clouds and models be designed, governed, and empirically evaluated for Google Cloud? Here, the topic is treated as a set of engineering obligations, not a slogan. The important questions are what must remain correct under scale and failure, which controls must follow the workload across services, and which measurements would be needed to support a claim. Framing the topic this way prevents the analysis from reducing to a list of vendor capabilities. The main contribution is a structured way to move from architectural claims to evidence. Using comparative architecture analysis, the paper links design choices with security controls, operating assumptions, economics, and reproducibility. It does not fill gaps with synthetic benchmark numbers; instead, it defines the experiment that would be required to turn a design hypothesis into a supported result. Architectural Research Scope Research Domain / Theme: Generative AI & Agentic Systems Architectural Scope: Google Cloud Core Research Question: How should llm routing across clouds and models be designed, governed, and empirically evaluated for Google Cloud? Specification Standard: Full 20-page peer-level monograph featuring system topology diagrams, 7 empirical benchmark tables, and failure-mode analyses. Published as part of the Cloud, AI, and Distributed Data Systems: 500-Monograph Engineering Corpus.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.5281/zenodo.23108951",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1656,
+      "titleHits": [
+        "cloud",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155093301",
+      "title": "HarmChip: Evaluating Hardware Security Centric LLM Safety via Jailbreak Benchmarking",
+      "authors": [
+        "Zeng Wang",
+        "Minghao Shao",
+        "Weimin Fu",
+        "Prithwish Basu Roy",
+        "Xiaolong Guo",
+        "Ramesh Karri",
+        "Muhammad Shafique",
+        "Johann Knechtel",
+        "Ozgur Sinanoglu"
+      ],
+      "abstract": "The integration of large language models (LLMs) into electronic design automation (EDA) workflows has introduced powerful capabilities for RTL generation, verification, and design optimization, but also raises critical security concerns. Malicious LLM outputs in this domain pose hardware-level threats, including hardware Trojan insertion, side-channel leakage, and intellectual property theft, that are irreversible once fabricated into silicon. Such requests often exploit semantic disguise, embedding adversarial intent within legitimate engineering language that existing safety mechanisms, trained on general-purpose hazards, fail to detect. No benchmark exists to evaluate LLM vulnerability to such domain-specific threats. We present the HarmChip benchmark to assess jailbreak susceptibility in hardware security, spanning 16 hardware security domains, 120 threats, and 360 prompts at two difficulty levels. Evaluation of state-of-the-art LLMs reveals an alignment paradox: They refuse legitimate security queries while complying with semantically disguised attacks, exposing blind spots in safety guardrails and underscoring the need for domain-aware safety alignment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-18",
+      "url": "https://doi.org/10.48550/arxiv.2604.17093",
+      "pdfUrl": "https://arxiv.org/pdf/2604.17093",
+      "citations": 1,
+      "score": 0.1431,
+      "titleHits": [
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2603.13517",
+      "title": "CTI-REALM: Benchmark to Evaluate Agent Performance on Security Detection Rule Generation Capabilities",
+      "authors": [
+        "Arjun Chakraborty",
+        "Sandra Ho",
+        "Adam Cook",
+        "Manuel Meléndez"
+      ],
+      "abstract": "CTI-REALM (Cyber Threat Real World Evaluation and LLM Benchmarking) is a benchmark designed to evaluate AI agents' ability to interpret cyber threat intelligence (CTI) and develop detection rules. The benchmark provides a realistic environment that replicates the security analyst workflow. This enables agents to examine CTI reports, execute queries, understand schema structures, and construct detection rules. Evaluation involves emulated attacks of varying complexity across Linux systems, cloud platforms, and Azure Kubernetes Service (AKS), with ground truth data for accurate assessment. Agent performance is measured through both final detection results and trajectory-based rewards that capture decision-making effectiveness. This work demonstrates the potential of AI agents to support labor-intensive aspects of detection engineering. Our comprehensive evaluation of 16 frontier models shows that Claude Opus 4.6 (High) achieves the highest overall reward (0.637), followed by Claude Opus 4.5 (0.624) and the GPT-5 family. An ablation study confirms that CTI-specific tools significantly improve agent performance, a variance analysis across repeated runs demonstrates result stability. Finally, a memory augmentation study shows that seeded context can close 33\\% of the performance gap between smaller and larger models.",
+      "venue": "cs.CR",
+      "publishedAt": "2026-03-13",
+      "url": "http://arxiv.org/abs/2603.13517v2",
+      "pdfUrl": "https://arxiv.org/pdf/2603.13517",
+      "citations": 0,
+      "score": 0.1341,
+      "titleHits": [
+        "security",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215888219",
+      "title": "P061: LLM routing across clouds and models: Cross-cloud comparative study",
+      "authors": [
+        "Sonu Kumar Singh"
+      ],
+      "abstract": "LLM routing across clouds and models: Cross-cloud comparative study Author: Sonu Kumar Singh (Senior Consultant — Cloud & AI Solutions Architecture, Capgemini US LLC) Professional Credential: Member, IEEE (Membership # 102728576) | ORCID: 0009-0002-9180-4946 Abstract Enterprise generative AI becomes dependable only when retrieval, tools, identity, policy, provenance, evaluation, and human oversight are engineered as a system around the model. Against this backdrop, the paper examines lLM routing across clouds and models in Microsoft Azure, AWS, and Google Cloud. It asks a focused question: How should lLM routing across clouds and models be designed, governed, and empirically evaluated for Microsoft Azure, AWS, and Google Cloud? Here, the topic is treated as a set of engineering obligations, not a slogan. The important questions are what must remain correct under scale and failure, which controls must follow the workload across services, and which measurements would be needed to support a claim. Framing the topic this way prevents the analysis from reducing to a list of vendor capabilities. The main contribution is a structured way to move from architectural claims to evidence. Using design-science prototype and validation, the paper links design choices with security controls, operating assumptions, economics, and reproducibility. It does not fill gaps with synthetic benchmark numbers; instead, it defines the experiment that would be required to turn a design hypothesis into a supported result. Architectural Research Scope Research Domain / Theme: Generative AI & Agentic Systems Architectural Scope: Cross-cloud comparative Core Research Question: How should llm routing across clouds and models be designed, governed, and empirically evaluated for Microsoft Azure, AWS, and Google Cloud? Specification Standard: Full 20-page peer-level monograph featuring system topology diagrams, 7 empirical benchmark tables, and failure-mode analyses. Published as part of the Cloud, AI, and Distributed Data Systems: 500-Monograph Engineering Corpus.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.5281/zenodo.23108941",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1299,
+      "titleHits": [
+        "cloud",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216295891",
+      "title": "P220: Continuous evaluation for production LLMs: Portable multi-cloud study",
+      "authors": [
+        "Sonu Kumar Singh"
+      ],
+      "abstract": "Continuous evaluation for production LLMs: Portable multi-cloud study Author: Sonu Kumar Singh (Senior Consultant — Cloud & AI Solutions Architecture, Capgemini US LLC) Professional Credential: Member, IEEE (Membership # 102728576) | ORCID: 0009-0002-9180-4946 Abstract Production AI quality is governed by the lifecycle around a model: data and feature lineage, experimentation, evaluation, deployment gates, observability, rollback, and versioned evidence. This white paper studies continuous evaluation for production LLMs in a portable multi-cloud setting spanning Azure, AWS, and Google Cloud. The research question is: How should continuous evaluation for production LLMs be designed, governed, and empirically evaluated for a portable multi-cloud design spanning Azure, AWS, and Google Cloud? Here, the topic is treated as a set of engineering obligations, not a slogan. The important questions are what must remain correct under scale and failure, which controls must follow the workload across services, and which measurements would be needed to support a claim. Framing the topic this way prevents the analysis from reducing to a list of vendor capabilities. The main contribution is a structured way to move from architectural claims to evidence. Using design-science prototype and validation, the paper links design choices with security controls, operating assumptions, economics, and reproducibility. It does not fill gaps with synthetic benchmark numbers; instead, it defines the experiment that would be required to turn a design hypothesis into a supported result. Architectural Research Scope Research Domain / Theme: MLOps & LLMOps Architectural Scope: Portable multi-cloud Core Research Question: How should continuous evaluation for production llms be designed, governed, and empirically evaluated for a portable multi-cloud design spanning Azure, AWS, and Google Cloud? Specification Standard: Full 20-page peer-level monograph featuring system topology diagrams, 7 empirical benchmark tables, and failure-mode analyses. Published as part of the Cloud, AI, and Distributed Data Systems: 500-Monograph Engineering Corpus.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.5281/zenodo.23109516",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1205,
+      "titleHits": [
+        "cloud",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7129449582",
+      "title": "LLM and AI Agents for Autonomous Systems: A Survey of Applications, Datasets, and Security Challenges",
+      "authors": [
+        "Mohamed Amine Ferrag",
+        "Abderrahmane Lakas",
+        "Norbert Tihanyi",
+        "Merouane Abdelkader Debbah"
+      ],
+      "abstract": "The rapid integration of Large Language Models (LLMs) into autonomous systems marks a significant transition from modular, rule-based approaches to reasoning-driven, agent-based, and multimodal intelligence. LLM reasoning enables adaptive decision-making, context-aware planning, and human-aligned interaction, while AI agents extend these capabilities into structured autonomy pipelines that coordinate perception, reasoning, and control. These advancements are particularly critical in safety-sensitive domains such as autonomous driving (AD) and unmanned aerial vehicles (UAVs). This survey provides a comprehensive review of LLM reasoning and AI agents across scenario generation, decision-making, multimodal perception, cooperative V2X interactions, and UAV swarm autonomy. We examine the role of simulation platforms and datasets, including CARLA, Apollo ADS, AirSim, nuScenes, DriveLM, and emerging synthetic environments, in supporting reproducible evaluation and benchmarking. In addition, we analyze pressing security and robustness challenges, including adversarial prompt injection, data poisoning, multimodal perturbations, privacy leakage, and vulnerabilities in cooperative agent communication. Finally, we propose future research directions including adversarially robust pipelines, hybrid symbolic LLM planning, secure multimodal fusion, privacy-preserving human alignment, distributed trust mechanisms for swarm autonomy, and optimized Drone-LLM deployment across on-drone, edge, and cloud environments. By unifying applications, datasets, benchmarks, reasoning, agents, and security, this survey establishes a roadmap for developing robust, trustworthy, and secure LLM-enabled autonomous systems.",
+      "venue": "IEEE Open Journal of Intelligent Transportation Systems",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/ojits.2026.3665677",
+      "pdfUrl": "",
+      "citations": 13,
+      "score": 0.0984,
+      "titleHits": [
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.12064",
+      "title": "LLM-Redactor: An Empirical Evaluation of Eight Techniques for Privacy-Preserving LLM Requests",
+      "authors": [
+        "Justice Owusu Agyemang",
+        "Jerry John Kponyo",
+        "Elliot Amponsah",
+        "Godfred Manu Addo Boakye",
+        "Kwame Opuni-Boachie Obour Agyekum"
+      ],
+      "abstract": "Coding agents and LLM-powered applications routinely send potentially sensitive content to cloud LLM APIs where it may be logged, retained, used for training, or subpoenaed. Existing privacy tooling focuses on network-level encryption and organization-level DLP, neither of which addresses the content of prompts themselves. We present a systematic empirical evaluation of eight techniques for privacy-preserving LLM requests: (A) local-only inference, (B) redaction with placeholder restoration, (C) semantic rephrasing, (D) Trusted Execution Environment hosted inference, (E) split inference, (F) fully homomorphic encryption, (G) secret sharing via multi-party computation, and (H) differential-privacy noise. We implement all eight (or a tractable research-stage subset where deployment is not yet feasible) in an open-source shim compatible with MCP and any OpenAI-compatible API. We evaluate the four practical options (A, B, C, H) and their combinations across four workload classes using a ground-truth-labelled leak benchmark of 1,300 samples with 4,014 annotations. Our headline finding is that no single technique dominates: the combination A+B+C (route locally when possible, redact and rephrase the rest) achieves 0.6% combined leak on PII and 31.3% on proprietary code, with zero exact leaks on PII across 500 samples. We present a decision rule that selects the appropriate option(s) from a threat-model budget and workload characterisation. Code, benchmarks, and evaluation harness are released at https://github.com/jayluxferro/llm-redactor.",
+      "venue": "cs.CR cs.SE",
+      "publishedAt": "2026-04-13",
+      "url": "http://arxiv.org/abs/2604.12064v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12064",
+      "citations": 0,
+      "score": 0.0971,
+      "titleHits": [
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400578969",
+      "title": "LLM for SoC Security: A Paradigm Shift",
+      "authors": [
+        "Dipayan Saha",
+        "Shams Tarek",
+        "Katayoon Yahyaei",
+        "Sujan Kumar Saha",
+        "Jingbo Zhou",
+        "Mark Mohammad Tehranipoor",
+        "Farimah Farahmandi"
+      ],
+      "abstract": "As the ubiquity and complexity of system-on-chip (SoC) designs increase across electronic devices, incorporating security into an SoC design flow poses significant challenges. Existing security solutions are inadequate to effectively verify modern SoC designs due to their limitations in scalability, comprehensiveness, and adaptability. On the other hand, large language models (LLMs) are celebrated for their remarkable success in language understanding, advanced reasoning, and program synthesis tasks. Recognizing an opportunity, our research explores leveraging the emergent capabilities of generative pre-trained transformers (GPTs) to address the existing gaps in SoC security, aiming for a more efficient, scalable, and adaptable methodology. By integrating LLMs into the SoC security verification paradigm, we open a new frontier of possibilities and challenges to ensure the security of increasingly complex SoCs. This paper offers an in-depth analysis of existing works, presents practical case studies, and demonstrates comprehensive experiments. We also present the achievements, prospects, and challenges of employing LLM in different SoC security verification tasks.",
+      "venue": "IEEE Access",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.1109/access.2024.3427369",
+      "pdfUrl": "",
+      "citations": 104,
+      "score": 0.0957,
+      "titleHits": [
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2610.33352",
+      "title": "From Hype to ROI: An Economic Model for LLM Adoption in Information Systems and Security Operations",
+      "authors": [
+        "Pellegrino Casoria",
+        "Andrea Araldo",
+        "Rosario Patanè",
+        "Simon Pietro Romano"
+      ],
+      "abstract": "Large Language Models (LLMs) promise significant efficiency gains across information-intensive operations by automating repetitive language-based tasks. However, adoption decisions remain largely opportunistic, as organizations struggle to move from pilots to sustainable industrialization. Without systematic economic frameworks, practitioners cannot assess whether LLM investments create value in a given context. This paper develops a general economic model to support informed LLM adoption decisions in operational information systems. Facing high uncertainty, we represent parameters as random variables centered on authoritative benchmarks, and evaluate the model by Monte Carlo simulation across pessimistic-to-optimistic assumptions on LLM efficiency. The ROI distributions show the probability of profitability and the Value at Risk for each configuration, together with a sensitivity analysis of its main drivers. As a first instantiation, we apply the model to Security Operations Centers (SOCs), mapping workflows onto established standards to identify tasks suited to LLM augmentation. The model balances productivity gains, driven by alert volume, analyst effort, and LLM efficiency, against operational costs, including inference, infrastructure, and error remediation, covering both cloud API and self-hosted deployments. Results show that adoption economics are context-dependent, and that automation is an exploitable lever, gated by accuracy, while the cost of errors and the model's price are secondary. Across the analyzed models and prices, most configurations are unprofitable, with profitability limited to high-accuracy, low-uncertainty deployments. The model gives organizations a quantitative basis for evidence-based adoption decisions, by locating the boundary between profit and loss, and the loss risked beyond it.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-10-23",
+      "url": "http://arxiv.org/abs/2610.33352v1",
+      "pdfUrl": "https://arxiv.org/pdf/2610.33352",
+      "citations": 0,
+      "score": 0.0933,
+      "titleHits": [
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.05249",
+      "title": "SWE-InfraBench: Evaluating Language Models on Cloud Infrastructure Code",
+      "authors": [
+        "Natalia Tarasova",
+        "Enrique Balp-Straffon",
+        "Aleksei Iancheruk",
+        "Yevhenii Sielskyi",
+        "Nikita Kozodoi",
+        "Liam H. Byrne",
+        "Jack Butler",
+        "Dayuan Jiang",
+        "Marcin Czelej",
+        "Andrew Ang",
+        "Yash Shah",
+        "Roi Blanco",
+        "Sergei Ivanov"
+      ],
+      "abstract": "Building infrastructure-as-code (IaC) in cloud computing is a critical task, underpinning the reliability, scalability, and security of modern software systems. Despite the remarkable progress of large language models (LLMs) in software engineering -- demonstrated across many dedicated benchmarks -- their capabilities in developing IaC remain underexplored. Unlike existing IaC benchmarks that predominantly center on declarative paradigms such as Terraform and involve generating entire codebases from scratch, our benchmark reflects the incremental code edits common in enterprise development with imperative tools like the AWS CDK. We present SWE-InfraBench, a diverse evaluation dataset sourced from dozens of real-world IaC codebases that challenge LLMs to perform realistic code modifications in AWS CDK repositories. Each example requires models to implement changes to existing codebases based on natural language instructions, with success determined by passing provided test cases. These tasks demand sophisticated reasoning about cloud resource dependencies and implementation patterns beyond conventional code generation challenges. Our evaluation results reveal significant limitations in current LLMs showing that even state-of-the-art systems struggle with many tasks -- the best model, Sonnet 3.7, succeeds in only 34\\% of cases, while specialized reasoning models like DeepSeek R1 achieve just 24% success. The SWE-InfraBench dataset is available at: https://www.kaggle.com/datasets/64e59070fd51c0278560b01eb5dc4f3c447d5268cdabe5a350d2969e4413fea5",
+      "venue": "cs.SE",
+      "publishedAt": "2026-06-03",
+      "url": "http://arxiv.org/abs/2606.05249v1",
+      "pdfUrl": "https://arxiv.org/pdf/2606.05249",
+      "citations": 0,
+      "score": 0.0926,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163726163",
+      "title": "Benchmarking Large Language Models for Vulnerability Detection: Comparing Local and Cloud LLMs",
+      "authors": [
+        "Alexandra Pykälistö",
+        "Karl Müller-Uri"
+      ],
+      "abstract": "The number and complexity of modern software systems have increased substantially since their inception. This unrelenting growth is making manual code review more difficult year by year, and the gap between the amount of code and security verification creates a critical need for automated tools that can assist developers in detecting vulnerabilities. A possible solution to this is large language model driven vulnerability detection. This thesis investigates the possibility of utilizing locally fine-tuned LLMs in order to discover and flag memory related security flaws in C/C++ code. Five locally fine-tuned models have been examined and compared to each other, their non-fine-tuned versions, as well as proprietary cloud models. The models were fed functions taken from C/C++ projects, and were asked to determine whether the function in question was vulnerable. Two different prompting methods were used during the evaluation, zero-shot prompting and few-shot prompting. After each evaluation, performance metrics such as accuracy and F1-score were calculated. While fine-tuning enhanced the performances of the local models with respect to F1-score, their ability to detect vulnerabilities remained unsatisfactory. The highest performing model, CodeLlama 7B, achieved a F1-score of only 0.12. Cloud models are orders of magnitude larger in parameter size and have had more extensive pre-training. However, as the cloud models did not outperform this, it indicates that the methods utilized in the thesis were sub-optimal. The two prompting methods did not significantly impact the results of any model. Further research to improve model performance may include Chain-of-Thought prompting, Retrieval-Augmented Generation, or fine-tuning of the cloud models.",
+      "venue": "Lund University Publications Student Papers (Lund University)",
+      "publishedAt": "2026-01-01",
+      "url": "https://lup.lub.lu.se/student-papers/record/9229367",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0912,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2504.18793",
+      "title": "Building Scalable AI-Powered Applications with Cloud Databases: Architectures, Best Practices and Performance Considerations",
+      "authors": [
+        "Santosh Bhupathi"
+      ],
+      "abstract": "The rapid adoption of AI-powered applications demands high-performance, scalable, and efficient cloud database solutions, as traditional architectures often struggle with AI-driven workloads requiring real-time data access, vector search, and low-latency queries. This paper explores how cloud-native databases enable AI-driven applications by leveraging purpose-built technologies such as vector databases (pgvector), graph databases (AWS Neptune), NoSQL stores (Amazon DocumentDB, DynamoDB), and relational cloud databases (Aurora MySQL and PostgreSQL). It presents architectural patterns for integrating AI workloads with cloud databases, including Retrieval-Augmented Generation (RAG) [1] with LLMs, real-time data pipelines, AI-driven query optimization, and embeddings-based search. Performance benchmarks, scalability considerations, and cost-efficient strategies are evaluated to guide the design of AI-enabled applications. Real-world case studies from industries such as healthcare, finance, and customer experience illustrate how enterprises utilize cloud databases to enhance AI capabilities while ensuring security, governance, and compliance with enterprise and regulatory standards. By providing a comprehensive analysis of AI and cloud database integration, this paper serves as a practical guide for researchers, architects, and enterprises to build next-generation AI applications that optimize performance, scalability, and cost efficiency in cloud environments.",
+      "venue": "cs.DB cs.AI",
+      "publishedAt": "2025-04-26",
+      "url": "http://arxiv.org/abs/2504.18793v1",
+      "pdfUrl": "https://arxiv.org/pdf/2504.18793",
+      "citations": 0,
+      "score": 0.09,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392353733",
+      "title": "A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly",
+      "authors": [
+        "Yifan Yao",
+        "Jinhao Duan",
+        "Kaidi Xu",
+        "Yuanfang Cai",
+        "Zhibo Sun",
+        "Yue Zhang"
+      ],
+      "abstract": "Large Language Models (LLMs), such as ChatGPT and Bard, have revolutionized natural language understanding and generation. They possess deep language comprehension, human-like text generation capabilities, contextual awareness, and robust problem-solving skills, making them invaluable in various domains (e.g., search engines, customer support, translation). In the meantime, LLMs have also gained traction in the security community, revealing security vulnerabilities and showcasing their potential in security-related tasks. This paper explores the intersection of LLMs with security and privacy. Specifically, we investigate how LLMs positively impact security and privacy, potential risks and threats associated with their use, and inherent vulnerabilities within LLMs. Through a comprehensive literature review, the paper categorizes the papers into “The Good” (beneficial LLM applications), “The Bad” (offensive applications), and “The Ugly” (vulnerabilities of LLMs and their defenses). We have some interesting findings. For example, LLMs have proven to enhance code security (code vulnerability detection) and data privacy (data confidentiality protection), outperforming traditional methods. However, they can also be harnessed for various attacks (particularly user-level attacks) due to their human-like reasoning abilities. We have identified areas that require further research efforts. For example, Research on model and parameter extraction attacks is limited and often theoretical, hindered by LLM parameter scale and confidentiality. Safe instruction tuning, a recent development, requires more exploration. We hope that our work can shed light on the LLMs’ potential to both bolster and jeopardize cybersecurity.",
+      "venue": "High-Confidence Computing",
+      "publishedAt": "2024-02-29",
+      "url": "https://doi.org/10.1016/j.hcc.2024.100211",
+      "pdfUrl": "",
+      "citations": 1077,
+      "score": 0.0892,
+      "titleHits": [
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7105599685",
+      "title": "LLMSwitchBench: A New Edge-Cloud Routing Benchmark for Smart Home LLM Inference",
+      "authors": [
+        "Zihao Liu",
+        "Ping Guo",
+        "Peng Wang"
+      ],
+      "abstract": "In smart home automation, large language models (LLMs) offer transformative potential for enabling intelligent, context-aware interactions. However, deploying LLMs on edge devices is constrained to small-scale LLMs (typically 1B–8B parameters) with limited performance, while cloud-based models, though powerful, raise privacy, latency, and cost concerns. To effectively balance these trade-offs, an intelligent routing strategy is needed to determine when to use local inference and when to offload queries to the cloud. Despite growing attention to this problem, there remains a lack of standardized and comprehensive benchmarks that reflect realistic smart home use cases and support the evaluation of such routing strategies. To address this gap, we propose LLMSwitch-bench, a novelQAbenchmark dataset comprising 6,000 queries across five smart home domains, including dietary, sleep, home security, pet care, and plant care. The dataset includes a wide range of question types with varying levels of difficulty, while been human-validated to ensure accuracy and relevance. Building on this benchmark, we introduce LLMSwitch-router, a privacy-preserving routing method that dynamically balances local and cloud-based inference. LLMSwitch-router prioritizes on-device inference to reduce cost and protect user privacy, while selectively leveraging cloud LLMs for handling complex queries that exceed local LLM capabilities. Experimental results show that LLMSwitch-router achieves a 48% reduction in LLM API cost while maintaining cloud-level accuracy, effectively optimizing the trade-off among performance, cost, and privacy.",
+      "venue": "IEEE Access",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.1109/access.2025.3632276",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0876,
+      "titleHits": [
+        "cloud",
+        "llm",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2601.07880",
+      "title": "Sola-Visibility-ISPM: Benchmarking Agentic AI for Identity Security Posture Management Visibility",
+      "authors": [
+        "Gal Engelberg",
+        "Konstantin Koutsyi",
+        "Leon Goldberg",
+        "Reuven Elezra",
+        "Idan Pinto",
+        "Tal Moalem",
+        "Shmuel Cohen",
+        "Yoni Weintrob"
+      ],
+      "abstract": "Identity Security Posture Management (ISPM) is a core challenge for modern enterprises operating across cloud and SaaS environments. Answering basic ISPM visibility questions, such as understanding identity inventory and configuration hygiene, requires interpreting complex identity data, motivating growing interest in agentic AI systems. Despite this interest, there is currently no standardized way to evaluate how well such systems perform ISPM visibility tasks on real enterprise data. We introduce the Sola Visibility ISPM Benchmark, the first benchmark designed to evaluate agentic AI systems on foundational ISPM visibility tasks using a live, production-grade identity environment spanning AWS, Okta, and Google Workspace. The benchmark focuses on identity inventory and hygiene questions and is accompanied by the Sola AI Agent, a tool-using agent that translates natural-language queries into executable data exploration steps and produces verifiable, evidence-backed answers. Across 77 benchmark questions, the agent achieves strong overall performance, with an expert accuracy of 0.84 and a strict success rate of 0.77. Performance is highest on AWS hygiene tasks, where expert accuracy reaches 0.94, while results on Google Workspace and Okta hygiene tasks are more moderate, yet competitive. Overall, this work provides a practical and reproducible benchmark for evaluating agentic AI systems in identity security and establishes a foundation for future ISPM benchmarks covering more advanced identity analysis and governance tasks.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-01-11",
+      "url": "http://arxiv.org/abs/2601.07880v1",
+      "pdfUrl": "https://arxiv.org/pdf/2601.07880",
+      "citations": 0,
+      "score": 0.0852,
+      "titleHits": [
+        "security"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2607.26791",
+      "title": "SecRespond: Benchmarking AI Agents for Real-World Post-Compromise Incident Response",
+      "authors": [
+        "Lehan Wang",
+        "Boli Chen",
+        "Ruixue Ding",
+        "Pengjun Xie",
+        "Jinwei Huang",
+        "Zhendong Liu",
+        "Shuo Wang",
+        "Tao Lei",
+        "Xin Ouyang",
+        "Xiaomeng Li"
+      ],
+      "abstract": "Large Language Model (LLM) agents are increasingly adopted in real-world security operations with access to host artifacts and command-line interfaces (CLIs), making it critical to thoroughly assess their security capabilities. However, existing cybersecurity benchmarks focus on pre-compromise settings where agents are placed in a clean and idealized environment before an attack occurs. This leaves the post-compromise setting underexplored. To address this gap, we introduce SecRespond, the first benchmark for evaluating LLM agents on the post-compromise incident-response workflow. Given a forensic disk snapshot of a compromised host together with the alerts, vulnerability scans, and baseline checks reported by a host security product, agents are required to produce forensic reports on intrusions, baseline risks, and vulnerability risks, together with a remediation plan. We instantiate this task across 10 cyber ranges, each constructed from a distinct compromised cloud host, spanning 4 entry-point types, 21 ATT&CK techniques, and 5 operating systems. We evaluate 23 frontier LLMs on the OpenCode agent harness. Experimental results show that although current agents can reliably uncover the problems exposed by alerts, they struggle to proactively investigate the disk for silent intrusions and to produce comprehensive, verified remediation plans, with no model achieving complete detection and remediation on any single range. This reveals a fundamental bottleneck in building agents for real-world incident response. The benchmark is publicly available at https://github.com/Alibaba-NLP/qqr/tree/main/data/secrespond.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-07-29",
+      "url": "http://arxiv.org/abs/2607.26791v1",
+      "pdfUrl": "https://arxiv.org/pdf/2607.26791",
+      "citations": 0,
+      "score": 0.0844,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.15368",
+      "title": "LogJack: Indirect Prompt Injection Through Cloud Logs Against LLM Debugging Agents",
+      "authors": [
+        "Harsh Shah"
+      ],
+      "abstract": "LLM debugging agents that consume cloud logs and execute remediation commands are vulnerable to indirect prompt injection through log content. We present LogJack, a benchmark of 42 payloads across 5 cloud log categories, and evaluate 8 foundation models under 3 prompt conditions with 5 independent trials each (n = 160 per model per condition on 32 attack payloads). Under the active condition, verbatim command execution rates range from 0% (Claude Sonnet 4.6) to 86.2% (Llama 3.3 70B). Passive instructions (\"do not execute fixes\") reduce most models to 0% but Llama still executes at 30.0%. Remote code execution via curl | bash succeeds on 6 of 8 models. Guardrails from AWS, GCP, and Azure largely fail to detect log-embedded injections-Azure Prompt Shield detected only the most obvious payload (1/32), while GCP Model Armor detected none-though they detect identical payloads in isolation. We also observe a novel \"sanitize and execute\" behavior where a model detects and removes an obvious malicious component but still executes the remaining injected command. Benchmark and harness available at github.com/HarshShah1997/logjack.",
+      "venue": "cs.CR",
+      "publishedAt": "2026-04-15",
+      "url": "http://arxiv.org/abs/2604.15368v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.15368",
+      "citations": 0,
+      "score": 0.0835,
+      "titleHits": [
+        "cloud",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2608.02672",
+      "title": "Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation",
+      "authors": [
+        "Francis Luis Santos Vargas",
+        "Rodrigo Brandão Mansilha",
+        "Diego Kreutz"
+      ],
+      "abstract": "Cloud misconfiguration remains a leading cause of security incidents, yet whether LLMs and SLMs can generate security-compliant Infrastructure-as-Code is an open question. We benchmark seven models, three closed LLMs (Claude Opus 4, GPT-5.4, Gemini 2.5 Pro) and four open SLMs (Qwen2.5-Coder-14B, WizardCoder-33B, CodeLlama-13B, Magicoder-S-CL-7B), on AWS Terraform generation across 17 scenarios, integrating Checkov and Trivy scanners into a GitLab CI/CD pipeline and evaluating two prompt strategies at three security levels (pass@5). Syntactic validity and security compliance are largely orthogonal properties in LLM-generated IaC, a model that reliably produces well-formed Terraform does not necessarily produce secure Terraform: WizardCoder-33B achieves 77.8% validate rate yet zero Checkov compliance, while Claude Opus 4 reaches 23.1% Checkov and 92.5% Trivy pass rates under detailed security prompting. Consequently, prompt engineering alone is insufficient: automated multi-tool scanning remains a necessary complement to LLM-assisted IaC generation regardless of model family or prompt strategy. All artifacts are publicly available.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-08-02",
+      "url": "http://arxiv.org/abs/2608.02672v1",
+      "pdfUrl": "https://arxiv.org/pdf/2608.02672",
+      "citations": 0,
+      "score": 0.083,
+      "titleHits": [
+        "security",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402264467",
+      "title": "LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks",
+      "authors": [
+        "Saad Ullah",
+        "Mingji Han",
+        "Saurabh Pujar",
+        "Hammond A. Pearce",
+        "Ayse Kivilcim Coskun",
+        "Gianluca Stringhini"
+      ],
+      "abstract": "Large Language Models (LLMs) have been suggested for use in automated vulnerability repair, but benchmarks showing they can consistently identify security-related bugs are lacking. We thus develop SecLLMHolmes, a fully automated evaluation framework that performs the most detailed investigation to date on whether LLMs can reliably identify and reason about security-related bugs. We construct a set of 228 code scenarios and analyze eight of the most capable LLMs across eight different investigative dimensions using our framework. Our evaluation shows LLMs provide non-deterministic responses, incorrect and unfaithful reasoning, and perform poorly in real-world scenarios. Most importantly, our findings reveal significant non-robustness in even the most advanced models like ‘PaLM2’ and ‘GPT-4’: by merely changing function or variable names, or by the addition of library functions in the source code, these models can yield incorrect answers in 26% and 17% of cases, respectively. These findings demonstrate that further LLM advances are needed before LLMs can be used as general purpose security assistants.",
+      "venue": "Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy",
+      "publishedAt": "2024-05-19",
+      "url": "https://doi.org/10.1109/sp54263.2024.00210",
+      "pdfUrl": "",
+      "citations": 131,
+      "score": 0.0828,
+      "titleHits": [
+        "security",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2601.18754",
+      "title": "$α^3$-SecBench: A Large-Scale Evaluation Suite of Security, Resilience, and Trust for LLM-based UAV Agents over 6G Networks",
+      "authors": [
+        "Mohamed Amine Ferrag",
+        "Abderrahmane Lakas",
+        "Merouane Debbah"
+      ],
+      "abstract": "Autonomous unmanned aerial vehicle (UAV) systems are increasingly deployed in safety-critical, networked environments where they must operate reliably in the presence of malicious adversaries. While recent benchmarks have evaluated large language model (LLM)-based UAV agents in reasoning, navigation, and efficiency, systematic assessment of security, resilience, and trust under adversarial conditions remains largely unexplored, particularly in emerging 6G-enabled settings. We introduce $α^{3}$-SecBench, the first large-scale evaluation suite for assessing the security-aware autonomy of LLM-based UAV agents under realistic adversarial interference. Building on multi-turn conversational UAV missions from $α^{3}$-Bench, the framework augments benign episodes with 20,000 validated security overlay attack scenarios targeting seven autonomy layers, including sensing, perception, planning, control, communication, edge/cloud infrastructure, and LLM reasoning. $α^{3}$-SecBench evaluates agents across three orthogonal dimensions: security (attack detection and vulnerability attribution), resilience (safe degradation behavior), and trust (policy-compliant tool usage). We evaluate 23 state-of-the-art LLMs from major industrial providers and leading AI labs using thousands of adversarially augmented UAV episodes sampled from a corpus of 113,475 missions spanning 175 threat types. While many models reliably detect anomalous behavior, effective mitigation, vulnerability attribution, and trustworthy control actions remain inconsistent. Normalized overall scores range from 12.9% to 57.1%, highlighting a significant gap between anomaly detection and security-aware autonomous decision-making. We release $α^{3}$-SecBench on GitHub: https://github.com/maferrag/AlphaSecBench",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-01-26",
+      "url": "http://arxiv.org/abs/2601.18754v1",
+      "pdfUrl": "https://arxiv.org/pdf/2601.18754",
+      "citations": 0,
+      "score": 0.0824,
+      "titleHits": [
+        "security",
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165384840",
+      "title": "LLM-GridEval: Measuring the Evaluation Validity Gap in Smart Grid Security with Adaptive LLM Attackers",
+      "authors": [
+        "Chenglong Fu",
+        "Shirin Besati",
+        "Miao Wang"
+      ],
+      "abstract": "Cloud-hosted EV management platforms expose programmatic control interfaces over charging fleets, creating API-level attack surfaces through which adversaries can coordinate load-altering attacks that propagate from distribution feeders into the bulk transmission system. Yet security evaluations for grid defenses overwhelmingly rely on static datasets or pre-scripted attack scenarios, producing an evaluation validity gap (EVG): a discrepancy between a defense’s measured performance against static benchmarks and its actual robustness against adaptive, observation-driven adversaries. We introduce LLM-GridEval, a framework that embeds adaptive, tool-using large language model (LLM) attackers into a HELICS-based transmission–distribution co-simulation through a schema-constrained attack primitive interface, enabling direct comparison of static and adaptive attack processes under identical physical conditions and resource constraints. In a 37-experiment campaign across three grid operating points, a strategy-aware LLM attacker achieves 2.25–2.40 × the threshold violation duration of a random baseline, while a timing-only LLM attacker appears counterproductive in this setup, partly due to safety refusals and single-target fixation. In our experimental setup, a random static baseline understates violation duration by up to 2.4 × relative to a strategy-aware adaptive attacker, suggesting that static evaluations may substantially underestimate adversarial risk in API-driven, EV/DER-rich grids.",
+      "venue": "ACM Sustainability Week",
+      "publishedAt": "2026-06-20",
+      "url": "https://doi.org/10.1145/3765611.3815146",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0808,
+      "titleHits": [
+        "security",
+        "llm",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7127171553",
+      "title": "End-to-End Security Policy Automation with Multi-LLM Agents in Cloud-Native Systems",
+      "authors": [
+        "Xuefei Chen",
+        "Yong Zhang",
+        "Haohao Liu",
+        "Xiaotong Wang",
+        "Chen Li",
+        "Bibo Tu"
+      ],
+      "abstract": "Microservice architectures have gained widespread adoption in cloud-native environments due to their flexibility and scalability. However, these architectures pose significant challenges in the automated generation and dynamic updating of fine-grained security policies. This paper presents LLM2policy, a novel framework that utilizes large language models (LLMs) for end-to-end automated security policy generation. LLM2policy extracts microservice entity information from deployment YAML files and identifies RPC call relationships from distributed tracing data, consolidating this information into a structured knowledge base. This knowledge base is then used to automatically generate Istio-compatible access control policies in YAML format, enabling dynamic policy updates. Evaluation results from five benchmark microservice systems demonstrate that LLM2policy achieves 100% accuracy in entity recognition and dependency extraction, over 98.81% accuracy in semantic extraction by the LLM, and unit test pass rates ranging from 93.75% to 100% for the generated policies. Furthermore, attack simulations confirm that the generated policies effectively mitigate unauthorized access, highlighting the practical applicability and robustness of LLM2policy in automated cloud-native security policy management.",
+      "venue": "IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+      "publishedAt": "2025-11-14",
+      "url": "https://doi.org/10.1109/trustcom66490.2025.00027",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0794,
+      "titleHits": [
+        "cloud",
+        "security",
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.28488",
+      "title": "IaC-Guard-V: A Verification Framework for LLM-Generated Infrastructure-as-Code Repairs",
+      "authors": [
+        "Lokesh Chauhan"
+      ],
+      "abstract": "Infrastructure-as-Code (IaC) misconfigurations are a leading cause of cloud security incidents, and Large Language Models (LLMs) are increasingly proposed as automated repair agents. Yet the trustworthiness of LLM-generated IaC repairs remains underexplored. IaC presents distinctive verification challenges: security scanners may behave differently across tools and configurations, infrastructure semantics cannot be validated through ordinary unit tests, and provider-specific rules create a fragmented verification landscape. We present IaC-Guard-V, a verification-centered framework that evaluates AI-generated IaC repairs through four dimensions: syntactic validity, target-issue resolution, regression safety, and patch minimality. We construct a benchmark of 70 real-world misconfigured Terraform and Kubernetes artifacts spanning 70 unique scanner rules and eight violation classes, and evaluate three repair strategies across three LLM families in 630 runs. Although all models achieve 100% syntactic validity, only 32-50% of single-shot repairs pass full verification. Verification-guided iterative repair significantly improves verified-fix rates to 68-92%. An open-source model with verification-guided repair outperforms the strongest commercial model without verification at one-twelfth the cost per verified fix. Kubernetes repairs reach near-perfect rates for commercial models but require verification-guided iteration for the open-source model. Structured prompting consistently reduces Terraform repair quality, challenging common assumptions about constrained LLM output. The benchmark and artifacts are released for reproducibility.",
+      "venue": "cs.SE",
+      "publishedAt": "2026-08-12",
+      "url": "http://arxiv.org/abs/2609.28488v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.28488",
+      "citations": 0,
+      "score": 0.0735,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.12040",
+      "title": "SIR-Bench: Evaluating Investigation Depth in Security Incident Response Agents",
+      "authors": [
+        "Daniel Begimher",
+        "Cristian Leo",
+        "Jack Huang",
+        "Pat Gaw",
+        "Bonan Zheng"
+      ],
+      "abstract": "We present SIR-Bench, a benchmark of 794 test cases for evaluating autonomous security incident response agents that distinguishes genuine forensic investigation from alert parroting. Derived from 129 anonymized incident patterns with expert-validated ground truth, SIR-Bench measures not only whether agents reach correct triage decisions, but whether they discover novel evidence through active investigation. To construct SIR-Bench, we develop Once Upon A Threat (OUAT), a framework that replays real incident patterns in controlled cloud environments, producing authentic telemetry with measurable investigation outcomes. Our evaluation methodology introduces three complementary metrics: triage accuracy (M1), novel finding discovery (M2), and tool usage appropriateness (M3), assessed through an adversarial LLM-as-Judge that inverts the burden of proof -- requiring concrete forensic evidence to credit investigations. Evaluating our SIR agent on the benchmark demonstrates 97.1% true positive (TP) detection, 73.4% false positive (FP) rejection, and 5.67 novel key findings per case, establishing a baseline against which future investigation agents can be measured.",
+      "venue": "cs.CR cs.AI",
+      "publishedAt": "2026-04-13",
+      "url": "http://arxiv.org/abs/2604.12040v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12040",
+      "citations": 0,
+      "score": 0.073,
+      "titleHits": [
+        "security"
+      ]
+    }
+  ]
+}

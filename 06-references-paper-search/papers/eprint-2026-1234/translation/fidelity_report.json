@@ -1,0 +1,57 @@
+{
+  "status": "ok",
+  "checks": {
+    "F1_images": {
+      "source_embedded": 0,
+      "figure_regions": 0,
+      "images_on_disk": 0,
+      "translated_embedded": 0
+    },
+    "F2_captions": {
+      "source": {
+        "figure": 0,
+        "table": 0
+      },
+      "translated": {
+        "figure": 0,
+        "table": 0
+      }
+    },
+    "F3_tables": {
+      "source": [],
+      "translated": []
+    },
+    "F4_formulas": {
+      "source_math_blocks": 267,
+      "formula_blocks": 85,
+      "with_latex": 63,
+      "unrendered_delimiters": 0,
+      "mathjax": true
+    },
+    "F5_theorems": {
+      "source_labels": 12,
+      "translated_labels": 12
+    },
+    "F6_headings": {
+      "source": {
+        "1": 1,
+        "2": 4,
+        "3": 23
+      },
+      "translated": {
+        "1": 1,
+        "2": 4,
+        "3": 23
+      }
+    },
+    "F7_references": {
+      "source_pdf": 42,
+      "doc_blocks": 42,
+      "translated_pdf": 42
+    },
+    "F0_coverage": 100.0
+  },
+  "p0": [],
+  "p1": [],
+  "note": "P0=不一致必须修；P1=提示人工判断。图片检查跳过纯文字论文（figure_regions=0 且无内嵌位图差异）。"
+}

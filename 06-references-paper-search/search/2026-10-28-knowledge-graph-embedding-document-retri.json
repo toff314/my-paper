@@ -1,0 +1,586 @@
+{
+  "query": "knowledge graph embedding document retrieval probability",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4391286686",
+      "title": "Zero-Shot Medical Information Retrieval via Knowledge Graph Embedding",
+      "authors": [
+        "Yuqi Wang",
+        "Zeqiang Wang",
+        "Wei Wang",
+        "Qi Chen",
+        "Kaizhu Huang",
+        "Anh Nguyen",
+        "Suparna De"
+      ],
+      "abstract": "",
+      "venue": "Communications in computer and information science",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.1007/978-3-031-52216-1_3",
+      "pdfUrl": "",
+      "citations": 5,
+      "score": 0.2505,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "embedding",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4285817834",
+      "title": "Language Model Guided Knowledge Graph Embeddings",
+      "authors": [
+        "Mirza Mohtashim Alam",
+        "Md Rashad Al Hasan Rony",
+        "Mojtaba Nayyeri",
+        "Karishma Mohiuddin",
+        "M. S. T. Mahfuja Akter",
+        "Sahar Vahdati",
+        "Jens Lehmann"
+      ],
+      "abstract": "Knowledge graph embedding models have become a popular approach for knowledge graph completion through predicting the plausibility of (potential) triples. This is performed by transforming the entities and relations of the knowledge graph into an embedding space. However, knowledge graphs often include further textual information stored in literal, which is ignored by such embedding models. As a consequence, the learning process stays limited to the structure and the connections between the entities, which has the potential to negatively influence the performance. We bridge this gap by leveraging the capabilities of pre-trained language models to include textual knowledge in the learning process of embedding models. This is achieved by introducing a new loss function that guides embedding models in measuring the likelihood of triples by taking such complementary knowledge into consideration. The proposed solution is a model-independent loss function that can be plugged into any knowledge graph embedding model. In this paper, Sentence-BERT and fastText are used as pre-trained language models from which the embeddings of the textual knowledge are obtained and injected into the loss function. The loss function contains a trainable slack variable that determines the degree to which the language models influence the plausibility of triples. Our experimental evaluation on six benchmarks, namely Nations, UMLS, WordNet, and three versions of CodEx confirms the advantage of using pre-trained language models for boosting the accuracy of knowledge graph embedding models. We showcase this by performing evaluations on top of the five well-known knowledge graph embedding models such as TransE, RotatE, ComplEx, DistMult, and QuatE. The results show an improvement in accuracy up to 9% on UMLS dataset for the Distmult model and 4.2% on the Nations dataset for the ComplEx model when they are guided by pre-trained language models. We additionally studied the effect of multiple factors such as the structure of the knowledge graphs and training steps and presented them as ablation studies.",
+      "venue": "IEEE Access",
+      "publishedAt": "2022-01-01",
+      "url": "https://doi.org/10.1109/access.2022.3191666",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09831788.pdf",
+      "citations": 21,
+      "score": 0.1574,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3033763116",
+      "title": "Relational Learning Analysis of Social Politics using Knowledge Graph Embedding",
+      "authors": [
+        "Bilal Abu-Salih",
+        "Marwan Al-Tawil",
+        "Ibrahim Aljarah",
+        "Hossam Faris",
+        "Pornpit Wongthongtham",
+        "Kit Yan Chan",
+        "Amin Beheshti"
+      ],
+      "abstract": "",
+      "venue": "Data Mining and Knowledge Discovery",
+      "publishedAt": "2021-05-12",
+      "url": "https://doi.org/10.1007/s10618-021-00760-w",
+      "pdfUrl": "",
+      "citations": 67,
+      "score": 0.144,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "embedding"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3003265726",
+      "title": "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+      "authors": [
+        "Shaoxiong Ji",
+        "Shirui Pan",
+        "Erik Cambria",
+        "Pekka Marttinen",
+        "Philip S. Yu"
+      ],
+      "abstract": "Human knowledge provides a formal understanding of the world. Knowledge graphs that represent structural relations between entities have become an increasingly popular research direction toward cognition and human-level intelligence. In this survey, we provide a comprehensive review of the knowledge graph covering overall research topics about: 1) knowledge graph representation learning; 2) knowledge acquisition and completion; 3) temporal knowledge graph; and 4) knowledge-aware applications and summarize recent breakthroughs and perspective directions to facilitate future research. We propose a full-view categorization and new taxonomies on these topics. Knowledge graph embedding is organized from four aspects of representation space, scoring function, encoding models, and auxiliary information. For knowledge acquisition, especially knowledge graph completion, embedding methods, path inference, and logical rule reasoning are reviewed. We further explore several emerging topics, including metarelational learning, commonsense reasoning, and temporal knowledge graphs. To facilitate future research on knowledge graphs, we also provide a curated collection of data sets and open-source libraries on different tasks. In the end, we have a thorough outlook on several promising research directions.",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "publishedAt": "2021-04-26",
+      "url": "https://doi.org/10.1109/tnnls.2021.3070843",
+      "pdfUrl": "",
+      "citations": 2939,
+      "score": 0.1392,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411184221",
+      "title": "Graph Embeddings to Empower Entity Retrieval",
+      "authors": [
+        "Emma J. Gerritse",
+        "Faegheh Hasibi",
+        "Arjen P. de Vries"
+      ],
+      "abstract": "In this research, we investigate methods for entity retrieval using graph embeddings. While various methods have been proposed over the years, most utilize a single graph embedding and entity linking approach. This hinders our understanding of how different graph embedding and entity linking methods impact entity retrieval. To address this gap, we investigate the effects of three different categories of graph embedding techniques and five different entity linking methods. We perform a reranking of entities using the distance between the embeddings of annotated entities and the entities we wish to rerank. We conclude that the selection of both graph embeddings and entity linkers significantly impacts the effectiveness of entity retrieval. For graph embeddings, methods that incorporate both graph structure and textual descriptions of entities are the most effective. For entity linking, both precision and recall concerning concepts are important for optimal retrieval performance. Additionally, it is essential for the graph to encompass as many entities as possible.",
+      "venue": "Information Retrieval Research",
+      "publishedAt": "2025-06-10",
+      "url": "https://doi.org/10.54195/irrj.19877",
+      "pdfUrl": "https://irrj.org/article/download/19877/24995",
+      "citations": 1,
+      "score": 0.1325,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404188586",
+      "title": "StructuGraphRAG: Structured Document-Informed Knowledge Graphs for Retrieval-Augmented Generation",
+      "authors": [
+        "Xishi Zhu",
+        "Xiaoming Guo",
+        "Shengting Cao",
+        "Shenglin Li",
+        "Jiaqi Gong"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating external data sources beyond their training sets and querying predefined knowledge bases to generate accurate, context-rich responses. Most RAG implementations use vector similarity searches, but the effectiveness of this approach and the representation of knowledge bases remain underexplored. Emerging research suggests knowledge graphs as a promising solution. Therefore, this paper presents StructuGraphRAG, which leverages document structures to inform the extraction process and constructs knowledge graphs to enhance RAG for social science research, specifically using NSDUH datasets. Our method parses document structures to extract entities and relationships, constructing comprehensive and relevant knowledge graphs. Experimental results show that StructuGraphRAG outperforms traditional RAG methods in accuracy, comprehensiveness, and contextual relevance. This approach provides a robust tool for social science researchers, facilitating precise analysis of social determinants of health and justice, and underscores the potential of structured document-informed knowledge graph construction in AI and social science research.",
+      "venue": "Proceedings of the AAAI Symposium Series",
+      "publishedAt": "2024-11-08",
+      "url": "https://doi.org/10.1609/aaaiss.v4i1.31798",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/31798/33965",
+      "citations": 16,
+      "score": 0.1308,
+      "titleHits": [
+        "knowledge",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416074407",
+      "title": "Graph-Embedding Empowered Entity Retrieval",
+      "authors": [
+        "Emma J. Gerritse",
+        "Faegheh Hasibi",
+        "Arjen P. de Vries"
+      ],
+      "abstract": "In this research, we investigate methods for entity retrieval using graph embeddings. While various methods have been proposed over the years, most utilize a single graph embedding and entity linking approach. This hinders our understanding of how different graph embedding and entity linking methods impact entity retrieval. To address this gap, we investigate the effects of three different categories of graph embedding techniques and five different entity linking methods. We perform a reranking of entities using the distance between the embeddings of annotated entities and the entities we wish to rerank. We conclude that the selection of both graph embeddings and entity linkers significantly impacts the effectiveness of entity retrieval. For graph embeddings, methods that incorporate both graph structure and textual descriptions of entities are the most effective. For entity linking, both precision and recall concerning concepts are important for optimal retrieval performance. Additionally, it is essential for the graph to encompass as many entities as possible.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-04",
+      "url": "https://doi.org/10.48550/arxiv.2506.03895",
+      "pdfUrl": "https://arxiv.org/pdf/2506.03895",
+      "citations": 0,
+      "score": 0.1264,
+      "titleHits": [
+        "graph",
+        "embedding",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2798621714",
+      "title": "Probabilistic Embedding of Knowledge Graphs with Box Lattice Measures",
+      "authors": [
+        "Luke Vilnis",
+        "Xiang Li",
+        "Shikhar Murty",
+        "Andrew McCallum"
+      ],
+      "abstract": "Embedding methods which enforce a partial order or lattice structure over the concept space, such as Order Embeddings (OE) (Vendrov et al., 2016), are a natural way to model transitive relational data (e.g.entailment graphs).However, OE learns a deterministic knowledge base, limiting expressiveness of queries and the ability to use uncertainty for both prediction and learning (e.g.learning from expectations).Probabilistic extensions of OE (Lai and Hockenmaier, 2017) have provided the ability to somewhat calibrate these denotational probabilities while retaining the consistency and inductive bias of ordered models, but lack the ability to model the negative correlations found in real-world knowledge.In this work we show that a broad class of models that assign probability measures to OE can never capture negative correlation, which motivates our construction of a novel box lattice and accompanying probability measure to capture anticorrelation and even disjoint concepts, while still providing the benefits of probabilistic modeling, such as the ability to perform rich joint and conditional queries over arbitrary sets of concepts, and both learning from and predicting calibrated uncertainty.We show improvements over previous approaches in modeling the Flickr and WordNet entailment graphs, and investigate the power of the model. * Equal contribution.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2018-01-01",
+      "url": "https://doi.org/10.18653/v1/p18-1025",
+      "pdfUrl": "https://www.aclweb.org/anthology/P18-1025.pdf",
+      "citations": 111,
+      "score": 0.1196,
+      "titleHits": [
+        "knowledge",
+        "embedding"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411202739",
+      "title": "Optimizing document management and retrieval with multimodal transformers and knowledge graphs",
+      "authors": [
+        "Yali Chen",
+        "Bin Hu",
+        "Yajuan Liu"
+      ],
+      "abstract": "In the digital age, multimodal archival data is experiencing explosive growth, and how to efficiently and accurately retrieve information from it has become a key challenge. Traditional retrieval methods struggle to effectively handle multi-source heterogeneous multimodal data, leading to poor retrieval accuracy and efficiency. To address this issue, this paper proposes the MDKG-RL model, which organically integrates knowledge graph reasoning, deep reinforcement learning dynamic optimization, and multimodal Transformer architecture to achieve deep semantic understanding of multimodal data and intelligent optimization of retrieval strategies. The experiments, based on the ICDAR 2023 and AIDA Corpus datasets, show that MDKG-RL achieves a mean reciprocal rank (MRR) of 0.85, a normalized discounted cumulative gain (NDCG) of 0.88, and an entity linking accuracy of 92.4%. Compared to the baseline model, MRR improves by 13.3%, NDCG increases by 12.8%, and response time is reduced by 38.2%, significantly outperforming other comparison models. Ablation experiments also confirm the indispensability of each module. Visual analysis further demonstrates the model's clear advantages in retrieval accuracy and efficiency, though error analysis reveals its shortcomings in handling long-tail entities and cross-modal ambiguity. The MDKG-RL model provides an innovative and effective solution for multimodal archival retrieval, not only improving retrieval performance but also laying the foundation for future research. In the future, model performance and generalization capabilities can be further enhanced by expanding data, optimizing strategies, and extending application scenarios, thereby promoting the development and application of multimodal retrieval technology in the fields of information management and knowledge discovery.",
+      "venue": "PLoS ONE",
+      "publishedAt": "2025-06-11",
+      "url": "https://doi.org/10.1371/journal.pone.0323966",
+      "pdfUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0323966&type=printable",
+      "citations": 2,
+      "score": 0.1112,
+      "titleHits": [
+        "knowledge",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7127617722",
+      "title": "Information retrieval framework using knowledge graph embeddings and uncertainty modelling using probabilistic soft logic",
+      "authors": [
+        "Romil Rawat",
+        "Kamal Borana",
+        "Shyam Gehlot",
+        "Anjali Rawat",
+        "Hitesh Rawat",
+        "Chandrapal Singh Dangi"
+      ],
+      "abstract": "The growing complexity and uncertainty inherent in modern information retrieval tasks necessitate systems that can reason probabilistically while leveraging rich semantic structures. This research explores the core question: How can uncertainty-aware retrieval be enhanced through the integration of probabilistic logic and knowledge graph semantics? To address this, we introduce a novel hybrid framework that fuses probabilistic soft logic (PSL) with transformer-enhanced knowledge graph embeddings (TEKGE), further empowered by a dynamic uncertainty quantification layer (DUQL). DUQL enables granular modeling of both epistemic and aleatoric uncertainties across graph entities and relationships. Additionally, a multi-hop probabilistic graph traversal (MPGT) mechanism, informed by Bayesian-regularized contextual embeddings, guides the retrieval process. Empirical evaluations on two benchmark datasets—CN15k and O*NET20k—demonstrate the system’s effectiveness, with notable gains including an 11.6% increase in nDCG@20, a 14.2% improvement in mean reciprocal rank (MRR), and an uncertainty-aware precision (UAP) score of 0.87. The use of conformal prediction ensures statistically valid confidence calibration across retrieval outputs. This work presents a scalable and interpretable approach that combines symbolic reasoning with neural representation learning, achieving both robustness and trustworthiness in uncertain environments, the study reaffirms the importance of quantifiable confidence in semantic retrieval, contributing a resilient solution to the broader challenge of explainable and reliable information systems.",
+      "venue": "Discover Computing",
+      "publishedAt": "2026-02-04",
+      "url": "https://doi.org/10.1007/s10791-025-09859-w",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-025-09859-w.pdf",
+      "citations": 3,
+      "score": 0.1078,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4229072483",
+      "title": "Knowledge graph embedding for data mining vs. knowledge graph embedding for link prediction – two sides of the same coin?",
+      "authors": [
+        "Jan Portisch",
+        "Nicolas Heist",
+        "Heiko Paulheim"
+      ],
+      "abstract": "Knowledge Graph Embeddings, i.e., projections of entities and relations to lower dimensional spaces, have been proposed for two purposes: (1) providing an encoding for data mining tasks, and (2) predicting links in a knowledge graph. Both lines of research have been pursued rather in isolation from each other so far, each with their own benchmarks and evaluation methodologies. In this paper, we argue that both tasks are actually related, and we show that the first family of approaches can also be used for the second task and vice versa. In two series of experiments, we provide a comparison of both families of approaches on both tasks, which, to the best of our knowledge, has not been done so far. Furthermore, we discuss the differences in the similarity functions evoked by the different embedding approaches.",
+      "venue": "Semantic Web",
+      "publishedAt": "2022-01-14",
+      "url": "https://doi.org/10.3233/sw-212892",
+      "pdfUrl": "https://content.iospress.com:443/download/semantic-web/sw212892?id=semantic-web%2Fsw212892",
+      "citations": 36,
+      "score": 0.1065,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "embedding"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221749778",
+      "title": "Graph-free Retrieval with Graph-Modified Embeddings",
+      "authors": [
+        "Federica Santi",
+        "Василије Марковић",
+        "Daniel Scott",
+        "Lazar Obradovic"
+      ],
+      "abstract": "Dense vector retrieval can miss evidence connected through intermediate entities, while direct graph retrieval requires access to the graph at query time. We compare five offline graph-based embedding transformations and strategies for using the resulting graph-modified embeddings alongside the originals, without query-time graph access. On a synthetic professional-network benchmark with complete supporting-evidence sets, direct replacement of the original embeddings reduces evidence recovery. Multi-stage strategies improve recovery by using graph-modified embeddings to guide the search while retaining the originals for semantic relevance. On questions requiring linked facts or comparisons among candidates, the strongest configuration improves recovery by up to 25.9% relative to plain vector retrieval. It also matches baseline recovery with 40% fewer returned nodes. Controls confirm that graph information contributes beyond multi-stage retrieval alone. Across the tested methods, retrieval performance depends more on how graph-modified embeddings are used than on how they are produced.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-13",
+      "url": "https://doi.org/10.48550/arxiv.2610.18410",
+      "pdfUrl": "https://arxiv.org/pdf/2610.18410",
+      "citations": 0,
+      "score": 0.0946,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417534173",
+      "title": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
+      "authors": [
+        "Pavlović, Jovan",
+        "Krész, Miklós",
+        "Hajdu, László"
+      ],
+      "abstract": "Despite initial successes and a variety of architectures, retrieval-augmented generation systems still struggle to reliably retrieve and connect the multi-step evidence required for complicated reasoning tasks. Most of the standard RAG frameworks regard all retrieved information as equally reliable, overlooking the varying credibility and interconnected nature of large textual corpora. GraphRAG approaches offer potential improvement to RAG systems by integrating knowledge graphs, which structure information into nodes and edges, capture entity relationships, and enable multi-step logical traversal. However, GraphRAG is not always an ideal solution, as it depends on high-quality graph representations of the corpus. Such representations usually rely on manually curated knowledge graphs, which are costly to construct and update, or on automated graph-construction pipelines that are often unreliable. Moreover, systems following this paradigm typically use large language models to guide graph traversal and evidence retrieval. In this paper, we propose a novel RAG framework that uses a spreading activation algorithm to retrieve information from a corpus of documents connected by an automatically constructed heterogeneous knowledge graph. This approach reduces reliance on semantic knowledge graphs, which are often incomplete due to information loss during information extraction, avoids LLM-guided graph traversal, and improves performance on multi-hop question answering. Experiments show that our method achieves better or comparable performance to several state-of-the-art RAG methods and can be integrated as a plug-and-play module with different iterative RAG pipelines. When combined with chain-of-thought iterative retrieval, it yields up to a 39% absolute improvement in answer correctness over naive RAG, while achieving these results with small open-weight language models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-17",
+      "url": "https://doi.org/10.48550/arxiv.2512.15922",
+      "pdfUrl": "https://arxiv.org/pdf/2512.15922",
+      "citations": 0,
+      "score": 0.0886,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4306834504",
+      "title": "MedGraph: A semantic biomedical information retrieval framework using knowledge graph embedding for PubMed",
+      "authors": [
+        "Islam Akef Ebeid"
+      ],
+      "abstract": "Here we study the semantic search and retrieval problem in biomedical digital libraries. First, we introduce MedGraph, a knowledge graph embedding-based method that provides semantic relevance retrieval and ranking for the biomedical literature indexed in PubMed. Second, we evaluate our approach using PubMed's Best Match algorithm. Moreover, we compare our method MedGraph to a traditional TF-IDF-based algorithm. Third, we use a dataset extracted from PubMed, including 30 million articles' metadata such as abstracts, author information, citation information, and extracted biological entity mentions. We pull a subset of the dataset to evaluate MedGraph using predefined queries with ground truth ranked results. To our knowledge, this technique has not been explored before in biomedical information retrieval. In addition, our results provide some evidence that semantic approaches to search and relevance in biomedical digital libraries that rely on knowledge graph modeling offer better search relevance results when compared with traditional methods in terms of objective metrics.",
+      "venue": "Frontiers in Big Data",
+      "publishedAt": "2022-10-19",
+      "url": "https://doi.org/10.3389/fdata.2022.965619",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.0849,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "embedding",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3003250542",
+      "title": "entity2rec: Property-specific knowledge graph embeddings for item recommendation",
+      "authors": [
+        "Enrico Palumbo",
+        "Diego Monti",
+        "Giuseppe Rizzo",
+        "Raphaël Troncy A",
+        "Elena Baralis"
+      ],
+      "abstract": "",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2020-01-30",
+      "url": "https://doi.org/10.1016/j.eswa.2020.113235",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/am/pii/S0957417420300610",
+      "citations": 70,
+      "score": 0.0773,
+      "titleHits": [
+        "knowledge",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411120544",
+      "title": "GRAG: Graph Retrieval-Augmented Generation",
+      "authors": [
+        "Yuntong Hu",
+        "Zhihan Lei",
+        "Zheng Zhang",
+        "Bo Pan",
+        "Chen Ling",
+        "Liang Zhao"
+      ],
+      "abstract": "Naive Retrieval-Augmented Generation (RAG) focuses on individual documents during retrieval and, as a result, falls short in handling networked documents which are very popular in many applications such as citation graphs, social media, and knowledge graphs.To overcome this limitation, we introduce Graph Retrieval-Augmented Generation (GRAG), which tackles the fundamental challenges in retrieving textual subgraphs and integrating the joint textual and topological information into Large Language Models (LLMs) to enhance its generation.To enable efficient textual subgraph retrieval, we propose a novel divide-and-conquer strategy that retrieves the optimal subgraph structure in linear time.To achieve graph context-aware generation, incorporate textual graphs into LLMs through two complementary views-the text view and the graph view-enabling LLMs to more effectively comprehend and utilize the graph context.Extensive experiments on graph reasoning benchmarks demonstrate that in scenarios requiring multi-hop reasoning on textual graphs, our GRAG approach significantly outperforms current state-of-the-art RAG methods.Our datasets as well as codes of GRAG are available at https://github.com/HuieL/GRAG.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.232",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.232.pdf",
+      "citations": 96,
+      "score": 0.0742,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3168433561",
+      "title": "Probabilistic Embeddings for Cross-Modal Retrieval",
+      "authors": [
+        "Sanghyuk Chun",
+        "Seong Joon Oh",
+        "Rafael Sampaio de Rezende",
+        "Yannis Kalantidis",
+        "Diane Larlus"
+      ],
+      "abstract": "Cross-modal retrieval methods build a common representation space for samples from multiple modalities, typically from the vision and the language domains. For images and their captions, the multiplicity of the correspondences makes the task particularly challenging. Given an image (respectively a caption), there are multiple captions (respectively images) that equally make sense. In this paper, we argue that deterministic functions are not sufficiently powerful to capture such one-to-many correspondences. Instead, we propose to use Probabilistic Cross-Modal Embedding (PCME), where samples from the different modalities are represented as probabilistic distributions in the common embedding space. Since common benchmarks such as COCO suffer from non-exhaustive annotations for cross-modal matches, we propose to additionally evaluate retrieval on the CUB dataset, a smaller yet clean database where all possible image-caption pairs are annotated. We extensively ablate PCME and demonstrate that it not only improves the retrieval performance over its deterministic counterpart but also provides uncertainty estimates that render the embeddings more interpretable. Code is available at https://github.com/naver-ai/pcme.",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "publishedAt": "2021-06-01",
+      "url": "https://doi.org/10.1109/cvpr46437.2021.00831",
+      "pdfUrl": "",
+      "citations": 270,
+      "score": 0.0627,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404351611",
+      "title": "HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction",
+      "authors": [
+        "Bhaskarjit Sarmah",
+        "Dhagash B. Mehta",
+        "Benika Hall",
+        "Rohan Rao",
+        "Sunil Patel",
+        "Stefano Pasquali"
+      ],
+      "abstract": "Extraction and interpretation of intricate information from unstructured text data arising in financial applications, such as earnings call transcripts, present substantial challenges to large language models (LLMs) even using the current best practices to use Retrieval Augmented Generation (RAG) (referred to as VectorRAG techniques which utilize vector databases for information retrieval) due to challenges such as domain specific terminology and complex formats of the documents. We introduce a novel approach based on a combination, called HybridRAG, of the Knowledge Graphs (KGs) based RAG techniques (called GraphRAG) and VectorRAG techniques to enhance question-answer (Q&A) systems for information extraction from financial documents that is shown to be capable of generating accurate and contextually relevant answers. Using experiments on a set of financial earning call transcripts documents which come in the form of Q&A format, and hence provide a natural set of pairs of ground-truth Q&As, we show that HybridRAG which retrieves context from both vector database and KG outperforms both traditional VectorRAG and GraphRAG individually when evaluated at both the retrieval and generation stages in terms of retrieval accuracy and answer generation. The proposed technique has applications beyond the financial domain.",
+      "venue": "ACM International Conference on AI in Finance (ICAIF)",
+      "publishedAt": "2024-11-14",
+      "url": "https://doi.org/10.1145/3677052.3698671",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3677052.3698671",
+      "citations": 137,
+      "score": 0.0589,
+      "titleHits": [
+        "knowledge",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4388272951",
+      "title": "Select and Augment: Enhanced Dense Retrieval Knowledge Graph Augmentation",
+      "authors": [
+        "Micheal Abaho",
+        "Yousef H. Alfaifi"
+      ],
+      "abstract": "Injecting textual information into knowledge graph (KG) entity representations has been a worthwhile expedition in terms of improving performance in KG oriented tasks within the NLP community. External knowledge often adopted to enhance KG embeddings ranges from semantically rich lexical dependency parsed features to a set of relevant key words to entire text descriptions supplied from an external corpus such as wikipedia and many more. Despite the gains this innovation (Text-enhanced KG embeddings) has made, the proposal in this work suggests that it can be improved even further. Instead of using a single text description (which would not sufficiently represent an entity because of the inherent lexical ambiguity of text), we propose a multi-task framework that jointly selects a set of text descriptions relevant to KG entities as well as align or augment KG embeddings with text descriptions. Different from prior work that plugs formal entity descriptions declared in knowledge bases, this framework leverages a retriever model to selectively identify richer or highly relevant text descriptions to use in augmenting entities. Furthermore, the framework treats the number of descriptions to use in augmentation process as a parameter, which allows the flexibility of enumerating across several numbers before identifying an appropriate number. Experiment results for Link Prediction demonstrate a 5.5% and 3.5% percentage increase in the Mean Reciprocal Rank (MRR) and Hits@10 scores respectively, in comparison to text-enhanced knowledge graph augmentation methods using traditional CNNs.",
+      "venue": "Journal of Artificial Intelligence Research",
+      "publishedAt": "2023-10-25",
+      "url": "https://doi.org/10.1613/jair.1.14365",
+      "pdfUrl": "https://jair.org/index.php/jair/article/download/14365/26972",
+      "citations": 4,
+      "score": 0.0546,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416379250",
+      "title": "Graph Retrieval-Augmented Generation: A Survey",
+      "authors": [
+        "Boci Peng",
+        "Yun Zhu",
+        "Yongchao Liu",
+        "Xiaohe Bo",
+        "Haizhou Shi",
+        "Chuntao Hong",
+        "Yan Zhang",
+        "Siliang Tang"
+      ],
+      "abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This article provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress, we set up a repository at https://github.com/pengboci/GraphRAG-Survey .",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2025-11-19",
+      "url": "https://doi.org/10.1145/3777378",
+      "pdfUrl": "",
+      "citations": 203,
+      "score": 0.0522,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2963486920",
+      "title": "Zero-Shot Recognition via Semantic Embeddings and Knowledge Graphs",
+      "authors": [
+        "Xiaolong Wang",
+        "Yufei Ye",
+        "Abhinav Gupta"
+      ],
+      "abstract": "We consider the problem of zero-shot recognition: learning a visual classifier for a category with zero training examples, just using the word embedding of the category and its relationship to other categories, which visual data are provided. The key to dealing with the unfamiliar or novel category is to transfer knowledge obtained from familiar classes to describe the unfamiliar class. In this paper, we build upon the recently introduced Graph Convolutional Network (GCN) and propose an approach that uses both semantic embeddings and the categorical relationships to predict the classifiers. Given a learned knowledge graph (KG), our approach takes as input semantic embeddings for each node (representing visual category). After a series of graph convolutions, we predict the visual classifier for each category. During training, the visual classifiers for a few categories are given to learn the GCN parameters. At test time, these filters are used to predict the visual classifiers of unseen categories. We show that our approach is robust to noise in the KG. More importantly, our approach provides significant improvement in performance compared to the current state-of-the-art results (from 2 ~ 3% on some metrics to whopping 20% on a few).",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "publishedAt": "2018-06-01",
+      "url": "https://doi.org/10.1109/cvpr.2018.00717",
+      "pdfUrl": "",
+      "citations": 668,
+      "score": 0.0477,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3036320503",
+      "title": "Embedding-based Retrieval in Facebook Search",
+      "authors": [
+        "Jui-Ting Huang",
+        "Ashish Sharma",
+        "Shuying Sun",
+        "Li Xia",
+        "David Zhang",
+        "Philip Pronin",
+        "Janani Padmanabhan",
+        "Giuseppe Ottaviano",
+        "Linjun Yang"
+      ],
+      "abstract": "Search in social networks such as Facebook poses different challenges than in classical web search: besides the query text, it is important to take into account the searcher's context to provide relevant results. Their social graph is an integral part of this context and is a unique aspect of Facebook search. While embedding-based retrieval (EBR) has been applied in web search engines for years, Facebook search was still mainly based on a Boolean matching model. In this paper, we discuss the techniques for applying EBR to a Facebook Search system. We introduce the unified embedding framework developed to model semantic embeddings for personalized search, and the system to serve embedding-based retrieval in a typical search system based on an inverted index. We discuss various tricks and experiences on end-to-end optimization of the whole system, including ANN parameter tuning and full-stack optimization. Finally, we present our progress on two selected advanced topics about modeling. We evaluated EBR on verticals for Facebook Search with significant metrics gains observed in online A/B experiments. We believe this paper will provide useful insights and experiences to help people on developing embedding-based retrieval systems in search engines.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2020-08-20",
+      "url": "https://doi.org/10.1145/3394486.3403305",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3394486.3403305",
+      "citations": 331,
+      "score": 0.0467,
+      "titleHits": [
+        "embedding",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416810422",
+      "title": "Beyond Traditional Retrieval Systems: Leveraging AI with Documents, Knowledge Graphs and Databases",
+      "authors": [
+        "Antony Seabra",
+        "Claudio Cavalcante",
+        "Sérgio Lifschitz"
+      ],
+      "abstract": "This study explores techniques for retrieving data from documents, knowledge graphs, and databases using Large Language Models (LLMs), specifically leveraging OpenAI’s GPT models as foundational frameworks for embeddings and conversational models in question-answering (QA) systems. Our research focuses on the utilization of Prompt Engineering, Retrieval-Augmented Generation (RAG), and Text-to-SQL techniques to effectively extract information from these diverse data sources without the need for model retraining. A key aspect of our study is the emphasis on explainability, demonstrating how these techniques can reveal the rationale behind retrieved information and enhance the understanding of results. We highlight the challenges encountered in specific use cases during our tests and present effective strategies and solutions to overcome them. Our findings demonstrate the potential of LLMs to surpass traditional search and retrieval systems, paving the way for more efficient and comprehensible information systems.",
+      "venue": "Computer science Key (lock)",
+      "publishedAt": "2025-11-15",
+      "url": "https://doi.org/10.5121/csit.2025.152214",
+      "pdfUrl": "https://doi.org/10.5121/csit.2025.152214",
+      "citations": 0,
+      "score": 0.0435,
+      "titleHits": [
+        "knowledge",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2886684409",
+      "title": "A Capsule Network-based Embedding Model for Knowledge Graph Completion and Search Personalization",
+      "authors": [
+        "Dai Quoc Nguyen",
+        "Thanh Vu",
+        "Tu Dinh Nguyen",
+        "Dat Quoc Nguyen",
+        "Dinh Phung"
+      ],
+      "abstract": "Dai Quoc Nguyen, Thanh Vu, Tu Dinh Nguyen, Dat Quoc Nguyen, Dinh Phung. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers). 2019.",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "publishedAt": "2019-01-01",
+      "url": "https://doi.org/10.18653/v1/n19-1226",
+      "pdfUrl": "https://aclanthology.org/N19-1226.pdf",
+      "citations": 282,
+      "score": 0.0424,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "embedding"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3034862985",
+      "title": "Improving Multi-hop Question Answering over Knowledge Graphs using Knowledge Base Embeddings",
+      "authors": [
+        "Apoorv Saxena",
+        "Aditay Tripathi",
+        "Partha Pratim Talukdar"
+      ],
+      "abstract": "Knowledge Graphs (KG) are multi-relational graphs consisting of entities as nodes and relations among them as typed edges.Goal of the Question Answering over KG (KGQA) task is to answer natural language queries posed over the KG.Multi-hop KGQA requires reasoning over multiple edges of the KG to arrive at the right answer.KGs are often incomplete with many missing links, posing additional challenges for KGQA, especially for multi-hop KGQA.Recent research on multihop KGQA has attempted to handle KG sparsity using relevant external text, which isn't always readily available.In a separate line of research, KG embedding methods have been proposed to reduce KG sparsity by performing missing link prediction.Such KG embedding methods, even though highly relevant, have not been explored for multi-hop KGQA so far.We fill this gap in this paper and propose EmbedKGQA.EmbedKGQA is particularly effective in performing multi-hop KGQA over sparse KGs.EmbedKGQA also relaxes the requirement of answer selection from a prespecified neighborhood, a sub-optimal constraint enforced by previous multi-hop KGQA methods.Through extensive experiments on multiple benchmark datasets, we demonstrate EmbedKGQA's effectiveness over other stateof-the-art baselines.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.18653/v1/2020.acl-main.412",
+      "pdfUrl": "https://www.aclweb.org/anthology/2020.acl-main.412.pdf",
+      "citations": 542,
+      "score": 0.0334,
+      "titleHits": [
+        "knowledge"
+      ]
+    }
+  ]
+}

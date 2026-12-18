@@ -1,0 +1,279 @@
+{
+  "query": "mixture-of-agents LLM aggregation layered",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4399511904",
+      "title": "Mixture-of-Agents Enhances Large Language Model Capabilities",
+      "authors": [
+        "Junlin Wang",
+        "Jue Wang",
+        "Ben Athiwaratkun",
+        "Ce Zhang",
+        "James Zou"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) demonstrate substantial capabilities in natural language understanding and generation tasks. With the growing number of LLMs, how to harness the collective expertise of multiple LLMs is an exciting open direction. Toward this goal, we propose a new approach that leverages the collective strengths of multiple LLMs through a Mixture-of-Agents (MoA) methodology. In our approach, we construct a layered MoA architecture wherein each layer comprises multiple LLM agents. Each agent takes all the outputs from agents in the previous layer as auxiliary information in generating its response. MoA models achieves state-of-art performance on AlpacaEval 2.0, MT-Bench and FLASK, surpassing GPT-4 Omni. For example, our MoA using only open-source LLMs is the leader of AlpacaEval 2.0 by a substantial gap, achieving a score of 65.1% compared to 57.5% by GPT-4 Omni.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-07",
+      "url": "https://doi.org/10.48550/arxiv.2406.04692",
+      "pdfUrl": "https://arxiv.org/pdf/2406.04692",
+      "citations": 28,
+      "score": 0.1279,
+      "titleHits": [
+        "mixture-of-agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165628269",
+      "title": "A training-free mixture-of-agents framework for multi-document summarization using LLMs and knowledge graphs",
+      "authors": [
+        "Cuong Vuong Tuan",
+        "Mai Xuan Trang",
+        "Tien-Cuong Nguyen",
+        "Vu-Duc Ngo",
+        "Thien Van Luong"
+      ],
+      "abstract": "",
+      "venue": "Neural Computing and Applications",
+      "publishedAt": "2026-06-23",
+      "url": "https://doi.org/10.1007/s00521-026-12249-y",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1172,
+      "titleHits": [
+        "mixture-of-agents"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.29116",
+      "title": "Beyond Consensus: Trace-Level Synthesis in Mixture of Agents",
+      "authors": [
+        "Shreyas Fadnavis",
+        "Praitayini Kanakaraj",
+        "Felix Wyss"
+      ],
+      "abstract": "When multiple LLM agents solve the same problem, standard practice compresses each agent's reasoning into a majority vote or layered synthesis, treating agreement as the finish line. We show this is unnecessarily lossy: an LLM aggregator that reads complete reasoning traces recovers correct solutions even when agents unanimously agree, with beneficial corrections consistently outweighing harmful ones -- the \\emph{aggregation paradox}. Majority voting has a ceiling that perturbation diversity does not raise (error correlations are identical); the aggregator's gain comes from trace-level complementarity, assembling correct intermediate steps from minority chains that voting discards. These findings motivate Self-Consistent Mixture of Agents which generates trace diversity through semantic-preserving input perturbations, safeguards the majority via anchored refinement with provable non-degradation guarantees, and always synthesizes -- never gates on consensus. A single model with perturbation-induced trace variation outperforms heterogeneous model pools across structured reasoning, PhD-level science, competition mathematics, and competitive programming. The unit of aggregation should be the reasoning trace, not the answer.",
+      "venue": "cs.AI",
+      "publishedAt": "2026-05-27",
+      "url": "http://arxiv.org/abs/2605.29116v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.29116",
+      "citations": 0,
+      "score": 0.1114,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222527672",
+      "title": "Bias Control and Injection for Multi-Agent Aggregation",
+      "authors": [
+        "Sungjae Lee",
+        "Soheil Abbasloo",
+        "Jabin Koo",
+        "Jungseul Ok"
+      ],
+      "abstract": "Multi-agent reasoning with large language models (LLMs) raises a central question for collective decision-making: when agents disagree, whose decision should be trusted? Resolving such disagreements is difficult because agents' decisions are susceptible to non-semantic biases such as majority pressure and response-style preferences, which can obscure the quality of the underlying reasoning. Our analysis shows how bias can be both mitigated and exploited: bias control improves initial answer selection, while bias injection elicits decision instability that serves as a reliability signal. Building on these findings, we introduce a test-time aggregation framework that requires neither validation data nor prior knowledge of relative model strength. The framework implements bias control by presenting one style-normalized reasoning trace per distinct answer, and bias injection by placing each aggregating agent's initially selected answer in the minority. Overall, our framework achieves higher average accuracy and better token efficiency than competing non-oracle aggregation methods across three mathematical reasoning benchmarks and four heterogeneous LLM combinations. It also improves final-answer accuracy when applied to multi-agent debate and Mixture-of-Agents, without modifying their interaction or synthesis processes.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-15",
+      "url": "https://doi.org/10.48550/arxiv.2610.21290",
+      "pdfUrl": "https://arxiv.org/pdf/2610.21290",
+      "citations": 0,
+      "score": 0.0893,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163348862",
+      "title": "MOSAIC: Efficient Mixture-of-Agent Scheduling via Adaptive Aggregation and Inference Concurrency",
+      "authors": [
+        "Saptarshi Mitra",
+        "Yifan Zhang",
+        "Rachid Karami",
+        "Phyo Pyae Moe Aung",
+        "Nazmul Takbir",
+        "Sreetama Sarkar",
+        "Souvik Kundu",
+        "Sitao Huang"
+      ],
+      "abstract": "Mixture-of-Agents (MoA) systems improve reasoning accuracy by routing each query to multiple expert LLMs and aggregating their outputs. Efficiently executing this workload on limited GPU resources has bottlenecks. Skill-based routing creates skewed expert demand, and combining instruction-tuned LLMs with long-reasoning models results in extreme variability in generation lengths. Consequently, traditional scheduling strategies suffer from significant GPU idling and throughput collapse due to load imbalances. We present MOSAIC, a scheduling framework to accelerate MoA workloads. First, we formulate an Integer Linear Program (ILP) based scheduler that jointly optimizes expert placement and per-worker prompt assignment from offline-profiled costs, replicating reasoning experts across workers while pinning lightweight ones. Second, MOSAIC uses confidence-aware adaptive aggregation, leveraging inter-expert agreement to bypass the heavy final aggregator LLM for consensus queries. In our 4-GPU system, MOSAIC achieves up to 2.5x expert-stage, 4.23x aggregator-stage and 1.7~2.3x end-to-end speedups over the baseline scheduler, while matching accuracy within 0.1pp.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-02",
+      "url": "https://doi.org/10.48550/arxiv.2606.03014",
+      "pdfUrl": "https://arxiv.org/pdf/2606.03014",
+      "citations": 0,
+      "score": 0.0745,
+      "titleHits": [
+        "aggregation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.19194",
+      "title": "MMoA: An AI-Agent framework with recurrence for Memoried Mixure-of-Agent",
+      "authors": [
+        "Rui Chu"
+      ],
+      "abstract": "The Mixture-of-Agents (MoA) framework has shown promise in improving large language model (LLM) performance by aggregating outputs from multiple agents. However, existing MoA systems often rely on static routers that do not fully capture temporal and contextual dependencies across aggregation layers. To address this limitation, we propose MMoA, a recurrent MoA architecture that integrates LSTM-based gating into the agent selection process. The recurrence router adaptively modulates agent contributions based on both current inputs and historical routing decisions, enabling more context-aware aggregation. We evaluate MMoA on standard instruction-following benchmarks, including AlpacaEval 2.0, MT-Bench, and Arena-Hard. The results show that MMoA achieves comparable accuracy to traditional MoA while reducing computational overhead by dynamically activating fewer agents. For example, on AlpacaEval 2.0, MMoA achieves a win rate of 58.0%, compared with 59.8% for MoA, while improving runtime efficiency by up to 4.6%. These results suggest that MMoA provides a scalable and efficient approach for adaptive multi-agent LLM systems.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-05-18",
+      "url": "http://arxiv.org/abs/2605.19194v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.19194",
+      "citations": 0,
+      "score": 0.0594,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221035769",
+      "title": "JudgeMoE: Distributional Aggregation for LLM-as-a-Judge",
+      "authors": [
+        "Yiqi Liu",
+        "Joseph James",
+        "Yang Wang",
+        "Kun Zhao",
+        "Chenghao Xiao",
+        "Chenghua Lin"
+      ],
+      "abstract": "When an LLM judge scores an output, its score distribution retains uncertainty and disagreement information that is lost after scalar compression. We introduce JudgeMoE, a lightweight aggregator that assigns example-specific weights to cached judge score distributions and fuses them before computing a final score. A protocol study shows that score-range choice is unstable across judge--dataset settings and that soft scoring usually outperforms hard decoding. On the original 10-cell benchmark, JudgeMoE improves mean Spearman over uniform log pooling by $+0.079$. Applying the same configuration to six additional cells yields a $+0.0393$ mean gain over the strongest local single judge across 16 cells, with positive differences in 12/16 cells and a one-sided Wilcoxon signed-rank $p=0.0091$. Validation-based analyses further show that the preferred aggregation method depends on the task and judge pool.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-05",
+      "url": "https://doi.org/10.48550/arxiv.2610.07109",
+      "pdfUrl": "https://arxiv.org/pdf/2610.07109",
+      "citations": 0,
+      "score": 0.0572,
+      "titleHits": [
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415927782",
+      "title": "VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation",
+      "authors": [
+        "Heng Ping",
+        "Arijit Bhattacharjee",
+        "Zhang, Peiyu",
+        "Shixuan Li",
+        "Wei Yang",
+        "Anzhe Cheng",
+        "Xiaole Zhang",
+        "Jesse Thomason",
+        "Ali Jannesari",
+        "Nesreen K. Ahmed",
+        "Paul Bogdan"
+      ],
+      "abstract": "Automation of Register Transfer Level (RTL) design can help developers meet increasing computational demands. Large Language Models (LLMs) show promise for Hardware Description Language (HDL) generation, but face challenges due to limited parametric knowledge and domain-specific constraints. While prompt engineering and fine-tuning have limitations in knowledge coverage and training costs, multi-agent architectures offer a training-free paradigm to enhance reasoning through collaborative generation. However, current multi-agent approaches suffer from two critical deficiencies: susceptibility to noise propagation and constrained reasoning space exploration. We propose VeriMoA, a training-free mixture-of-agents (MoA) framework with two synergistic innovations. First, a quality-guided caching mechanism to maintain all intermediate HDL outputs and enables quality-based ranking and selection across the entire generation process, encouraging knowledge accumulation over layers of reasoning. Second, a multi-path generation strategy that leverages C++ and Python as intermediate representations, decomposing specification-to-HDL translation into two-stage processes that exploit LLM fluency in high-resource languages while promoting solution diversity. Comprehensive experiments on VerilogEval 2.0 and RTLLM 2.0 benchmarks demonstrate that VeriMoA achieves 15--30% improvements in Pass@1 across diverse LLM backbones, especially enabling smaller models to match larger models and fine-tuned alternatives without requiring costly training.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-10-31",
+      "url": "https://doi.org/10.48550/arxiv.2510.27617",
+      "pdfUrl": "https://arxiv.org/pdf/2510.27617",
+      "citations": 1,
+      "score": 0.0571,
+      "titleHits": [
+        "mixture-of-agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406745120",
+      "title": "From Drafts to Answers: Unlocking LLM Potential via Aggregation Fine-Tuning",
+      "authors": [
+        "Yafu Li",
+        "Zhilin Wang",
+        "Fu, Tingchen",
+        "Cui, Ganqu",
+        "Yang, Sen",
+        "Yu Cheng"
+      ],
+      "abstract": "Scaling data and model size has been proven effective for boosting the performance of large language models. In addition to training-time scaling, recent studies have revealed that increasing test-time computational resources can further improve performance. In this work, we introduce Aggregation Fine-Tuning (AFT), a supervised finetuning paradigm where the model learns to synthesize multiple draft responses, referred to as proposals, into a single, refined answer, termed aggregation. At inference time, a propose-and-aggregate strategy further boosts performance by iteratively generating proposals and aggregating them. Empirical evaluations on benchmark datasets show that AFT-trained models substantially outperform standard SFT. Notably, an AFT model, fine-tuned from Llama3.1-8B-Base with only 64k data, achieves a 41.3% LC win rate on AlpacaEval 2, surpassing significantly larger LLMs such as Llama3.1-405B-Instruct and GPT4. By combining sequential refinement and parallel sampling, the propose-and-aggregate framework scales inference-time computation in a flexible manner. Overall, These findings position AFT as a promising approach to unlocking additional capabilities of LLMs without resorting to increasing data volume or model size.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-01-21",
+      "url": "https://doi.org/10.48550/arxiv.2501.11877",
+      "pdfUrl": "https://arxiv.org/pdf/2501.11877",
+      "citations": 0,
+      "score": 0.0551,
+      "titleHits": [
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128467410",
+      "title": "Efficient and Adaptable Detection of Malicious LLM Prompts via Bootstrap Aggregation",
+      "authors": [
+        "Shayan Ali Hassan",
+        "Zaeem Mohtashim Khan",
+        "Tao Ni",
+        "Zafar Ayyub Qazi",
+        "Marco Canini"
+      ],
+      "abstract": "Large Language Models have demonstrated remarkable capabilities in natural language understanding. However, they remain susceptible to malicious prompts that induce unsafe or policy-violating behavior. Existing defenses in black-box moderation APIs offer limited transparency and adapt poorly to evolving threats, while white-box approaches using large LLM judges impose prohibitive computational costs and require expensive retraining for new attacks. We present BAGEL (Bootstrap AGgregated Ensemble Layer), a modular, lightweight, and incrementally updatable framework for malicious prompt detection. BAGEL employs a bootstrap aggregation and mixture-of-experts-inspired ensemble of finetuned models, each specialized on a different attack dataset. At inference, BAGEL aggregates predictions from a stochastically selected subset of ensemble members, optionally augmented by a lightweight learned router that predicts the most suitable member to include. When new attacks emerge, BAGEL updates incrementally by finetuning just a single small classifier (86M parameters) and adding it to the ensemble. We evaluate BAGEL on a held-out, source-disjoint set constructed from datasets never used for training or calibration, ensuring that performance reflects generalization to out-of-distribution attacks. In single-turn evaluation, BAGEL achieves an F1 score of 0.757 at a size equivalent to 430M parameters, improving to 0.772 when augmented with the router using fewer ensemble members (324M parameters). These results outperform popular black-box moderation APIs and most white-box baselines at lower costs. In multi-turn evaluation, BAGEL achieves an F1 score of 0.660, outperforming billion-parameter methods. Our results show ensembles of small finetuned classifiers can match or exceed the performance of billion-parameter guardrails while offering the adaptability and efficiency required for production systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-08",
+      "url": "https://doi.org/10.48550/arxiv.2602.08062",
+      "pdfUrl": "https://arxiv.org/pdf/2602.08062",
+      "citations": 0,
+      "score": 0.0426,
+      "titleHits": [
+        "llm",
+        "aggregation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417282850",
+      "title": "Distributed Mixture-of-Agents for Edge Inference with Large Language Models",
+      "authors": [
+        "Purbesh Mitra",
+        "Priyanka Kaswan",
+        "Şennur Ulukuş"
+      ],
+      "abstract": "Mixture-of-Agents (MoA) has recently been proposed as a method to enhance performance of large language models (LLMs), enabling multiple individual LLMs to work together for collaborative inference. This collaborative approach results in improved responses to user prompts compared to relying on a single LLM. In this paper, we consider such an MoA architecture in a distributed setting, where LLMs operate on individual edge devices, each uniquely associated with a user and equipped with its own distributed computing power. These devices exchange information using decentralized gossip algorithms, allowing different device nodes to talk without the supervision of a centralized server. In the considered setup, different users have their own LLM models to address user prompts. Additionally, the devices gossip either their own user-specific prompts or augmented prompts to generate more refined answers to certain queries. User prompts are temporarily stored in the device queues when their corresponding LLMs are busy. Given the memory limitations of edge devices, it is crucial to ensure that the average queue sizes in the system remain bounded. In this paper, we address this by theoretically calculating the queuing stability conditions for the device queues under reasonable assumptions, which we validate experimentally as well. Further, we demonstrate through experiments, leveraging open-source LLMs for the implementation of distributed MoA, that certain MoA configurations produce higher-quality responses compared to others, as evaluated on AlpacaEval 2.0 benchmark. The implementation is available at: https://github.com/purbeshmitra/distributed_moa.",
+      "venue": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+      "publishedAt": "2025-09-01",
+      "url": "https://doi.org/10.1109/pimrc62392.2025.11275145",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0412,
+      "titleHits": [
+        "mixture-of-agents"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155050529",
+      "title": "Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration",
+      "authors": [
+        "Sukwon Yun",
+        "Jie Peng",
+        "Pingzhi Li",
+        "Wendong Fan",
+        "Jie Chen",
+        "James Zou",
+        "Guohao Li",
+        "Tianlong Chen"
+      ],
+      "abstract": "With an ever-growing zoo of LLMs and benchmarks, the need to orchestrate multiple models for improved task performance has never been more pressing. While frameworks like Mixture-of-Agents (MoA) attempt to coordinate LLMs, they often fall short in terms of (1) selecting relevant agents, (2) facilitating effective intra-agent communication, and (3) integrating responses efficiently. In this work, we propose Graph-of-Agents (GoA), a new graph-based framework for modeling multi-agent LLM communication. Our approach begins with node sampling, selecting only the most relevant agents by leveraging model cards that summarize each model's domain, task specialization, and other characteristics. Next, we construct edges between the selected agents by evaluating their responses against one another to determine relevance ordering. Directed message passing is then performed from highly relevant agents to less relevant ones to enhance their responses, followed by reverse message passing to refine the original responses of the more relevant agents. Finally, the updated responses are aggregated via graph-based pooling (e.g., max or mean pooling) to produce a single, unified answer. We evaluate GoA on diverse multi-domain benchmarks (MMLU, MMLU-Pro, GPQA) and domain-specific benchmarks (MATH, HumanEval, MedMCQA), with an agent pool of 6 LLMs spanning multiple domains. Surprisingly, GoA achieves superior performance using only 3 selected agents, outperforming recent multi-agent LLM baselines that utilize all 6 agents simultaneously. By adopting a graph structure, GoA offers both scalability and effectiveness through structured message passing-positioning it as a strong candidate for navigating the challenges of the ever-growing LLM zoo. Code is available at: https://github.com/UNITES-Lab/GoA.",
+      "venue": "PubMed",
+      "publishedAt": "2026-04-18",
+      "url": "https://doi.org/10.48550/arxiv.2604.17148",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0393,
+      "titleHits": [
+        "llm"
+      ]
+    }
+  ]
+}

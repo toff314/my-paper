@@ -1,0 +1,438 @@
+{
+  "query": "conformal prediction abstention guarantee",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7206193466",
+      "title": "Uncertainty-Aware Brain-Tumor Type Classification From MRI: Segmentation-Guided ROI, Conformal Prediction, and Selective Abstention Under Distribution Shift",
+      "authors": [
+        "Ngan Nguyen",
+        "Tuan Van Huynh",
+        "Liet Van Dang"
+      ],
+      "abstract": "Reliable classification of brain-tumor type from magnetic resonance imaging (MRI) is essential for treatment planning and patient management. While deep neural networks achieve high accuracy on this task, they typically produce point predictions without a measure of reliability, and their confidence need not fall when image quality departs from the training distribution. An uncertainty-aware classification framework is presented that couples segmentation-guided region-of-interest (ROI) localization with post-hoc calibration, split-conformal prediction, and selective abstention: a U-Net localizes the tumor; the cropped region is classified; and the prediction is equipped with a calibrated confidence, a conformal set with a distribution-free coverage guarantee, and a deferral rule that abstains on unreliable inputs. All experiments used the Figshare brain-tumor dataset under leakage-free patient-level cross-validation. ROI localization improved patient-level balanced accuracy from 93.8% to 96.1% with a predicted mask while also improving calibration, and the 90% conformal coverage held under deployment with a predicted mask. Under bias-field, blur, and gamma corruptions, where exchangeability no longer holds, the empirical coverage degraded but was restored by recalibration and patient-aware inference, while the abstention rate rose with severity. The exchangeable unit for a valid guarantee is shown to be the patient, not the slice: slice-level calibration met the intended per-patient coverage in only 27% of resampled splits, versus 84% for patient-level calibration. The reliability layer further transfers to a four-class benchmark that adds healthy scans.",
+      "venue": "IEEE Access",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/access.2026.3729887",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1576,
+      "titleHits": [
+        "conformal",
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7152375473",
+      "title": "Calibrated Abstention in Clinical LLMs: Fusing QLoRA Selective Gating with Conformal Prediction Sets",
+      "authors": [
+        "Narendra Bayutama Wibisono"
+      ],
+      "abstract": "Abstract The deployment of large language models (LLMs) in clinical decision support systems necessitates mechanisms that ensure patient safety when model confidence is insufficient. This paper presents a proof-of-concept framework that endows a generative clinical LLM with the capacity to selectively abstain from predictions it is likely to get wrong, backed by formal statistical guarantees. We fine-tune BioMistral-7B—a domain-specific 7-billion-parameter language model—using Quantized Low-Rank Adaptation (QLoRA; r=16, α=32) with a novel dual-head architecture comprising a Classification Head for medical specialty prediction across 10 categories and a Gating Head that outputs a learned confidence score g_θ ∈ [0, 1]. The system is trained end-to-end with a selective classification loss (Geifman & El-Yaniv, 2017; Xin et al., 2021) incorporating mandatory coverage regularization to prevent trivial all-abstain collapse. Post-training, we apply split Conformal Prediction (Fontana et al., 2023) to calibrate the gating scores into distribution-free abstention decisions with finite-sample coverage guarantees of (1 − α).Operating under extreme data scarcity (N=200 clinical cases; 280 training, 60 calibration, 60 test samples), we evaluate two calibration regimes. At α=0.3 (≥70% coverage guarantee), the system achieves a selective accuracy of 36.2%—a 3.1× improvement over the 11.7% baseline accuracy—while abstaining on only 2 of 60 test samples (3.3%), both exclusively on noisy patient self-report inputs. This demonstrates that the Gating Head successfully learned to discriminate between structured clinical notes (100% commit rate) and degraded inputs (6.7% abstention rate on noisy data). At a more aggressive α=0.5 (≥50% coverage), selective accuracy reaches 36.6% but at the cost of rejecting 19 samples (31.7%), including 7 clean inputs. These results establish that conformal prediction provides a principled, non-heuristic mechanism to navigate the safety–efficiency trade-off in clinical AI, even under the severe finite-sample limitations inherent to rare medical data regimes. Keywords: Selective Classification, Conformal Prediction, QLoRA, BioMistral-7B, Clinical NLP, Uncertainty Quantification, Medical AI Safety, Abstention",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-04-09",
+      "url": "https://doi.org/10.5281/zenodo.19482768",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1186,
+      "titleHits": [
+        "conformal",
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214913662",
+      "title": "A Cross-Dataset Empirical Study of Uncertainty-Guided Abstention for Safe Deployment of Clinical Prediction Models: the SafeDeploy Study",
+      "authors": [
+        "Dimitrios Stylianakis"
+      ],
+      "abstract": "Background. Clinical prediction models are trained to answer for every patient, including patients on whom they are unreliable. A 2026 New England Journal of Medicine Perspective argues that AI supporting clinical reasoning must be able to say “I don’t know”. Selective prediction and conformal risk control provide principled abstention mechanisms, but the clinical evidence base is fragmented into methods-venue papers and single-dataset analyses; no cross-dataset, multi-task empirical benchmark with pre-specified hypotheses exists. Objective. To determine which uncertainty estimators and abstention policies most safely reduce prediction error, whether conformal risk-control guarantees survive a graded spectrum of real distribution shift, whether abstention is equitable across demographic groups, and whether deferral improves clinical net benefit. Design. Retrospective model-development and external-validation study. Four prediction tasks; five model classes; six uncertainty estimators; three abstention policies; a four-level distribution-shift spectrum (random split, temporal, hospital, cross-dataset). Primary confirmatory chain: task T1 (ICU mortality), XGBoost, MIMIC-IV internal test, area under the risk–coverage curve (AURC) difference between the split-conformal score and model-uncertainty scores (deep-ensemble disagreement and MC dropout).",
+      "venue": "Open Science Framework",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.17605/osf.io/c2f57",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1144,
+      "titleHits": [
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413443029",
+      "title": "Uncertainty-Aware LiDAR-Camera Autonomy via Conformal Prediction and Principled Abstention",
+      "authors": [
+        "Divake Kumar",
+        "Sina Tayebati",
+        "Nastaran Darabi",
+        "Vita Pi‐Ho Hu",
+        "Amit Ranjan Trivedi"
+      ],
+      "abstract": "Safety-critical perception systems demand both reliable uncertainty quantification and principled abstention to ensure robustness under diverse conditions. We propose a novel conformalization framework that delivers statistically guaranteed uncertainty estimates and enables selective prediction in high-risk scenarios. Our method integrates a conformal threshold for valid prediction sets with an abstention threshold optimized via ROC analysis, offering distribution-free coverage guarantees (≥ 1−α) while flagging unreliable outputs. Extensive evaluations on CIFAR-100, ImageNet1K, and ModelNet40 demonstrate superior robustness across camera and LiDAR modalities under varying perturbations. The framework maintains high detection performance (AUC: 0.993→0.995), preserves high coverage (>90.0%), and supports adaptive abstention (13.5% → 63.4% ± 0.5) as environmental severity increases. For LiDAR, it sustains strong coverage (>84.5%) while abstaining effectively on uncertain inputs. Under heavy perturbations, our method remains stable (AUC: 0.995 ± 0.001), consistently outperforming baselines across all modalities. This unified approach closes the gap between theoretical guarantees and real-world deployment needs.",
+      "venue": "IEEE International Conference on Omni-layer Intelligent Systems (COINS)",
+      "publishedAt": "2025-08-04",
+      "url": "https://doi.org/10.1109/coins65080.2025.11125785",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.11,
+      "titleHits": [
+        "conformal",
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407422998",
+      "title": "Learning Conformal Abstention Policies for Adaptive Risk Management in Large Language and Vision-Language Models",
+      "authors": [
+        "Sina Tayebati",
+        "Divake Kumar",
+        "Nastaran Darabi",
+        "Dinithi Jayasuriya",
+        "Ranganath Krishnan",
+        "Amit Ranjan Trivedi"
+      ],
+      "abstract": "Large Language and Vision-Language Models (LLMs/VLMs) are increasingly used in safety-critical applications, yet their opaque decision-making complicates risk assessment and reliability. Uncertainty quantification (UQ) helps assess prediction confidence and enables abstention when uncertainty is high. Conformal prediction (CP), a leading UQ method, provides statistical guarantees but relies on static thresholds, which fail to adapt to task complexity and evolving data distributions, leading to suboptimal trade-offs in accuracy, coverage, and informativeness. To address this, we propose learnable conformal abstention, integrating reinforcement learning (RL) with CP to optimize abstention thresholds dynamically. By treating CP thresholds as adaptive actions, our approach balances multiple objectives, minimizing prediction set size while maintaining reliable coverage. Extensive evaluations across diverse LLM/VLM benchmarks show our method outperforms Least Ambiguous Classifiers (LAC) and Adaptive Prediction Sets (APS), improving accuracy by up to 3.2%, boosting AUROC for hallucination detection by 22.19%, enhancing uncertainty-guided selective generation (AUARC) by 21.17%, and reducing calibration error by 70%-85%. These improvements hold across multiple models and datasets while consistently meeting the 90% coverage target, establishing our approach as a more effective and flexible solution for reliable decision-making in safety-critical applications. The code is available at: {https://github.com/sinatayebati/vlm-uncertainty}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-08",
+      "url": "https://doi.org/10.48550/arxiv.2502.06884",
+      "pdfUrl": "https://arxiv.org/pdf/2502.06884",
+      "citations": 0,
+      "score": 0.1069,
+      "titleHits": [
+        "conformal",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4396763774",
+      "title": "Mitigating LLM Hallucinations via Conformal Abstention",
+      "authors": [
+        "Yasin Abbasi Yadkori",
+        "Ilja Kuzborskij",
+        "David Stutz",
+        "András György",
+        "Fisch, Adam",
+        "Arnaud Doucet B",
+        "Iuliya Beloshapka",
+        "Wei‐Hung Weng",
+        "Yao-Yuan Yang",
+        "Csaba Szepesvári",
+        "Ali Taylan Cemgil",
+        "Nenad Tomasev"
+      ],
+      "abstract": "We develop a principled procedure for determining when a large language model (LLM) should abstain from responding (e.g., by saying \"I don't know\") in a general domain, instead of resorting to possibly \"hallucinating\" a non-sensical or incorrect answer. Building on earlier approaches that use self-consistency as a more reliable measure of model confidence, we propose using the LLM itself to self-evaluate the similarity between each of its sampled responses for a given query. We then further leverage conformal prediction techniques to develop an abstention procedure that benefits from rigorous theoretical guarantees on the hallucination rate (error rate). Experimentally, our resulting conformal abstention method reliably bounds the hallucination rate on various closed-book, open-domain generative question answering datasets, while also maintaining a significantly less conservative abstention rate on a dataset with long responses (Temporal Sequences) compared to baselines using log-probability scores to quantify uncertainty, while achieveing comparable performance on a dataset with short answers (TriviaQA). To evaluate the experiments automatically, one needs to determine if two responses are equivalent given a question. Following standard practice, we use a thresholded similarity function to determine if two responses match, but also provide a method for calibrating the threshold based on conformal prediction, with theoretical guarantees on the accuracy of the match prediction, which might be of independent interest.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-04-04",
+      "url": "https://doi.org/10.48550/arxiv.2405.01563",
+      "pdfUrl": "https://arxiv.org/pdf/2405.01563",
+      "citations": 2,
+      "score": 0.1068,
+      "titleHits": [
+        "conformal",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7159578267",
+      "title": "Geometry-Calibrated Conformal Abstention for Language Models",
+      "authors": [
+        "Rui Xu",
+        "Yi Chen",
+        "Sihong Xie",
+        "Hui Xiong"
+      ],
+      "abstract": "When language models lack relevant knowledge for a given query, they frequently generate plausible responses that can be hallucinations, rather than admitting being agnostic about the answer. Retraining models to reward admitting ignorance can lead to overly conservative behaviors and poor generalization due to scarce evaluation benchmarks. We propose a post hoc framework, Conformal Abstention (CA), adapted from conformal prediction (CP) to determine whether to abstain from answering a query. CA provides finite-sample guarantees on both the probability of participation (i.e., not abstaining) and the probability that the generated response is correct. Importantly, the abstention decision relies on prediction confidence rather than the non-conformity scores used in CP, which are intractable for open-ended generation. To better align prediction confidence with the model's ignorance, we introduce a calibration strategy using representation geometry within the model to measure knowledge involvement in shaping the response. Experiments demonstrate that we improve selective answering significantly with 75 percent conditional correctness.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.48550/arxiv.2604.27914",
+      "pdfUrl": "https://arxiv.org/pdf/2604.27914",
+      "citations": 0,
+      "score": 0.1056,
+      "titleHits": [
+        "conformal",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213315032",
+      "title": "Attribute-Blind Locally-weighted Conformal Calibration for Subgroup-robust Clinical Risk Prediction",
+      "authors": [
+        "Mariam Elelidy"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7451640",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1041,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164943658",
+      "title": "Look Again Before You Abstain:Budgeted Conformal Evidence Acquisition for Reliable Vision-Language Model",
+      "authors": [
+        "Jian Xu",
+        "Yanning Wu",
+        "Zeng Dd",
+        "John William Paisley",
+        "Qibin Zhao"
+      ],
+      "abstract": "Large vision-language models (LVLMs) hallucinate: they assert visual details that the image does not support. A principled remedy is selective prediction with a distribution-free guarantee-verify each claim and abstain when the claim is not grounded, so that the hallucination rate among asserted claims is provably bounded. We show, however, that this guarantee is bought at a brutal price: to keep the hallucination rate below $5\\%$ on a balanced object-existence benchmark, a state-of-the-art conformal filter must abstain on more than $80\\%$ of claims. We argue that abstention is wasteful when more visual evidence is cheaply available, and introduce Budgeted Conformal Evidence Acquisition (BCEA), which replaces the binary answer/abstain decision with a three-way choice: answer, abstain, or acquire additional visual evidence by re-examining the image (zooming, cropping, or applying a claim-specific intervention) under a bounded",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-15",
+      "url": "https://doi.org/10.48550/arxiv.2606.16667",
+      "pdfUrl": "https://arxiv.org/pdf/2606.16667",
+      "citations": 0,
+      "score": 0.1025,
+      "titleHits": [
+        "conformal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167081085",
+      "title": "Class-Conditional Conformal Prediction for Reliable Anomaly Detection Under Extreme Class Imbalance",
+      "authors": [
+        "Bashair AlThani"
+      ],
+      "abstract": "Anomaly detection systems deployed in critical applications require not only high accuracy but also reliable uncertainty quantification and coverage guarantees. This paper is an empirical study—rather than a contribution of new conformal-prediction machinery—of class-conditional (Mondrian) conformal prediction for anomaly detection under extreme class imbalance, characterizing where standard conformal prediction fails and how class-conditional calibration restores valid coverage. Class-conditional conformal prediction constructs prediction sets that, under exchangeability, contain the true label with user-specified confidence (e.g., 90%), enabling systems to abstain on uncertain predictions. Unlike standard conformal prediction that fails catastrophically under extreme imbalance—achieving only 52.94% anomaly coverage at a 1:345 imbalance ratio—class-conditional calibration maintains 90.59% anomaly coverage by computing quantiles separately for each class. We apply the standard softmax-based nonconformity score s=1−fy(x) within each class, ensuring valid coverage for both normal and anomalous instances with coverage gaps ranging from 0.50% to 5.18% depending on dataset characteristics. Extensive experiments on three real-world datasets (Microsoft Azure KPI, Yahoo, NAB) demonstrate that the method achieves empirical coverage within 0.06–0.33% of theoretical targets at confidence levels α≤0.05; on the most imbalanced benchmark (Microsoft Azure KPI at a 1:345 ratio and α=0.10), this corresponds to a 37.65 percentage point improvement in anomaly coverage over standard conformal prediction. We restate finite-sample coverage bounds and exchangeability conditions in the binary anomaly detection setting and validate them empirically through Monte Carlo simulation. Multi-model evaluation across XGBoost, Random Forest, and Neural Networks demonstrates the model-agnostic property of the framework, while also identifying conditions (poor base-classifier discrimination, small minority calibration sets) under which coverage may be marginally violated. Comparison with alternative uncertainty quantification methods (isotonic probability calibration, Monte Carlo dropout) shows that only conformal prediction provides formal guarantees while maintaining 90.59% anomaly coverage versus 76.47% and 84.71% for alternatives. The abstention mechanism identifies 34–66% of predictions as uncertain at high confidence levels (99%), enabling safety-critical systems to defer difficult cases to human experts while preserving baseline discrimination (ROC-AUC unchanged).",
+      "venue": "Machine Learning and Knowledge Extraction",
+      "publishedAt": "2026-07-02",
+      "url": "https://doi.org/10.3390/make8070190",
+      "pdfUrl": "https://www.mdpi.com/2504-4990/8/7/190/pdf?version=1783001255",
+      "citations": 1,
+      "score": 0.0882,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407424277",
+      "title": "Beyond Confidence: Adaptive Abstention in Dual-Threshold Conformal Prediction for Autonomous System Perception",
+      "authors": [
+        "Divake Kumar",
+        "Nastaran Darabi",
+        "Sina Tayebati",
+        "Amit Ranjan Trivedi"
+      ],
+      "abstract": "Safety-critical perception systems require both reliable uncertainty quantification and principled abstention mechanisms to maintain safety under diverse operational conditions. We present a novel dual-threshold conformalization framework that provides statistically-guaranteed uncertainty estimates while enabling selective prediction in high-risk scenarios. Our approach uniquely combines a conformal threshold ensuring valid prediction sets with an abstention threshold optimized through ROC analysis, providing distribution-free coverage guarantees (>= 1 - alpha) while identifying unreliable predictions. Through comprehensive evaluation on CIFAR-100, ImageNet1K, and ModelNet40 datasets, we demonstrate superior robustness across camera and LiDAR modalities under varying environmental perturbations. The framework achieves exceptional detection performance (AUC: 0.993 to 0.995) under severe conditions while maintaining high coverage (>90.0%) and enabling adaptive abstention (13.5% to 63.4% +/- 0.5) as environmental severity increases. For LiDAR-based perception, our approach demonstrates particularly strong performance, maintaining robust coverage (>84.5%) while appropriately abstaining from unreliable predictions. Notably, the framework shows remarkable stability under heavy perturbations, with detection performance (AUC: 0.995 +/- 0.001) significantly outperforming existing methods across all modalities. Our unified approach bridges the gap between theoretical guarantees and practical deployment needs, offering a robust solution for safety-critical autonomous systems operating in challenging real-world conditions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-11",
+      "url": "https://doi.org/10.48550/arxiv.2502.07255",
+      "pdfUrl": "https://arxiv.org/pdf/2502.07255",
+      "citations": 0,
+      "score": 0.088,
+      "titleHits": [
+        "conformal",
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7163187813",
+      "title": "A Simulation-Based Validation Framework for Uncertainty-Aware Clinical Triage: Conformal Prediction and Ensemble Learning Applied to a Synthetic ICU Benchmark Cohort",
+      "authors": [
+        "Amit Kalita",
+        "Avirup Chattopadhyay",
+        "Madhushree Bhattacharjee",
+        "Kuheli Das"
+      ],
+      "abstract": "Abstract Background and Objectives Deploying machine learning for ICU triage requires simultaneously validated uncertainty quantification, demographic fairness, and interpretable attribution — three properties rarely assembled into a single pipeline. Controlled evaluation of such pipelines is difficult on real EHR data due to missing values, treatment confounding, and access restrictions. We develop and validate a complete uncertainty-aware triage pipeline in a simulation environment with known ground truth, providing pre-deployment evidence before application to real patient data. Methods We constructed a SOFA-calibrated synthetic ICU cohort ( N = 90,000; 29.2% mortality) with marginal distributions grounded in published MIMIC-III and eICU epidemiology [4, 29]. Fourteen classifiers were trained, including XGBoost, LightGBM, and a custom FT-Transformer tuned by Bayesian optimisation [26]. Seven composite features were engineered from clinical first principles, including a novel lactate/albumin ratio ( r LA ). The uncertainty quantification pipeline comprised Monte Carlo Dropout decomposition into epistemic and aleatoric components [9], distribution-free conformal prediction at three miscoverage levels [11, 12], and selective prediction with principled abstention [13]. Framework outputs were routed through a three-zone clinical triage system, with ablation, feature importance, temporal consistency, and demographic fairness evaluation. Results All 14 classifiers exceeded AUC 0.85 on the balanced test split ( n = 25,073). XGBoost achieved AUC 0.967 (95% CI 0.965–0.970) versus SOFA AUC 0.731 on the natural-distribution held-out cohort ( n = 18,000; 29.3% mortality); this gap quantifies signal-recovery efficiency within the simulation, not clinical superiority. Conformal coverage matched the theoretical guarantee at all tested miscoverage levels. Selective prediction raised AUC from 0.917 to 0.980 at 50% abstention. The UNCERTAIN triage zone reached AUC 0.624 (chance level), confirming the uncertainty quantile correctly isolates ambiguous cases. Temporal AUC variation was 0.003; sex and age fairness gaps were 0.005 each. Conclusions The integrated pipeline behaves as theoretically expected under known ground-truth conditions, validating each component in isolation and in combination. The simulation provides the methodological foundation for a planned MIMIC-IV validation study. Code and cohort generation scripts will be deposited on Zenodo upon acceptance.",
+      "venue": "medRxiv",
+      "publishedAt": "2026-06-02",
+      "url": "https://doi.org/10.64898/2026.05.29.26354474",
+      "pdfUrl": "https://www.medrxiv.org/content/medrxiv/early/2026/06/09/2026.05.29.26354474.full.pdf",
+      "citations": 0,
+      "score": 0.0753,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154566765",
+      "title": "Calibrated Abstention for Reliable TCR--pMHC Binding Prediction under Epitope Shift",
+      "authors": [
+        "Arman Bekov",
+        "Timur Bekzhanov",
+        "Bekzat Sadykov"
+      ],
+      "abstract": "Predicting T-cell receptor (TCR)--peptide-MHC (pMHC) binding is central to vaccine design and T-cell therapy, yet deployed models frequently encounter epitopes unseen during training, causing silent overconfidence and unreliable prioritization. We address this by framing TCR--pMHC prediction as a \\emph{selective prediction} problem: a calibrated model should either output a trustworthy confidence score or explicitly abstain. Concretely, we (1) introduce a dual-encoder architecture encoding both CDR3$α$/CDR3$β$ and peptide sequences via a pre-trained protein language model; (2) apply temperature scaling to correct systematic probability miscalibration; and (3) impose a conformal abstention rule that provides finite-sample coverage guarantees at a user-specified target error rate. Evaluated under three split strategies -- random, epitope-held-out, and distance-aware -- our method achieves AUROC 0.813 and ECE 0.043 under the challenging epitope-held-out protocol, reducing ECE by 69.7\\% relative to an uncalibrated baseline. At 80\\% coverage, the selective model further reduces error rate from 18.7\\% to 10.9\\%, demonstrating that calibrated abstention enables principled coverage-risk trade-offs aligned with practical screening budgets.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-14",
+      "url": "https://doi.org/10.48550/arxiv.2604.13254",
+      "pdfUrl": "https://arxiv.org/pdf/2604.13254",
+      "citations": 0,
+      "score": 0.0753,
+      "titleHits": [
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4281480195",
+      "title": "Improving Expert Predictions with Conformal Prediction",
+      "authors": [
+        "Eleni Straitouri",
+        "Lequn Wang",
+        "Nastaran Okati",
+        "Manuel Gomez-Rodriguez"
+      ],
+      "abstract": "Automated decision support systems promise to help human experts solve multiclass classification tasks more efficiently and accurately. However, existing systems typically require experts to understand when to cede agency to the system or when to exercise their own agency. Otherwise, the experts may be better off solving the classification tasks on their own. In this work, we develop an automated decision support system that, by design, does not require experts to understand when to trust the system to improve performance. Rather than providing (single) label predictions and letting experts decide when to trust these predictions, our system provides sets of label predictions constructed using conformal prediction$\\unicode{x2014}$prediction sets$\\unicode{x2014}$and forcefully asks experts to predict labels from these sets. By using conformal prediction, our system can precisely trade-off the probability that the true label is not in the prediction set, which determines how frequently our system will mislead the experts, and the size of the prediction set, which determines the difficulty of the classification task the experts need to solve using our system. In addition, we develop an efficient and near-optimal search method to find the conformal predictor under which the experts benefit the most from using our system. Simulation experiments using synthetic and real expert predictions demonstrate that our system may help experts make more accurate predictions and is robust to the accuracy of the classifier the conformal predictor relies on.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-01-28",
+      "url": "https://doi.org/10.48550/arxiv.2201.12006",
+      "pdfUrl": "https://arxiv.org/pdf/2201.12006",
+      "citations": 6,
+      "score": 0.0753,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416852270",
+      "title": "Conformal Linguistic Calibration: Trading-off between Factuality and Specificity",
+      "authors": [
+        "Zhengping Jiang",
+        "Anqi Liu",
+        "Benjamin Van Durme"
+      ],
+      "abstract": "Language model outputs are not always reliable, thus prompting research into how to adapt model responses based on uncertainty. Common approaches include: \\emph{abstention}, where models refrain from generating responses when uncertain; and \\emph{linguistic calibration}, where models hedge their statements using uncertainty quantifiers. However, abstention can withhold valuable information, while linguistically calibrated responses are often challenging to leverage in downstream tasks. We propose a unified view, Conformal Linguistic Calibration (CLC), which reinterprets linguistic calibration as \\emph{answer set prediction}. First we present a framework connecting abstention and linguistic calibration through the lens of linguistic pragmatics. We then describe an implementation of CLC that allows for controlling the level of imprecision in model responses. Results demonstrate our method produces calibrated outputs with conformal guarantees on factual accuracy. Further, our approach enables fine-tuning models to perform uncertainty-aware adaptive claim rewriting, offering a controllable balance between factuality and specificity.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.52202/085713-4338",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0728,
+      "titleHits": [
+        "conformal"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171550621",
+      "title": "Hierarchical Group-Conditional Conformal Risk Control for Selective Prediction in Language Models",
+      "authors": [
+        "Murilo Salem",
+        "Luísa Böhm",
+        "Daniel Pontes",
+        "Anderson Priebe Ferrugem"
+      ],
+      "abstract": "Large language models serve heterogeneous populations structured by domain, topic difficulty, and linguistic style. Conformal risk control (CRC) gives rigorous marginal risk guarantees for selective prediction with abstention, but marginal guarantees do not imply per-group ones: a model can meet the population budget while systematically over-exposing subgroups to errors. Under mild shift in group composition, standard CRC violates the budget in up to 47% of trials. We propose HG-CRC (Hierarchical Group-Conditional CRC), a post-hoc calibration framework enforcing simultaneous risk guarantees across all nodes of a user-defined group hierarchy. It applies a Bonferroni correction over nodes and a leaf-first policy that uses the most specific applicable threshold, falling back to coarser nodes when a finer one is uncertified or rejects the example. It needs only a held-out calibration set, with no retraining. We evaluate on three models (Qwen3-4B, Llama-3.1-8B-Instruct, Gemma-3-4B) and two benchmarks (ARC Challenge, MMLU-Pro) across eight configurations probing IID generalization, heterogeneity, mixture/domain/prompt/difficulty shift, label noise, and quantization. Main result: HG-CRC reaches an empirical 0% violation rate and WGER=0 on ARC Challenge for high-accuracy models (Qwen3-4B, Llama-3.1-8B). At 500 bootstrap trials these zeros are empirical upper bounds (true rate up to 0.6%), not certified. Results are benchmark-specific: on MMLU-Pro these models abstain entirely or (Llama) retain WGER=0.014. Gemma-3-4B, poorly calibrated here, degrades gracefully by abstaining. Participation cost vs. global CRC is 22 to 37 points. Ablations show hierarchical depth clears the budget: removing difficulty level returns violations to about 11%. Bonferroni is needed for the theoretical guarantee, though its empirical effect matters only with many nodes.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-27",
+      "url": "https://doi.org/10.48550/arxiv.2607.24562",
+      "pdfUrl": "https://arxiv.org/pdf/2607.24562",
+      "citations": 0,
+      "score": 0.0682,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171876708",
+      "title": "Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention for Imbalanced High-Stakes Decision Support: A Multi-Domain Benchmark",
+      "authors": [
+        "Manpreet Singh",
+        "Akshatha Srikantha",
+        "Shyamal Lakhanpal"
+      ],
+      "abstract": "High-stakes decision systems in credit scoring, fraud detection, healthcare, and industrial safety require reliable uncertainty quantification under severe class imbalance and asymmetric error costs. Standard marginal conformal prediction (CP) provides valid overall coverage guarantees; however, we show that it severely under-covers rare, costly minority classes, with minority-class coverage dropping to as low as 0.5% on certain datasets. To characterize and address this limitation, we conduct a comprehensive benchmark comparing marginal CP, class-conditional (Mondrian) CP, and cost-controlled abstention mechanisms across 15 real-world imbalanced tabular datasets, 7 classification models, 3 probability calibration techniques, and 10 random seeds, resulting in 3,150 experimental runs. Our results show that Mondrian CP restores valid minority-class coverage, achieving an average minority-coverage improvement of 61.7 percentage points over marginal CP (p < 1e-80). Furthermore, combining Mondrian CP with cost-controlled abstention significantly reduces expected decision cost compared with standard decision boundaries, confidence-based rejectors, and risk-controlled rejectors under realistic human review budgets. We further quantify dataset-specific break-even thresholds at which deferring ambiguous instances to human experts becomes cost-effective. These findings provide practical guidance for deploying distribution-free, cost-aware uncertainty quantification in high-stakes decision support systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-29",
+      "url": "https://doi.org/10.48550/arxiv.2607.27143",
+      "pdfUrl": "https://arxiv.org/pdf/2607.27143",
+      "citations": 0,
+      "score": 0.0619,
+      "titleHits": [
+        "conformal",
+        "prediction",
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202128330",
+      "title": "QViT-Exo: Uncertainty-Aware Exoplanet Transit Classification with Quantum Attention and Conformal Prediction",
+      "authors": [
+        "Shyan Paul"
+      ],
+      "abstract": "Approximately 50% of TESS transit candidates are false positives arising from eclipsing binaries, instrumental artefacts, or background contamination. Existing classifiers such as ExoMiner++ achieve high recall but provide neither calibrated uncertainty estimates nor statistically validated interpretability. This technical note presents QViT-Exo, a hybrid quantum-classical Vision Transformer that addresses both limitations simultaneously. The model processes dual-channel 2D representations of phase-folded light curves fused with auxiliary diagnostic features through a ViT-B/16 backbone enhanced with Quantum Orthogonal Neural Network (QONN) attention layers. Uncertainty quantification is provided by Adaptive Quantum Conformal Prediction (AQCP), which produces prediction sets with provable finite-sample marginal coverage guarantees. On the Kepler DR25 catalog, QViT-Exo achieves 91.2% recall with a 56% false-positive rate reduction via selective abstention. Full code is available at https://github.com/Shy4n7/QViT-Exo",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-10",
+      "url": "https://doi.org/10.5281/zenodo.21867286",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0513,
+      "titleHits": [
+        "conformal",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212140962",
+      "title": "Decision-Aware Reliability: A Unified Framework for Coverage Guarantees, Selective Abstention, and Assumption-Conditioned Validity in Deployed Machine Learning Systems",
+      "authors": [
+        "Mariam Elelidy"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7443021",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0457,
+      "titleHits": [
+        "abstention"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214055112",
+      "title": "When the Promise Is Broken: Auditing Conformal Predictions for Financial Document Classification Under Domain Change",
+      "authors": [
+        "Chun Hung Ng"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7496318",
+      "pdfUrl": "https://doi.org/10.2139/ssrn.7496318",
+      "citations": 0,
+      "score": 0.0414,
+      "titleHits": [
+        "conformal"
+      ]
+    }
+  ]
+}

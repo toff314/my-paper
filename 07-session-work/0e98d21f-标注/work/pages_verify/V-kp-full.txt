@@ -1,0 +1,438 @@
+Key policies in AWS KMS - AWS Key Management Service
+Select your cookie preferences
+We use essential cookies and similar tools that are necessary to provide our site and services. We use performance cookies to collect anonymous statistics, so we can understand how customers use our site and make improvements. Essential cookies cannot be deactivated, but you can choose “Customize” or “Decline” to decline performance cookies.
+If you agree, AWS and approved third parties will also use cookies to provide useful site features, remember your preferences, and display relevant content, including relevant advertising. To accept or decline all non-essential cookies, choose “Accept” or “Decline.” To make more detailed choices, choose “Customize.”
+Accept Decline Customize
+Customize cookie preferences
+We use cookies and similar tools (collectively, "cookies") for the following purposes.
+Essential
+Essential cookies are necessary to provide our site and services and cannot be deactivated. They are usually set in response to your actions on the site, such as setting your privacy preferences, signing in, or filling in forms.
+Allowed
+Performance
+Performance cookies provide anonymous statistics about how customers navigate our site so we can improve site experience and performance. Approved third parties may perform analytics on our behalf, but they cannot use the data for their own purposes.
+Allowed
+Functional
+Functional cookies help us provide useful site features, remember your preferences, and display relevant content. Approved third parties may set these cookies to provide certain site features. If you do not allow these cookies, then some or all of these services may not function properly.
+Allowed
+Advertising
+Advertising cookies may be set through our site by us or our advertising partners and help us deliver relevant marketing content. If you do not allow these cookies, you will experience less relevant advertising.
+Allowed
+Blocking some types of cookies may impact your experience of our sites. You may review and change your choices at any time by selecting Cookie preferences in the footer of this site. We and selected third-parties use cookies or similar technologies as specified in the AWS Cookie Notice
+.
+Cancel Save preferences
+Your privacy choices
+We and our advertising partners (“we”) may use information we collect from or about you to show you ads on other websites and online services. Under certain laws, this activity is referred to as “cross-context behavioral advertising” or “targeted advertising.”
+To opt out of our use of cookies or similar technologies to engage in these activities, select “Opt out of cross-context behavioral ads” and “Save preferences” below. If you clear your browser cookies or visit this site from a different device or browser, you will need to make your selection again. For more information about cookies and how we use them, read our Cookie Notice
+.
+Allow cross-context behavioral ads Opt out of cross-context behavioral ads
+To opt out of the use of other identifiers, such as contact information, for these activities, fill out the form here
+.
+For more information about how AWS handles your information, read the AWS Privacy Notice
+.
+Cancel Save preferences
+Unable to save cookie preferences
+We will only store essential cookies at this time, because we were unable to save your cookie preferences.
+If you want to change your cookie preferences, try again later using the link in the AWS console footer, or contact support if the problem persists.
+Dismiss
+Skip to main content
+English
+Preferences
+Contact Us
+Feedback
+Get started
+Service guides
+Developer tools
+AI resources
+Search
+Create an AWS Account
+AWS Key Management Service
+Developer Guide
+AWS Key Management Service
+Accessing AWS Key Management Service
+Working with AWS SDKs
+Hybrid post-quantum TLS
+Configure hybrid post-quantum TLS
+Connect to AWS KMS through a VPC endpoint
+Create a VPC endpoint for AWS KMS
+Connect to a VPC endpoint
+Use VPC endpoints to control access to AWS KMS resources
+Logging AWS KMS requests that use a VPC endpoint
+Dual-stack endpoints
+Concepts
+AWS KMS keys
+Asymmetric keys
+HMAC keys
+Post-quantum keys
+Multi-Region keys
+Security considerations for multi-Region keys
+How multi-Region keys work
+Imported key material
+Special considerations for imported key material
+Protecting imported key material
+KMS keys in a CloudHSM key store
+KMS keys in external key stores
+AWS KMS cryptography essentials
+Supported algorithms
+KMS key access and permissions
+Key policies
+Creating a key policy
+Default key policy
+View a key policies
+Change a key policy
+Permissions for AWS services
+IAM policies
+Best practices for IAM policies
+Specifying KMS keys in IAM policy statements
+Examples
+Resource control policies
+Grants
+Best practices
+Controlling access to grants
+Creating grants
+Viewing grants
+Using a grant token
+Retiring and revoking grants
+Condition keys
+AWS global condition keys
+AWS KMS condition keys
+AWS KMS condition keys for attested platforms
+Condition keys for Nitro Enclaves
+Condition keys for NitroTPM
+Least-privilege permissions
+Attribute-based access control (ABAC)
+Troubleshooting ABAC for AWS KMS
+Role-based access control (RBAC)
+Cross-account access
+Control access to multi-Region keys
+Determining access
+Examining the key policy
+Examining IAM policies
+Examining grants
+Encryption context
+Testing your permissions
+Troubleshooting AWS KMS permissions
+Glossary
+Create a KMS key
+Create a symmetric encryption KMS key
+Create an asymmetric KMS key
+Create an HMAC KMS key
+Create multi-Region primary keys
+Create multi-Region replica keys
+Create a KMS key with imported key material
+Step 1: Create an AWS KMS key without key material
+Step 2: Download the wrapping public key and import token
+Step 3: Encrypt the key material
+Step 4: Import the key material
+Create a KMS key in an AWS CloudHSM key store
+Create a KMS key in external key stores
+Identify and view keys
+Find the key ID and key ARN
+Access and list KMS key details
+Identify different key types
+Customize your console view
+Find KMS keys and key material in an AWS CloudHSM key store
+Find the KMS keys in an AWS CloudHSM key store
+Find all keys for an AWS CloudHSM key store
+Find the KMS key for an AWS CloudHSM key
+Find the AWS CloudHSM key for a KMS key
+Enable and disable keys
+Rotate keys
+Enable automatic key rotation
+Disable automatic key rotation
+Perform on-demand key rotation
+List rotations and key materials
+Rotate keys manually
+Change the primary key in a set of multi-Region keys
+Delete keys
+Control access to key deletion
+Schedule key deletion
+Cancel key deletion
+Create an alarm
+Delete imported key material
+Generate data keys
+How unusable KMS keys affect data keys
+Generate data key pairs
+Perform offline operations with public keys
+Download public key
+Example offline operations
+Monitor keys
+Logging with AWS CloudTrail
+Examples of AWS KMS log entries
+CancelKeyDeletion
+ConnectCustomKeyStore
+CreateAlias
+CreateCustomKeyStore
+CreateGrant
+CreateKey
+Decapsulate
+Decrypt
+DeleteAlias
+DeleteCustomKeyStore
+DeleteExpiredKeyMaterial
+DeleteImportedKeyMaterial
+DeleteKey
+DescribeCustomKeyStores
+DescribeKey
+DisableKey
+DisableKeyRotation
+DisconnectCustomKeyStore
+EnableKey
+EnableKeyRotation
+Encapsulate
+Encrypt
+GenerateDataKey
+GenerateDataKeyPair
+GenerateDataKeyPairWithoutPlaintext
+GenerateDataKeyWithoutPlaintext
+GenerateMac
+GenerateRandom
+GetKeyLastUsage
+GetKeyPolicy
+GetKeyRotationStatus
+GetParametersForImport
+ImportKeyMaterial
+ListAliases
+ListGrants
+ListKeyRotations
+PutKeyPolicy
+ReEncrypt
+ReplicateKey
+RetireGrant
+RevokeGrant
+RotateKey
+RotateKeyOnDemand
+ScheduleKeyDeletion
+Sign
+SynchronizeMultiRegionKey
+TagResource
+UntagResource
+UpdateAlias
+UpdateCustomKeyStore
+UpdateKeyDescription
+UpdatePrimaryRegion
+VerifyMac
+Verify
+Amazon EC2 example one
+Amazon EC2 example two
+Monitor keys with CloudWatch
+Create a CloudWatch alarm for expiration of imported key material
+Create CloudWatch alarms for external key stores
+Determine past usage of a KMS key
+Monitor keys with Amazon EventBridge
+Aliases
+Controlling access to aliases
+Create aliases
+Find the alias name and alias ARN
+Update aliases
+Delete an alias
+Use aliases to control access to KMS keys
+Learn how to use aliases in your applications
+Find aliases in AWS CloudTrail logs
+Tags
+Controlling access to tags
+Add tags
+Edit tags
+Remove tags
+View tags
+Use tags to control access to KMS keys
+Key stores
+AWS CloudHSM key stores
+Control access to your AWS CloudHSM key store
+Create an AWS CloudHSM key store
+View an AWS CloudHSM key store
+Edit AWS CloudHSM key store settings
+Connect an AWS CloudHSM key store
+Disconnect an AWS CloudHSM key store
+Delete an AWS CloudHSM key store
+Troubleshooting a custom key store
+External key stores
+Control access to your external key store
+Choose a proxy connectivity option
+Configure VPC endpoint service connectivity
+Create an external key store
+Edit external key store properties
+View external key stores
+Monitor external key stores
+Connect and disconnect external key stores
+Connect an external key store
+Disconnect an external key store
+Delete an external key store
+Troubleshooting external key stores
+Security
+Data protection
+Identity and access management
+AWS managed policies
+Service-linked roles
+Authorizing AWS KMS to manage AWS CloudHSM and Amazon EC2 resources
+Authorizing AWS KMS to synchronize multi-Region keys
+Logging and monitoring
+Compliance validation
+Resilience
+Infrastructure security
+Quotas
+Resource quotas
+Request quotas
+Throttling requests
+Code examples
+Basics
+Hello AWS KMS
+Learn the basics
+Actions
+CreateAlias
+CreateGrant
+CreateKey
+Decrypt
+DeleteAlias
+DescribeKey
+DisableKey
+EnableKey
+EnableKeyRotation
+Encrypt
+GenerateDataKey
+GenerateDataKeyWithoutPlaintext
+GenerateRandom
+GetKeyPolicy
+ListAliases
+ListGrants
+ListKeyPolicies
+ListKeys
+PutKeyPolicy
+ReEncrypt
+RetireGrant
+RevokeGrant
+ScheduleKeyDeletion
+Sign
+TagResource
+UpdateAlias
+Verify
+Scenarios
+Work with table encryption
+Cryptographic attestation support in AWS KMS
+How to make attested calls to AWS KMS
+Monitoring attested requests
+Monitoring requests for Nitro enclaves
+Monitoring requests for NitroTPM
+Encrypting AWS services
+Amazon Elastic Block Store (Amazon EBS)
+Amazon EMR
+Amazon Redshift
+Reference
+Key state reference
+Key type reference
+Key spec reference
+Permissions reference
+AWS KMS internal operations
+Domains and domain state
+Internal communication security
+Replication process for multi-Region keys
+Durability protection
+Document history
+Documentation
+...
+AWS KMS
+Developer Guide
+Documentation
+AWS KMS
+Developer Guide
+Key policies in AWS KMS
+PDF
+RSS
+Markdown
+Agent Setup Up-to-date AWS docs, tested procedures, and IAM guardrails via a single setup prompt in your AI coding agent.
+Focus mode
+Key policies in AWS KMS - AWS Key Management Service
+Documentation AWS KMS Developer Guide
+A key policy is a resource policy for an AWS KMS key. Key policies are the primary way to
+control access to KMS keys. Every KMS key must have exactly one key policy. The statements
+in the key policy determine who has permission to use the KMS key and how they can use it. You
+can also use IAM policies and grants to control access to the KMS key, but every KMS key must have a key policy.
+No AWS principal, including the account root user or key creator, has any permissions to a
+KMS key unless they are explicitly allowed, and never denied, in a key policy, IAM policy,
+or grant.
+Unless the key policy explicitly allows it, you cannot use IAM policies to allow access to a KMS key. Without permission from the key policy,
+IAM policies that allow permissions have no effect. (You can use an IAM policy to deny a permission to a KMS key without permission from a key
+policy.) The default key policy enables IAM policies. To enable IAM policies in your key
+policy, add the policy statement described in Allows access to the AWS account and enables IAM policies .
+Unlike IAM policies, which are global, key policies are Regional. A key policy controls
+access only to a KMS key in the same Region. It has no effect on KMS keys in other
+Regions.
+Topics
+Creating a key policy
+Default key policy
+View a key policies
+Change a key policy
+Permissions for AWS services
+Document Conventions
+KMS key access and permissions
+Creating a key policy
+Did this page help you? - Yes
+Thanks for letting us know we're doing a good job!
+If you've got a moment, please tell us what we did right so we can do more of it.
+Did this page help you? - No
+Thanks for letting us know this page needs work. We're sorry we let you down.
+If you've got a moment, please tell us how we can make the documentation better.
+View related pages
+Abstracts generated by AI
+1
+2
+3
+4
+5
+6
+Kms › developerguide
+Control access to multi-Region keys
+Learn how to authorize creation, management, and use of multi-Region keys in AWS KMS using key policies, IAM policies, grants, and condition keys.
+2023年8月6日
+Kms › developerguide
+Controlling access to grants
+Learn how to control access to AWS KMS grant operations using key policies, IAM policies, and grants, including supported condition keys for CreateGrant, ListGrants, RevokeGrant, and more.
+2024年9月28日
+Recommended tasks
+Learn about
+AWS JSON policy principal elements
+AWS global condition context keys in IAM policies
+AWS KMS key policy setup for CloudTrail encryption
+Understand AWS KMS grants and their access control
+AWS Security Hub CSPM controls for KMS
+How to
+view KMS key policy in AWS
+change KMS key policy in AWS
+Recently added to this guide
+Post-quantum keys in AWSKMS
+2026年10月26日
+Decapsulate
+2026年10月26日
+Encapsulate
+2026年10月26日
+Did this page help you?
+Yes
+No
+Provide feedback
+Next topic:
+Creating a key policy
+Previous topic:
+KMS key access and permissions
+Get Started
+AWS Hands-On Tutorials
+AWS Solutions Library
+AWS Decision Guides
+Service Guides
+Choosing a generative AI service
+AWS service guides
+AWS CLI Tutorials on GitHub
+Developer Tools
+AWS Code Example Library
+AWS CLI
+AWS Builder Center
+AWS Developer Tools Blog
+Helpful Links
+Download the AWS Docs MCP Server
+Sign into the AWS Console
+AWS re:Post
+Privacy
+Site terms
+Cookie preferences
+© 2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.
+English
+Language selector
+Top

@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "counts": {
+    "captions": 0,
+    "ok_image": 0,
+    "ok_table": 0,
+    "ok_box": 0,
+    "degraded": 0,
+    "missing": 0,
+    "expected_in_source": 0,
+    "lost_caption": 0,
+    "images": 0,
+    "boxes_total": 0
+  },
+  "figures": [],
+  "lost_captions": [],
+  "html": {
+    "mono.html": {
+      "img": 0,
+      "figbox": 0
+    },
+    "dual.html": {
+      "img": 0,
+      "figbox": 0
+    }
+  },
+  "problems": []
+}

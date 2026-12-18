@@ -1,0 +1,643 @@
+{
+  "query": "answer verified multi teacher distillation",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "arxiv",
+      "externalId": "2609.02548",
+      "title": "Learn from Whoever Is Right: Answer-Verified Multi-Teacher Distillation for Multi-Domain LLMs",
+      "authors": [
+        "Xixiang He",
+        "Xingming Li",
+        "Baiqi Wu",
+        "Qiyao Sun",
+        "Xuanyu Ji",
+        "Ao Cheng",
+        "Qingyong Hu"
+      ],
+      "abstract": "Modern large language models (LLMs) rely on reinforcement learning to build strong capabilities in individual domains, but integrating those capabilities into a single deployable model remains challenging. By routing each sample to the teacher whose domain matches it, existing approaches let a domain label decide which teacher provides supervision. However, domain expertise holds only on average: the matched teacher is not always correct on a given sample, while a teacher from another domain sometimes is. The reliable teacher therefore has to be identified per sample, not per domain. In this paper, we introduce Multi-Teacher Self-Distillation Policy Optimization (MT-SDPO), an on-policy distillation method that unifies several frozen teachers into one student model. MT-SDPO consists of three components: (1) self-anchors, where a rollout is supervised by a correct rollout from its own group; (2) answer-verified eligibility, where a teacher may supervise a sample only if its own answer passes a verifier; and (3) privileged distillation, which merges the anchor and all verified feedback into one context that an exponential moving average self-teacher reads and the student does not, thereby keeping one policy at deployment. Across five students from three model families, MT-SDPO lifts the weakest domain of Qwen3-8B by 14.79 points and narrows its domain gap by 74.7%, a better balance than serving one matched teacher per domain. Verified reliability, not domain membership, should decide who teaches. Code is available at https://github.com/hexixiang/MT-SDPO.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2026-09-02",
+      "url": "http://arxiv.org/abs/2609.02548v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.02548",
+      "citations": 0,
+      "score": 0.1152,
+      "titleHits": [
+        "answer",
+        "verified",
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3203532272",
+      "title": "Densely Guided Knowledge Distillation using Multiple Teacher Assistants",
+      "authors": [
+        "Wonchul Son",
+        "Jaemin Na",
+        "Junyong Choi",
+        "Wonjun Hwang"
+      ],
+      "abstract": "With the success of deep neural networks, knowledge distillation which guides the learning of a small student network from a large teacher network is being actively studied for model compression and transfer learning. However, few studies have been performed to resolve the poor learning issue of the student network when the student and teacher model sizes significantly differ. In this paper, we propose a densely guided knowledge distillation using multiple teacher assistants that gradually decreases the model size to efficiently bridge the large gap between the teacher and student networks. To stimulate more efficient learning of the student network, we guide each teacher assistant to every other smaller teacher assistants iteratively. Specifically, when teaching a smaller teacher assistant at the next step, the existing larger teacher assistants from the previous step are used as well as the teacher network. Moreover, we design stochastic teaching where, for each mini-batch, a teacher or teacher assistants are randomly dropped. This acts as a regularizer to improve the efficiency of teaching of the student network. Thus, the student can always learn salient distilled knowledge from the multiple sources. We verified the effectiveness of the proposed method for a classification task using CIFAR-10, CIFAR-100, and ImageNet. We also achieved significant performance improvements with various backbone architectures such as ResNet, WideResNet, and VGG.1",
+      "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "publishedAt": "2021-10-01",
+      "url": "https://doi.org/10.1109/iccv48922.2021.00926",
+      "pdfUrl": "",
+      "citations": 146,
+      "score": 0.0953,
+      "titleHits": [
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213432083",
+      "title": "Who Teaches Which Token? Verifier-Gated Multi-Expert On-Policy Distillation for Scientific Reasoning",
+      "authors": [
+        "Xun Xu",
+        "Zaixi Zhang"
+      ],
+      "abstract": "Multi-teacher on-policy distillation (OPD) is becoming the standard way to integrate specialist capabilities into one model: train experts with RL, then distill them into the student on its own rollouts. Existing recipes assign supervision at the sequence level - each prompt goes to one domain teacher and every token receives the same weight - which implicitly assumes that a teacher is uniformly useful across a response. We find instead that useful teacher signal is sparse and heterogeneous along a reasoning trajectory, which raises a finer question: who should teach which token? Verifier-Gated Multi-Expert On-Policy Distillation (VG-OPD) answers it by verification: the counterfactual gain of an expert on a specific answer criterion licenses that expert to teach, its disagreement with the student localizes the supervision, and criterion importance sets its weight; the gated KL enters GRPO as an additive token-level advantage. Instantiated for scientific reasoning with RL-trained capability experts, VG-OPD attains the best overall performance on seven benchmarks for 4B and 8B students, ranking first on five at both scales, with the largest gains on knowledge-intensive scientific reasoning tasks. Further analysis shows that the gains come from localizing verified supervision rather than from adding teachers or distillation loss: misplacing the same supervision budget is the single most damaging change, and indiscriminate distillation drags RL below its own floor where gated distillation lifts it.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-14",
+      "url": "https://doi.org/10.48550/arxiv.2609.15404",
+      "pdfUrl": "https://arxiv.org/pdf/2609.15404",
+      "citations": 0,
+      "score": 0.0932,
+      "titleHits": [
+        "multi",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220742813",
+      "title": "MeSD: Multi-Evidence Self-Distillation for VideoLLM",
+      "authors": [
+        "Weijie Zhu",
+        "Han Fang",
+        "Hanyu Fu",
+        "Yuzhe Zhang",
+        "Xin Wei",
+        "Zhaoyan Pan",
+        "Feiran Liu",
+        "Jin, Xunjie",
+        "Hongbo Sun",
+        "Zhiyu Lin",
+        "Tianyi Gao",
+        "Tianyi Ding",
+        "Ye Yuan",
+        "Zhongjiang He",
+        "Hao Sun",
+        "Zhiheng Wu"
+      ],
+      "abstract": "While reinforcement learning with verifiable rewards provides reliable outcome supervision for VideoLLMs, sequence-level rewards offer limited token-level guidance. On-policy self-distillation addresses this limitation by conditioning a self-teacher on privileged information to provide dense token-level supervision. However, aggregating heterogeneous evidence within a single teacher context obscures cross-evidence agreement and conflict. A further challenge lies in determining whether teacher guidance should refine reward-based updates or provide corrective supervision for failed trajectories. To address these issues, we propose MeSD, a multi-evidence self-distillation framework for VideoLLMs. MeSD constructs three evidence-conditioned teachers with shared parameters, using the ground-truth answer as a common semantic context while separately incorporating temporal and spatial evidence. Given the same student-generated prefixes, MeSD evaluates evidence-specific preferences relative to the Answer Teacher and fuses teacher-common preferences with gated teacher-specific residuals. Furthermore, MeSD introduces Verification-Guided Optimization to classify trajectories as Success, Failure, or Indeterminate. For Success and Indeterminate trajectories, MeSD refines token-level advantage magnitudes while preserving reward-derived signs. For verified failure trajectories that contain the required evidence, MeSD applies failure-conditioned distillation, using reverse-KL correction toward the fused distribution. Experiments on multiple video benchmarks demonstrate consistent gains over reinforcement learning and self-distillation baselines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-05",
+      "url": "https://doi.org/10.48550/arxiv.2610.06342",
+      "pdfUrl": "https://arxiv.org/pdf/2610.06342",
+      "citations": 0,
+      "score": 0.09,
+      "titleHits": [
+        "multi",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2997006708",
+      "title": "Improved Knowledge Distillation via Teacher Assistant",
+      "authors": [
+        "Seyed Iman Mirzadeh",
+        "Mehrdad Farajtabar",
+        "Ang Li",
+        "Nir Levine",
+        "Matsukawa, Akihiro",
+        "Hassan G Ghasemzadeh"
+      ],
+      "abstract": "Despite the fact that deep neural networks are powerful models and achieve appealing results on many tasks, they are too large to be deployed on edge devices like smartphones or embedded sensor nodes. There have been efforts to compress these networks, and a popular method is knowledge distillation, where a large (teacher) pre-trained network is used to train a smaller (student) network. However, in this paper, we show that the student network performance degrades when the gap between student and teacher is large. Given a fixed student network, one cannot employ an arbitrarily large teacher, or in other words, a teacher can effectively transfer its knowledge to students up to a certain size, not smaller. To alleviate this shortcoming, we introduce multi-step knowledge distillation, which employs an intermediate-sized network (teacher assistant) to bridge the gap between the student and the teacher. Moreover, we study the effect of teacher assistant size and extend the framework to multi-step distillation. Theoretical analysis and extensive experiments on CIFAR-10,100 and ImageNet datasets and on CNN and ResNet architectures substantiate the effectiveness of our proposed approach.",
+      "venue": "AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))",
+      "publishedAt": "2020-04-03",
+      "url": "https://doi.org/10.1609/aaai.v34i04.5963",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/5963/5819",
+      "citations": 1123,
+      "score": 0.0583,
+      "titleHits": [
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3110846353",
+      "title": "Reinforced Multi-Teacher Selection for Knowledge Distillation",
+      "authors": [
+        "Fei Yuan",
+        "Linjun Shou",
+        "Jian Pei",
+        "Wutao Lin",
+        "Ming Gong",
+        "Yan Hong Fu",
+        "Daxin Jiang"
+      ],
+      "abstract": "In natural language processing (NLP) tasks, slow inference speed and huge footprints in GPU usage remain the bottleneck of applying pre-trained deep models in production. As a popular method for model compression, knowledge distillation transfers knowledge from one or multiple large (teacher) models to a small (student) model. When multiple teacher models are available in distillation, the state-of-the-art methods assign a fixed weight to a teacher model in the whole distillation. Furthermore, most of the existing methods allocate an equal weight to every teacher model. In this paper, we observe that, due to the complexity of training examples and the differences in student model capability, learning differentially from teacher models can lead to better performance of student models distilled. We systematically develop a reinforced method to dynamically assign weights to teacher models for different training instances and optimize the performance of student model. Our extensive experimental results on several NLP tasks clearly verify the feasibility and effectiveness of our approach.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2021-05-18",
+      "url": "https://doi.org/10.1609/aaai.v35i16.17680",
+      "pdfUrl": "",
+      "citations": 130,
+      "score": 0.0573,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214617925",
+      "title": "MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Tianze Xu",
+        "Yanzhao Zheng",
+        "Zhentao Zhang",
+        "Yuanqiang Yu",
+        "Chao Ma",
+        "Jihuai Zhu",
+        "Lelun Wu",
+        "Lyumanshan Ye",
+        "Pengfei Liu",
+        "Baohua Dong",
+        "Hangcheng Zhu",
+        "黃若惠",
+        "Gang Yu"
+      ],
+      "abstract": "Multi-teacher on-policy distillation (MOPD) integrates specialized capabilities into a single student, but existing practice typically hard-routes each prompt to a domain-matched teacher for the entire rollout. This dependence on prompt-level domain labels restricts using unlabeled training mixtures and leaves complementary signals from other teachers unused. We introduce MOPD-Router, a framework that routes supervision over the full teacher pool at each token, without domain labels or training a separate routing model. Its plug-in interface supports different metrics for selecting and weighting teacher-specific OPD signals. Within this interface, we propose ExpertAlign, which scores each teacher by whether its correction to the student at the current token expresses the specialization that teacher acquired during post-training, and compare it against two reference metrics built on teacher confidence (Entropy) and teacher-student discrepancy (Novelty). Experiments on unlabeled and domain-labeled training mixtures under strong-to-weak and same-size distillation scenarios show that ExpertAlign achieves the strongest overall performance in all four settings. On unlabeled data, it improves the overall score by 5.88 (+12.3%) points over Mean aggregation; on domain-labeled data, it outperforms standard MOPD by 3.95 (+7.8%) points without using available domain labels. These results demonstrate token-level routing can exploit cross-domain complementary supervision, and reduce exclusive reliance on prompt-level domain assignment. Code is available at: https://github.com/TURLEing/MOPD-Router.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-25",
+      "url": "https://doi.org/10.48550/arxiv.2609.30837",
+      "pdfUrl": "https://arxiv.org/pdf/2609.30837",
+      "citations": 0,
+      "score": 0.0433,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386043281",
+      "title": "Learning Lightweight Object Detectors via Multi-Teacher Progressive Distillation",
+      "authors": [
+        "Shengcao Cao",
+        "Mengtian Li",
+        "James H. Hays",
+        "Deva Ramanan",
+        "Yixiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "abstract": "Resource-constrained perception systems such as edge computing and vision-for-robotics require vision models to be both accurate and lightweight in computation and memory usage. While knowledge distillation is a proven strategy to enhance the performance of lightweight classification models, its application to structured outputs like object detection and instance segmentation remains a complicated task, due to the variability in outputs and complex internal network modules involved in the distillation process. In this paper, we propose a simple yet surprisingly effective sequential approach to knowledge distillation that progressively transfers the knowledge of a set of teacher detectors to a given lightweight student. To distill knowledge from a highly accurate but complex teacher model, we construct a sequence of teachers to help the student gradually adapt. Our progressive strategy can be easily combined with existing detection distillation mechanisms to consistently maximize student performance in various settings. To the best of our knowledge, we are the first to successfully distill knowledge from Transformer-based teacher detectors to convolution-based students, and unprecedentedly boost the performance of ResNet-50 based RetinaNet from 36.5% to 42.0% AP and Mask R-CNN from 38.2% to 42.5% AP on the MS COCO benchmark.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-08-17",
+      "url": "https://doi.org/10.48550/arxiv.2308.09105",
+      "pdfUrl": "https://arxiv.org/pdf/2308.09105",
+      "citations": 7,
+      "score": 0.0398,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214765950",
+      "title": "IGSD: Environment-Verified Hindsight Self-Distillation for Search Agents",
+      "authors": [
+        "Angqing Jiang",
+        "Gaoming Zhang",
+        "Chaoqun Zhang",
+        "Jianchun Song",
+        "Liyuan Kong",
+        "Kena Qi",
+        "Wei Lin",
+        "Defu Lian"
+      ],
+      "abstract": "On-policy self-distillation densifies agent training without external teachers: a policy conditioned on privileged hindsight provides step-level guidance for its own unprivileged rollouts. For search agents, however, hindsight can make the teacher prefer a query that does not improve retrieval from the student's state. Existing methods either distill this preference directly or filter it with model-internal scores, but neither strategy verifies the query's executed retrieval consequence. We propose Information-Gain-Gated Self-Distillation (IGSD), which verifies on-policy token proposals with environment feedback before distilling them. Treating each query token as a micro-action, IGSD completes the teacher's token proposal and the student's sampled token into matched queries and executes both from the same failed state with the same retriever. Shared counterfactual controls account for query-conditioned shifts in answer likelihood, so their difference, the executed paired information gain, provides a relative utility contrast for the retrieved documents. IGSD uses this contrast as a positive-only soft weight for candidate-pair distillation, while leaving the GRPO objective unchanged and confining verification to training. Across seven single-hop and multi-hop QA benchmarks, IGSD reaches macro-average exact-match accuracies of 42.8% and 47.0% with 3B and 7B policies, respectively, without inference-time verification. These results support environment-verified hindsight as an effective approach to reliable action-level supervision for search agents.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-26",
+      "url": "https://doi.org/10.48550/arxiv.2609.32694",
+      "pdfUrl": "https://arxiv.org/pdf/2609.32694",
+      "citations": 0,
+      "score": 0.0363,
+      "titleHits": [
+        "verified",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161162008",
+      "title": "Multi-Rollout On-Policy Distillation via Peer Successes and Failures",
+      "authors": [
+        "Weichen Yu",
+        "Xiaomin Li",
+        "Yizhou Zhao",
+        "Xiaoze Liu",
+        "Ruowang Zhang",
+        "Haixin Wang",
+        "Yinyi Luo",
+        "Chen Henry Wu",
+        "Gaurav Mittal",
+        "Matt Fredrikson",
+        "Yu Hu"
+      ],
+      "abstract": "Large language models are often post-trained with sparse verifier rewards, which indicate whether a sampled trajectory succeeds but provide limited guidance about where reasoning succeeds or fails. On-policy distillation (OPD) offers denser token-level supervision by training on student-generated trajectories, yet existing methods typically distill each rollout independently and ignore the other attempts sampled for the same prompt. We introduce Multi-Rollout On-Policy Distillation (MOPD), a peer-conditioned distillation framework that uses the student's local rollout group to construct more informative teacher signals. MOPD conditions the teacher on both successful and failed peer rollouts: successes provide positive evidence for valid reasoning patterns, while failures provide structured negative evidence about plausible mistakes to avoid. We study two peer-context constructions: positive peer imitation and contrastive success-failure conditioning. Experiments on competitive programming, mathematical reasoning, scientific question answering, and tool-use benchmarks show that MOPD consistently improves over standard on-policy baselines. Further teacher-signal analysis shows that mixed success-failure contexts better align teacher scores with verifier rewards, indicating that the gains arise from more faithful, instance-adaptive supervision. These results indicate that effective on-policy distillation should exploit the student's multi-rollout trial-and-error behavior rather than treating rollouts as isolated samples.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-12",
+      "url": "https://doi.org/10.48550/arxiv.2605.12652",
+      "pdfUrl": "https://arxiv.org/pdf/2605.12652",
+      "citations": 0,
+      "score": 0.036,
+      "titleHits": [
+        "multi",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214752275",
+      "title": "ChemOPD: Multi-Teacher On-Policy Distillation for Multi-Task Chemical Reasoning",
+      "authors": [
+        "Yaoyao Xu",
+        "Xinjian Zhao",
+        "Xiaozhuang Song",
+        "Xuemin Chen",
+        "Tianshu Yu"
+      ],
+      "abstract": "Large language models are increasingly expected to support diverse chemical reasoning capabilities within a unified model. One approach is to develop specialized capabilities separately and consolidate them through multi-teacher on-policy distillation, but this raises two questions: how should specialization be organized, and how should specialist guidance be integrated? We introduce ChemOPD, which addresses both. We estimate task affinities from supervised fine-tuning gradients and solve a constrained mixed-integer program(MIP) to construct partially overlapping specialist groups. During distillation, we retain a generalist teacher trained on all tasks so that specialist guidance supplements rather than replaces its supervision. Our anchor-residual objective gradually increases the routed specialist's contribution on student-generated responses. On ChemCoTBench, affinity-guided specialization produces task-dependent gains over the generalist teacher and improves several capabilities beyond semantic task grouping. Yet stronger teacher-side performance does not automatically yield stronger students: with the same specialists and routes, anchor-residual OPD improves most reported metrics over specialist-only distillation and realizes a larger share of the available teacher gains. These results highlight specialization and capability integration as connected but distinct design problems in chemical reasoning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-27",
+      "url": "https://doi.org/10.48550/arxiv.2609.33838",
+      "pdfUrl": "https://arxiv.org/pdf/2609.33838",
+      "citations": 0,
+      "score": 0.0353,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220430871",
+      "title": "Latent-MOPD: Latent Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Zhengyu Fang",
+        "Seoyeon Hong",
+        "Jie Yang",
+        "Muyang Li",
+        "Koyoshi Shindo",
+        "Brandon Joseph Lwowski",
+        "Jing Li"
+      ],
+      "abstract": "On-policy distillation (OPD) trains a student on the responses it generates. Existing LLM multi-teacher OPD transfers what specialists predict through their output distributions. We introduce Latent-MOPD, to our knowledge the first representation-level multi-teacher OPD method for LLMs. It integrates existing specialists through both their predictions and the hidden states used to compute them, without additional teacher training. To coordinate representation supervision from multiple specialists, we select late-layer targets according to the teacher-student relationship, bridge unequal hidden widths with a shared projection, and group updates by domain. Each teacher's supervision gradually shifts from hidden states to token predictions, with both channels using the same routed specialist. In our main same-family setting, Latent-MOPD outperforms the token-only, representation-only and uniform-averaging baselines on all nine benchmarks across math, code and logic. With the same parameter count as each teacher, the student also surpasses the per-benchmark best teacher on a majority of these benchmarks. With larger, separately developed cross-family teachers, Latent-MOPD outperforms both single-channel baselines on all benchmarks. A same-family all-layer representation-only control remains stable with domain-pure updates but collapses when teacher domains are interleaved within an update. Our results show that a single student can integrate capabilities from several specialists through both their output distributions and internal representations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.48550/arxiv.2610.02381",
+      "pdfUrl": "https://arxiv.org/pdf/2610.02381",
+      "citations": 0,
+      "score": 0.033,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7127413762",
+      "title": "Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs",
+      "authors": [
+        "Ruihan Jin",
+        "Pengpeng Shao",
+        "Zhengqi Wen",
+        "Jinyang Wu",
+        "Mingkuan Feng",
+        "Shuo Yang",
+        "Chu Yuan Zhang",
+        "Jianhua Tao"
+      ],
+      "abstract": "Knowledge distillation has emerged as a pivotal technique for transferring knowledge from stronger large language models (LLMs) to smaller, more efficient models. However, traditional distillation approaches face challenges related to knowledge conflicts and high resource demands, particularly when leveraging multiple teacher models. In this paper, we introduce the concept of \\textbf{Knowledge Purification}, which consolidates the rationales from multiple teacher LLMs into a single rationale, thereby mitigating conflicts and enhancing efficiency. To investigate the effectiveness of knowledge purification, we further propose five purification methods from various perspectives. Our experiments demonstrate that these methods not only improve the performance of the distilled model but also effectively alleviate knowledge conflicts. Moreover, router-based methods exhibit robust generalization capabilities, underscoring the potential of innovative purification techniques in optimizing multi-teacher distillation and facilitating the practical deployment of powerful yet lightweight models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-01",
+      "url": "https://doi.org/10.48550/arxiv.2602.01064",
+      "pdfUrl": "https://arxiv.org/pdf/2602.01064",
+      "citations": 0,
+      "score": 0.031,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213995943",
+      "title": "Distill What You Trust: Reliability-Aware Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Jie Sun",
+        "Mao Zheng",
+        "Mingyang Song",
+        "Zeyuan Liu",
+        "Gengsheng Li",
+        "Houcheng Jiang",
+        "Yilin Cheng",
+        "Bichuan Feng",
+        "Yuchen Cai",
+        "Junfeng Fang",
+        "Xiang Wang"
+      ],
+      "abstract": "Multi-teacher on-policy distillation allows a student to learn from complementary specialists on its own trajectories. Domain-routed approaches, however, select one teacher per example and keep it fixed throughout the response. This design both depends on domain labels that mixed training corpora often lack and cannot adapt teacher selection when the expertise required changes within a trajectory. We observe that each specialist deviates more from a shared reference on in-domain prompts than on out-of-domain prompts, on average. Based on this observation, we propose \\textbf{TrustMOPD}, which replaces example-level teacher selection with label-free, token-level supervision allocation. At each student-generated prefix, TrustMOPD measures this displacement in next-token preferences, calibrates its magnitude across teachers, and uses the resulting scores as proxies for local reliability to weight teacher-specific distillation losses. Evaluated across mathematics, code, and instruction following, TrustMOPD closes 91.5\\% and 98.0\\% of the overall-score gap between the initial student and oracle-routed teachers when trained on \\textsc{SingleCap} and \\textsc{MultiCap}, respectively, compared with 54.4\\% and 54.5\\% for the strongest label-free baseline in each setting. On \\textsc{SingleCap}, it approaches label-based MOPD without using domain labels. Our code is available at https://github.com/sunjie279/TrustMOPD-.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-20",
+      "url": "https://doi.org/10.48550/arxiv.2609.23697",
+      "pdfUrl": "https://arxiv.org/pdf/2609.23697",
+      "citations": 0,
+      "score": 0.0309,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404783039",
+      "title": "GOVERN: Gradient Orientation Vote Ensemble for Multi-Teacher Reinforced Distillation",
+      "authors": [
+        "Wenjie Zhou",
+        "Zhenxin Ding",
+        "Xiaodong Zhang",
+        "Haibo Shi",
+        "Junfeng Wang",
+        "Dawei Yin"
+      ],
+      "abstract": "Pre-trained language models have become an integral component of question-answering systems, achieving remarkable performance.However, for practical deployment, it is crucial to perform knowledge distillation to maintain high performance while operating under computational constraints.In this paper, we address a key question: given the importance of unsupervised distillation for student model performance, how can knowledge from multiple teacher models be effectively ensemble during this stage without the guidance of labels?We propose a novel algorithm, GOVERN, to tackle this issue.GOVERN has demonstrated significant improvements in both offline and online experiments, enabling the student model to achieve results comparable to that of teacher ensembles.Our experiments show that GOVERN remarkably requires a mere 1% of the ensemble method's inference budget to achieve 99.5% of performance.The proposed algorithm has been successfully deployed in a real-world commercial question-answering system, demonstrating its real-world applicability.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-industry.120",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-industry.120.pdf",
+      "citations": 1,
+      "score": 0.0296,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2996834012",
+      "title": "Model Compression with Two-stage Multi-teacher Knowledge Distillation for Web Question Answering System",
+      "authors": [
+        "Ze Yang",
+        "Linjun Shou",
+        "Ming Gong",
+        "Wutao Lin",
+        "Daxin Jiang"
+      ],
+      "abstract": "Deep pre-training and fine-tuning models (such as BERT and OpenAI GPT) have demonstrated excellent results in question answering areas. However, due to the sheer amount of model parameters, the inference speed of these models is very slow. How to apply these complex models to real business scenarios becomes a challenging but practical problem. Previous model compression methods usually suffer from information loss during the model compression procedure, leading to inferior models compared with the original one. To tackle this challenge, we propose a Two-stage Multi-teacher Knowledge Distillation (TMKD for short) method for web Question Answering system. We first develop a general Q&A distillation task for student model pre-training, and further fine-tune this pre-trained student model with multi-teacher knowledge distillation on downstream tasks (like Web Q&A task, MNLI, SNLI, RTE tasks from GLUE), which effectively reduces the overfitting bias in individual teacher models, and transfers more general knowledge to the student model. The experiment results show that our method can significantly outperform the baseline methods and even achieve comparable results with the original teacher models, along with substantial speedup of model inference.",
+      "venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+      "publishedAt": "2020-01-20",
+      "url": "https://doi.org/10.1145/3336191.3371792",
+      "pdfUrl": "",
+      "citations": 93,
+      "score": 0.0289,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220731822",
+      "title": "Rethinking Self-Distillation for Multi-Teacher Capability Merging",
+      "authors": [
+        "Roy Xie",
+        "Dan Friedman",
+        "Nan Feng",
+        "Yukun Huang",
+        "Zhichao Xu",
+        "Chengjiu Zhang",
+        "Jun Xu",
+        "Manaal Faruqui",
+        "Vivek Rathod",
+        "Bhuwan Dhingra"
+      ],
+      "abstract": "Combining capabilities of multiple expert models trained starting from the same base checkpoint has become increasingly common in frontier language-model post-training. Recent trends suggest that multi-teacher on-policy distillation (MOPD) outperforms conventional off-policy methods. However, despite the higher inference and environment interaction costs incurred by MOPD, we find that much of its reported accuracy gain is due to certain training design choices and hyperparameter optimization, rather than the algorithm itself. We conduct a controlled self-distillation study across two multi-teacher settings, four models, and eleven benchmarks, comparing off-policy methods, namely supervised fine-tuning (SFT) and soft-label distillation, to hybrid teacher-prefix distillation and MOPD. We found that all four methods achieve \\textit{nearly identical} accuracy. However, MOPD uses $14.8$--$23.1\\times$ SFT's training GPU-hours. We also revisit four recently published comparisons between on-policy and off-policy distillation and find that the reported on-policy gains shrink substantially when SFT baselines are trained on rejection-sampled teacher trajectories and use independently tuned hyperparameters. As a training-free alternative, we also find that simple weight-merging methods can recover expert capabilities with minutes of CPU merging time, although their accuracy degrades as model size decreases and task interference increases. Overall, our results question recent gains reported due to MOPD and suggest careful tuning of more efficient off-policy baselines as a viable alternative.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-03",
+      "url": "https://doi.org/10.48550/arxiv.2610.04272",
+      "pdfUrl": "https://arxiv.org/pdf/2610.04272",
+      "citations": 0,
+      "score": 0.021,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407091660",
+      "title": "Imagine with the Teacher: Complete Shape in a Multi-View Distillation Way",
+      "authors": [
+        "Zhanpeng Luo",
+        "Linna Wang",
+        "Guangwu Qian",
+        "Lu Li"
+      ],
+      "abstract": "Point cloud completion aims to recover the completed 3D shape of an object from its partial observation caused by occlusion, sensor's limitation, noise, etc. When some key semantic information is lost in the incomplete point cloud, the neural network needs to infer the missing part based on the input information. Intuitively we would apply an autoencoder architecture to solve this kind of problem, which take the incomplete point cloud as input and is supervised by the ground truth. This process that develops model's imagination from incomplete shape to complete shape is done automatically in the latent space. But the knowledge for mapping from incomplete to complete still remains dark and could be further explored. Motivated by the knowledge distillation's teacher-student learning strategy, we design a knowledge transfer way for completing 3d shape. In this work, we propose a novel View Distillation Point Completion Network (VD-PCN), which solve the completion problem by a multi-view distillation way. The design methodology fully leverages the orderliness of 2d pixels, flexibleness of 2d processing and powerfulness of 2d network. Extensive evaluations on PCN, ShapeNet55/34, and MVP datasets confirm the effectiveness of our design and knowledge transfer strategy, both quantitatively and qualitatively. Committed to facilitate ongoing research, we will make our code publicly available.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-01-31",
+      "url": "https://doi.org/10.48550/arxiv.2501.19270",
+      "pdfUrl": "https://arxiv.org/pdf/2501.19270",
+      "citations": 0,
+      "score": 0.0194,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221507979",
+      "title": "Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Shi-Yu Tian",
+        "Yong Liu",
+        "Ximan Liu",
+        "Tianrui Zhu",
+        "Sule Bai",
+        "Xinwei Yang",
+        "Ruiqi Liu",
+        "Kun-Yang Yu",
+        "Ming Yang",
+        "Zhi Zhou",
+        "Yu-Feng Li",
+        "Yipeng Sun",
+        "Gu Simiu"
+      ],
+      "abstract": "Multi-teacher on-policy distillation (MOPD) extends on-policy distillation (OPD) by routing domain-specific data to specialized teachers, integrating their capabilities through dense token-level supervision on student-generated trajectories. However, domain routing only distinguishes the supervision sources for different domains; updates from all domains still act on shared parameters. When teachers differ substantially in response style and domain expertise, supervision that is effective in isolation may still lead to persistent gradient conflicts and capability degradation during joint optimization. To address this challenge, we propose Cross-Teacher Guarding for MOPD (Road MOPD), which introduces non-routed teachers as auxiliary cross-domain critics on the same student trajectories and coordinates multi-teacher supervision through token-level credit assignment and gradient updates. Specifically, cross-teacher-guided credit assignment uses teacher agreement to strengthen token-level corrections jointly supported by the teachers and attenuate conflicting signals; preventive multi-teacher gradient projection uses auxiliary gradients from the same trajectories to constrain potentially conflicting updates and adaptively controls projection strength to retain target-domain learning signals. In experiments, Road MOPD mitigates degradation in the disadvantaged domain, gains over 5 percentage points under high conflict, and improves overall performance in low-conflict and three-domain settings.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-09",
+      "url": "https://doi.org/10.48550/arxiv.2610.13521",
+      "pdfUrl": "https://arxiv.org/pdf/2610.13521",
+      "citations": 0,
+      "score": 0.0185,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212149089",
+      "title": "Video-MOPD: Multi-Teacher On-Policy Distillation for Video Understanding",
+      "authors": [
+        "Zhenxin Qin",
+        "Peng Shi",
+        "Cong Han",
+        "Yinlong Qian",
+        "Zequn Jie",
+        "Lin Ma"
+      ],
+      "abstract": "Video understanding demands a convergence of complementary capabilities across perception, temporal understanding, and complex reasoning, which are difficult to jointly optimize within a single model. We introduce Video-MOPD-8B, an open-weight model dedicated to video understanding tasks. To fundamentally enhance its capabilities, we conduct targeted reinforcement learning (RL) optimization across three core domains: video temporal grounding (VTG), general video comprehension, and video STEM reasoning. We then unify their complementary capabilities via Multi-Teacher On-Policy Distillation (MOPD), which consolidates expert knowledge by supervising student-generated trajectories with routed teacher feedback. We further introduce Reliability-Aware Informative Sampling (RAIS), which selects examples with consistently reliable teacher supervision and large teacher-student performance gaps. Together, these components enable Video-MOPD-8B to achieve coordinated and comprehensive performance gains across diverse video understanding tasks. Extensive experiments on comprehensive benchmarks covering general video understanding, temporal grounding, video reasoning, and video STEM tasks demonstrate that Video-MOPD-8B achieves state-of-the-art performance among existing models at a comparable scale. The trained model weights are available at https://huggingface.co/LandH/Video-MOPD-8B.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-08",
+      "url": "https://doi.org/10.48550/arxiv.2609.09300",
+      "pdfUrl": "https://arxiv.org/pdf/2609.09300",
+      "citations": 0,
+      "score": 0.0157,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670856",
+      "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+      "authors": [
+        "Jianlyu Chen",
+        "Shitao Xiao",
+        "Peitian Zhang",
+        "Kun Luo",
+        "Defu Lian",
+        "Zheng Liu"
+      ],
+      "abstract": "In this paper, we introduce a new embedding model called M3-Embedding, which is distinguished for its versatility in Multi-Linguality, Multi-Functionality, and Multi-Granularity.It provides a uniform support for the semantic retrieval of more than 100 working languages.It can simultaneously accomplish the three common retrieval functionalities: dense retrieval, multi-vector retrieval, and sparse retrieval.Besides, it is also capable of processing inputs of different granularities, spanning from short sentences to long documents of up to 8,192 tokens.The effective training of M3-Embedding presents a series of technical contributions.Notably, we propose a novel self-knowledge distillation approach, where the relevance scores from different retrieval functionalities can be integrated as the teacher signal to enhance the training quality.We also optimize the batching strategy, which enables a large batch size and high training throughput to improve the discriminativeness of embeddings.M3-Embedding exhibits a superior performance in our experiment, leading to new state-of-the-art results on multilingual, cross-lingual, and longdocument retrieval benchmarks. 1",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.137.pdf",
+      "citations": 749,
+      "score": 0.0151,
+      "titleHits": [
+        "multi",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221025203",
+      "title": "UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Taojie Zhu",
+        "Jing Jin",
+        "Yuan Xia",
+        "Chenyang Ding",
+        "Qunshan He",
+        "Wanke Xia",
+        "Tao Sun",
+        "Yan Chen",
+        "Jian Wang",
+        "Jinjie Gu",
+        "Tao Feng"
+      ],
+      "abstract": "On-policy distillation from multiple teachers combines expertise from different domains in a single student, but conflicting gradients can hinder this integration. Gradient corrections directly constrain parameter updates under plain SGD. With optimizers such as AdamW, however, momentum, adaptive scaling, and weight decay can turn a corrected gradient into an update that increases a domain loss to first order. To address this gap, we propose Update Projection for Multi-Teacher On-Policy Distillation (UP-MOPD). UP-MOPD lets the original mixed gradient update the optimizer state and generate a candidate displacement, then projects only violating candidates before they are committed to the parameters. The projection gives the unique feasible update closest to the candidate in Euclidean distance. In experiments combining medical and general domains, UP-MOPD improves IFEval-loose accuracy late in training by 2.96 points over vanilla M-OPD. It achieves an average score of 60.03 across eight metrics, compared with 59.00 for gradient projection and 59.15 for update rejection. On a public benchmark covering mathematics, code, and instruction following, it achieves the best average across six tasks (32.67), leads on LiveCodeBench v5, and ties for the best IFEval result.These results support projecting optimizer updates to reduce interference between domains.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-06",
+      "url": "https://doi.org/10.48550/arxiv.2610.08398",
+      "pdfUrl": "https://arxiv.org/pdf/2610.08398",
+      "citations": 0,
+      "score": 0.0122,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214759893",
+      "title": "Beyond Teacher Assignment: Domain-Normalized Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Xin Li",
+        "Hao Jiang",
+        "Xin Gao",
+        "Annan Wang",
+        "Yuchen Xie",
+        "Jinghao Guo",
+        "Xingwei Qu",
+        "Yichi Zhang",
+        "Chau Yuen"
+      ],
+      "abstract": "Reinforcement learning can turn one language model into several specialists, each excellent at a single skill such as mathematics, coding or following instructions, but users need one model with all of these skills. Multi-teacher on-policy distillation (MOPD) merges them by letting the specialists teach one student: the student answers each prompt, and the specialist for that prompt's domain gives feedback on every token. This routing decides which specialist teaches, but not how strongly its feedback moves the shared student. In Qwen3.5 models at three sizes, we find that MOPD's student does not beat one taught by the best single specialist and gains little of the mathematics specialist's advantage. The feedback is unbalanced: instruction-following feedback is several times more spread out than mathematics feedback and dominates the student's updates. We propose Domain-Normalized MOPD (DN-MOPD), which keeps the routing and rescales each domain's feedback by its measured spread. On six public benchmarks, DN-MOPD improves the average score over MOPD at every size, across three random seeds and under two answer-length limits, and recovers most of the lost mathematics gain. Controls with fixed domain weights show that the gain comes mainly from turning down instruction-following feedback rather than turning up mathematics alone, and that fixed weights close to those DN-MOPD measures perform comparably. Combining specialists therefore requires deciding not only which one teaches, but also how strongly its feedback counts.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2609.35347",
+      "pdfUrl": "https://arxiv.org/pdf/2609.35347",
+      "citations": 0,
+      "score": 0.0113,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3212445569",
+      "title": "Introspective Distillation for Robust Question Answering",
+      "authors": [
+        "Yulei Niu",
+        "Hanwang Zhang"
+      ],
+      "abstract": "Question answering (QA) models are well-known to exploit data bias, e.g., the language prior in visual QA and the position bias in reading comprehension. Recent debiasing methods achieve good out-of-distribution (OOD) generalizability with a considerable sacrifice of the in-distribution (ID) performance. Therefore, they are only applicable in domains where the test distribution is known in advance. In this paper, we present a novel debiasing method called Introspective Distillation (IntroD) to make the best of both worlds for QA. Our key technical contribution is to blend the inductive bias of OOD and ID by introspecting whether a training sample fits in the factual ID world or the counterfactual OOD one. Experiments on visual QA datasets VQA v2, VQA-CP, and reading comprehension dataset SQuAD demonstrate that our proposed IntroD maintains the competitive OOD performance compared to other debiasing methods, while sacrificing little or even achieving better ID performance compared to the non-debiasing ones.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2021-11-01",
+      "url": "https://doi.org/10.48550/arxiv.2111.01026",
+      "pdfUrl": "https://arxiv.org/pdf/2111.01026",
+      "citations": 44,
+      "score": 0.0092,
+      "titleHits": [
+        "distillation"
+      ]
+    }
+  ]
+}

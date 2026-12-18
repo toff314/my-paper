@@ -1,0 +1,84 @@
+{
+  "chunk_id": 0,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p1_t0",
+      "type": "heading",
+      "level": 1,
+      "text": "Mahimna Kelkar Ertem Nusret Tas",
+      "zh": "Mahimna Kelkar、Ertem Nusret Tas"
+    },
+    {
+      "id": "p1_t1",
+      "type": "paragraph",
+      "text": "Columbia University a16z Crypto Research",
+      "zh": "哥伦比亚大学、a16z 加密研究院（a16z Crypto Research）"
+    },
+    {
+      "id": "p1_t2",
+      "type": "heading",
+      "level": 1,
+      "text": "Maryam Bahrani Tim Roughgarden",
+      "zh": "Maryam Bahrani、Tim Roughgarden"
+    },
+    {
+      "id": "p1_t3",
+      "type": "paragraph",
+      "text": "Ritual Columbia University",
+      "zh": "Ritual 公司、哥伦比亚大学"
+    },
+    {
+      "id": "p1_t4",
+      "type": "heading",
+      "level": 2,
+      "text": "Abstract",
+      "zh": "摘要"
+    },
+    {
+      "id": "p1_t5",
+      "type": "paragraph",
+      "text": "The core goal of this work is to formally understand the incentives",
+      "zh": "本文的核心目标是形式化地理解激励机制（原文此处截断）"
+    },
+    {
+      "id": "p1_t6",
+      "type": "paragraph",
+      "text": "Modern consensus protocols often aspire to be responsive—that is, underlying the property of responsiveness. to confirm transactions in time proportional to the actual network Timing games. In common consensus designs, a leader (or prodelays as opposed to a (typically much larger) worst-case bound poser) node collects transactions arriving since the last block to on network delays. Responsiveness can yield substantial practical include in its own proposal. As a result, waiting longer to make its improvements in both protocol latency and throughput. proposal can allow the leader to increase its revenue by including In blockchain settings, however, block proposers commonly have e.g., more or higher-paying transactions. economic incentives (most notably MEV) to delay their blocks, a A similar, and arguably more prominent effect, arises in the phenomenon repeatedly observed in practice, e.g., in the block context of maximal extractable value (MEV) [7, 12]—a quantity production supply chains for Ethereum and Solana. Such incentives that captures profit resulting from a proposer’s absolute power to clash with responsiveness in existing protocol designs. decide on the transactions and their relative ordering within its This paper develops a rigorous framework for designing incentive- block. MEV includes sources like arbitrage [42], frontrunning [12], compatible responsive consensus protocols. We first consider the and sandwich attacks [32], and in recent years, has increasingly canonical case of single-leader protocols and establish feasibility become the major source of revenue for block proposers [29, 39]. results characterizing the conditions on the distribution of network MEV has been shown, both in theory and practice, to increase with latency under which responsiveness can be incentivized through a the time elapsed since the last block [17, 29]. Moreover, this increase suitable reward function. We further quantify the amount of stake is typically superlinear [17, 26, 39], resulting in strong incentives to required from the leader to deter dishonest delays. delay proposals, even at the risk of protocol timeouts and penalties.",
+      "zh": "现代共识协议通常追求响应性——即「响应性」这一性质之下的激励。时机博弈（timing games）。在常见的共识设计中，领导者（leader，即提议者）节点收集自上一个区块以来到达的交易，与（通常大得多的）网络延迟最坏情况上界相比，实际网络延迟按正比时间确认交易。响应性可以在协议延迟与吞吐量两方面带来可观的实际收益，并将其纳入自己的提议。因此，更长时间等待后再提议能让领导者通过纳入更多或付费更高的交易来增加收入。然而，在区块链场景中，区块提议者通常有经济激励（最突出的是 MEV）去拖延其区块，类似、且可以说更显著的影响出现在最大可提取价值（MEV）[7, 12] 的语境中——这一现象已在实践中被反复观察到，例如在以太坊和 Solana 的区块生产供应链中。MEV 是一个量，捕捉提议者对其区块内交易及其相对排序的绝对决定权所带来的利润，这类激励与现有协议设计中的响应性相冲突。MEV 的来源包括套利 [42]、抢跑 [12] 和三明治攻击 [32]；近年来它已日益成为区块提议者收入的主要来源 [29, 39]。理论与实践均表明，MEV 随上一个区块以来经过的时间增加而增加 [17, 29]。此外，这种增长通常是超……（原文此处截断）本文针对设计激励相容的响应式共识协议建立了一个严格框架。我们首先考虑单领导者协议这一经典情形，并建立可行性结果，刻画了在何种网络延迟分布条件下可以通过合适的奖励函数来激励响应性。我们进一步量化了质押的数量（原文此处截断）"
+    },
+    {
+      "id": "p1_t7",
+      "type": "paragraph",
+      "text": "We then show strong positive results for protocols with multiple Unlike transaction fees which are visible within the block, the exact leaders, demonstrating that the multi-leader approach is fundamen- value of MEV is difficult for the protocol to determine, making it tally superior to single-leader designs for resolving the tension more challenging to prevent proposal delays due to MEV incentives. between responsiveness and incentive-compatibility: by forcing Unsurprisingly, timing games, i.e., strategically delaying block leaders to compete for rewards, much of the burden otherwise proposals for monetary gain, have been observed on blockchains placed on the incentive mechanism is alleviated. Notably, this re- like Ethereum and Solana [11, 29]. Timing games are undesirable for sults in simpler reward mechanisms with no stake requirements protocol performance and stability—they result in higher latency that also remain feasible in parameter regimes which are provably and lower throughput for users, and more instability from the risk impossible under a single leader. of missed blocks. Moreover, for blockchains that use responsive",
+      "zh": "随后，我们对多领导者协议证明了很强的正面结果，与交易费不同（交易费在区块内可见），MEV 的精确数值难以被协议确定，这使得由于 MEV 激励导致的提议拖延更难防范。这表明多领导者方法在解决响应性与激励相容性之间的张力方面从根本上优于单领导者设计：通过迫使领导者竞争奖励，激励机制原本承担的大部分负担得以缓解。不出所料，时机博弈——即为获取金钱收益而策略性地拖延区块提议——已在以太坊和 Solana 等区块链上被观察到 [11, 29]。时机博弈对协议性能和稳定性是有害的——它们给用户带来更高的延迟和更低的吞吐量，并因区块被错过（missed blocks）的风险带来更大的不稳定性。此外，对于采用响应式……（原文此处截断）"
+    },
+    {
+      "id": "p1_t8",
+      "type": "paragraph",
+      "text": "designs, the effect is more profound since it not only invalidates",
+      "zh": "设计的区块链而言，其影响更为深远，因为这不仅使"
+    },
+    {
+      "id": "p1_t9",
+      "type": "heading",
+      "level": 2,
+      "text": "1 Introduction",
+      "zh": "1 引言"
+    },
+    {
+      "id": "p1_t10",
+      "type": "paragraph",
+      "text": "responsiveness, but may lead to slower block times than if the protocol had a fixed block time in the first place.",
+      "zh": "响应性失效，还可能导致比协议一开始就采用固定出块时间时更慢的出块速度。"
+    },
+    {
+      "id": "p1_t11",
+      "type": "paragraph",
+      "text": "Modern consensus protocols, including those underlying blockchain",
+      "zh": "现代共识协议，包括作为区块链系统底层的那些协议，（原文此处截断）"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "chunk_id": 32,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p11_t26",
+      "type": "paragraph",
+      "text": "playing Δ = 0 will be a unique pure Nash equilibrium under suitable",
+      "zh": "在适当的 MEV 增长约束下，选择 Δ = 0 将是唯一的纯纳什均衡。"
+    },
+    {
+      "id": "p11_t27",
+      "type": "paragraph",
+      "text": "creases to accommodate even conservative responsive mechanisms.",
+      "zh": "增加以容纳即使是保守的响应式机制。"
+    },
+    {
+      "id": "p11_t28",
+      "type": "paragraph",
+      "text": "constraints on the growth of MEV. Further, this responsiveness can",
+      "zh": "此外，这种响应性可以由一个零预算的机制来激励。与之前的结果一样，T 不约束我们，因为任何观察到的费用 𝑡 = T(a) 总可以被销毁。因此我们聚焦于期望值为 eM(Δ) 的未知 MEV 效用。"
+    },
+    {
+      "id": "p11_t29",
+      "type": "paragraph",
+      "text": "4.4.2 Multiple observers and voting. We can remove the honesty as- be incentivized by a mechanism with zero budget. sumption on a single observer by aggregating together timestamps As in our previous results, T does not constrain us since any from multiple observers. For simplicity, suppose that all consensus observed fees 𝑡= T(a) can always be burned. We therefore focus nodes apart from the leader act as observers. Let there be ℓof them. only on the unknown MEV utility with expected value eM(Δ).",
+      "zh": "4.4.2 多个观察者与投票。我们可以通过聚合多个观察者的时间戳来去掉对单个观察者的诚实性假设。为简单起见，假设除领导者外的所有共识节点都充当观察者，设共有 ℓ 个。"
+    },
+    {
+      "id": "p11_t30",
+      "type": "paragraph",
+      "text": "Now, if the leader chooses delay Δ, each observer 𝑖receives the",
+      "zh": "现在，若领导者选择延迟 Δ，每个观察者 𝑖 在时刻 𝑜𝑖 = Δ + 𝜓𝑖 收到"
+    },
+    {
+      "id": "p11_t31",
+      "type": "paragraph",
+      "text": "No strict dominant strategy. We first observe that, unlike the",
+      "zh": "不存在严格占优策略。我们首先观察到，与简单的二选一模型不同，这里不存在严格占优策略。"
+    },
+    {
+      "id": "p11_t32",
+      "type": "paragraph",
+      "text": "proposal at time 𝑜𝑖= Δ +𝜓𝑖where the𝜓𝑖are sampled i.i.d. from the",
+      "zh": "提议，其中 𝜓𝑖 独立同分布地从"
+    },
+    {
+      "id": "p11_t33",
+      "type": "paragraph",
+      "text": "simple two-choice model, there is no strict dominant strategy. This",
+      "zh": "（同上：不存在严格占优策略）"
+    },
+    {
+      "id": "p11_t34",
+      "type": "paragraph",
+      "text": "network latency distribution Ψ. Let 𝜇and 𝜎2 denote its (potentially",
+      "zh": "网络延迟分布 Ψ 中抽取。令 𝜇 与 𝜎² 分别表示其（可能未知的）均值与方差。"
+    },
+    {
+      "id": "p11_t35",
+      "type": "paragraph",
+      "text": "is easy to see—for example, if other leaders chose a very large delay,",
+      "zh": "这很容易看出——例如，如果其他领导者选择了很大的延迟，"
+    },
+    {
+      "id": "p11_t36",
+      "type": "paragraph",
+      "text": "unknown) mean and variance respectively. the best response for leader 𝑖is to choose the largest possible Δ𝑖Basic detection process under honesty. A simple aggregation that will still allow it to win against the others. Doing so will give technique is to compute the mean of all observations ˆ𝑜= Δ+Í𝜓𝑖/ℓ.",
+      "zh": "诚实假设下的基本检测过程。一种简单的聚合技术是计算所有观测的均值 ˆ𝑜 = Δ + (Σ𝜓𝑖)/ℓ。领导者 𝑖 的最优反应是选择仍能使其战胜其他领导者的尽可能大的 Δ𝑖。"
+    },
+    {
+      "id": "p11_t37",
+      "type": "paragraph",
+      "text": "𝑖the highest MEV. In other words, 𝑖’s best response depends on",
+      "zh": "这样做将给 𝑖 带来最高的 MEV。换言之，𝑖 的最优反应取决于"
+    },
+    {
+      "id": "p11_t38",
+      "type": "paragraph",
+      "text": "Note that ˆ𝑜= Δ+ ˆ𝜓where𝜓has mean 𝜇and variance 𝜎2/ℓ. In other others and there is no dominant strategy.",
+      "zh": "注意 ˆ𝑜 = Δ + ˆ𝜓，其中 ˆ𝜓 的均值为 𝜇、方差为 𝜎²/ℓ。换言之，使用更多的观测可以降低「噪声」其他人（的策略），因此不存在占优策略。"
+    },
+    {
+      "id": "p11_t39",
+      "type": "paragraph",
+      "text": "words, using more observations reduces the variance of the “noise” Honest equilibrium at zero delay. Nevertheless, we still find",
+      "zh": "（承上）的方差，从而在我们的预算机制中使用这一聚合量"
+    },
+    {
+      "id": "p11_t40",
+      "type": "paragraph",
+      "text": "and consequently using this aggregate in our budget mechanism strong incentive for leaders to play honestly. We find that under",
+      "zh": "将降低其预算要求。当观察者是诚实的或弱理性的（即假设他们从虚假报告中一无所获时就诚实报告）时，这如预期般有效。零延迟下的诚实均衡。尽管如此，我们仍然发现领导者有强烈的激励诚实行事。我们发现在适当的 MEV 约束下，存在一个 R，使得诚实策略 ⃗0 成为唯一的纯纳什均衡。R 将给获胜的提议 −𝑡 + 𝜖（对任意小的 𝜖 > 0），给其他提议 0。"
+    }
+  ]
+}

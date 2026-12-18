@@ -1,0 +1,524 @@
+{
+  "query": "annotation scheme inter annotator agreement claim verification",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7138212129",
+      "title": "IndicClaimBuster: A Multilingual Claim Verification Dataset",
+      "authors": [
+        "Pritam Pal",
+        "Shyamal Krishna Jana",
+        "Dipankar Das"
+      ],
+      "abstract": "Pritam Pal, Shyamal Krishna Jana, Dipankar Das. Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics. 2025.",
+      "venue": "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.ijcnlp-long.133",
+      "pdfUrl": "https://aclanthology.org/2025.ijcnlp-long.133.pdf",
+      "citations": 0,
+      "score": 0.13,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4377865144",
+      "title": "AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web",
+      "authors": [
+        "Michael Schlichtkrull",
+        "Zhijiang Guo",
+        "Andreas Vlachos"
+      ],
+      "abstract": "Existing datasets for automated fact-checking have substantial limitations, such as relying on artificial claims, lacking annotations for evidence and intermediate reasoning, or including evidence published after the claim. In this paper we introduce AVeriTeC, a new dataset of 4,568 real-world claims covering fact-checks by 50 different organizations. Each claim is annotated with question-answer pairs supported by evidence available online, as well as textual justifications explaining how the evidence combines to produce a verdict. Through a multi-round annotation process, we avoid common pitfalls including context dependence, evidence insufficiency, and temporal leakage, and reach a substantial inter-annotator agreement of $κ=0.619$ on verdicts. We develop a baseline as well as an evaluation scheme for verifying claims through several question-answering steps against the open web.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-05-22",
+      "url": "https://doi.org/10.48550/arxiv.2305.13117",
+      "pdfUrl": "https://arxiv.org/pdf/2305.13117",
+      "citations": 7,
+      "score": 0.1213,
+      "titleHits": [
+        "claim",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3119116894",
+      "title": "Learn like a Pathologist: Curriculum Learning by Annotator Agreement for Histopathology Image Classification",
+      "authors": [
+        "Jerry Wei",
+        "Arief Antonius Suriawinata",
+        "Bing Ren",
+        "Xiaoying Liu",
+        "Mikhail Lisovsky",
+        "Louis Joseph Vaickus",
+        "Charles L. Brown",
+        "Michael L. Baker",
+        "Mustafa Nasir-Moin",
+        "Naofumi Tomita",
+        "Lorenzo Torresani",
+        "Jason Wei",
+        "Saeed Hassanpour"
+      ],
+      "abstract": "Applying curriculum learning requires both a range of difficulty in data and a method for determining the difficulty of examples. In many tasks, however, satisfying these requirements can be a formidable challenge.In this paper, we contend that histopathology image classification is a compelling use case for curriculum learning. Based on the nature of histopathology images, a range of difficulty inherently exists among examples, and, since medical datasets are often labeled by multiple annotators, annotator agreement can be used as a natural proxy for the difficulty of a given example. Hence, we propose a simple curriculum learning method that trains on progressively-harder images as determined by annotator agreement. We evaluate our hypothesis on the challenging and clinically-important task of colorectal polyp classification. Whereas vanilla training achieves an AUC of 83.7% for this task, a model trained with our proposed curriculum learning approach achieves an AUC of 88.2%, an improvement of 4.5%. Our work aims to inspire researchers to think more creatively and rigorously when choosing contexts for applying curriculum learning.",
+      "venue": "IEEE Winter Conference on Applications of Computer Vision",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.1109/wacv48630.2021.00252",
+      "pdfUrl": "",
+      "citations": 66,
+      "score": 0.0818,
+      "titleHits": [
+        "annotator",
+        "agreement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7123920653",
+      "title": "An Annotation Scheme for Factuality and its Application to Parliamentary Proceedings",
+      "authors": [
+        "Gili Goldin",
+        "Shira Wigderson",
+        "Ella Rabinovich",
+        "Shuly Wintner"
+      ],
+      "abstract": "Factuality assesses the extent to which a language utterance relates to real-world information; it determines whether utterances correspond to facts, possibilities, or imaginary situations, and as such, it is instrumental for fact checking.Factuality is a complex notion that relies on multiple linguistic signals, and has been studied in various disciplines.We present a complex, multi-faceted annotation scheme of factuality that combines concepts from a variety of previous works.We developed the scheme for Hebrew, but we trust that it can be adapted to other languages.We also present a set of almost 5,000 sentences in the domain of parliamentary discourse that we manually annotated according to this scheme.We report on inter-annotator agreement, and experiment with various approaches to automatically predict (some features of) the scheme, in order to extend the annotation to a large corpus.",
+      "venue": "International conference Recent advances in natural language processing",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.26615/978-954-452-098-4-049",
+      "pdfUrl": "https://doi.org/10.26615/978-954-452-098-4-049",
+      "citations": 0,
+      "score": 0.0798,
+      "titleHits": [
+        "annotation",
+        "scheme"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1981073939",
+      "title": "An annotation scheme for citation function",
+      "authors": [
+        "Simone Teufel",
+        "Advaith Siddharthan",
+        "Dan Tidhar"
+      ],
+      "abstract": "We study the interplay of the discourse structure of a scientific argument with formal citations. One subproblem of this is to classify academic citations in scientific articles according to their rhetorical function, e.g., as a rival approach, as a part of the solution, or as a flawed approach that justifies the current research. Here, we introduce our annotation scheme with 12 categories, and present an agreement study.",
+      "venue": "Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+      "publishedAt": "2006-01-01",
+      "url": "https://doi.org/10.3115/1654595.1654612",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.5555/1654595.1654612",
+      "citations": 121,
+      "score": 0.0733,
+      "titleHits": [
+        "annotation",
+        "scheme"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4226400441",
+      "title": "LPAttack: A Feasible Annotation Scheme for Capturing Logic Pattern of Attacks in Arguments",
+      "authors": [
+        "Farjana Sultana Mim",
+        "Naoya Inoue",
+        "Shoichi Naito",
+        "Keshav Singh",
+        "Kentaro Inui"
+      ],
+      "abstract": "In argumentative discourse, persuasion is often achieved by refuting or attacking others' arguments.Attacking an argument is not always straightforward and often consists of complex rhetorical moves in which arguers may agree with a logic of an argument while attacking another logic.Furthermore, an arguer may neither deny nor agree with any logics of an argument, instead ignore them and attack the main stance of the argument by providing new logics and presupposing that the new logics have more value or importance than the logics presented in the attacked argument.However, there are no studies in computational argumentation that capture such complex rhetorical moves in attacks or the presuppositions or value judgments in them.To address this gap, we introduce LPAttack, a novel annotation scheme that captures the common modes and complex rhetorical moves in attacks along with the implicit presuppositions and value judgments.Our annotation study shows moderate inter-annotator agreement, indicating that human annotation for the proposed scheme is feasible.We publicly release our annotated corpus and the annotation guidelines.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2022-06-01",
+      "url": "https://doi.org/10.63317/4ry45kc6dq3j",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.261.pdf",
+      "citations": 2,
+      "score": 0.0596,
+      "titleHits": [
+        "annotation",
+        "scheme"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2573273643",
+      "title": "GRaSP: A Multilayered Annotation Scheme for Perspectives",
+      "authors": [
+        "Chantal Michelle van Son",
+        "Tommaso Caselli",
+        "Antske S. Fokkens",
+        "Isa Maks",
+        "Roser Morante",
+        "Lora M. Aroyo",
+        "Piek T. J. M. Vossen"
+      ],
+      "abstract": "This paper presents a framework and methodology for the annotation of perspectives in text.In the last decade, different aspects of linguistic encoding of perspectives have been targeted as separated phenomena through different annotation initiatives.We propose an annotation scheme that integrates these different phenomena.We use a multilayered annotation approach, splitting the annotation of different aspects of perspectives into small subsequent subtasks in order to reduce the complexity of the task and to better monitor interactions between layers.Currently, we have included four layers of perspective annotation: events, attribution, factuality and opinion.The annotations are integrated in a formal model called GRaSP, which provides the means to represent instances (e.g.events, entities) and propositions in the (real or assumed) world in relation to their mentions in text.Then, the relation between the source and target of a perspective is characterized by means of perspective annotations.This enables us to place alternative perspectives on the same entity, event or proposition next to each other.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2016-05-01",
+      "url": "https://doi.org/10.63317/3puzg2zds8sz",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2016/pdf/469_Paper.pdf",
+      "citations": 12,
+      "score": 0.0578,
+      "titleHits": [
+        "annotation",
+        "scheme"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416237617",
+      "title": "AI Annotation Orchestration: Evaluating LLM Verifiers to Improve the Quality of LLM Annotations in Learning Analytics",
+      "authors": [
+        "Bakhtawar Ahtisham",
+        "Kirk Vanacore",
+        "Jinsook Lee",
+        "Zhuqian Zhou",
+        "Doug Pietrzak",
+        "René F. Kizilcec"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly used to annotate learning interactions, yet concerns about reliability limit their utility. We test whether verification-oriented orchestration—prompting models to check their own labels (self-verification) or audit one another (cross-verification)—improves qualitative coding of tutoring discourse. Using transcripts from 30 one-to-one math sessions, we compare three production LLMs (GPT, Claude, Gemini) under three conditions: unverified annotation, self-verification, and cross-verification across all orchestration configurations. Outputs are benchmarked against a blinded, disagreement-focused human adjudication using Cohen’s κ. Overall, orchestration yields a 58% improvement in κ. Self-verification nearly doubles agreement relative to unverified baselines, with the largest gains for challenging tutor moves. Cross-verification achieves a 37% improvement on average, with pair- and construct-dependent effects: some verifier-annotator pairs exceed self-verification, while others reduce alignment, reflecting differences in verifier strictness. We contribute: (1) a flexible orchestration framework instantiating control, self-, and cross-verification; (2) an empirical comparison across frontier LLMs on authentic tutoring data with blinded human “gold” labels; and (3) a concise notation, verifier(annotator) (e.g., Gemini(GPT) or Claude(Claude)), to standardize reporting and make directional effects explicit for replication. Results position verification as a principled design lever for reliable, scalable LLM-assisted annotation in Learning Analytics.",
+      "venue": "International Conference on Learning Analytics and Knowledge (LAK)",
+      "publishedAt": "2026-04-25",
+      "url": "https://doi.org/10.1145/3785022.3785095",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.0572,
+      "titleHits": [
+        "annotation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131786743",
+      "title": "Evaluating Inter-Annotator Agreement for Non-Manual Markers in Sign Languages",
+      "authors": [
+        "Lyke Esselink",
+        "Marloes Oomen",
+        "Floris Roelofsen"
+      ],
+      "abstract": "This paper is part of a larger project that aims to create a standardized procedure for annotating non-manual markers (NMMs) in sign language data.The paper describes two approaches to evaluating inter-annotator agreement, the event-based approach and the frame-based approach, and uses a combination of these two approaches to evaluate the annotation guidelines introduced in Oomen et al. (2023).The evaluation reveals that for several labels in the annotation scheme inter-annotator agreement is rather low.This indicates that the annotations guidelines need to be further improved.We present concrete recommendations for how this may be achieved, and intend to implement these recommendations in future work.All data and analysis scripts are available.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2024-05-01",
+      "url": "https://doi.org/10.63317/5pduxds9maku",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/signlang/pdf/2024.signlang-1.7.pdf",
+      "citations": 0,
+      "score": 0.055,
+      "titleHits": [
+        "inter",
+        "annotator",
+        "agreement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3045870484",
+      "title": "Does agreement mean accuracy? Evaluating glance annotation in naturalistic driving data",
+      "authors": [
+        "Reinier J. Jansen",
+        "Sander van der Kint",
+        "Frouke Hermens"
+      ],
+      "abstract": "",
+      "venue": "Behavior Research Methods",
+      "publishedAt": "2020-07-29",
+      "url": "https://doi.org/10.3758/s13428-020-01446-9",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.3758/s13428-020-01446-9.pdf",
+      "citations": 13,
+      "score": 0.0523,
+      "titleHits": [
+        "annotation",
+        "agreement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385572538",
+      "title": "Verifying Annotation Agreement without Multiple Experts: A Case Study with Gujarati SNACS",
+      "authors": [
+        "Maitrey Mehta",
+        "Vivek Srikumar"
+      ],
+      "abstract": "Good datasets are a foundation of NLP research, and form the basis for training and evaluating models of language use.While creating datasets, the standard practice is to verify the annotation consistency using a committee of human annotators.This norm assumes that multiple annotators are available, which is not the case for highly specialized tasks or lowresource languages.In this paper, we ask: Can we evaluate the quality of a dataset constructed by a single human annotator?To address this question, we propose four weak verifiers to help estimate dataset quality, and outline when each may be employed.We instantiate these strategies for the task of semantic analysis of adpositions in Gujarati, a low-resource language, and show that our weak verifiers concur with a double-annotation study.As an added contribution, we also release the first dataset with semantic annotations in Gujarati along with several model baselines.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.findings-acl.696",
+      "pdfUrl": "https://aclanthology.org/2023.findings-acl.696.pdf",
+      "citations": 0,
+      "score": 0.0519,
+      "titleHits": [
+        "annotation",
+        "agreement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3158213116",
+      "title": "Towards Emotive Annotation in plWordNet 4.0",
+      "authors": [
+        "Monika Zaśko-Zielińska",
+        "Maciej Piasecki"
+      ],
+      "abstract": "The paper presents an approach to building a very large emotive lexicon for Polish based on plWordNet.An expanded annotation model is discussed, in which lexical units (word senses) are annotated with basic emotions, fundamental human values and sentiment polarisation.The annotation process is performed manually in the 2+1 scheme by pairs of linguists and psychologies.Guidelines referring to the usage in corpora, substitution tests as well linguistic properties of lexical units (e.g.derivational associations) are discussed.Application of the model in a substantial extension of the emotive annotation of plWordNet is presented.The achieved high inter-annotator agreement shows that with relatively small workload a promising emotive resource can be created.",
+      "venue": "Global WordNet Conference (GWC)",
+      "publishedAt": "2018-01-01",
+      "url": "https://doi.org/10.18653/v1/2018.gwc-1.18",
+      "pdfUrl": "https://aclanthology.org/2018.gwc-1.18.pdf",
+      "citations": 9,
+      "score": 0.0493,
+      "titleHits": [
+        "annotation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2085809930",
+      "title": "Enriching a biomedical event corpus with meta-knowledge annotation",
+      "authors": [
+        "Paul Thompson",
+        "Raheel Nawaz",
+        "John McNaught",
+        "Sophia Ananiadou"
+      ],
+      "abstract": "BACKGROUND: Biomedical papers contain rich information about entities, facts and events of biological relevance. To discover these automatically, we use text mining techniques, which rely on annotated corpora for training. In order to extract protein-protein interactions, genotype-phenotype/gene-disease associations, etc., we rely on event corpora that are annotated with classified, structured representations of important facts and findings contained within text. These provide an important resource for the training of domain-specific information extraction (IE) systems, to facilitate semantic-based searching of documents. Correct interpretation of these events is not possible without additional information, e.g., does an event describe a fact, a hypothesis, an experimental result or an analysis of results? How confident is the author about the validity of her analyses? These and other types of information, which we collectively term meta-knowledge, can be derived from the context of the event. RESULTS: We have designed an annotation scheme for meta-knowledge enrichment of biomedical event corpora. The scheme is multi-dimensional, in that each event is annotated for 5 different aspects of meta-knowledge that can be derived from the textual context of the event. Textual clues used to determine the values are also annotated. The scheme is intended to be general enough to allow integration with different types of bio-event annotation, whilst being detailed enough to capture important subtleties in the nature of the meta-knowledge expressed in the text. We report here on both the main features of the annotation scheme, as well as its application to the GENIA event corpus (1000 abstracts with 36,858 events). High levels of inter-annotator agreement have been achieved, falling in the range of 0.84-0.93 Kappa. CONCLUSION: By augmenting event annotations with meta-knowledge, more sophisticated IE systems can be trained, which allow interpretative information to be specified as part of the search criteria. This can assist in a number of important tasks, e.g., finding new experimental knowledge to facilitate database curation, enabling textual inference to detect entailments and contradictions, etc. To our knowledge, our scheme is unique within the field with regards to the diversity of meta-knowledge aspects annotated for each event.",
+      "venue": "BMC Bioinformatics",
+      "publishedAt": "2011-10-10",
+      "url": "https://doi.org/10.1186/1471-2105-12-393",
+      "pdfUrl": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-12-393",
+      "citations": 87,
+      "score": 0.0483,
+      "titleHits": [
+        "annotation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4236095894",
+      "title": "Proceedings of The 9th Linguistic Annotation Workshop",
+      "authors": [],
+      "abstract": "We think that future work on the linguistic aspects of non-canonical language as well as on processing it will benefit from a discussion on best practices for the syntactic annotation of non-standard language.iv As panellists, we invited Ann Bies (LDC), Aoife Cahill (ETS), Barbara Plank (CST, University of Copenhagen) and Nathan Schneider (ILCC, University of Edinburgh), and presented them with the discussion points below.• What are the factors that lead to the adoption of a totally new annotation scheme rather than using an existing annotation scheme?• How do you decide on the granularity of the distinctions you choose to annotate?Give examples.• For building new resources for NCLs, is it still worthwhile to invest a huge amount of time and human labour for manual annotation, considering that the annotators spend most of their time making arbitrary decisions, and that the aim of building 'high-quality resources' for NCLs might not be realistic?• On a related note, what are the considerations when choosing the level of expertise of the annotators?When is crowd sourcing appropriate?When do we need linguistic experts?• Can the concept of \"gold annotations\" be applied to non-canonical languages where the inherent ambiguity in the data makes it hard to decide on the \"ground truth\" of an utterance?The resulting papers are part of the proceedings.We would like to thank the panellists for their insightful contributions and hope that this will foster future discussions on that matter.",
+      "venue": "Annotation Computer science",
+      "publishedAt": "2015-01-01",
+      "url": "https://doi.org/10.3115/v1/w15-16",
+      "pdfUrl": "https://www.aclweb.org/anthology/W15-16.pdf",
+      "citations": 37,
+      "score": 0.0413,
+      "titleHits": [
+        "annotation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3022807652",
+      "title": "Annotating Argument Schemes",
+      "authors": [
+        "Jacky Visser",
+        "John Shelton Lawrence",
+        "Chris Reed",
+        "Jean H. M. Wagemans",
+        "Douglas Walton"
+      ],
+      "abstract": "Argument schemes are abstractions substantiating the inferential connection between premise(s) and conclusion in argumentative communication. Identifying such conventional patterns of reasoning is essential to the interpretation and evaluation of argumentation. Whether studying argumentation from a theory-driven or data-driven perspective, insight into the actual use of argumentation in communicative practice is essential. Large and reliably annotated corpora of argumentative discourse to quantitatively provide such insight are few and far between. This is all the more true for argument scheme corpora, which tend to suffer from a combination of limited size, poor validation, and the use of ad hoc restricted typologies. In the current paper, we describe the annotation of schemes on the basis of two distinct classifications: Walton's taxonomy of argument schemes, and Wagemans' Periodic Table of Arguments. We describe the annotation procedure for each, and the quantitative characteristics of the resulting annotated text corpora. In doing so, we extend the annotation of the preexisting US2016 corpus of televised election debates, resulting in, to the best of our knowledge, the two largest consistently annotated corpora of schemes in argumentative dialogue publicly available. Based on evaluation in terms of inter-annotator agreement, we propose further improvements to the guidelines for annotating schemes: the argument scheme key, and the Argument Type Identification Procedure.",
+      "venue": "Argumentation",
+      "publishedAt": "2020-05-07",
+      "url": "https://doi.org/10.1007/s10503-020-09519-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10503-020-09519-x.pdf",
+      "citations": 36,
+      "score": 0.0395,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4312928257",
+      "title": "COLD: Annotation scheme and evaluation data set for complex offensive language in English",
+      "authors": [
+        "Alexis Palmer",
+        "Christine Carr",
+        "Melissa Robinson",
+        "Jordan Sanders"
+      ],
+      "abstract": "This paper presents a new, extensible annotation scheme for offensive language data sets.The annotation scheme expands coverage beyond fairly straightforward cases of offensive language to address several cases of complex, implicit, and/or pragmaticallytriggered offensive language.We apply the annotation scheme to create a new Complex Offensive Language Data Set for English (COLD-EN).The primary purpose of this data set is to diagnose how well systems for automatic detection of abusive language are able to classify three types of complex offensive language: reclaimed slurs, offensive utterances containing pejorative adjectival nominalizations (and no slur terms), and utterances conveying offense through linguistic distancing.COLD offers a straightforward framework for error analysis.Our vision is that researchers will use this data set to diagnose the strengths and weaknesses of their offensive language detection systems.In this paper, we diagnose some strengths and weaknesses of a top-performing offensive language detection system by: a) using it to classify COLD, and b) investigating its performance on the 10 fine-grained categories supported by our annotation scheme.We evaluate the system's performance when trained on five different standard data sets for offensive language detection.Systems trained on different data sets have different strengths and weaknesses, with most performing poorly on the phenomena of reclaimed slurs and pejorative nominalizations.NOTE: This paper contains sensitive and offensive material.The offensive materials are part of a complex puzzle we wish to better understand; they appear in the form of lightly-censored slurs and degrading insults.We do not condone this type of language, nor does it reflect the attitudes or beliefs of the authors. Overview.Our approach to annotation targets three subtypes of offensive language that, we hypothesize, tend to elude correct classification by automatic systems.Each of",
+      "venue": "LDV-Forum/Journal for language technology and computational linguistics",
+      "publishedAt": "2020-07-01",
+      "url": "https://doi.org/10.21248/jlcl.34.2020.222",
+      "pdfUrl": "https://jlcl.org/article/download/222/220",
+      "citations": 12,
+      "score": 0.0389,
+      "titleHits": [
+        "annotation",
+        "scheme"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4361282947",
+      "title": "Inter-Annotator Agreement for the Factual Status of Predicates in the TAGFACT Corpus",
+      "authors": [
+        "Ana María Fernández Montraveta",
+        "Irene Castellón Masalles"
+      ],
+      "abstract": "This paper reports on a study of the inter-annotation agreement to assess the manual annotation of the TAGFACT Gold Standard corpus.This corpus has been created as part of a larger project (TAGFACT), whose final objective is to automatize the classification of the factual status of events in a corpus of Spanish journalistic texts.In our study, six annotators labeled a corpus using the four levels of linguistic description proposed in our project to extract factual information.Each one of these levels has been assessed independently.As expected, the more fine-grained the classification is, the more problematic the annotation.This study identifies some of the most important differences and discusses the main problems encountered to obtain full agreement.We use Cohen's Kappa to measure inter-annotation agreement as well as descriptive statistical analysis.",
+      "venue": "Revista signos",
+      "publishedAt": "2023-03-01",
+      "url": "https://doi.org/10.4067/s0718-09342023000100059",
+      "pdfUrl": "http://www.scielo.cl/pdf/signos/v56n111/0718-0934-signos-56-111-59.pdf",
+      "citations": 0,
+      "score": 0.0296,
+      "titleHits": [
+        "inter",
+        "annotator",
+        "agreement"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2008254195",
+      "title": "An annotated corpus for the analysis of VP ellipsis",
+      "authors": [
+        "Johan Bos",
+        "Jennifer K. Spenader"
+      ],
+      "abstract": "Verb Phrase Ellipsis (VPE) has been studied in great depth in theoretical linguistics, but empirical studies of VPE are rare. We extend the few previous corpus studies with an annotated corpus of VPE in all 25 sections of the Wall Street Journal corpus (WSJ) distributed with the Penn Treebank. We annotated the raw files using a stand-off annotation scheme that codes the auxiliary verb triggering the elided verb phrase, the start and end of the antecedent, the syntactic type of antecedent (VP, TV, NP, PP or AP), and the type of syntactic pattern between the source and target clauses of the VPE and its antecedent. We found 487 instances of VPE (including predicative ellipsis, antecedent-contained deletion, comparative constructions, and pseudo-gapping) plus 67 cases of related phenomena such as do so anaphora. Inter-annotator agreement was high, with a 0.97 average F-score for three annotators for one section of the WSJ. Our annotation is theory neutral, and has better coverage than earlier efforts that relied on automatic methods, e.g. simply searching the parsed version of the Penn Treebank for empty VP’s achieves a high precision (0.95) but low recall (0.58) when compared with our manual annotation. The distribution of VPE source–target patterns deviates highly from the standard examples found in the theoretical linguistics literature on VPE, once more underlining the value of corpus studies. The resulting corpus will be useful for studying VPE phenomena as well as for evaluating natural language processing systems equipped with ellipsis resolution algorithms, and we propose evaluation measures for VPE detection and VPE antecedent selection. The stand-off annotation is freely available for research purposes.",
+      "venue": "Language Resources and Evaluation",
+      "publishedAt": "2011-02-24",
+      "url": "https://doi.org/10.1007/s10579-011-9142-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10579-011-9142-3.pdf",
+      "citations": 79,
+      "score": 0.0212,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1480287196",
+      "title": "New directions in biomedical text annotation: definitions, guidelines and corpus construction",
+      "authors": [
+        "W. John Wilbur",
+        "Andrey Rzhetsky",
+        "Hagit Shatkay"
+      ],
+      "abstract": "BACKGROUND: While biomedical text mining is emerging as an important research area, practical results have proven difficult to achieve. We believe that an important first step towards more accurate text-mining lies in the ability to identify and characterize text that satisfies various types of information needs. We report here the results of our inquiry into properties of scientific text that have sufficient generality to transcend the confines of a narrow subject area, while supporting practical mining of text for factual information. Our ultimate goal is to annotate a significant corpus of biomedical text and train machine learning methods to automatically categorize such text along certain dimensions that we have defined. RESULTS: We have identified five qualitative dimensions that we believe characterize a broad range of scientific sentences, and are therefore useful for supporting a general approach to text-mining: focus, polarity, certainty, evidence, and directionality. We define these dimensions and describe the guidelines we have developed for annotating text with regard to them. To examine the effectiveness of the guidelines, twelve annotators independently annotated the same set of 101 sentences that were randomly selected from current biomedical periodicals. Analysis of these annotations shows 70-80% inter-annotator agreement, suggesting that our guidelines indeed present a well-defined, executable and reproducible task. CONCLUSION: We present our guidelines defining a text annotation task, along with annotation results from multiple independently produced annotations, demonstrating the feasibility of the task. The annotation of a very large corpus of documents along these guidelines is currently ongoing. These annotations form the basis for the categorization of text along multiple dimensions, to support viable text mining for experimental results, methodology statements, and other forms of information. We are currently developing machine learning methods, to be trained and tested on the annotated corpus, that would allow for the automatic categorization of biomedical text along the general dimensions that we have presented. The guidelines in full detail, along with annotated examples, are publicly available.",
+      "venue": "BMC Bioinformatics",
+      "publishedAt": "2006-07-25",
+      "url": "https://doi.org/10.1186/1471-2105-7-356",
+      "pdfUrl": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-7-356",
+      "citations": 166,
+      "score": 0.016,
+      "titleHits": [
+        "annotation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2806096012",
+      "title": "Annotating Attribution Relations in Arabic",
+      "authors": [
+        "Amal Alsaif",
+        "Tasniem Nasser Alyahya",
+        "Madawi Alotaibi",
+        "Huda Abdulrahman Almuzaini",
+        "Abeer Algahtani"
+      ],
+      "abstract": "We present a first empirical effort in annotating attribution in Modern Standard Arabic (MSA).Identifying attributed arguments to the source is applied successfully in diverse systems such as authorship identification, information retrieval, and opinion mining.Current studies focus on using lexical terms in long texts to verify, for example, the author identity.While attribution identification in short texts is still unexplored completely due to the lack of resources such as annotated corpora and tools especially in Arabic on one hand, and the limited coverage of different attribution usages in Arabic literature, on other hand.The paper presents our guidelines for annotating attribution elements: cue, source, and the content with required syntactical and semantic features in Arabic news (Arabic TreeBank -ATB) insight of earlier studies for other languages with all required adaptation.We also develop a new annotation tool for attribution in Arabic to ensure that all instances of attribution are reliably annotated.The results of a pilot annotation are discussed in addition to the inter-annotators agreement studies towards creating the first gold standard attribution corpus for Arabic.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2018-05-01",
+      "url": "https://doi.org/10.63317/2b3shwzvyczz",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2018/pdf/83.pdf",
+      "citations": 3,
+      "score": 0.014,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1980703745",
+      "title": "Annotating expressions of Appraisal in English",
+      "authors": [
+        "Jonathon Read",
+        "John B. Carroll"
+      ],
+      "abstract": "In the context of Systemic Functional Linguistics, Appraisal is a theory describing the types of language utilised in communicating emotion and opinion. Robust automatic analyses of Appraisal could contribute in a number of ways to computational sentiment analysis by: distinguishing various types of evaluation, for example affect, ethics or aesthetics; discriminating between an author’s opinions and the opinions of authors referenced by the author and determining the strength of evaluations. This paper reviews the typology described by Appraisal, presents a methodology for annotating Appraisal, and the use of this to annotate a corpus of book reviews. It discusses an inter-annotator agreement study, and considers instances of systematic disagreement that indicate areas in which Appraisal may be refined or clarified. Although the annotation task is difficult, there are many instances where the annotators agree; these are used to create a gold-standard corpus for future experimentation with Appraisal.",
+      "venue": "Language Resources and Evaluation",
+      "publishedAt": "2010-12-11",
+      "url": "https://doi.org/10.1007/s10579-010-9135-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10579-010-9135-7.pdf",
+      "citations": 130,
+      "score": 0.0129,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2805780415",
+      "title": "A Multi-layer Annotated Corpus of Argumentative Text: From Argument Schemes to Discourse Relations",
+      "authors": [
+        "Elena Musi",
+        "Tariq Alhindi",
+        "Manfred Stede",
+        "Leonard Kriese",
+        "Smaranda Muresan",
+        "Andrea Rocci"
+      ],
+      "abstract": "We present a multi-layer annotated corpus of 112 argumentative microtexts encompassing not only argument structure and discourse relations (Stede et al., 2016), but also argument schemes -the inferential relations linking premises to claims.We propose a set of guidelines for the annotation of argument schemes both for support and attack relations, and a new user-friendly annotation tool.The multi-layer annotated corpus allows us to conduct an initial study of dependencies between discourse relations (according to Rhetorical Structure Theory (Mann and Thompson, 1988)) and argument schemes.Our main contribution is that of offering the first resource for the combined study of (argumentative) discourse relations and inferential moves.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2018-05-01",
+      "url": "https://doi.org/10.63317/4rf82w2rkdx3",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2018/pdf/717.pdf",
+      "citations": 21,
+      "score": 0.0114,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3095351355",
+      "title": "An annotated corpus of argument schemes in US election debates",
+      "authors": [
+        "Jacky Visser",
+        "Lawrence, J.",
+        "Jean H. M. Wagemans",
+        "Chris Reed",
+        "Bart B. G. Garssen",
+        "David Godden",
+        "G.R. Mitchell",
+        "Jean H. M. Wagemans"
+      ],
+      "abstract": "The US2016-SCHEMES corpus comprises transcripts of television debates leading up to the 2016 US presidential elections, combined with associated reactions on the Reddit social media platform. The full corpus (97,999 words) is annotated with the argumentative relations of inference, conflict and rephrase, and their illocutionary anchoring in the discourse. A sub-corpus containing the first general election debate between Clinton and Trump (17,190 words) is annotated with argument schemes on the basis of a factorial approach to argument classification called the ‘Periodic Table of Arguments’. This classification is based on three discriminating properties of arguments: first-/second-order; predicate/subject; fact/value/policy propositions. The US2016-SCHEMES corpus serves as an open resource of empirical data on argument schemes – e.g. for the development of argument mining techniques (the automated reconstruction of argumentation).",
+      "venue": "Discovery Research Portal (University of Dundee)",
+      "publishedAt": "2019-01-01",
+      "url": "https://discovery.dundee.ac.uk/en/publications/a6f0eecb-67ee-42ae-88c6-e4a4e424ab83",
+      "pdfUrl": "https://discovery.dundee.ac.uk/files/40857233/Final_Published_Version.pdf",
+      "citations": 6,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140072585",
+      "title": "ClaimPT: A Portuguese Dataset of Annotated Claims in News Articles",
+      "authors": [
+        "Ricardo Campos",
+        "Raquel Sequeira",
+        "Sara Nerea",
+        "Inês Cantante",
+        "Diogo Folques",
+        "Luís Filipe Cunha",
+        "João Canavilhas",
+        "António Branco",
+        "Alí­pio Jorge",
+        "Sérgio Nunes",
+        "Nuno Guimar�ães",
+        "Purificação Silvano"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1007/978-3-032-21321-1_58",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

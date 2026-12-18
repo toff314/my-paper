@@ -1,0 +1,11 @@
+R01 https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-vs-IAM-user.html
+R02 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_identities.html
+R03 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
+R04 https://docs.aws.amazon.com/IAM/latest/UserGuide/access.html
+R05 https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html
+R06 https://docs.aws.amazon.com/AmazonS3/latest/userguide/enable-server-access-logging.html
+R07 https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html
+R08 https://docs.aws.amazon.com/vpc/latest/userguide/working-with-flow-logs.html
+R09 https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_CreateTrail.html
+R10 https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
+R11 https://docs.aws.amazon.com/AmazonRDS/latest/APIReference/API_CreateDBInstance.html

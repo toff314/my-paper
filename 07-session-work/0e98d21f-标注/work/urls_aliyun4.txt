@@ -1,0 +1,4 @@
+K-013d https://help.aliyun.com/zh/ros/developer-reference/aliyun-sls-logstore
+K-013e https://help.aliyun.com/zh/sls/user-guide/manage-a-logstore
+K-013f https://help.aliyun.com/zh/sls/user-guide/create-a-logstore-in-the-console
+K-013g https://help.aliyun.com/zh/sls/developer-reference/api-sls-2020-12-30-createlogstore

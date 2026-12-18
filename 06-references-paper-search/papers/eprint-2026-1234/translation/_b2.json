@@ -1,0 +1,70 @@
+[
+ {
+  "id": "p8_t20",
+  "text": "As a non-triviality condition, we will only consider 𝛿such that𝑝(𝛿) > 0—otherwise, especially when 𝑝(·) is decaying (see Section 4.1), the leader is already incentivized to never delay by more than 𝛿since its block will never be accepted. Subsection structure. Having described the general model, we now provide an outline for the rest of this section. First, in Section 4.1, we detail practical assumptions that make our analysis cleaner. Next, in Section 4.2, we find cases where the general model effectively reduces to the simpler two-choice model. Section 4.3 shows when responsiveness is feasible and proves a general tight lower bound on the budget required based on {𝜒Δ}. Finally, Section 4.4 shows how to interpret this lower-bound in practice and how 𝑑∼𝜒Δ itself can be provided to the mechanism."
+ },
+ {
+  "id": "p9_t19",
+  "text": "Threshold detection. Often, while the exact delay Δ chosen may"
+ },
+ {
+  "id": "p10_t0",
+  "text": "We also show that our lower bound is tight—when the exact"
+ },
+ {
+  "id": "p10_t32",
+  "text": "4.4 Practical instantiations of 𝑑∼𝜒Δ"
+ },
+ {
+  "id": "p11_t0",
+  "text": "Perfect knowledge of the distribution. If the network latency distribution is perfectly known, we achieve can responsiveness with budget that matches the TV distance lower bound from Theorem 4.3."
+ },
+ {
+  "id": "p11_t10",
+  "text": "an honest report. Note that doing so effectively means that ℓobservers (with less than ℓ/2 dishonest colluders) together simulate a single honest observer. In the worse case, there is no advantage in reducing variance, and our results from Section 4.4.1 directly apply."
+ },
+ {
+  "id": "p12_t0",
+  "text": "and suppose that"
+ },
+ {
+  "id": "p12_t12",
+  "text": "Brief results. Compared to Section 5.1, the condition for a unique Nash equilibrium at ®0 becomes stricter for joint-proposals. An equivalent framing is that we may need a larger 𝐾to incentivize the honest behavior of not delaying. This highlights a tradeoff between cooperation and competition. We posit that choosing a larger 𝜅can lead to better performance (since more leaders cooperate to build blocks), but worse competition, i.e., needs a larger 𝐾to incentivize responsiveness—this may force a bound on the ratio 𝜅/𝐾. We give brief intuition in Appendix A.3 and leave a full game-theoretic analysis to future work. We also provide a discussion in Section 5.3."
+ },
+ {
+  "id": "p13_t102",
+  "text": "□ A.1.2 Undetectable setting with no MEV."
+ },
+ {
+  "id": "p14_t1",
+  "text": "Theorem A.1. Consider an undetectable setting Γ that only contains worlds with M = 0 (i.e., no unknown exogenous utility / MEV)."
+ },
+ {
+  "id": "p14_t28",
+  "text": "Proof. Concretely, define R as:"
+ },
+ {
+  "id": "p14_t57",
+  "text": "In E, both 𝜀and Δ + 𝜀lie in [−4𝜎, 4𝜎] where 𝑃(𝑑) is linear with slope 𝛼. Therefore, in this region, 𝑃(Δ + 𝜀) −𝑃(𝜀) = 𝛼Δ Further, even on the complement region denoted by E◦, 𝑃is non-decreasing. We now use Chebyshev’s inequality to get,"
+ },
+ {
+  "id": "p15_t30",
+  "text": "A.3 General Multi-Leader Model (Section 5)"
+ },
+ {
+  "id": "p15_t42",
+  "text": "and 𝑄(0) = 1/𝐾. Next, our goal is to bound 𝑃(Δ) and 𝑄(Δ) using the hazard rate."
+ },
+ {
+  "id": "p15_t54",
+  "text": "Observe that each 𝐹(𝜓𝑗) is a probability integral transform and therefore uniform on [0, 1]. Further, since 𝐹is non-increasing, we have 𝐹(𝑍) = 𝐹(min𝑗≠1𝜓𝑗) = max𝑗≠1 𝐹(𝜓𝑗) (i.e., the maximum of𝐾−1 i.i.d uniform random variables). In other words, we have E[𝐹(𝑍)] = (𝐾−1)/𝐾allowing us to bound"
+ },
+ {
+  "id": "p16_t0",
+  "text": "We now show the incentives that will make everyone play honestly with no delay, i.e., ®a = ®0. We first establish this as a Nash equilibrium under suitable conditions on 𝑃(Δ) and then prove its uniqueness under suitable conditions on 𝑄(Δ). Then, we put the"
+ },
+ {
+  "id": "p16_t32",
+  "text": "holds for all Δ1 > 0. Note that 𝑃(Δ1) also depends on 𝐾. To show this is true, we combine Eqs. (2) and (4) directly to get:"
+ }
+]

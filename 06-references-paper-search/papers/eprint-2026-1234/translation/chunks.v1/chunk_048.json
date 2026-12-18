@@ -1,0 +1,110 @@
+{
+  "chunk_id": 48,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p15_t54",
+      "type": "paragraph",
+      "text": "that R is 0-responsive. □ winning (i.e., earliest arriving) leader, and 0 to everyone else.",
+      "zh": "（即）R 是 0-响应式的。□ 获胜（即最早到达）的领导者，给其他所有人 0。"
+    },
+    {
+      "id": "p16_t0",
+      "type": "paragraph",
+      "text": "We now show the incentives that will make everyone play hon- holds for all Δ1 > 0. Note that 𝑃(Δ1) also depends on 𝐾. To show estly with no delay, i.e., ®a = ®0. We first establish this as a Nash this is true, we combine Eqs. (2) and (4) directly to get: equilibrium under suitable conditions on 𝑃(Δ) and then prove its eM(Δ1) · 𝐾< 𝑒−(𝐾−1)𝑐ΨΔ1 uniqueness under suitable conditions on 𝑄(Δ). Then, we put the 𝑃(Δ1) · · 𝑒𝑐Ψ (𝐾−1)Δ1 · 𝐾= 1",
+      "zh": "我们现在展示使所有人都以无延迟诚实行事（即 ⃗a = ⃗0）的激励。我们首先在对 𝑃(Δ) 的适当条件下将其建立为一个纳什均衡，然后在对 𝑄(Δ) 的适当条件下证明其唯一性。然后把两个条件合起来建立我们的结果。注意 𝑃(Δ1) 也依赖于 𝐾。为证明这对所有 Δ1 > 0 成立，我们直接把式 (2) 与式 (4) 结合，得到：eM(Δ1)/𝑃(Δ1) · (1/𝐾) < 𝑒^{−(𝐾−1)𝑐ΨΔ1} · 𝑒^{𝑐Ψ(𝐾−1)Δ1} · (1/𝐾) = 1（公式碎片，保留原文）"
+    },
+    {
+      "id": "p16_t1",
+      "type": "paragraph",
+      "text": "eM(0) 𝐾",
+      "zh": "eM(0)/𝐾（公式碎片，保留原文）"
+    },
+    {
+      "id": "p16_t2",
+      "type": "paragraph",
+      "text": "two conditions together to establish our results.",
+      "zh": "（承上）把两个条件合起来建立结果。"
+    },
+    {
+      "id": "p16_t3",
+      "type": "paragraph",
+      "text": "for all Δ1 which is exactly the sufficient condition for ®0 to be a Nash",
+      "zh": "对所有 Δ1 成立，这正是 ⃗0 成为纳什均衡的充分条件。"
+    },
+    {
+      "id": "p16_t4",
+      "type": "list",
+      "items": [
+        "Rewriting given MEV condition equilibrium."
+      ],
+      "zh_items": [
+        "（重写所给的 MEV 条件）均衡。"
+      ]
+    },
+    {
+      "id": "p16_t5",
+      "type": "paragraph",
+      "text": "Here, we show that the given MEV condition satisfies two equa- (4) Uniqueness tions for all Δ > 0:",
+      "zh": "这里，我们证明所给的 MEV 条件对所有 Δ > 0 满足如下两个等式：(4) 唯一性"
+    },
+    {
+      "id": "p16_t6",
+      "type": "paragraph",
+      "text": "Our next goal is to show that this honest strategy ®0 is a unique",
+      "zh": "我们的下一个目标是证明这个诚实策略 ⃗0 是唯一的"
+    },
+    {
+      "id": "p16_t7",
+      "type": "paragraph",
+      "text": "eM(Δ) ≤𝑒(𝐾−1)𝑐ΨΔ",
+      "zh": "eM(Δ) ≤ 𝑒^{(𝐾−1)𝑐ΨΔ}（公式保留原文）"
+    },
+    {
+      "id": "p16_t8",
+      "type": "list",
+      "items": [
+        "pure Nash equilibrium. For this, consider any symmetric profile"
+      ],
+      "zh_items": [
+        "纯纳什均衡。为此，考虑任何对称策略组合"
+      ]
+    },
+    {
+      "id": "p16_t9",
+      "type": "paragraph",
+      "text": "eM(0) ®a = ®Δ∗= (Δ∗, · · · , Δ∗) with Δ∗≠0. By symmetry, each player wins",
+      "zh": "eM(0) ⃗a = ⃗Δ* = (Δ*, · · · , Δ*)，其中 Δ* ≠ 0。由对称性，每个玩家以"
+    },
+    {
+      "id": "p16_t10",
+      "type": "paragraph",
+      "text": "which we use for existence of the Nash equilibrium and with probability 1/𝐾, so the equilibrium utility is eM(Δ∗)/𝐾. While",
+      "zh": "概率 1/𝐾 获胜，所以均衡效用为 eM(Δ*)/𝐾。虽然"
+    },
+    {
+      "id": "p16_t11",
+      "type": "paragraph",
+      "text": "this will be larger than eM(0)/𝐾(i.e., the utility in ®0), we show that",
+      "zh": "这将大于 eM(0)/𝐾（即 ⃗0 中的效用），我们证明"
+    },
+    {
+      "id": "p16_t12",
+      "type": "paragraph",
+      "text": "eM(Δ) ≤𝐾−(𝐾−1)𝑒−𝑐ΨΔ",
+      "zh": "eM(Δ) ≤ 𝐾 − (𝐾−1)𝑒^{−𝑐ΨΔ}（公式保留原文）"
+    },
+    {
+      "id": "p16_t13",
+      "type": "list",
+      "items": [
+        "players will want to deviate from ®Δ∗, making it not an equilibrium."
+      ],
+      "zh_items": [
+        "玩家将想从 ⃗Δ* 偏离，使其不构成均衡。"
+      ]
+    }
+  ]
+}

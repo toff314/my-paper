@@ -1,0 +1,54 @@
+[
+ {
+  "id": "p4_t14",
+  "text": "1To prevent the degenerate case where the leader has no additional utility for proposing late, and therefore can only be weakly incentivized to propose early, we will only consider tuples (𝑡0,𝑚0) ≠(𝑡1,𝑚1)."
+ },
+ {
+  "id": "p4_t15",
+  "text": "our model, we will define a setting Γ as a set of possible “worlds”(e.g., set of tuples (T, M)) that will be known to all parties. Nature"
+ },
+ {
+  "id": "p5_t0",
+  "text": "Finally, the exogenous utilities T = (𝑡0,𝑡1) and M = (𝑚0,𝑚1) are sampled from T and M respectively, and the leader receives utility"
+ },
+ {
+  "id": "p5_t29",
+  "text": "2For repeated games in practice, it is easier to hold a single stake to deter against"
+ },
+ {
+  "id": "p5_t30",
+  "text": "dishonest behavior than to reward honest behavior every round."
+ },
+ {
+  "id": "p5_t31",
+  "text": "Definition 3.3 (Budget). Let 𝑐≥0 be the minimum value such that R∗defined by R∗ a(𝑡) = Ra(𝑡) + 𝑐results in EUleader (a) ≥0 for"
+ },
+ {
+  "id": "p5_t55",
+  "text": "we show in Theorem 3.5 below that it is impossible to incentivize proposing early. Notably, this holds even given upper-bounds on all distributions. We use the notation M < 𝜖to denote that 𝑚0,𝑚1 < 𝜖for any (𝑚0,𝑚1) in its support. T < 𝜖is defined similarly."
+ },
+ {
+  "id": "p6_t35",
+  "text": "A powerful insight is that in multi-leader protocols, we can effectively make the leaders compete with each other for their reward. As an illustration, rewarding only the first received proposal incentivizes the leaders to not delay their proposal—otherwise, they risk losing to other leaders. In this section, we design responsive rewards for multi-leader settings, even in cases that are infeasible with a single leader. As an added benefit, we show significant other advantages of using multiple leaders—on simplicity of the mechanism, budget requirements, and robustness. Multiple leader preliminaries. Since early proposal can be incentivized in detectable settings even with a single leader, here we will focus on undetectable settings to demonstrate the advantage of using multiple leaders. First, we observe that there are several ways that consensus protocols may use multiple leaders. As one example, each leader may propose its own block with only one of them being selected."
+ },
+ {
+  "id": "p7_t0",
+  "text": "Leader competition. To provide a flavor of what kind of results"
+ },
+ {
+  "id": "p7_t27",
+  "text": "3The boundary eMΓ = 𝐾results in playing early being at least weakly dominant."
+ },
+ {
+  "id": "p7_t28",
+  "text": "Formally, consider a particular world with M in Γ. Consider®s = (s1, . . . , s𝐾) where all players play some pure strategy and 𝑖plays late. That is, s𝑗≠𝑖∈{s(early), s(late)} and s𝑖= s(late). We will show that it is strictly better for 𝑖to switch to s(early). Let ®s′ denote the strategy profile identical to ®s except that𝑖now plays s′ 𝑖= s(early)."
+ },
+ {
+  "id": "p7_t58",
+  "text": "world chosen by nature to be hidden from both the leader(s) and the mechanism. But what if the leader is more knowledgeable about the available MEV than the mechanism? In the extreme case, suppose that the leader knows not just the exact world, but also the realizations M(early) and M(late) before it make its decision. These are still hidden from the mechanism as before. Observe that in the single-leader case, even with full detection, the mechanism’s budget will need to depend on the maximum value of M(late)−M(early) over all realizations instead of the expectation eM(late) −eM(early). This is because the leader’s knowledge of the world forces a requirement on the mechanism to be point-wise(i.e., always) responsive. Note that this may result in a significantly larger budget requirement. In contrast, in the multi-leader setting, the same mechanism from Theorem 3.7 with 0 budget will suffice."
+ },
+ {
+  "id": "p8_t10",
+  "text": "Δ” as follows: Consider a parametric family of distributions {𝜒Δ} indexed by Δ ∈R≥0. Here, each 𝜒Δ is a probability distribution over R≥0, such that when the leader chooses delay Δ, the mechanism will observe some 𝑑∼𝜒Δ instead as a “detection” of Δ. Typically, this will be a “noised” representation of Δ due to e.g., inherent randomness in network latency or other external factors."
+ }
+]

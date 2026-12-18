@@ -1,0 +1,547 @@
+{
+  "query": "temporal document question answering outdated knowledge",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 23,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4389523756",
+      "title": "Mitigating Temporal Misalignment by Discarding Outdated Facts",
+      "authors": [
+        "Michael Zhang",
+        "Eunsol Choi"
+      ],
+      "abstract": "While large language models are able to retain vast amounts of world knowledge seen during pretraining, such knowledge is prone to going out of date and is nontrivial to update.Furthermore, these models are often used under temporal misalignment, tasked with answering questions about the present, despite having only been trained on data collected in the past.To mitigate the effects of temporal misalignment, we propose fact duration prediction: the task of predicting how long a given fact will remain true.In our experiments, we demonstrate that identifying which facts are prone to rapid change can help models avoid reciting outdated information and determine which predictions require seeking out up-to-date knowledge sources.We also show how modeling fact duration improves calibration for knowledgeintensive tasks, such as open-retrieval question answering, under temporal misalignment, by discarding volatile facts.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.879",
+      "pdfUrl": "https://aclanthology.org/2023.emnlp-main.879.pdf",
+      "citations": 6,
+      "score": 0.1558,
+      "titleHits": [
+        "temporal",
+        "outdated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214577888",
+      "title": "Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers",
+      "authors": [
+        "Md Shamim Ahmed",
+        "Lukas Galke Poech",
+        "Richard Röttger"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is often used to address outdated knowledge by providing external evidence. But retrieval helps only when that evidence is still valid. We identify a temporal alignment failure, stale-document poisoning, in which outdated evidence makes a model wrong despite answering correctly without retrieval. We construct a benchmark of 317 verified knowledge reversals across medicine, law, software, and platform policy, grounded in dated official sources. Across 12 models, recent medical reversals are harder than long-established ones. More importantly, outdated retrieval flips 30% of Llama and 37% of Qwen answers even without instructions to trust the document; explicit follow instructions raise these rates to 66% and 75%. Across four open models and four domains, poisoning ranges from 17-91%, while matched up-to-date evidence is followed in 97-100% of trials. To isolate temporal applicability, we keep the historical evidence unchanged across 50 reversals and vary only the evaluation date. A clear pattern emerges: dates alone produce only modest adaptation, but when models are explicitly told when the old evidence stops applying, the larger models switch to the appropriate answer almost perfectly. Causal interventions confirm that this validity information directly shapes the final decision. The same internal components also support broader comparison tasks, suggesting that temporal applicability can recruit a general reasoning mechanism used for other comparisons. Finally, a fixed recency-aware hybrid re-ranker reduces poisoning by 4.6-10.0 points when dates are accurate, with gains that depend on reliable temporal metadata. Reliable RAG therefore requires selective trust: models must determine not only what retrieved evidence says, but whether it still applies.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-25",
+      "url": "https://doi.org/10.48550/arxiv.2609.31342",
+      "pdfUrl": "https://arxiv.org/pdf/2609.31342",
+      "citations": 0,
+      "score": 0.1463,
+      "titleHits": [
+        "document",
+        "outdated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670082",
+      "title": "PAT-Questions: A Self-Updating Benchmark for Present-Anchored Temporal Question-Answering",
+      "authors": [
+        "Jannat Ara Meem",
+        "Muhammad Rashid",
+        "Yue Dong",
+        "Vagelis Hristidis"
+      ],
+      "abstract": "Existing work on Temporal Question Answering (TQA) has predominantly focused on questions anchored to specific timestamps or events (e.g.'Who was the US president in 1970?').Little work has studied questions whose temporal context is relative to the present time (e.g.'Who was the previous US president?').We refer to this problem as Present-Anchored Temporal QA (PATQA).PATQA poses unique challenges: (1) large language models (LLMs) may have outdated knowledge, (2) complex temporal relationships (e.g.'before', 'previous') are hard to reason, (3) multi-hop reasoning may be required, and (4) the gold answers of benchmarks must be continuously updated.To address these challenges, we introduce the PAT-Questions benchmark, which includes single and multi-hop temporal questions.The answers in PAT-Questions can be automatically refreshed by re-running SPARQL queries on a knowledge graph, if available.We evaluate several state-of-the-art LLMs and a SOTA temporal reasoning model (TEMPREASON-T5) on PAT-Questions through direct prompting and retrieval-augmented generation (RAG).The results highlight the limitations of existing solutions in PATQA and motivate the need for new methods to improve PATQA reasoning capabilities.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.777",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.777.pdf",
+      "citations": 1,
+      "score": 0.1431,
+      "titleHits": [
+        "temporal",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416466501",
+      "title": "A Question Answering Dataset for Temporal-Sensitive Retrieval-Augmented Generation",
+      "authors": [
+        "Ziyang Chen",
+        "Erxue Min",
+        "Xiang Hui Zhao",
+        "Yunxin Li",
+        "Xin Jia",
+        "Jinzhi Liao",
+        "Jichao Li",
+        "Shuaiqiang Wang",
+        "Baotian Hu",
+        "Dawei Yin"
+      ],
+      "abstract": "We introduce ChronoQA, a benchmark dataset for Chinese question answering focused on evaluating temporal reasoning in Retrieval-Augmented Generation (RAG) systems. Built from over 300,000 news articles published between 2019 and 2024, ChronoQA contains 5,176 questions covering absolute, aggregate, and relative temporal types, with both explicit and implicit time expressions. The dataset features both single- and multi-document scenarios, reflecting real-world requirements for temporal alignment and logical consistency. By providing structured evaluation across a wide range of temporal tasks, ChronoQA offers a dynamic, reliable, and scalable resource for benchmarking RAG systems in evolving knowledge environments.",
+      "venue": "Scientific Data",
+      "publishedAt": "2025-11-21",
+      "url": "https://doi.org/10.1038/s41597-025-06098-y",
+      "pdfUrl": "https://www.nature.com/articles/s41597-025-06098-y.pdf",
+      "citations": 6,
+      "score": 0.1392,
+      "titleHits": [
+        "temporal",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2506.07270",
+      "title": "Question Answering under Temporal Conflict: Evaluating and Organizing Evolving Knowledge with LLMs",
+      "authors": [
+        "Atahan Özer",
+        "Çağatay Yıldız"
+      ],
+      "abstract": "Large language models (LLMs) exhibit remarkable capabilities in question answering and reasoning thanks to their extensive parametric memory. However, their knowledge is inherently limited by the scope of their pre-training data, while real-world information evolves continuously. Updating this knowledge typically requires costly and brittle re-training, or in-context learning (ICL), which becomes impractical at scale given the volume and volatility of modern information. Motivated by these limitations, we investigate how LLMs perform when exposed to temporal text corpora, or documents that reflect evolving knowledge over time, such as sports biographies where facts like a player's \"current team\" change year by year. To this end, we introduce two new benchmarks: Temporal Wiki, which captures factual drift across historical Wikipedia snapshots, and Unified Clark, which aggregates timestamped news articles to simulate real-world information accumulation. Our analysis reveals that LLMs often struggle to reconcile conflicting or outdated facts and can be misled when multiple versions of a fact appear in context. To address these issues, we propose a lightweight, agentic framework that incrementally builds a structured, external memory from source documents without requiring re-training. This knowledge organization strategy enables models to retrieve and reason over temporally filtered, relevant information at inference time. Empirically, our method outperforms ICL and RAG baselines across both benchmarks, especially on questions requiring more complex reasoning or integration of conflicting facts.",
+      "venue": "cs.CL",
+      "publishedAt": "2025-06-08",
+      "url": "http://arxiv.org/abs/2506.07270v1",
+      "pdfUrl": "https://arxiv.org/pdf/2506.07270",
+      "citations": 0,
+      "score": 0.1228,
+      "titleHits": [
+        "temporal",
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211912847",
+      "title": "Application of Knowledge Graph-Based GraphRAG in Intelligent Question Answering Systems",
+      "authors": [
+        "Fanhao Zhou"
+      ],
+      "abstract": "Large language models (LLMs) are developing rapidly and have been widely applied in intelligent question answering, knowledge retrieval, education, healthcare, enterprise services, and other fields. However, LLMs still exhibit limitations in knowledge updating, understanding complex relationships, and tracing answer sources. This paper adopts a literature review approach to survey knowledge graph-enhanced GraphRAG. It analyzes the indexing, retrieval, and generation workflows, as well as key techniques including graph traversal, community summarization, hybrid retrieval, and graph-augmented generation, and discusses applications in medical question answering and enterprise knowledge base question answering. Existing studies indicate that GraphRAG can use entity relations and hierarchical summaries to mitigate the fragmented context, limited multi-hop reasoning, and insufficient global information coverage of conventional RAG. Nevertheless, challenges remain in dynamic graph maintenance, semantic alignment, cost, and governance for trustworthiness.",
+      "venue": "Applied and Computational Engineering",
+      "publishedAt": "2026-09-08",
+      "url": "https://doi.org/10.54254/2755-2721/2026.ast36546",
+      "pdfUrl": "https://ace.ewapub.com/article/view/36546.pdf",
+      "citations": 0,
+      "score": 0.1165,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888743",
+      "title": "COMPKE: Complex Question Answering under Knowledge Editing",
+      "authors": [
+        "Keyuan Cheng",
+        "Zijian Kan",
+        "Zhuoran Zhang",
+        "Muhammad Asif Ali",
+        "Lijie Hu",
+        "Di Wang"
+      ],
+      "abstract": "Knowledge Editing-Efficiently modifying the knowledge in large language models has gathered great attention.Current benchmarks primarily use multi-hop question answering to assess and analyze newly injected or updated knowledge.However, we argue that these benchmarks fail to effectively evaluate how well the updated models apply this knowledge in real-life scenarios, particularly when questions require complex reasoning, involving one-to-many relationships or multi-step logical intersections.To fill in this gap, we introduce a new benchmark, COMPKE: Complex Question Answering under Knowledge Editing, which includes 11,924 complex questions that reflect real-life situations.We conduct an extensive evaluation of four knowledge editing methods on COMPKE, revealing that their effectiveness varies notably across different models.For instance, MeLLo attains an accuracy of 39.47 on GPT-4O-MINI, but this drops sharply to 3.83 on QWEN2.5-3B.We further investigate the underlying causes of these disparities from both methodological and model-specific perspectives.The datasets are available at https://github.com/ kzjkzj666/CompKE.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.130",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.130.pdf",
+      "citations": 1,
+      "score": 0.1045,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402672058",
+      "title": "PokeMQA: Programmable knowledge editing for Multi-hop Question Answering",
+      "authors": [
+        "Hengrui Gu",
+        "Kaixiong Zhou",
+        "Xiaotian Han",
+        "Ninghao Liu",
+        "Ruobing Wang",
+        "Xin Eric Wang"
+      ],
+      "abstract": "Multi-hop question answering (MQA) is one of the challenging tasks to evaluate machine's comprehension and reasoning abilities, where large language models (LLMs) have widely achieved the human-comparable performance.Due to the dynamics of knowledge facts in real world, knowledge editing has been explored to update model with the up-to-date facts while avoiding expensive re-training or fine-tuning.Starting from the edited fact, the updated model needs to provide cascading changes in the chain of MQA.The previous art simply adopts a mix-up prompt to instruct LLMs conducting multiple reasoning tasks sequentially, including question decomposition, answer generation, and conflict checking via comparing with edited facts.However, the coupling of these functionally-diverse reasoning tasks inhibits LLMs' advantages in comprehending and answering questions while disturbing them with the unskilled task of conflict checking.We thus propose a framework, Programmable knowledge editing for Multihop Question Answering (PokeMQA), to decouple the jobs.Specifically, we prompt LLMs to decompose knowledge-augmented multihop question, while interacting with a detached trainable scope detector to modulate LLMs behavior depending on external conflict signal.The experiments on three LLM backbones and two benchmark datasets validate our superiority in knowledge editing of MQA, outperforming all competitors by a large margin in almost all settings and consistently producing reliable reasoning process.Our code is available at https://github.com/Hengrui-Gu/PokeMQA.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.438",
+      "pdfUrl": "https://aclanthology.org/2024.acl-long.438.pdf",
+      "citations": 10,
+      "score": 0.1025,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3168292164",
+      "title": "Question Answering Over Temporal Knowledge Graphs",
+      "authors": [
+        "Apoorv Saxena",
+        "Soumen Chakrabarti",
+        "Partha Pratim Talukdar"
+      ],
+      "abstract": "Apoorv Saxena, Soumen Chakrabarti, Partha Talukdar. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.",
+      "venue": "Computer science Knowledge graph",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.18653/v1/2021.acl-long.520",
+      "pdfUrl": "https://aclanthology.org/2021.acl-long.520.pdf",
+      "citations": 132,
+      "score": 0.099,
+      "titleHits": [
+        "temporal",
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417098779",
+      "title": "Prompting Large Language Models with Partial Knowledge for Answering Questions with Unseen Entities",
+      "authors": [
+        "Zhichao Yan",
+        "Ru Li",
+        "Jiapu Wang",
+        "Jiaoyan Chen",
+        "Hongye Tan",
+        "yanyan wang",
+        "Xiaoli Li",
+        "Ru Li",
+        "Jeff Z. Pan"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems are often constrained by the “relevance myopia”, primarily focusing on fully relevant external information to supply missing or outdated facts while overlooking the potential of partially relevant knowledge to activate the internal knowledge of Large Language Models (LLMs). We challenge this paradigm by proposing that partially relevant knowledge can “awaken” latent semantic information within LLMs. We provide a theoretical framework, grounded in information theory, that explains this awakening effect: partially relevant knowledge reduces the conditional entropy of the answer by increasing the mutual information between the context and the model's parametric knowledge. We thoroughly investigate the influence of different types of partially relevant knowledge by leveraging the gold reasoning path from Knowledge Graphs (KGs). Furthermore, we introduce a new problem called Unseen Entity Knowledge Graph Question Answering (UE-KGQA), where the entity mentioned in a question does not have corresponding entity in the KG. Specifically, UE-KGQA simulates the realistic RAG with incomplete KGs and evaluates the effectiveness of the partially relevant knowledge. Experiments conducted on three KGQA datasets reveal that prompting with partially relevant knowledge substantially outperforms traditional similarity-based RAG methods, often susceptible to noisy and irrelevant outcomes.",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2026-09-17",
+      "url": "https://doi.org/10.1145/3847674",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0964,
+      "titleHits": [
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7135535906",
+      "title": "Knowledge Graphs: Detection of Outdated News",
+      "authors": [
+        "Nicolas Ferranti",
+        "Astrid Krickl",
+        "Markus Nissl"
+      ],
+      "abstract": "Every day, millions of news stories, articles, and blogs are shared and read throughout the world. As an input, recent study results and everyday occurrences shape how news are released; consequently, it is critical to work with current information, as obsolete information might be incorrect and dangerous in some circumstances, for example, false information about who won the presidential election in the United States, can lead to dangerous public confrontations, as we could observe. In this research, we propose a workflow for the detection of outdated articles with Knowledge Graphs, and analyze the reactivity of updates in DBPedia and Wikidata as possible sources for outdated news.",
+      "venue": "WU Research",
+      "publishedAt": "2021-01-01",
+      "url": "https://research.wu.ac.at/de/publications/e77c74a0-cd2d-4d7d-99c4-fb5c548a3c32",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0856,
+      "titleHits": [
+        "outdated",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165639647",
+      "title": "Right Knowledge, Wrong Answer: Characterizing Parametric Temporal Conflict in Open-Weight Language Models",
+      "authors": [
+        "Elias Hossain",
+        "Sourav Saha",
+        "Tasfia Nuzhat Ornee",
+        "Sanjeda Sara Jennifer",
+        "U Biswas",
+        "Shubhashis Roy Dipta",
+        "Rajib Rana",
+        "Niloofar Yousefi"
+      ],
+      "abstract": "Language models may encode both outdated facts and their newer replacements. We introduce Parametric Temporal Conflict (PTC), where the newer fact is present and recoverable, but the default forward pass prefers the outdated one. We release a deterministically verified benchmark of 8,746 Wikidata position-holder transitions and evaluate four open-weight language models across three families. A date-prefix prompt recovers the newer fact in 61-81% of PTC cases. Activation patching flips predictions in 72-85% of cases and localizes the preference to model-specific upper-layer regions. Residual-stream steering outperforms norm-matched random directions, indicating direction-specific representations. These results show that PTC reflects a localized representational preference rather than missing knowledge. Recovery is measured on oracle-identified conflicts because automatic detection remains unreliable. We release the benchmark, code, and statistics.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-18",
+      "url": "https://doi.org/10.48550/arxiv.2606.20959",
+      "pdfUrl": "https://arxiv.org/pdf/2606.20959",
+      "citations": 0,
+      "score": 0.0764,
+      "titleHits": [
+        "temporal",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403582550",
+      "title": "Retrieval-enhanced Knowledge Editing in Language Models for Multi-Hop Question Answering",
+      "authors": [
+        "Yucheng Shi",
+        "Qiaoyu Tan",
+        "Xuansheng Wu",
+        "Shaochen Zhong",
+        "Kaixiong Zhou",
+        "Ninghao Liu"
+      ],
+      "abstract": "Large Language Models (LLMs) have shown proficiency in question-answering tasks but often struggle to integrate real-time knowledge, leading to potentially outdated or inaccurate responses. This problem becomes even more challenging when dealing with multi-hop questions, since they require LLMs to update and integrate multiple knowledge pieces relevant to the questions. To tackle the problem, we propose the Retrieval-Augmented model Editing (RAE) framework for multi-hop question answering. RAE first retrieves edited facts and then refines the language model through in-context learning. Specifically, our retrieval approach, based on mutual information maximization, leverages the reasoning abilities of LLMs to identify chain facts that traditional similarity-based searches might miss. In addition, our framework includes a pruning strategy to eliminate redundant information from the retrieved facts, which enhances the editing accuracy and mitigates the hallucination problem. Our framework is supported by theoretical justification for its fact retrieval efficacy. Finally, comprehensive evaluation across various LLMs validates RAE's ability in providing accurate answers with updated knowledge. Our code is available at: https://github.com/sycny/RAE.",
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "publishedAt": "2024-10-20",
+      "url": "https://doi.org/10.1145/3627673.3679722",
+      "pdfUrl": "",
+      "citations": 14,
+      "score": 0.067,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3177494466",
+      "title": "ForecastQA: A Question Answering Challenge for Event Forecasting with Temporal Text Data",
+      "authors": [
+        "Woojeong Jin",
+        "Rahul Khanna",
+        "Suji Kim",
+        "Dong‐Ho Lee",
+        "Fred Morstatter",
+        "Aram Galstyan",
+        "Xiang Ren"
+      ],
+      "abstract": "Woojeong Jin, Rahul Khanna, Suji Kim, Dong-Ho Lee, Fred Morstatter, Aram Galstyan, Xiang Ren. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.",
+      "venue": "Question answering Event (particle physics)",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.18653/v1/2021.acl-long.357",
+      "pdfUrl": "https://aclanthology.org/2021.acl-long.357.pdf",
+      "citations": 23,
+      "score": 0.0647,
+      "titleHits": [
+        "temporal",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160192042",
+      "title": "Dynamic Model Switching to Mitigate Outdated Knowledge in Large Language Models",
+      "authors": [
+        "Ramakrishna Pinninti",
+        "Sabyasachi Kamila",
+        "Ayan Mazumder",
+        "Mohammed Hasanuzzaman"
+      ],
+      "abstract": "Generating timely and accurate content is a significant challenge for Large Language Models (LLMs).Obsolete information reduces their reliability and user trust.To overcome the limitations of single models in adapting to evolving information, we propose a dynamic switching model.A multitask trained switch model objective, adaptively picks between a large model that does not have recent information and a smaller model fine-tuned on recent information using contextual and temporal indicators.This method incorporates semantic update detection and temporal switching, which predicts text obsolescence through aggregation of reward signals.For evaluation, we curated the Temporally-aware Dynamic Dataset (TaDD) on Wikipedia and Guardian articles, which are frequently updated.Our framework achieves a balanced precision-recall trade-off on five datasets without continuous retraining, which shows that the model is efficient and adaptable compared to static pretrained models.The code and dataset are publicly available in our GitHub repository.our GitHub repository.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.63317/2n9poorzn8s3",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.195.pdf",
+      "citations": 0,
+      "score": 0.0594,
+      "titleHits": [
+        "outdated",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416035709",
+      "title": "Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities",
+      "authors": [
+        "Chuangtao Ma",
+        "Yongrui Chen",
+        "Tianxing Wu",
+        "Arijit Khan",
+        "Haofen Wang"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable performance on questionanswering (QA) tasks because of their superior capabilities in natural language understanding and generation.However, LLM-based QA struggles with complex QA tasks due to poor reasoning capacity, outdated knowledge, and hallucinations.Several recent works synthesize LLMs and knowledge graphs (KGs) for QA to address the above challenges.In this survey, we propose a new structured taxonomy that categorizes the methodology of synthesizing LLMs and KGs for QA according to the categories of QA and the KG's role when integrating with LLMs.We systematically survey state-of-theart methods in synthesizing LLMs and KGs for QA and compare and analyze these approaches in terms of strength, limitations, and KG requirements.We then align the approaches with QA and discuss how these approaches address the main challenges of different complex QA.Finally, we summarize the advancements, evaluation metrics, and benchmark datasets and highlight open challenges and opportunities.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1249",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.1249.pdf",
+      "citations": 27,
+      "score": 0.0563,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4224247158",
+      "title": "Multi-hop Question Answering",
+      "authors": [
+        "Vaibhav Mavi",
+        "Anubhav Jangra",
+        "Adam Jatowt"
+      ],
+      "abstract": "The task of Question Answering (QA) has attracted significant research interest for long. Its relevance to language understanding and knowledge retrieval tasks, along with the simple setting makes the task of QA crucial for strong AI systems. Recent success on simple QA tasks has shifted the focus to more complex settings. Among these, Multi-Hop QA (MHQA) is one of the most researched tasks over the recent years. In broad terms, MHQA is the task of answering natural language questions that involve extracting and combining multiple pieces of information and doing multiple steps of reasoning. An example of a multi-hop question would be \"The Argentine PGA Championship record holder has won how many tournaments worldwide?\". Answering the question would need two pieces of information: \"Who is the record holder for Argentine PGA Championship tournaments?\" and \"How many tournaments did [Answer of Sub Q1] win?\". The ability to answer multi-hop questions and perform multi step reasoning can significantly improve the utility of NLP systems. Consequently, the field has seen a surge with high quality datasets, models and evaluation strategies. The notion of 'multiple hops' is somewhat abstract which results in a large variety of tasks that require multi-hop reasoning. This leads to different datasets and models that differ significantly from each other and makes the field challenging to generalize and survey. We aim to provide a general and formal definition of the MHQA task, and organize and summarize existing MHQA frameworks. We also outline some best practices for building MHQA datasets. This book provides a systematic and thorough introduction as well as the structuring of the existing attempts to this highly interesting, yet quite challenging task.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-04-19",
+      "url": "https://doi.org/10.48550/arxiv.2204.09140",
+      "pdfUrl": "https://arxiv.org/pdf/2204.09140",
+      "citations": 21,
+      "score": 0.0563,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128063870",
+      "title": "A Human-in-the-Loop, LLM-Centered Architecture for Knowledge-Graph Question Answering",
+      "authors": [
+        "Larissa Pusch",
+        "Alexandre Courtiol",
+        "Tim Conrad"
+      ],
+      "abstract": "Large Language Models (LLMs) excel at language understanding but remain limited in knowledge-intensive domains due to hallucinations, outdated information, and limited explainability. Text-based retrieval-augmented generation (RAG) helps ground model outputs in external sources but struggles with multi-hop reasoning. Knowledge Graphs (KGs), in contrast, support precise, explainable querying, yet require a knowledge of query languages. This work introduces an interactive framework in which LLMs generate and explain Cypher graph queries and users iteratively refine them through natural language. Applied to real-world KGs, the framework improves accessibility to complex datasets while preserving factual accuracy and semantic rigor and provides insight into how model performance varies across domains. Our core quantitative evaluation is a 90-query benchmark on a synthetic movie KG that measures query explanation quality and fault detection across multiple LLMs, complemented by two smaller real-life query-generation experiments on a Hyena KG and the MaRDI (Mathematical Research Data Initiative) KG.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-05",
+      "url": "https://doi.org/10.48550/arxiv.2602.05512",
+      "pdfUrl": "https://arxiv.org/pdf/2602.05512",
+      "citations": 0,
+      "score": 0.0557,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212061304",
+      "title": "SentryLine: Evidence-Grounded Question Answering over Evolving Documents in Oncology Care",
+      "authors": [
+        "Tampu Ravi Kumar",
+        "Gaurav Najpande",
+        "Muhammad Haris Khan",
+        "Kaneez Zahra Rubab Khakwani",
+        "Karan Kathuria",
+        "Shorya Azriel Moses",
+        "Yuvraj Kalia",
+        "Mohamad Bassam Sonbol",
+        "Irbaz Bin Riaz",
+        "Vivek Gupta"
+      ],
+      "abstract": "Oncology care operates at constant pressure of absorbing rapidly evolving evidence base in biomedicine. The American Society of Clinical Oncology (ASCO) addresses this through living guidelines, but the format introduces a new burden: any recommendation can change at any point, across multiple versioned documents. We present SENTRYLINE, a living guideline-aware clinical question answering system. SENTRYLINE retrieves guideline passages through a vectorless hierarchical RAG pipeline and returns a role-specific answer with inline citations, factual and temporal verification reports, and drift detection notes that surface when a guideline has been updated. We construct ASCOBENCH, a benchmark of 405 three-turn conversations across four question categories with gold answers from expert annotators(clinicians), and use test set to evaluate SENTRYLINE against five baselines under an LLM-as-judge framework. Experiments across three generation backbones show consistent improvements over four retrieval baselines and ASCO's guideline assistant, with particularly strong gains on Reasoning and Role-Specific questions where multi-hop synthesis and register adaptation are required",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-08",
+      "url": "https://doi.org/10.48550/arxiv.2609.08364",
+      "pdfUrl": "https://arxiv.org/pdf/2609.08364",
+      "citations": 0,
+      "score": 0.0549,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3102686554",
+      "title": "QA2Explanation: Generating and Evaluating Explanations for Question Answering Systems over Knowledge Graph",
+      "authors": [
+        "Saeedeh Shekarpour",
+        "Abhishek Nadgeri",
+        "Kuldeep Singh"
+      ],
+      "abstract": "In the era of Big Knowledge Graphs, Question Answering (QA) systems have reached a milestone in their performance and feasibility.However, their applicability, particularly in specific domains such as the biomedical domain, has not gained wide acceptance due to their \"black box\" nature, which hinders transparency, fairness, and accountability of QA systems.Therefore, users are unable to understand how and why particular questions have been answered, whereas some others fail.To address this challenge, in this paper, we develop an automatic approach for generating explanations during various stages of a pipeline-based QA system.Our approach is a supervised and automatic approach which considers three classes (i.e., success, no answer, and wrong answer) for annotating the output of involved QA components.Upon our prediction, a template explanation is chosen and integrated into the output of the corresponding component.To measure the effectiveness of the approach, we conducted a user survey as to how non-expert users perceive our generated explanations.The results of our study show a significant increase in the four dimensions of the human factor from the Human-computer interaction community.",
+      "venue": "Computer science Milestone",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.18653/v1/2020.intexsempar-1.1",
+      "pdfUrl": "https://www.aclweb.org/anthology/2020.intexsempar-1.1.pdf",
+      "citations": 9,
+      "score": 0.0502,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7108323230",
+      "title": "Question Answering Techniques for Portuguese Legal Documents: A Systematic Literature Review",
+      "authors": [
+        "Maurício Rodrigues Lima",
+        "Vinícius Teles",
+        "Sávio Teles",
+        "Elisângela Silva Dias"
+      ],
+      "abstract": "The exponential growth of Portuguese-language legal documents has renewed interest in Question Answering (QA) systems capable of returning concise, legally sound answers to natural-language queries. This study presents a systematic literature review, conducted according to PRISMA 2020 guidelines, that synthesises current evidence on QA techniques applied to Lusophone legal texts. Searches, without temporal restrictions, were executed in nine databases (ACM, El Compendex, ISI Web of Science, Periódico Capes, Scielo, Science@Direct, Scopus, Sol SBC and Springer Link) using a string that combine jurisprudential, linguistic and methodological terms. After duplicate removal, independent screening and quality appraisal, ten primary studies met the inclusion criteria (peer-reviewed publications developing or evaluating QA pipelines over Brazilian or Portuguese legislation). Publication activity is recent: more than 70% of the papers appeared between 2023 and 2025 and focus on Brazilian statutes and court decisions. Most pipelines adopt hybrid retrieval—BM25 or symbolic regex filters coupled with BERT-family dense encoders fine-tuned on legal corpora, while Retrieval-Augmented Generation with GPT-class models emerges in the latest research. Reported exact-match scores range from 0.60 to 0.83 and F1 from 0.75 to 0.87; however, only a quarter of the studies release code or data, hindering reproducibility. Common gaps include limited handling of the temporal validity of norms, scarce evaluation by legal specialists, and the absence of benchmark datasets for Portuguese. Overall, QA research for Lusophone law is accelerating yet remains fragmented; future work should prioritize shared resources, temporally aware models, and metrics that capture legal soundness beyond lexical overlap.",
+      "venue": "Systematic review Computer science",
+      "publishedAt": "2025-09-29",
+      "url": "https://doi.org/10.5753/eniac.2025.14205",
+      "pdfUrl": "https://sol.sbc.org.br/index.php/eniac/article/download/38768/38541",
+      "citations": 0,
+      "score": 0.0494,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409970808",
+      "title": "Knowledge Graph Question-Answering Method Based on Neural Networks",
+      "authors": [
+        "Basilia Muakuku Obono",
+        "Wei Liu"
+      ],
+      "abstract": "Knowledge Graph (KG) and neural network (NN) based Question-answering (QA) systems have evolved into the realm of intelligent information retrieval as they have been able to reach a high level of precision in terms of capturing user-to-query understanding.However, more traditional systems still face various stumbling blocks, including those with limited data sources, incomplete feature extraction, and low accuracy.This research represents a question-answer system to implement deep learning technology linked with knowledge graphs applied to KGs and neural networks to tackle these inefficiencies.The knowledge base is subjected to the model and it is then used to predict the necessary entities for the user to select the answer from the options displayed.From the experiments, it is clear that the implementation is more reliable and effective than previous processes.The paper introduces a prototype application that can graphically display Q&A results, and this includes a dual-data-source model for upgrading question understanding and increasing accuracy.",
+      "venue": "OALib",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.4236/oalib.1113270",
+      "pdfUrl": "https://doi.org/10.4236/oalib.1113270",
+      "citations": 1,
+      "score": 0.043,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4384131331",
+      "title": "Internet Wizard for Enhancing Open-Domain Question-Answering Chatbot Knowledge Base in Education",
+      "authors": [
+        "Kovan Mzwri",
+        "Márta Turcsányi-Szabó"
+      ],
+      "abstract": "Chatbots have gained widespread popularity for their task automation capabilities and consistent availability in various domains, including education. However, their ability to adapt to the continuously evolving and dynamic nature of knowledge is limited. This research investigates the implementation of an internet wizard to enhance the knowledge base of an open-domain question-answering chatbot. The proposed approach leverages search engines, particularly Google, and its features, including feature snippets, knowledge graph, and organic search, in conjunction with data science and natural language models. This mechanism empowers the chatbot to dynamically access the extensive and up-to-date knowledge available on the web, enabling the provision of real-time and pertinent answers to user queries sourced from web documents. A pilot study in a higher education context evaluated the chatbot's mechanism and features, confirming its proficiency in generating responses across a broad range of educational and non-educational topics. Positive feedback and high user satisfaction validate these findings. Notably, the chatbot's dynamic feature of retrieving related or follow-up questions from search engines significantly enhances student engagement and facilitates exploration of supplementary information beyond the curriculum.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2023-07-12",
+      "url": "https://doi.org/10.3390/app13148114",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/13/14/8114/pdf?version=1689156978",
+      "citations": 11,
+      "score": 0.0338,
+      "titleHits": [
+        "question",
+        "answering",
+        "knowledge"
+      ]
+    }
+  ]
+}

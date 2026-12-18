@@ -1,0 +1,3226 @@
+URL: https://support.huaweicloud.com/usermanual-obs/obs_03_0088.html
+
+服务端加密概述_服务端加密_数据安全_用户指南_对象存储服务 OBS-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+果办OfficeAce
+openPangu
+华为云码道 CodeArts 代码智能体
+智果 AgentArts 智能体平台
+MaaS模型即服务
+魔坊 ModelArts 模型训推平台
+对象存储服务 OBS
+对象存储服务 OBS
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 数据智能平台 DataArts Platform 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 数据智能平台 DataArts Platform 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+本产品内“ ”的所有结果
+最新动态
+服务公告
+最新公告
+华为云新创建OBS桶默认禁止设置公开桶策略与公开ACL功能通知
+华为云OBS桶合规风险及治理建议
+产品介绍
+图解对象存储服务
+什么是对象存储服务
+产品优势
+应用场景
+产品功能
+安全
+身份认证与访问控制
+基于IAM进行权限管理
+OBS服务的访问控制
+数据保护技术
+审计与日志
+服务韧性
+监控安全风险
+认证证书
+约束与限制
+与其他服务的关系
+基本概念
+对象
+桶
+并行文件系统
+专属对象存储
+访问密钥（AK/SK）
+终端节点（Endpoint）和访问域名
+区域和可用区
+计费说明
+计费概述
+计费项
+存储费用
+请求费用
+流量费用
+数据恢复费用
+数据处理费用
+计费模式
+计费模式概述
+按需计费
+资源包/套餐包
+资源包概述
+资源包购买
+资源包叠加购买
+资源包有效期及重置
+资源包升配
+资源包续费
+资源包退订
+查看资源包详情
+Flexus OBS资源包
+计费样例
+特殊场景计费
+变更计费模式
+费用账单
+欠费说明
+停止计费
+计费FAQ
+快速入门
+通过控制台快速使用OBS
+通过OBS Browser+图形化工具快速使用OBS
+通过obsutil命令行工具快速使用OBS
+通过OBS SDK快速使用OBS
+入门实践
+用户指南
+OBS访问规则
+存储类别
+存储类别概述
+设置桶和对象的存储类别
+转换桶和对象的存储类别
+桶管理
+桶概述
+创建桶
+快速为新桶复制已有桶的配置
+列举桶
+查看桶信息
+管理桶配额
+桶用量统计
+桶标签
+删除桶
+对象管理
+对象概述
+上传对象
+上传概述
+简单上传（PUT上传）
+表单上传（POST上传）
+多段上传
+断点续传
+追加写对象
+授权第三方上传
+查看上传进度
+使用上传回调获取对象信息
+下载对象
+使用单链接限速限制下载流量
+在线预览对象
+管理对象
+列举对象
+复制对象
+配置、编辑、查看对象元数据
+分享对象
+匿名用户通过URL访问对象
+恢复归档或深度归档存储对象
+归档数据直读
+对象标签
+软链接
+删除对象
+删除OBS桶中的对象
+清理碎片
+管理文件夹
+管理文件夹概述
+创建和删除文件夹
+分享文件夹
+统计文件夹中的对象数量和大小
+权限控制
+通过IAM授予使用OBS的权限
+通过IAM角色或策略授予使用OBS的权限
+通过IAM身份策略授予使用OBS的权限（IAM新版）
+配置桶策略
+使用模板创建桶策略
+自定义创建桶策略（可视化视图）
+自定义创建桶策略（JSON视图）
+复制桶策略
+查看桶策略解析结果
+配置对象策略
+配置桶ACL
+配置对象ACL
+数据安全
+服务端加密
+服务端加密概述
+SSE-KMS加密（KMS托管密钥）
+使用OBS桶密钥降低SSE-KMS成本
+SSE-OBS加密（OBS托管密钥）
+SSE-C加密（用户提供密钥）
+服务端加密相关接口概览
+使用多版本控制实现数据恢复和对象版本管理
+多版本控制简介
+开启、暂停、查看多版本控制
+找回任意版本对象
+清理无历史版本的删除标记以提高性能
+配置对象锁定（WORM）防止对象被更改或删除
+WORM简介
+配置桶级WORM
+配置对象级WORM
+配置CORS实现跨域访问OBS
+配置防盗链防止非法流量盗用
+配置双端固定实现VPC粒度的访问控制
+阻止桶公共访问
+使用Https双向证书认证建立安全传输通道
+限制TLS版本以保护通信安全
+域名管理
+桶的域名管理概述
+通过自定义域名访问桶
+通过CDN加速域名访问桶
+为桶的CDN加速域名配置自动刷新策略
+证书托管
+使用IPv6访问OBS
+数据管理
+生命周期管理
+生命周期概述
+使用生命周期删除和转换对象存储类别的规则
+配置生命周期规则
+生命周期配置示例
+生命周期元素说明
+桶清单
+事件通知
+使用EG发送OBS事件通知
+使用DIS发送OBS事件通知
+使用镜像回源获取源站数据
+静态网站托管
+重定向请求
+数据复制
+数据复制概述
+使用OBS实现同账号跨区域桶之间数据复制
+使用OBS实现跨账号跨区域桶之间数据复制
+使用OMS实现同账号同区域桶之间数据复制
+使用OMS实现跨账号同区域桶之间数据复制
+数据处理
+图片处理
+图片处理概述
+图片处理约束限制
+图片处理基本概念
+开始图片处理（控制台）
+开始图片处理（API接口）
+获取图片信息
+获取图片平均色值
+设置图片效果
+设置缩略
+旋转图片
+剪切图片
+设置水印
+格式转换与渐进显示
+质量变换
+设置图片瘦身
+处理图片持久化
+去除图片元信息
+忽略错误
+Data+
+配置Data+
+自定义函数开发规范
+预置模板参数说明
+Data+最佳实践
+视频转码
+在线解压
+监控与日志
+使用CES监控OBS桶
+监控对象存储服务
+对象存储服务监控指标说明
+对象存储服务支持事件监控的事件说明
+创建告警规则
+查看监控指标
+使用CTS审计OBS操作事件
+OBS支持审计的关键操作
+查询OBS审计事件
+使用日志管理记录OBS访问请求
+日志管理概述
+日志存储简介
+配置桶的日志存储
+配置桶的日志分析
+桶日志分析使用示例
+使用QoS流控管理保障核心业务平稳运行
+QoS流控管理概述
+查看账号级QoS
+桶级QoS管理
+QoS流控使用示例
+并行文件系统
+并行文件系统概述
+并行文件系统支持的特性
+并行文件系统约束限制
+创建并行文件系统
+本地可用区OBS和本地可用区PFS
+OBS ON 智能边缘小站
+OBS ON 智能边缘小站简介
+基础配置
+创建桶
+配置生命周期规则
+配置跨域资源共享
+配置防盗链
+配置桶标签
+配置桶的日志记录
+权限控制
+配置桶ACLs
+配置桶策略
+使用模板创建桶策略
+自定义创建桶策略（可视化视图）
+自定义创建桶策略（JSON视图）
+权限配置指南
+OBS不同权限控制方式的区别
+一张图看懂OBS权限控制
+权限控制方式介绍
+IAM权限
+IAM权限配置概述
+基于角色与策略的授权
+基于身份策略的授权（IAM新版）
+桶策略
+桶策略概述
+桶策略参数说明
+示例：使用桶策略限制访问IP
+ACL
+请求方式介绍
+通过永久访问密钥访问OBS
+通过临时访问密钥访问OBS
+通过临时URL访问OBS
+通过IAM委托换取临时访问密钥访问OBS
+典型场景配置案例
+权限典型场景一览
+对当前账号下单个IAM用户授权
+对单个IAM用户授予创建桶和列举桶的权限
+对单个IAM用户授予桶的读写权限
+对单个IAM用户授予桶的指定操作权限
+对单个IAM用户授予指定对象的读权限
+对单个IAM用户授予指定对象的指定操作权限
+对当前账号下多个IAM用户或用户群组授权
+对IAM用户组授予OBS所有资源的所有操作权限
+对IAM用户组授予OBS所有资源的基本操作权限
+对IAM用户组授予OBS所有资源的指定操作权限
+对IAM用户组授予OBS指定资源的指定操作权限
+对IAM用户组授予OBS指定文件夹的指定操作权限
+对其他账号授权
+对其他账号授予桶的读写权限
+对其他账号授予桶的指定操作权限
+对其他账号下的IAM用户授予桶和桶内资源的访问权限
+对其他账号授予指定对象的读权限
+对其他账号授予指定对象的指定操作权限
+对象owner给桶owner授予对象的完全控制权限（对象owner和桶owner不属于同一个账号）
+对所有账号授权
+对所有账号授予桶的公共读权限
+对所有账号授予指定目录的读权限
+对所有账号授予指定对象的读权限
+向所有账号临时分享对象
+临时授权访问OBS
+让IAM用户只能看到被授权的桶
+限制指定的IP地址访问桶
+企业数据权限控制最佳实践
+部门公共数据权限管理
+部门/项目之间数据共享
+给业务部门授予独立的资源权限
+业务部门之间桶资源隔离
+常见问题
+工具指南
+OBS工具汇总
+OBS Browser+
+OBS Browser+简介
+OBS Browser+功能概述
+下载OBS Browser+
+安装OBS Browser+
+登录OBS Browser+
+桶的基本操作
+创建桶
+搜索桶
+查看桶的基本信息
+碎片管理
+删除桶
+桶的高级配置
+桶ACL权限
+桶ACL权限简介
+配置桶ACL权限
+配置生命周期管理策略
+桶策略
+桶策略简介
+配置桶策略
+挂载外部桶
+挂载外部桶简介
+配置挂载外部桶
+版本管理
+加密配置
+对象操作
+新建文件夹
+浏览文件或者文件夹
+文件元数据管理
+上传文件或文件夹
+搜索文件或文件夹
+下载文件或文件夹
+复制文件或文件夹
+移动文件或文件夹
+删除文件或文件夹
+分享文件或文件夹
+恢复文件或文件夹
+预览文件
+任务管理
+管理运行队列
+管理已暂停队列
+管理已完成队列
+管理恢复中队列
+管理失败队列
+最佳实践
+拖拽上传
+目录分享
+后台运行
+定时上传
+上传/下载性能优化
+代理配置
+常见问题
+在哪里可以获取AK和SK？
+如何获取子用户IAM的用户ID？
+是否可以同时装两个不同站点的OBS Browser+工具？
+OBS Browser+与OBS Browser的不同之处？
+OBS Browser+支持迁移OBS Browser保存的账号信息和任务信息吗？
+为什么我运行了百万级别的任务后，感觉任务执行较慢？
+为什么OBS Browser+上显示的桶中对象数量和桶内存储用量与实际的不一致？
+为什么通过OBS Browser+设置桶ACL后，旧配置中的deliver属性会被覆盖为false？
+使用账号登录时，界面提示“没有权限登录”
+使用账号登录时，界面提示“获取用户的Token失败”
+使用账号登录时，界面提示“账号或者密码错误”
+定时上传是否采用增量
+如何永久分享文件或文件夹
+如何访问指定桶或指定目录
+目录分享是否支持分享后取消分享
+是否支持统计文件夹内的文件数目及大小
+如何解决DNS解析失败
+是否支持列举特殊字符对象
+恢复对象任务状态一直是恢复中
+新创建的桶执行上传任务时，报错临时重定向
+卸载OBS Browser+
+obsutil
+obsutil简介
+下载和安装obsutil
+快速入门
+准备环境
+初始化配置
+快速使用
+桶相关命令
+创建桶
+列举桶
+查询桶属性
+设置桶属性
+删除桶
+设置桶策略
+获取桶策略
+删除桶策略
+设置桶的生命周期配置
+获取桶的生命周期配置
+删除桶的生命周期配置
+设置镜像回源规则
+获取镜像回源规则
+删除镜像回源规则
+设置桶的自定义域名
+获取桶的自定义域名
+删除桶的自定义域名
+设置桶标签
+获取桶标签
+删除桶标签
+设置桶的加密配置
+获取桶的加密配置
+删除桶的加密配置
+静态网站托管
+设置桶的网站配置
+获取桶的网站配置
+删除桶的网站配置
+跨域访问CORS
+设置桶的CORS配置
+获取桶的CORS配置
+删除桶的CORS配置
+对象相关命令
+创建文件夹
+上传对象
+查询对象属性
+设置对象属性
+列举对象
+复制对象
+移动对象
+下载对象
+生成对象的下载链接
+删除对象
+增量同步上传对象
+增量同步复制对象
+增量同步下载对象
+恢复归档存储深度归档存储对象
+恢复失败的上传任务
+恢复失败的复制任务
+恢复失败的下载任务
+列举分段上传任务
+删除分段上传任务
+创建目录分享的授权码
+授权码列举对象
+授权码下载对象
+设置对象标签
+获取对象标签
+删除对象标签
+辅助命令
+更新配置文件
+删除断点记录文件
+查看命令帮助
+查看版本号
+归档日志文件
+列举失败结果清单文件
+常见示例
+上传示例
+同步上传示例
+下载示例
+同步下载示例
+复制示例
+同步复制示例
+列举示例
+列举分段上传任务示例
+删除桶内全部分段上传任务
+问题定位
+问题定位简介
+日志文件
+结果清单
+返回码
+最佳实践
+利用obsutil帮助命令查找工具功能
+利用crontab配置定时任务
+将obsutil设为系统内置命令
+为obsutil配置自动获取访问密钥
+obsutil性能调优最佳实践
+利用obsutil进行断点续传
+利用obsutil上传软链接
+为obsutil配置HTTP代理
+使用obsutil实现目录分享
+使用obsutil实现客户端跨区域复制
+指定obsutil上传下载时进行限速
+在obsutil中配置自定义域名访问OBS
+使用自定义域名访问桶和对象
+常见问题
+是否支持同步删除文件
+列举接口是否支持保存结果到本地文件
+列举桶内对象返回的大小与控制台桶内对象大小不一致
+批量任务执行失败如何确认错误信息
+i/o timeout、EOF错误原因定位及解决
+批量任务进度条中出现问号的原因
+是否支持多个config文件在同一个目录下
+是否支持列举特殊字符对象
+Windows操作系统下，下载对象时发现本地和云上对象数量不一致
+是否支持修改对象名称（重命名）
+是否支持判断对象是否存在
+配置参数说明
+obsfs
+obsfs简介
+环境准备
+资源准备
+方式一：下载并安装obsfs
+方式二：通过编译生成obsfs
+初始化obsfs
+操作指南
+挂载并行文件系统-obsfs1.0
+挂载并行文件系统-obsfs2.0
+取消挂载并行文件系统
+挂载对象存储桶-obsfs1.0
+挂载对象存储桶-obsfs2.0
+取消挂载对象存储桶
+卸载obsfs
+常见问题
+异常处理
+挂载OBS失败
+取消挂载OBS失败
+相关操作
+libfuse2安装指导
+libfuse3安装指导
+最佳实践
+OBS最佳实践汇总
+数据直传OBS
+将WordPress远程附件存储到OBS
+Web端通过PostObject接口直传OBS
+Web端直传OBS并设置上传回调
+移动应用直传
+移动应用直传方案概述
+使用临时安全凭证直传OBS
+使用临时安全凭证直传OBS并设置上传回调
+使用预签名URL直传OBS
+使用预签名URL直传OBS（鸿蒙版）
+小程序直传OBS
+OBS数据迁移
+搬迁本地数据至OBS
+使用备份软件实现本地数据备份至OBS
+迁移第三方云厂商数据至OBS
+OBS之间数据迁移
+OBS数据访问
+在ECS上通过内网访问OBS
+在ECS上通过内网访问OBS方案概述
+在Windows ECS上使用OBS Browser+通过内网访问OBS
+在Linux ECS上使用obsutil通过内网访问OBS
+通过Nginx反向代理访问OBS
+通过CC云连接实例实现内网跨区域访问OBS
+使用云专线访问OBS
+使用云专线访问OBS概述
+通过专线域名访问OBS
+通过ELB代理访问OBS
+OBS域名管理
+通过CDN加速访问OBS
+使用自定义域名托管静态网站
+基于crc64或MD5的OBS数据完整性校验
+OBS数据安全
+OBS安全配置建议
+减少因误操作导致的数据丢失风险
+降低因恶意访问导致资金或资源包损失的风险
+降低因账号密码泄露带来的未授权访问风险
+强制桶加密
+OBS性能优化建议
+大数据场景下使用OBS实现存算分离
+大数据场景下使用OBS实现存算分离方案概述
+操作流程
+对接大数据平台
+支持的大数据平台简介
+华为云MRS对接OBS
+Cloudera CDH对接OBS
+Hortonworks HDP对接OBS
+对接大数据组件
+支持的大数据组件简介
+Hadoop对接OBS
+Hive对接OBS
+Spark对接OBS
+Presto对接OBS
+Flume对接OBS
+DataX对接OBS
+Druid对接OBS
+Flink对接OBS
+Logstash对接OBS
+Spark on iceberg最佳实践
+Trino on iceberg最佳实践
+Spark on Paimon最佳实践
+Flink on Paimon最佳实践
+Flink使用Hive connector对接OBS指导
+StarRocks访问Apache Hive+OBS存算分离指导
+迁移HDFS数据至OBS
+面向AI场景使用OBS+SFS Turbo的存储加速实践
+面向AI场景使用OBS+SFS Turbo的存储加速方案概述
+资源和成本规划
+操作流程
+实施步骤
+创建资源
+基本配置
+配置ModelArts和SFS Turbo间网络直通
+配置SFS Turbo和OBS联动
+配置SFS Turbo数据自动导出到OBS桶
+配置SFS Turbo数据淘汰策略
+训练
+上传数据至OBS并预热到SFS Turbo中
+创建训练任务
+例行维护
+常见问题
+结合EG事件通知自动处理OBS桶中的图片
+基于全站加速WSA的OBS传输加速最佳实践
+使用LTS解析桶日志
+在ECS上通过委托的临时安全凭证访问OBS
+API参考
+使用前必读
+概述
+基本概念
+API概览
+如何调用API
+构造请求
+认证鉴权
+OBS签名机制概述
+Header中携带签名
+URL中携带签名
+基于浏览器上传的表单中携带签名
+签名计算工具
+返回结果
+快速入门
+创建桶
+获取桶列表
+上传对象
+桶API
+桶基础操作
+获取桶列表-ListBuckets
+创建桶-CreateBucket
+列举桶内对象-ListObjects
+获取桶元数据-GetBucketMetadata
+获取桶区域位置-GetBucketLocation
+删除桶-DeleteBucket
+桶的默认存储类别
+设置桶默认存储类型-PutBucketStoragePolicy
+获取桶默认存储类型-GetBucketStoragePolicy
+归档直读
+设置桶归档存储对象直读策略-SetDirectcoldaccess
+获取桶归档存储对象直读策略-GetDirectcoldaccess
+删除桶归档存储对象直读策略-DeleteDirectcoldaccess
+桶配额
+设置桶配额-SetBucketQuota
+获取桶配额-GetBucketQuota
+桶存量信息
+获取桶存量信息-GetBucketStorageInfo
+桶标签
+设置桶标签-SetBucketTagging
+获取桶标签-GetBucketTagging
+删除桶标签-DeleteBucketTagging
+桶清单
+设置桶清单-SetBucketInventory
+获取桶清单-GetBucketInventory
+列举桶清单-ListBucketInventory
+删除桶清单-DeleteBucketInventory
+桶的流控管理QoS
+设置桶QoS配置-SetBucketQosInfo
+获取桶QoS配置-GetBucketQosInfo
+删除桶QoS配置-DeleteBucketQosInfo
+桶日志存储
+设置桶日志存储配置-SetBucketLogging
+获取桶日志存储配置-GetBucketLogging
+桶日志分析
+设置桶日志分析配置-SetBucketRealTimeLog
+获取桶日志分析配置-GetBucketRealTimeLog
+删除桶日志分析配置-DeleteBucketRealTimeLog
+桶策略
+设置桶策略-SetBucketPolicy
+获取桶策略-GetBucketPolicy
+删除桶策略-DeleteBucketPolicy
+桶ACL
+设置桶ACL-SetBucketAcl
+获取桶ACL-GetBucketAcl
+阻止桶公共访问（BPA）
+设置桶级阻止公共访问配置-SetBucketPublicAccessBlock
+获取桶级阻止公共访问配置-GetBucketPublicAccessBlock
+删除桶级阻止公共访问配置-DeleteBucketPublicAccessBlock
+获取桶公共状态-GetBucketPublicStatus
+获取桶策略公共状态-GetBucketPolicyPublicStatus
+服务端加密
+设置桶的加密配置-SetBucketEncryption
+获取桶的加密配置-GetBucketEncryption
+删除桶的加密配置-DeleteBucketEncryption
+服务端加密
+跨域访问CORS
+设置桶的CORS配置-SetBucketCors
+获取桶的CORS配置-GetBucketCors
+删除桶的CORS配置-DeleteBucketCors
+桶级对象锁定（WORM）
+配置桶级默认WORM策略-SetBucketObjectLock
+获取桶级默认WORM策略-GetBucketObjectLock
+自定义域名
+设置桶的自定义域名-SetBucketCustomdomain
+获取桶的自定义域名-GetBucketCustomdomain
+删除桶的自定义域名-DeleteBucketCustomdomain
+多版本控制
+设置桶的多版本状态-SetBucketVersioning
+获取桶的多版本状态-GetBucketVersioning
+生命周期
+设置桶的生命周期配置-SetBucketLifecycle
+获取桶的生命周期配置-GetBucketLifecycle
+删除桶的生命周期配置-DeleteBucketLifecycle
+DIS通知策略
+设置DIS通知策略-PutDisPolicy
+获取DIS通知策略-GetDisPolicy
+删除DIS通知策略-DeleteDisPolicy
+桶的跨区域复制
+设置桶的跨区域复制配置-SetBucketReplication
+获取桶的跨区域复制配置-GetBucketReplication
+删除桶的跨区域复制配置-DeleteBucketReplication
+镜像回源
+设置镜像回源规则-PutMirrorBackToSource
+获取镜像回源规则-GetMirrorBackToSource
+删除镜像回源规则-DeleteMirrorBackToSource
+在线解压
+设置在线解压策略-PutDecompressPolicy
+获取在线解压策略-GetDecompressPolicy
+删除在线解压策略-DeleteDecompressPolicy
+静态网站托管
+设置桶的网站配置-SetBucketWebsite
+获取桶的网站配置-GetBucketWebsite
+删除桶的网站配置-DeleteBucketWebsite
+OPTIONS桶-OptionsBucket
+对象API
+基础操作
+PUT上传-PutObject
+POST上传-PostObject
+复制对象-CopyObject
+下载对象-GetObject
+修改对象元数据-SetObjectMetadata
+获取对象元数据-HeadObject
+修改写对象-UploadModifyObject
+删除对象-DeleteObject
+批量删除对象-DeleteObjects
+恢复归档存储或深度归档存储对象-RestoreObject
+追加写对象-AppendObject
+截断对象-TruncateObject
+重命名对象-RenameObject
+多段操作
+列举桶中已初始化多段任务-ListMultipartUploads
+初始化上传段任务-InitiateMultipartUpload
+上传段-UploadPart
+拷贝段-CopyPart
+列举已上传未合并的段-ListParts
+合并段-CompleteMultipartUpload
+取消多段上传任务-AbortMultipartUpload
+对象ACL
+设置对象ACL-SetObjectAcl
+获取对象ACL-GetObjectAcl
+回调
+回调-Callback
+对象标签
+设置对象标签-PutObjectTagging
+获取对象标签-GetObjectTagging
+删除对象标签-DeleteObjectTagging
+软链接
+创建软链接-PutSymlink
+获取软链接-GetSymlink
+配置对象级WORM保护策略-SetObjectLock
+OPTIONS对象-OptionsObject
+Data+ API
+错误码
+错误码概述
+400
+MalformedXML
+InvalidArgument
+403
+AccessDenied
+AccessForbidden
+AllAccessDisabled
+DeregisterUserId
+InArrearOrInsufficientBalance
+InsufficientStorageSpace
+InvalidAccessKeyId
+InvalidObjectState
+NotSignedUp
+RequestTimeTooSkewed
+SignatureDoesNotMatch
+VirtualHostDomainRequired
+Unauthorized
+RequestPayerDenied
+UserRestricted
+404
+NoSuchLifecycleConfiguration
+NoSuchBucket
+NoSuchBucketAlias
+NoSuchBucketPolicy
+NoSuchCORSConfiguration
+NoSuchCustomDomain
+NoSuchKey
+NoSuchUpload
+NoSuchVersion
+NoSuchWebsiteConfiguration
+SymlinkTargetNotExist
+NoSuchRealTimeLogConfiguration
+跨区域复制相关错误码
+CRR.00120006
+CRR.00130023
+CRR.00130027
+CRR.00130029
+CRR.00130002
+CRR.00130003
+CRR.00130004
+CRR.00130005
+CRR.00130008
+CRR.00130009
+CRR.00130010
+CRR.00130014
+CRR.00130015
+CRR.00130024
+CRR.00130030
+CRR.00130031
+CRR.00130032
+CRR.00130033
+CRR.00130034
+CRR.00130036
+CRR.00130037
+CRR.00130038
+CRR.00130042
+CRR.00130043
+CRR.00130044
+CRR.00130045
+CRR.00120010
+CRR.00120011
+CRR.00120012
+CRR.00000006
+CRR.00120005
+CRR.00120008
+CRR.00000012
+CRR.00000025
+CRR.00000016
+CRR.00000017
+CRR.00130053
+权限和授权项
+权限和授权项说明
+策略授权参考
+身份策略授权参考（新版IAM）
+附录
+状态码
+获取访问密钥（AK/SK）
+获取账号、IAM用户、项目、用户组、区域、委托方账号ID、委托的名称和ID
+并发一致性说明
+SDK参考
+SDK概述
+Java
+使用前须知(Java SDK)
+Java SDK接口概览(Java SDK)
+使用前准备(Java SDK)
+下载与安装SDK(Java SDK)
+快速入门(Java SDK)
+初始化(Java SDK)
+初始化概述(Java SDK)
+创建并配置客户端(Java SDK)
+配置SDK日志(Java SDK)
+桶相关接口(Java SDK)
+桶的基本操作(Java SDK)
+创建桶(Java SDK)
+列举桶(Java SDK)
+删除桶(Java SDK)
+获取桶区域位置(Java SDK)
+获取桶元数据(Java SDK)
+判断桶是否存在(Java SDK)
+桶的默认存储类别(Java SDK)
+设置桶存储类别(Java SDK)
+获取桶存储类别(Java SDK)
+归档直读(Java SDK)
+设置桶归档存储对象直读策略(Java SDK)
+获取桶归档存储对象直读策略(Java SDK)
+删除桶归档存储对象直读策略(Java SDK)
+桶配额(Java SDK)
+设置桶配额(Java SDK)
+获取桶配额(Java SDK)
+桶存量信息(Java SDK)
+获取桶存量信息(Java SDK)
+桶标签管理(Java SDK)
+桶标签简介(Java SDK)
+设置桶标签(Java SDK)
+获取桶标签(Java SDK)
+删除桶标签(Java SDK)
+桶清单(Java SDK)
+设置桶清单规则(Java SDK)
+获取桶清单规则(Java SDK)
+列举桶清单规则(Java SDK)
+删除桶清单规则(Java SDK)
+设置访问日志(Java SDK)
+日志简介(Java SDK)
+设置桶日志规则(Java SDK)
+获取桶日志规则(Java SDK)
+桶ACL(Java SDK)
+设置桶ACL(Java SDK)
+获取桶ACL(Java SDK)
+桶策略(Java SDK)
+设置桶策略(Java SDK)
+获取桶策略(Java SDK)
+删除桶策略(Java SDK)
+阻止桶公共访问(Java SDK)
+设置桶的BPA配置(Java SDK)
+获取桶的BPA配置(Java SDK)
+删除桶的BPA配置(Java SDK)
+查询桶策略公开状态(Java SDK)
+查询桶公开状态(Java SDK)
+服务端加密(Java SDK)
+服务端加密(Java SDK)
+服务端加密简介(Java SDK)
+加密说明(Java SDK)
+加密示例(Java SDK)
+设置桶加密配置(Java SDK)
+获取桶加密配置(Java SDK)
+删除桶加密配置(Java SDK)
+客户端加密(Java SDK)
+客户端加密简介(Java SDK)
+客户端加密接口(Java SDK)
+自定义域名(Java SDK)
+设置桶的自定义域名(Java SDK)
+获取桶的自定义域名(Java SDK)
+删除桶的自定义域名(Java SDK)
+并行文件系统(Java SDK)
+创建并行文件系统(Java SDK)
+列举并行文件系统(Java SDK)
+事件通知(Java SDK)
+事件通知简介(Java SDK)
+设置事件通知(Java SDK)
+查看事件通知(Java SDK)
+关闭事件通知(Java SDK)
+跨域资源共享(Java SDK)
+跨域资源共享简介(Java SDK)
+设置跨域资源共享规则(Java SDK)
+获取跨域资源共享规则(Java SDK)
+删除跨域资源共享规则(Java SDK)
+静态网站托管(Java SDK)
+静态网站托管简介(Java SDK)
+网站文件托管(Java SDK)
+设置托管配置(Java SDK)
+获取托管配置(Java SDK)
+删除托管配置(Java SDK)
+生命周期管理(Java SDK)
+生命周期管理简介(Java SDK)
+设置生命周期规则(Java SDK)
+获取生命周期规则(Java SDK)
+删除生命周期规则(Java SDK)
+多版本控制(Java SDK)
+多版本控制简介(Java SDK)
+设置桶多版本状态(Java SDK)
+获取桶多版本状态(Java SDK)
+桶级对象锁定(Java SDK)
+设置桶级默认WORM策略(Java SDK)
+获取桶级默认WORM策略(Java SDK)
+在线解压策略(Java SDK)
+设置在线解压策略(Java SDK)
+获取在线解压策略(Java SDK)
+删除在线解压策略(Java SDK)
+DIS通知策略(Java SDK)
+设置DIS通知策略(Java SDK)
+获取DIS通知策略(Java SDK)
+删除DIS通知策略(Java SDK)
+OPTIONS桶(Java SDK)
+镜像回源(Java SDK)
+设置镜像回源规则(Java SDK)
+获取镜像回源规则(Java SDK)
+删除镜像回源规则(Java SDK)
+对象相关接口(Java SDK)
+对象基本操作(Java SDK)
+上传对象(Java SDK)
+对象上传简介(Java SDK)
+流式上传(Java SDK)
+文件上传(Java SDK)
+获取上传进度(Java SDK)
+追加上传(Java SDK)
+断点续传上传(Java SDK)
+异步断点续传上传(Java SDK)
+基于表单上传(Java SDK)
+分段上传(Java SDK)
+分段上传概述(Java SDK)
+初始化分段上传任务(Java SDK)
+上传段(Java SDK)
+合并段(Java SDK)
+分段上传场景化示例(Java SDK)
+取消分段上传任务(Java SDK)
+列举已上传的段(Java SDK)
+列举分段上传任务(Java SDK)
+上传回调(Java SDK)
+为普通上传接口设置上传回调(Java SDK)
+为断点续传接口设置上传回调(Java SDK)
+下载对象(Java SDK)
+对象下载简介(Java SDK)
+流式下载(Java SDK)
+范围下载(Java SDK)
+获取下载进度(Java SDK)
+限定条件下载(Java SDK)
+重写响应头(Java SDK)
+获取自定义元数据(Java SDK)
+恢复归档或深度归档存储对象(Java SDK)
+断点续传下载(Java SDK)
+下载对象接口实现图片处理(Java SDK)
+临时授权方式实现图片处理(Java SDK)
+删除对象(Java SDK)
+删除对象(Java SDK)
+批量删除对象(Java SDK)
+创建文件夹(Java SDK)
+重命名对象(Java SDK)
+截断对象(Java SDK)
+配置对象级WORM保护策略(Java SDK)
+修改写对象(Java SDK)
+判断对象是否存在(Java SDK)
+分段复制(Java SDK)
+复制对象(Java SDK)
+列举对象(Java SDK)
+列举并行文件系统内对象(Java SDK)
+生命周期(Java SDK)
+设置对象生命周期(Java SDK)
+设置对象过期时间(Java SDK)
+对象标签(Java SDK)
+设置对象标签(Java SDK)
+获取对象标签(Java SDK)
+删除对象标签(Java SDK)
+对象ACL(Java SDK)
+设置对象ACL(Java SDK)
+获取对象ACL(Java SDK)
+校验文件一致性(Java SDK)
+上传时使用crc64校验文件一致性(Java SDK)
+下载时使用crc64校验文件一致性(Java SDK)
+获取对象crc64(Java SDK)
+上传时使用md5校验文件一致性(Java SDK)
+对象元数据(Java SDK)
+设置对象元数据(Java SDK)
+上传对象时设置对象元数据(Java SDK)
+获取对象元数据(Java SDK)
+软链接(Java SDK)
+上传软链接对象(Java SDK)
+获取软链接对象(Java SDK)
+多版本控制
+获取多版本对象(Java SDK)
+复制多版本对象(Java SDK)
+恢复多版本归档存储对象(Java SDK)
+列举多版本对象(Java SDK)
+设置多版本对象ACL(Java SDK)
+获取多版本对象权限(Java SDK)
+删除多版本对象(Java SDK)
+批量删除多版本对象(Java SDK)
+临时授权访问(Java SDK)
+通过临时URL访问OBS(Java SDK)
+通过Header鉴权访问OBS(Java SDK)
+发送请求时添加自定义头域
+数据类型
+InventoryConfiguration
+问题定位(Java SDK)
+问题定位方法(Java SDK)
+依赖缺失和依赖冲突的解决(Java SDK)
+其他高频问题汇总(Java SDK)
+异常处理(Java SDK)
+HTTP状态码(Java SDK)
+SDK错误码(Java SDK)
+SDK公共响应头(Java SDK)
+日志分析(Java SDK)
+常见问题(Java SDK)
+本文档是否适用于union SDK？
+如何按前缀生成临时url？
+如何使对象可以被匿名用户访问？(Java SDK)
+SDK的重试机制是什么？(Java SDK)
+如何获取桶的静态网站访问地址？(Java SDK)
+如何获取对象URL？(Java SDK)
+公网环境下如何提高上传大文件速度？(Java SDK)
+如何进行分段上传？(Java SDK)
+如何进行分段下载？(Java SDK)
+如果桶内已存在同名对象，如何判定覆盖上传成功？(Java SDK)
+对于加密类型的对象如何使用URL进行下载？(Java SDK)
+如何生成SSE-C方式的加密密钥(Java SDK)
+如何获取SecurityToken？(Java SDK)
+SDK是否支持批量上传、下载或复制对象？(Java SDK)
+如何指定Content-SHA256?(Java SDK)
+为什么SDK源码中包含acs.amazonaws.com关键字？(Java SDK)
+如何理解Content-Type（MIME）？(Java SDK)
+如何获取账号ID和用户ID？
+如何实现上传对象时限速(Java SDK)
+如何实现下载对象时限速(Java SDK)
+如何设置Referer头域(Java SDK)
+Java SDK如何配置OkhttpEventListener日志，打印详细阶段日志(Java SDK)
+Python
+使用前须知(Python SDK)
+Python SDK接口概览
+使用前准备(Python SDK)
+下载与安装SDK(Python SDK)
+快速入门(Python SDK)
+初始化(Python SDK)
+OBS客户端初始化(Python SDK)
+桶客户端初始化(Python SDK)
+日志初始化(Python SDK)
+SDK公共结果对象(Python SDK)
+预定义常量
+事件类型
+桶相关接口(Python SDK)
+桶基础操作(Python SDK)
+创建桶(Python SDK)
+列举桶内对象(Python SDK)
+删除桶(Python SDK)
+获取桶元数据(Python SDK)
+获取桶区域位置(Python SDK)
+获取桶列表(Python SDK)
+判断桶是否存在(Python SDK)
+列举桶内多版本对象(Python SDK)
+桶存量信息(Python SDK)
+获取桶存量信息(Python SDK)
+桶配额(Python SDK)
+设置桶配额(Python SDK)
+获取桶配额(Python SDK)
+桶的存储类型(Python SDK)
+设置桶存储类型(Python SDK)
+获取桶存储类型(Python SDK)
+桶ACL(Python SDK)
+设置桶ACL(Python SDK)
+获取桶ACL(Python SDK)
+桶日志(Python SDK)
+设置桶日志管理配置(Python SDK)
+获取桶日志管理配置(Python SDK)
+桶策略(Python SDK)
+设置桶策略(Python SDK)
+获取桶策略(Python SDK)
+删除桶策略(Python SDK)
+生命周期(Python SDK)
+设置桶的生命周期配置(Python SDK)
+获取桶的生命周期配置(Python SDK)
+删除桶的生命周期配置(Python SDK)
+静态网站托管(Python SDK)
+静态网站托管(Python SDK)
+设置桶的Website配置(Python SDK)
+获取桶的Website配置(Python SDK)
+删除桶的Website配置(Python SDK)
+多版本控制(Python SDK)
+设置桶的多版本状态(Python SDK)
+获取桶的多版本状态(Python SDK)
+跨域访问CORS(Python SDK)
+设置桶的CORS配置(Python SDK)
+获取桶的CORS配置(Python SDK)
+删除桶的CORS配置(Python SDK)
+消息通知(Python SDK)
+设置桶的事件通知配置(Python SDK)
+获取桶的事件通知配置(Python SDK)
+桶标签(Python SDK)
+设置桶标签(Python SDK)
+获取桶标签(Python SDK)
+删除桶标签(Python SDK)
+服务端加密(Python SDK)
+设置桶加密(Python SDK)
+获取桶加密(Python SDK)
+删除桶加密(Python SDK)
+服务端加密(Python SDK)
+客户端加密(Python SDK)
+客户端加密简介(Python SDK)
+客户端加密接口详情(Python SDK)
+阻止桶公共访问(Python SDK)
+设置桶的BPA配置(Python SDK)
+获取桶的BPA配置(Python SDK)
+删除桶的BPA配置(Python SDK)
+查询桶策略公开状态(Python SDK)
+查询桶的公开状态(Python SDK)
+自定义域名(Python SDK)
+设置桶的自定义域名(Python SDK)
+获取桶的自定义域名(Python SDK)
+删除桶的自定义域名(Python SDK)
+并行文件系统(Python SDK)
+创建并行文件系统(Python SDK)
+列举并行文件系统(Python SDK)
+列举并行文件系统内对象
+桶清单(Python SDK)
+设置桶清单规则(Python SDK)
+获取桶清单规则(Python SDK)
+删除桶清单规则(Python SDK)
+列举桶清单规则(Python SDK)
+归档直读(Python SDK)
+设置桶归档存储对象直读策略(Python SDK)
+获取桶归档存储对象直读策略(Python SDK)
+删除桶归档存储对象直读策略(Python SDK)
+DIS通知策略(Python SDK)
+设置DIS通知策略(Python SDK)
+获取DIS通知策略(Python SDK)
+删除DIS通知策略(Python SDK)
+在线解压策略(Python SDK)
+设置在线解压策略(Python SDK)
+获取在线解压策略(Python SDK)
+删除在线解压策略(Python SDK)
+桶级对象锁定(Python SDK)
+设置桶级默认WORM策略(Python SDK)
+获取桶级默认WORM策略(Python SDK)
+对象相关接口(Python SDK)
+对象基础操作(Python SDK)
+上传对象(Python SDK)
+上传对象简介(Python SDK)
+上传对象-文本上传(Python SDK)
+上传对象-流式上传(Python SDK)
+上传对象-文件上传(Python SDK)
+上传对象-追加上传(Python SDK)
+上传对象-断点续传上传(Python SDK)
+上传对象-获取上传进度(Python SDK)
+上传对象-基于表单上传(Python SDK)
+上传对象-创建文件夹(Python SDK)
+下载对象(Python SDK)
+下载对象简介(Python SDK)
+下载对象-范围下载(Python SDK)
+下载对象-文件下载(Python SDK)
+下载对象-流式下载(Python SDK)
+下载对象-断点续传下载(Python SDK)
+下载对象-批量下载(Python SDK)
+下载对象-二进制下载(Python SDK)
+下载对象-获取下载进度(Python SDK)
+下载对象-图片处理(Python SDK)
+删除对象(Python SDK)
+批量删除对象(Python SDK)
+复制对象(Python SDK)
+获取对象元数据(Python SDK)
+修改对象元数据(Python SDK)
+判断对象是否存在(Python SDK)
+恢复归档或深度归档存储对象(Python SDK)
+配置对象级WORM保护策略(Python SDK)
+截断对象(Python SDK)
+修改写对象(Python SDK)
+文件重命名(Python SDK)
+对象ACL(Python SDK)
+设置对象ACL(Python SDK)
+获取对象ACL(Python SDK)
+对象标签(Python SDK)
+设置对象标签(Python SDK)
+获取对象标签(Python SDK)
+删除对象标签(Python SDK)
+一致性校验(Python SDK)
+使用CRC64校验文件一致性(Python SDK)
+使用MD5校验文件一致性(Python SDK)
+多段相关接口(Python SDK)
+分段上传简介(Python SDK)
+分段上传-初始化上传段任务(Python SDK)
+分段上传-上传段(Python SDK)
+分段上传-列举已上传的段(Python SDK)
+分段上传-列举分段上传任务(Python SDK)
+分段上传-合并段(Python SDK)
+分段上传-复制段(Python SDK)
+分段上传-取消分段上传任务(Python SDK)
+服务编排接口(Python SDK)
+工作流管理
+创建工作流(Python SDK)
+查询工作流(Python SDK)
+删除工作流(Python SDK)
+更新工作流(Python SDK)
+查询工作流列表(Python SDK)
+API触发启动工作流(Python SDK)
+工作流实例管理
+查询工作流实例列表(Python SDK)
+查询工作流实例(Python SDK)
+恢复失败状态的工作流实例
+触发器策略管理
+配置桶触发器(Python SDK)
+查询桶触发器(Python SDK)
+删除桶触发器(Python SDK)
+恢复失败状态的工作流实例(Python SDK)
+结构体说明
+其他接口(Python SDK)
+生成带授权信息的URL(Python SDK)
+生成带授权信息的表单上传参数(Python SDK)
+自定义头域(Python SDK)
+数据类型
+事件通知配置
+过滤规则
+桶加密类型响应结果
+异常处理(Python SDK)
+HTTP状态码(Python SDK)
+OBS服务端错误码(Python SDK)
+日志分析(Python SDK)
+常见问题(Python SDK)
+如何使对象可以被匿名用户访问(Python SDK)
+如何获取访问密钥(Python SDK)
+如何获取对象URL？(Python SDK)
+公网环境下如何提高上传大文件速度？(Python SDK)
+如何指定Content-SHA256?(Python SDK)
+为什么SDK源码中包含acs.amazonaws.com关键字？(Python SDK)
+设置对象过期时间(Python SDK)
+如何理解Content-Type（MIME）？(Python SDK)
+如何获取账号ID和用户ID?(Python SDK)
+C
+使用前需知(C SDK)
+下载与安装SDK(C SDK)
+技术支持渠道(C SDK)
+快速入门(C SDK)
+OBS服务环境搭建(C SDK)
+服务地址(C SDK)
+初始化SDK(C SDK)
+初始化option(C SDK)
+创建桶(C SDK)
+上传对象(C SDK)
+下载对象(C SDK)
+列举对象(C SDK)
+删除对象(C SDK)
+初始化(C SDK)
+配置密钥(C SDK)
+初始化SDK(C SDK)
+配置option(C SDK)
+配置SDK日志(C SDK)
+配置SDK验证服务端证书（C SDK）
+桶相关接口(C SDK)
+桶基础操作(C SDK)
+创建桶(C SDK)
+列举桶(C SDK)
+删除桶(C SDK)
+获取桶元数据(C SDK)
+判断桶是否存在(C SDK)
+获取桶存量信息(C SDK)
+服务端加密(C SDK)
+桶ACL(C SDK)
+设置桶ACL(C SDK)
+获取桶ACL(C SDK)
+桶配额(C SDK)
+设置桶配额(C SDK)
+获取桶配额(C SDK)
+桶的存储类别(C SDK)
+设置桶存储类别(C SDK)
+获取桶存储类别(C SDK)
+自定义域名(C SDK)
+设置桶的自定义域名(C SDK)
+获取桶的自定义域名(C SDK)
+删除桶的自定义域名(C SDK)
+生命周期管理(C SDK)
+生命周期管理简介(C SDK)
+设置桶的生命周期配置(C SDK)
+获取桶的生命周期配置(C SDK)
+删除桶的生命周期配置(C SDK)
+跨域资源共享(C SDK)
+设置桶的CORS配置(C SDK)
+获取桶的CORS配置(C SDK)
+删除桶的CORS配置(C SDK)
+静态网站托管(C SDK)
+网站文件托管(C SDK)
+设置桶的网站配置(C SDK)
+获取桶的网站配置(C SDK)
+删除桶的网站配置(C SDK)
+设置访问日志(C SDK)
+设置桶日志管理配置(C SDK)
+获取桶日志管理配置(C SDK)
+标签管理(C SDK)
+设置桶标签(C SDK)
+获取桶标签(C SDK)
+删除桶标签(C SDK)
+自定义域名管理(C SDK)
+设置桶的自定义域名(C SDK)
+获取桶的自定义域名(C SDK)
+删除桶的自定义域名(C SDK)
+通过自定义域名访问OBS(C SDK)
+事件通知(C SDK)
+事件通知简介(C SDK)
+设置事件通知(C SDK)
+查看事件通知(C SDK)
+关闭事件通知(C SDK)
+管理并行文件系统(C SDK)
+创建并行文件系统(C SDK)
+列举并行文件系统(C SDK)
+列举并行文件系统内文件(C SDK)
+多版本控制(C SDK)
+设置桶的多版本状态(C SDK)
+获取桶的多版本状态(C SDK)
+列举桶内多版本对象(C SDK)
+桶策略(C SDK)
+设置桶策略(C SDK)
+获取桶策略(C SDK)
+删除桶策略(C SDK)
+归档直读(C SDK)
+设置桶的归档存储对象直读策略(C SDK)
+获取桶归档存储对象直读策略(C SDK)
+删除桶归档存储对象直读策略(C SDK)
+桶级对象锁定（WORM）(C SDK)
+配置桶级默认WORM策略(C SDK)
+获取桶级默认WORM策略(C SDK)
+阻止桶公共访问(C SDK)
+设置桶级阻止公共访问配置(C SDK)
+获取桶级阻止公共访问配置(C SDK)
+删除桶级阻止公共访问配置(C SDK)
+获取桶公共状态(C SDK)
+获取桶策略公共状态(C SDK)
+桶清单(C SDK)
+设置桶清单(C SDK)
+获取桶清单(C SDK)
+列举桶清单(C SDK)
+删除桶清单(C SDK)
+镜像回源(C SDK)
+设置镜像回源规则(C SDK)
+获取镜像回源规则(C SDK)
+删除镜像回源规则(C SDK)
+DIS通知策略(C SDK)
+设置DIS通知策略(C SDK)
+获取DIS通知策略(C SDK)
+删除DIS通知策略(C SDK)
+桶加密(C SDK)
+设置桶的加密配置(C SDK)
+获取桶的加密配置(C SDK)
+删除桶的加密配置(C SDK)
+在线解压(C SDK)
+设置在线解压策略(C SDK)
+获取在线解压策略(C SDK)
+删除在线解压策略(C SDK)
+其他接口(C SDK)
+使用临时URL进行授权访问(C SDK)
+使用自定义头域（Custom Headers）(C SDK)
+对象相关接口(C SDK)
+对象基本操作(C SDK)
+上传对象(C SDK)
+上传对象简介
+流式上传(C SDK)
+文本上传(C SDK)
+文件上传(C SDK)
+批量上传对象(C SDK)
+创建文件夹(C SDK)
+断点续传上传(C SDK)
+追加写对象(C SDK)
+修改写对象(C SDK)
+上传限速(C SDK)
+多段相关接口(C SDK)
+多段相关接口说明(C SDK)
+分段上传-初始化分段上传任务(C SDK)
+分段上传-上传段(C SDK)
+分段上传-合并段(C SDK)
+分段上传-列举分段上传任务(C SDK)
+分段上传-列举已上传的段(C SDK)
+分段上传-复制段(C SDK)
+分段上传-取消分段上传任务(C SDK)
+下载对象(C SDK)
+对象下载(C SDK)
+批量下载对象(C SDK)
+限定条件下载(C SDK)
+恢复归档或深度归档存储对象(C SDK)
+批量恢复归档或深度归档存储对象(C SDK)
+断点续传下载(C SDK)
+图片处理(C SDK)
+下载限速(C SDK)
+删除对象(C SDK)
+删除对象(C SDK)
+批量删除对象(C SDK)
+设置对象属性(C SDK)
+获取对象属性(C SDK)
+列举桶内对象(C SDK)
+重命名对象(C SDK)
+截断对象(C SDK)
+复制对象(C SDK)
+批量复制对象(C SDK)
+配置对象级WORM保护策略(C SDK)
+对象生命周期(C SDK)
+对象ACL(C SDK)
+设置对象ACL-上传对象时指定预定义ACL(C SDK)
+设置对象ACL-为对象设置预定义ACL(C SDK)
+设置对象ACL-自定义设置对象ACL(C SDK)
+获取对象ACL(C SDK)
+对象标签(C SDK)
+设置对象标签(C SDK)
+获取对象标签(C SDK)
+删除对象标签(C SDK)
+多版本控制(C SDK)
+获取多版本对象(C SDK)
+复制多版本对象(C SDK)
+恢复多版本归档存储对象(C SDK)
+设置多版本对象ACL-为对象设置预定义访问策略(C SDK)
+设置多版本对象ACL-直接设置对象ACL(C SDK)
+获取多版本对象ACL(C SDK)
+删除多版本对象(C SDK)
+批量删除多版本对象(C SDK)
+异常处理(C SDK)
+SDK错误码(C SDK)
+libcurl状态码（C SDK)
+日志分析(C SDK)
+常见问题(C SDK)
+代理设置失效(C SDK)
+在Linux环境中访问OBS报错：requires a valid Date or x-obs-date header(C SDK)
+如何获取账号ID和用户ID？
+参数列表
+判断桶是否存在请求参数
+设置桶acl请求参数
+获取桶acl请求参数
+获取桶配额请求参数
+设置桶存储类别请求参数
+获取桶存储类别请求参数
+断点续传上传请求参数
+修改写请求参数
+创建并行文件系统请求参数
+列举并行文件系统内对象请求参数
+下载对象请求参数
+设置对象属性请求参数
+获取对象属性请求参数
+管理对象ACL请求参数
+列举桶内对象请求参数
+删除对象请求参数
+批量删除对象请求参数
+复制对象请求参数
+重命名对象或目录请求参数
+截断对象请求参数
+分段复制请求参数
+列举分段上传任务请求参数
+列举已上传的段请求参数
+取消分段上传任务请求参数
+设置桶多版本状态请求参数
+查看桶多版本状态请求参数
+列举多版本对象请求参数
+设置桶生命周期规则请求参数
+获取桶的生命周期配置请求参数
+删除桶的生命周期配置请求参数
+设置桶的CORS配置请求参数
+获取桶的CORS配置请求参数
+删除桶的CORS配置请求参数
+开启桶日志请求参数
+查看桶日志配置请求参数
+设置托管配置请求参数
+查看托管配置请求参数
+清除托管配置请求参数
+设置桶标签请求参数
+查看桶标签请求参数
+删除桶标签请求参数
+设置事件通知请求参数
+查看事件通知请求参数
+服务端加密请求参数
+数据类型
+obs_options
+obs_create_bucket_params
+obs_response_handler
+other_response_handlers
+obs_canned_acl
+manager_acl_info
+obs_storage_class
+obs_put_properties
+obs_list_versions
+server_side_encryption_params
+obs_upload_file_configuration
+obs_object_info
+obs_object_delivered
+obs_acl_grant
+obs_lifecycle_conf
+obs_bucket_cors_conf
+bucket_logging_message
+obs_set_bucket_redirect_all_conf
+obs_set_bucket_website_conf
+bucket_website_routingrule
+Go
+使用前须知(Go SDK)
+Go SDK接口概览
+使用前准备(Go SDK)
+下载与安装SDK(Go SDK)
+快速入门(Go SDK)
+初始化(Go SDK)
+ObsClient初始化(Go SDK)
+日志初始化(Go SDK)
+SDK自定义错误(Go SDK)
+SDK接口拓展配置(Go SDK)
+桶相关接口(Go SDK)
+桶的基本操作(Go SDK)
+创建桶(Go SDK)
+获取桶列表(Go SDK)
+列举桶内多版本对象(Go SDK)
+获取桶元数据(Go SDK)
+获取桶区域位置(Go SDK)
+删除桶(Go SDK)
+判断桶是否存在(Go SDK)
+列举桶内对象(Go SDK)
+桶的默认存储类别(Go SDK)
+设置桶存储类型(Go SDK)
+获取桶存储类型(Go SDK)
+桶配额(Go SDK)
+设置桶配额(Go SDK)
+获取桶配额(Go SDK)
+桶存量信息(Go SDK)
+获取桶存量信息(Go SDK)
+桶标签(Go SDK)
+设置桶标签(Go SDK)
+获取桶标签(Go SDK)
+删除桶标签(Go SDK)
+桶日志(Go SDK)
+设置桶日志管理配置(Go SDK)
+获取桶日志管理配置(Go SDK)
+桶策略(Go SDK)
+设置桶策略(Go SDK)
+获取桶策略(Go SDK)
+删除桶策略(Go SDK)
+桶ACL(Go SDK)
+设置桶ACL(Go SDK)
+获取桶ACL(Go SDK)
+阻止桶公共访问(Go SDK)
+设置桶的BPA配置(Go SDK)
+获取桶的BPA配置(Go SDK)
+删除桶的BPA配置(Go SDK)
+查询桶策略公开状态(Go SDK)
+查询桶公开状态(Go SDK)
+服务端加密(Go SDK)
+服务端加密(Go SDK)
+设置桶加密配置(Go SDK)
+获取桶加密配置(Go SDK)
+删除桶加密配置(Go SDK)
+跨域访问CORS(Go SDK)
+设置桶的CORS配置(Go SDK)
+获取桶的CORS配置(Go SDK)
+删除桶的CORS配置(Go SDK)
+自定义域名(Go SDK)
+设置桶的自定义域名(Go SDK)
+获取桶的自定义域名(Go SDK)
+删除桶的自定义域名(Go SDK)
+多版本控制(Go SDK)
+设置桶的多版本状态(Go SDK)
+获取桶的多版本状态(Go SDK)
+生命周期(Go SDK)
+设置桶的生命周期配置(Go SDK)
+获取桶的生命周期配置(Go SDK)
+删除桶的生命周期配置(Go SDK)
+事件通知(Go SDK)
+设置桶的事件通知配置(Go SDK)
+获取桶的事件通知配置(Go SDK)
+静态网站托管(Go SDK)
+设置桶的网站配置(Go SDK)
+获取桶的网站配置(Go SDK)
+删除桶的网站配置(Go SDK)
+归档直读
+设置桶归档存储对象直读策略
+获取桶归档存储对象直读策略
+删除桶归档存储对象直读策略
+在线解压
+设置在线解压策略
+获取在线解压策略
+删除在线解压策略
+桶清单
+设置桶清单
+获取桶清单
+删除桶清单
+列举桶清单
+DIS通知策略
+设置DIS通知策略
+获取DIS通知策略
+删除DIS通知策略
+桶级WORM保护策略
+设置桶级WORM保护策略
+获取桶级WORM保护策略
+并行文件系统(Go SDK)
+创建并行文件系统(Go SDK)
+列举并行文件系统(Go SDK)
+列举并行文件系统内对象(Go SDK)
+对象相关接口(Go SDK)
+对象相关接口说明(Go SDK)
+对象基本操作(Go SDK)
+上传对象简介(Go SDK)
+上传对象-流式上传(Go SDK)
+上传对象-文件上传(Go SDK)
+上传对象-追加上传(Go SDK)
+上传对象-断点续传上传(Go SDK)
+上传对象-基于表单上传(Go SDK)
+上传对象-异步断点续传上传
+上传对象-进度条(Go SDK)
+下载对象简介(Go SDK)
+下载对象-流式下载(Go SDK)
+下载对象-范围下载(Go SDK)
+下载对象-限定条件下载(Go SDK)
+下载对象-断点续传下载(Go SDK)
+下载对象-异步断点续传下载
+下载对象-进度条(Go SDK)
+重命名对象(Go SDK)
+复制对象(Go SDK)
+设置对象元数据(Go SDK)
+获取对象元数据(Go SDK)
+修改写对象(Go SDK)
+删除对象(Go SDK)
+批量删除对象(Go SDK)
+恢复归档或深度归档存储对象(Go SDK)
+判断对象是否存在(Go SDK)
+创建文件夹(Go SDK)
+重写响应头(Go SDK)
+图片处理(Go SDK)
+多段相关接口(Go SDK)
+分段相关接口说明(Go SDK)
+分段上传-初始化分段上传任务(Go SDK)
+分段上传-上传段(Go SDK)
+分段上传-合并段(Go SDK)
+分段上传-列举分段上传任务(Go SDK)
+分段上传-列举已上传的段(Go SDK)
+分段上传-复制段(Go SDK)
+分段上传-取消分段上传任务(Go SDK)
+分段上传-清理碎片(Go SDK)
+对象ACL(Go SDK)
+设置对象ACL(Go SDK)
+获取对象ACL(Go SDK)
+回调
+上传回调(Go SDK)
+对象标签(Go SDK)
+设置对象标签(Go SDK)
+获取对象标签(Go SDK)
+删除对象标签(Go SDK)
+对象级WORM保护策略
+配置对象级WORM保护策略
+其他接口(Go SDK)
+生成带授权信息的URL
+生成带授权信息的表单上传参数(Go SDK)
+单链接限速(Go SDK)
+异常处理(Go SDK)
+SDK错误码
+日志分析
+常见问题(Go SDK)
+如何获取账号ID和用户ID？
+如何理解Content-Type（MIME）？
+如何指定Content-SHA256?
+为什么SDK源码中包含acs.amazonaws.com关键字？
+如何定位上传回调失败的问题？
+BrowserJS
+使用前须知
+SDK下载
+示例程序
+技术支持渠道
+快速入门
+OBS服务环境搭建
+开发环境准备
+安装SDK
+获取服务地址
+配置桶允许跨域请求
+初始化OBS客户端
+上传对象
+下载对象
+列举对象
+删除对象
+OBS客户端通用示例
+预定义常量
+初始化
+配置桶的CORS
+配置密钥
+创建OBS客户端
+配置OBS客户端
+配置SDK日志
+问题定位
+问题定位方法
+高频问题汇总
+桶相关接口
+桶基础操作
+删除桶
+获取桶区域位置
+获取桶元数据
+判断桶是否存在
+获取桶存量信息
+桶配额
+管理桶ACL
+管理桶策略
+桶存储类型
+阻止桶公共访问
+设置桶的BPA配置
+获取桶的BPA配置
+删除桶的BPA配置
+查询桶策略公开状态
+获取桶的公开状态
+自定义域名
+设置桶的自定义域名
+获取桶的自定义域名
+删除桶的自定义域名
+归档直读
+设置桶归档存储对象直读策略
+获取桶归档存储对象直读策略
+删除桶归档存储对象直读策略
+标签管理
+标签简介
+设置桶标签
+查看桶标签
+删除桶标签
+静态网站托管
+静态网站托管简介
+网站文件托管
+设置托管配置
+查看托管配置
+清除托管配置
+多版本控制
+多版本控制简介
+设置桶多版本状态
+查看桶多版本状态
+生命周期管理
+生命周期管理简介
+设置生命周期规则
+查看生命周期规则
+删除生命周期规则
+事件通知
+事件通知简介
+设置事件通知
+查看事件通知
+关闭事件通知
+服务端加密
+服务端加密简介
+加密说明
+加密示例
+桶加密配置
+设置桶加密配置
+获取桶加密配置
+删除桶加密配置
+桶日志
+日志简介
+开启桶日志
+查看桶日志配置
+关闭桶日志
+对象相关接口
+对象基本操作
+上传对象
+对象上传简介
+文本上传
+文件上传
+批量上传
+追加上传
+断点续传上传
+基于表单上传
+下载对象
+对象下载简介
+文本下载
+二进制式下载
+批量下载
+文件下载
+范围下载
+获取下载进度
+限定条件下载
+重写响应头
+下载归档存储对象
+多段操作
+初始化分段上传任务
+上传段
+合并段
+取消分段上传任务
+列举已上传的段
+列举分段上传任务
+分段上传
+分段复制
+回调
+上传回调
+删除对象
+创建文件夹
+获取上传进度
+获取自定义元数据
+设置对象属性
+列举对象
+复制对象
+批量复制对象
+管理对象ACL
+获取对象属性
+设置对象元数据
+恢复归档或深度归档存储对象
+批量恢复归档或深度归档存储对象
+图片处理
+一致性校验
+使用MD5校验文件一致性
+多版本控制
+获取多版本对象
+复制多版本对象
+恢复多版本归档存储对象
+列举多版本对象
+多版本对象权限
+删除多版本对象
+生命周期
+设置对象生命周期
+软链接
+上传软链接对象
+获取软链接对象
+对象标签
+设置对象标签
+获取对象标签
+删除对象标签
+临时授权访问
+使用临时URL进行授权访问
+异常处理
+HTTP状态码
+OBS服务端错误码
+SDK公共结果对象
+日志分析
+FAQ
+如何在不支持window.File的浏览器上传文件？
+如何使对象可以被匿名用户访问？
+如何获取桶的静态网站访问地址？
+如何获取对象URL？
+公网环境下如何提高上传大文件速度？
+如何暂停断点续传上传任务？
+如何在不暴露AKSK的条件下实现与OBS交互？
+如何上传base64编码的图片？
+如何解决断点续传接口报400 InvalidPart的错误？
+如何理解Content-Type（MIME）？
+如何获取账号ID和用户ID？
+.NET
+使用前须知
+SDK下载
+示例程序
+技术支持渠道
+快速入门
+OBS服务环境搭建
+安装SDK
+获取服务地址
+初始化OBS客户端
+创建桶
+上传对象
+下载对象
+列举对象
+删除对象
+OBS客户端通用示例
+初始化
+配置密钥
+创建OBS客户端
+配置OBS客户端
+配置SDK日志
+桶相关接口
+桶基础操作
+创建桶
+列举桶
+删除桶
+判断桶是否存在
+获取桶元数据
+管理桶ACL
+管理桶策略
+获取桶区域位置
+获取桶存量信息
+桶配额
+桶存储类型
+生命周期管理
+生命周期管理简介
+设置生命周期规则
+查看生命周期规则
+删除生命周期规则
+跨域资源共享
+跨域资源共享简介
+设置跨域规则
+查看跨域规则
+删除跨域规则
+标签管理
+标签简介
+设置桶标签
+查看桶标签
+删除桶标签
+设置访问日志
+日志简介
+开启桶日志
+查看桶日志配置
+关闭桶日志
+静态网站托管
+静态网站托管简介
+网站文件托管
+设置托管配置
+查看托管配置
+清除托管配置
+事件通知
+事件通知简介
+设置事件通知
+查看事件通知
+关闭事件通知
+服务端加密
+服务端加密简介
+加密说明
+加密示例
+多版本控制
+多版本控制简介
+设置桶多版本状态
+查看桶多版本状态
+对象相关接口
+对象基础操作
+上传对象
+对象上传简介
+流式上传
+文件上传
+异步上传
+追加上传
+下载对象
+对象下载简介
+流式下载
+范围下载
+异步下载
+获取下载进度
+限定条件下载
+下载归档存储对象
+获取上传进度
+创建文件夹
+设置对象属性
+设置对象生命周期
+重写响应头
+获取自定义元数据
+图片处理
+判断对象是否存在
+复制对象
+删除对象
+列举对象
+管理对象ACL
+获取对象属性
+多段操作
+分段上传
+分段复制
+断点续传上传
+断点续传下载
+对象多版本控制
+获取多版本对象
+复制多版本对象
+恢复多版本归档存储对象
+列举多版本对象
+多版本对象权限
+删除多版本对象
+临时授权访问
+使用临时URL进行授权访问
+异常处理
+日志分析
+SDK错误码
+SDK公共响应头
+常见问题
+如何解决进程偶现卡死的问题？
+Android
+使用前需知
+SDK 安装
+示例程序
+技术支持渠道
+快速入门
+OBS服务环境搭建
+开发环境准备
+安装SDK
+获取服务地址
+初始化OBS客户端
+创建桶
+上传对象
+下载对象
+列举对象
+删除对象
+OBS客户端通用示例
+初始化
+配置密钥
+创建OBS客户端
+配置OBS客户端
+配置SDK日志
+桶相关接口
+桶基础操作
+创建桶
+列举桶
+删除桶
+判断桶是否存在
+获取桶元数据
+管理桶ACL
+管理桶策略
+获取桶区域位置
+获取桶存量信息
+桶配额
+桶存储类型
+多版本控制
+多版本控制简介
+设置桶多版本状态
+查看桶多版本状态
+生命周期管理
+生命周期管理简介
+设置生命周期规则
+查看生命周期规则
+删除生命周期规则
+跨域资源共享
+跨域资源共享简介
+设置跨域规则
+查看跨域规则
+删除跨域规则
+桶日志
+日志简介
+开启桶日志
+查看桶日志配置
+关闭桶日志
+静态网站托管
+静态网站托管简介
+网站文件托管
+设置托管配置
+查看托管配置
+清除托管配置
+标签管理
+标签简介
+设置桶标签
+查看桶标签
+删除桶标签
+事件通知
+事件通知简介
+设置事件通知
+查看事件通知
+关闭事件通知
+服务端加密
+服务端加密简介
+加密说明
+加密示例
+设置桶加密配置
+获取桶加密配置
+删除桶加密配置
+归档直读
+设置桶归档存储对象直读策略
+获取桶归档存储对象直读策略
+删除桶归档存储对象直读策略
+自定义域名
+设置桶的自定义域名
+获取桶的自定义域名
+删除桶的自定义域名
+并行文件系统
+创建并行文件系统
+列举并行文件系统
+对象相关接口
+对象基础操作
+上传对象
+对象上传简介
+流式上传
+文件上传
+获取上传进度
+追加上传
+基于表单上传
+下载对象
+对象下载简介
+流式下载
+范围下载
+获取下载进度
+限定条件下载
+下载归档存储对象
+设置对象属性
+判断对象是否存在
+重命名对象
+截断对象
+修改写对象
+创建文件夹
+设置对象生命周期
+重写响应头
+获取自定义元数据
+图片处理
+复制对象
+删除对象
+列举对象
+管理对象ACL
+对象属性
+设置对象属性
+获取对象属性
+对象标签
+设置对象标签
+获取对象标签
+删除对象标签
+回调
+普通上传设置上传回调
+断点续传上传设置上传回调
+校验文件一致性
+上传时使用crc64校验文件一致性
+下载时使用crc64校验文件一致性
+获取对象crc64
+上传时使用md5校验文件一致性
+多段操作
+分段上传
+分段复制
+断点续传上传
+异步断点续传上传
+断点续传下载
+多版本控制
+获取多版本对象
+复制多版本对象
+恢复多版本归档存储对象
+列举多版本对象
+多版本对象ACL
+删除多版本对象
+临时授权访问
+使用临时URL进行授权访问
+异常处理
+SDK错误码
+SDK公共响应头
+日志分析
+缺少类错误
+连接超时异常
+资源无法释放
+签名不匹配异常
+报错NetworkOnMainThreadException
+常见问题
+SDK如何进行批量操作？
+如何实现上传下载限速
+如何获取账号ID和用户ID？
+如何理解Content-Type（MIME）？
+iOS
+SDK下载
+技术支持渠道
+快速入门
+使用前须知
+OBS服务环境搭建
+安装SDK
+初始化OBS客户端
+创建桶
+上传对象
+下载对象
+列举对象
+删除对象
+OBS客户端通用示例
+初始化
+配置密钥
+创建OBS客户端
+配置OBS客户端
+桶相关接口
+桶基础操作
+创建桶
+列举桶
+删除桶
+获取桶元数据
+管理桶ACL
+获取桶区域位置
+管理桶策略
+获取桶存量信息
+桶配额
+桶存储类型
+生命周期管理
+生命周期管理简介
+设置生命周期规则
+查看生命周期规则
+删除生命周期规则
+跨域资源共享
+跨域资源共享简介
+设置跨域规则
+查看跨域规则
+删除跨域规则
+静态网站托管
+静态网站托管简介
+设置托管配置
+查看托管配置
+清除托管配置
+桶日志
+日志简介
+开启桶日志
+查看桶日志配置
+关闭桶日志
+标签管理
+标签简介
+设置桶标签
+查看桶标签
+删除桶标签
+事件通知
+事件通知简介
+设置事件通知
+查看事件通知
+关闭事件通知
+服务端加密
+服务端加密简介
+加密说明
+加密示例
+多版本控制
+多版本控制简介
+设置桶多版本状态
+查看桶多版本状态
+对象相关接口
+对象基础操作
+上传对象
+对象上传简介
+流式上传
+文件上传
+创建文件夹
+设置对象属性
+追加上传
+批量上传
+下载对象
+下载对象简介
+流式下载
+范围下载
+限定条件下载
+批量下载
+重写响应头
+下载归档存储对象
+断点续传下载
+设置对象生命周期
+复制对象
+批量复制对象
+删除对象
+列举对象
+管理对象ACL
+恢复归档存储对象
+批量恢复归档存储对象
+获取对象属性
+多段操作
+分段上传
+分段复制
+断点续传上传
+回调
+普通上传设置上传回调
+断点续传上传设置上传回调
+多版本控制
+获取多版本对象
+复制多版本对象
+恢复多版本归档存储对象
+列举多版本对象
+多版本对象权限
+删除多版本对象
+临时授权访问
+使用临时URL进行授权访问
+其他接口
+自定义头域
+异常处理
+OBS服务端错误码
+SDK自定义异常
+SDK公共响应头
+日志分析
+常见问题
+如何获取临时AK/SK
+项目打包出错
+项目编译报错duplicate symbols
+PHP
+使用前须知
+SDK下载
+示例程序
+技术支持渠道
+快速入门
+使用前需知
+使用前准备
+下载并安装SDK
+获取服务地址
+初始化OBS客户端
+创建桶
+上传对象
+下载对象
+列举对象
+删除对象
+OBS客户端通用示例
+预定义常量
+初始化
+创建并配置OBS客户端
+配置SDK日志
+异步调用
+桶相关接口
+桶基础操作
+创建桶
+列举桶
+删除桶
+判断桶是否存在
+获取桶元数据
+管理桶ACL
+管理桶策略
+获取桶区域位置
+获取桶存量信息
+桶配额
+桶存储类型
+阻止桶公共访问（BPA）
+设置桶的BPA配置
+生命周期管理
+生命周期管理简介
+设置生命周期规则
+查看生命周期规则
+删除生命周期规则
+静态网站托管
+静态网站托管简介
+网站文件托管
+设置托管配置
+查看托管配置
+清除托管配置
+多版本控制
+多版本控制简介
+设置桶多版本状态
+查看桶多版本状态
+跨域资源共享
+跨域资源共享简介
+设置跨域规则
+查看跨域规则
+删除跨域规则
+桶日志
+日志简介
+开启桶日志
+查看桶日志配置
+关闭桶日志
+桶标签
+标签简介
+设置桶标签
+查看桶标签
+删除桶标签
+事件通知
+事件通知简介
+设置事件通知
+查看事件通知
+关闭事件通知
+服务端加密
+服务端加密简介
+加密说明
+加密示例
+并行文件系统
+创建并行文件系统
+列举并行文件系统
+列举并行文件系统内对象
+对象相关接口
+对象基础操作
+上传对象
+对象上传简介
+文本上传
+流式上传
+文件上传
+基于表单上传
+批量上传对象
+下载对象
+对象下载简介
+文本下载
+流式下载
+文件下载
+范围下载
+限定条件下载
+重写响应头
+下载归档存储对象
+批量下载对象
+批量恢复归档或深度归档存储对象
+图片处理
+获取自定义元数据
+创建文件夹
+设置对象属性
+复制对象
+批量复制对象
+删除对象
+列举对象
+管理对象ACL
+获取对象属性
+多段操作
+分段上传
+分段复制
+清理多段上传任务碎片
+对象标签
+设置对象标签
+获取对象标签
+删除对象标签
+多版本控制
+获取多版本对象
+复制多版本对象
+恢复多版本归档存储对象
+列举多版本对象
+多版本对象权限
+删除多版本对象
+临时授权访问
+使用临时URL进行授权访问
+异常处理
+SDK错误码
+SDK公共结果对象
+日志分析
+时区配置异常
+常见问题
+如何解决 Declaration of xxxx must be compatible with xxxx？
+如何获取账号ID和用户ID？
+Node.js
+使用前须知
+SDK下载(Node.js SDK)
+示例程序(Node.js SDK)
+技术支持渠道(Node.js SDK)
+快速入门(Node.js SDK)
+使用前需知(Node.js SDK)
+OBS服务环境搭建(Node.js SDK)
+开发环境准备(Node.js SDK)
+安装SDK(Node.js SDK)
+获取服务地址(Node.js SDK)
+初始化OBS客户端(Node.js SDK)
+创建桶(Node.js SDK)
+上传对象(Node.js SDK)
+下载对象(Node.js SDK)
+列举对象(Node.js SDK)
+删除对象(Node.js SDK)
+OBS客户端通用示例(Node.js SDK)
+初始化(Node.js SDK)
+配置密钥(Node.js SDK)
+创建OBS客户端(Node.js SDK)
+配置OBS客户端(Node.js SDK)
+配置SDK日志(Node.js SDK)
+配置SDK代理(Node.js SDK)
+桶相关接口(Node.js SDK)
+基础操作(Node.js SDK)
+创建桶(Node.js SDK)
+列举桶列表(Node.js SDK)
+判断桶是否存在(Node.js SDK)
+删除桶(Node.js SDK)
+获取桶元数据(Node.js SDK)
+获取桶存量信息(Node.js SDK)
+获取桶区域位置(Node.js SDK)
+桶ACL(Node.js SDK)
+设置桶ACL(Node.js SDK)
+获取桶ACL(Node.js SDK)
+桶策略(Node.js SDK)
+设置桶策略(Node.js SDK)
+获取桶策略(Node.js SDK)
+删除桶策略(Node.js SDK)
+桶清单(Node.js SDK)
+设置桶清单规则(Node.js SDK)
+获取桶清单规则(Node.js SDK)
+删除桶清单规则(Node.js SDK)
+列举桶清单规则(Node.js SDK)
+桶级对象锁定(Node.js SDK)
+设置桶级默认WORM策略(Node.js SDK)
+获取桶级默认WORM策略(Node.js SDK)
+镜像回源(Node.js SDK)
+设置镜像回源规则(Node.js SDK)
+获取镜像回源规则(Node.js SDK)
+删除镜像回源规则(Node.js SDK)
+在线解压策略(Node.js SDK)
+设置在线解压策略(Node.js SDK)
+获取在线解压策略(Node.js SDK)
+删除在线解压策略(Node.js SDK)
+桶配额(Node.js SDK)
+设置桶配额(Node.js SDK)
+获取桶配额(Node.js SDK)
+桶存储类型(Node.js SDK)
+设置桶存储类别(Node.js SDK)
+获取桶存储类别(Node.js SDK)
+阻止桶公共访问(BPA)(Node.js SDK)
+设置桶的BPA配置(Node.js SDK)
+获取桶的BPA配置(Node.js SDK)
+删除桶的BPA配置(Node.js SDK)
+查询桶策略公开状态(Node.js SDK)
+查询桶公开状态(Node.js SDK)
+自定义域名(Node.js SDK)
+设置桶的自定义域名(Node.js SDK)
+获取桶的自定义域名(Node.js SDK)
+删除桶的自定义域名(Node.js SDK)
+归档直读(Node.js SDK)
+设置桶归档存储对象直读策略(Node.js SDK)
+获取桶归档存储对象直读策略(Node.js SDK)
+删除桶归档存储对象直读策略(Node.js SDK)
+多版本控制(Node.js SDK)
+多版本控制简介(Node.js SDK)
+设置桶多版本状态(Node.js SDK)
+查看桶多版本状态(Node.js SDK)
+列举桶内多版本对象(Node.js SDK)
+生命周期管理(Node.js SDK)
+设置桶的生命周期配置(Node.js SDK)
+获取桶的生命周期配置(Node.js SDK)
+删除桶的生命周期配置(Node.js SDK)
+服务端加密(Node.js SDK)
+服务端加密简介(Node.js SDK)
+加密说明(Node.js SDK)
+加密示例(Node.js SDK)
+静态网站托管(Node.js SDK)
+静态网站托管简介(Node.js SDK)
+设置托管配置(Node.js SDK)
+获取托管配置(Node.js SDK)
+删除托管配置(Node.js SDK)
+桶的CORS配置(Node.js SDK)
+设置桶的CORS配置(Node.js SDK)
+获取桶的CORS配置(Node.js SDK)
+删除桶的CORS配置(Node.js SDK)
+设置访问日志(Node.js SDK)
+设置桶日志管理配置(Node.js SDK)
+获取桶日志管理配置(Node.js SDK)
+事件通知(Node.js SDK)
+事件通知简介(Node.js SDK)
+设置桶的事件通知配置(Node.js SDK)
+获取桶的事件通知配置(Node.js SDK)
+标签管理(Node.js SDK)
+设置桶标签(Node.js SDK)
+获取桶标签(Node.js SDK)
+删除桶标签(Node.js SDK)
+对象相关接口(Node.js SDK)
+基础操作(Node.js SDK)
+上传对象(Node.js SDK)
+对象上传简介(Node.js SDK)
+文本上传(Node.js SDK)
+流式上传(Node.js SDK)
+文件上传(Node.js SDK)
+创建文件夹(Node.js SDK)
+设置对象元数据(Node.js SDK)
+上传对象时设置指定对象生命周期(Node.js SDK)
+追加上传(Node.js SDK)
+断点续传上传(Node.js SDK)
+基于表单上传(Node.js SDK)
+数据一致性校验(Node.js SDK)
+批量上传对象(Node.js SDK)
+下载对象(Node.js SDK)
+对象下载简介(Node.js SDK)
+文本下载(Node.js SDK)
+流式下载(Node.js SDK)
+文件下载(Node.js SDK)
+范围下载(Node.js SDK)
+限定条件下载(Node.js SDK)
+重写响应头(Node.js SDK)
+下载归档存储对象(Node.js SDK)
+断点续传下载(Node.js SDK)
+图片处理(Node.js SDK)
+获取下载进度(Node.js SDK)
+批量下载对象(Node.js SDK)
+设置对象过期时间(Node.js SDK)
+恢复归档或深度归档存储对象(Node.js SDK)
+批量恢复归档或深度归档存储对象(Node.js SDK)
+复制对象(Node.js SDK)
+批量复制对象(Node.js SDK)
+删除对象(Node.js SDK)
+批量删除对象(Node.js SDK)
+列举桶内对象(Node.js SDK)
+判断对象是否存在(Node.js SDK)
+截断对象(Node.js SDK)
+配置对象级WORM保护策略(Node.js SDK)
+多段相关接口(Node.js SDK)
+多段相关接口说明(Node.js SDK)
+初始化多段上传任务(Node.js SDK)
+上传段(Node.js SDK)
+合并段(Node.js SDK)
+列举已上传的段(Node.js SDK)
+列举分段上传任务(Node.js SDK)
+复制段(Node.js SDK)
+取消分段上传任务(Node.js SDK)
+多版本控制(Node.js SDK)
+获取多版本对象(Node.js SDK)
+复制多版本对象(Node.js SDK)
+恢复多版本归档或深度归档存储对象(Node.js SDK)
+设置多版本对象权限(Node.js SDK)
+获取多版本对象权限(Node.js SDK)
+删除多版本对象(Node.js SDK)
+对象ACL(Node.js SDK)
+设置对象ACL(Node.js SDK)
+获取对象ACL(Node.js SDK)
+对象元数据(Node.js SDK)
+设置对象元数据(Node.js SDK)
+获取对象元数据(Node.js SDK)
+对象标签(Node.js SDK)
+设置对象标签(Node.js SDK)
+获取对象标签(Node.js SDK)
+删除对象标签(Node.js SDK)
+临时授权访问(Node.js SDK)
+使用临时URL进行授权访问(Node.js SDK)
+异常处理(Node.js SDK)
+OBS服务端错误码(Node.js SDK)
+SDK公共结果对象(Node.js SDK)
+日志分析(Node.js SDK)
+缺少模块异常(Node.js SDK)
+连接超时异常(Node.js SDK)
+签名不匹配异常(Node.js SDK)
+常见问题(Node.js SDK)
+如何指定Content-SHA256?(Node.js SDK)
+为什么SDK源码中包含acs.amazonaws.com关键字？(Node.js SDK)
+如何获取账号ID和用户ID？(Node.js SDK)
+如何理解Content-Type（MIME）(Node.js SDK)
+Harmony（公测）
+使用前须知(HarmonyOS SDK)
+HarmonyOS SDK接口概览(HarmonyOS SDK)
+使用前准备(HarmonyOS SDK)
+下载与安装SDK(HarmonyOS SDK)
+快速入门(HarmonyOS SDK)
+初始化(HarmonyOS SDK)
+OBS客户端初始化(HarmonyOS SDK)
+日志初始化(HarmonyOS SDK)
+桶相关接口(HarmonyOS SDK)
+桶基础操作
+创建桶(HarmonyOS SDK)
+获取桶列表(HarmonyOS SDK)
+判断桶是否存在(HarmonyOS SDK)
+删除桶(HarmonyOS SDK)
+列举桶内对象(HarmonyOS SDK)
+获取桶元数据(HarmonyOS SDK)
+获取桶区域位置(HarmonyOS SDK)
+获取桶存量信息(HarmonyOS SDK)
+桶配额
+设置桶配额(HarmonyOS SDK)
+获取桶配额(HarmonyOS SDK)
+桶的存储类型
+设置桶存储类型(HarmonyOS SDK)
+获取桶存储类型(HarmonyOS SDK)
+桶ACL
+设置桶ACL(HarmonyOS SDK)
+获取桶ACL(HarmonyOS SDK)
+桶日志
+设置桶日志管理配置(HarmonyOS SDK)
+获取桶日志管理配置(HarmonyOS SDK)
+桶策略
+设置桶策略(HarmonyOS SDK)
+获取桶策略(HarmonyOS SDK)
+删除桶策略(HarmonyOS SDK)
+生命周期
+设置桶的生命周期配置(HarmonyOS SDK)
+获取桶的生命周期配置(HarmonyOS SDK)
+删除桶的生命周期配置(HarmonyOS SDK)
+静态网站托管
+设置桶的Website配置(HarmonyOS SDK)
+获取桶的Website配置(HarmonyOS SDK)
+删除桶的Website配置(HarmonyOS SDK)
+多版本控制
+设置桶的多版本状态(HarmonyOS SDK)
+获取桶的多版本状态(HarmonyOS SDK)
+列举桶内多版本对象(HarmonyOS SDK)
+跨域访问CORS
+设置桶的CORS配置(HarmonyOS SDK)
+获取桶的CORS配置(HarmonyOS SDK)
+删除桶的CORS配置(HarmonyOS SDK)
+桶标签
+设置桶标签(HarmonyOS SDK)
+获取桶标签(HarmonyOS SDK)
+删除桶标签(HarmonyOS SDK)
+服务端加密
+设置桶的加密配置(HarmonyOS SDK)
+获取桶的加密配置(HarmonyOS SDK)
+删除桶的加密配置(HarmonyOS SDK)
+自定义域名
+设置桶的自定义域名(HarmonyOS SDK)
+获取桶的自定义域名(HarmonyOS SDK)
+删除桶的自定义域名(HarmonyOS SDK)
+镜像回源
+设置镜像回源规则(HarmonyOS SDK)
+获取镜像回源规则(HarmonyOS SDK)
+删除镜像回源规则(HarmonyOS SDK)
+阻止桶公共访问（BPA）
+设置桶级阻止公共访问配置(HarmonyOS SDK)
+获取桶级阻止公共访问配置(HarmonyOS SDK)
+删除桶级阻止公共访问配置(HarmonyOS SDK)
+获取桶公共状态(HarmonyOS SDK)
+获取桶策略公共状态(HarmonyOS SDK)
+桶清单
+设置桶清单(HarmonyOS SDK)
+获取桶清单(HarmonyOS SDK)
+列举桶清单(HarmonyOS SDK)
+删除桶清单(HarmonyOS SDK)
+并行文件系统相关接口(HarmonyOS SDK)
+创建并行文件系统(HarmonyOS SDK)
+列举并行文件系统(HarmonyOS SDK)
+列举并行文件系统内对象(HarmonyOS SDK)
+重命名对象(HarmonyOS SDK)
+修改写对象(HarmonyOS SDK)
+截断对象(HarmonyOS SDK)
+对象相关接口(HarmonyOS SDK)
+基础操作
+上传对象(HarmonyOS SDK)
+批量上传(HarmonyOS SDK)
+断点续传上传(HarmonyOS SDK)
+追加上传(HarmonyOS SDK)
+下载对象(HarmonyOS SDK)
+批量下载(HarmonyOS SDK)
+断点续传下载(HarmonyOS SDK)
+复制对象(HarmonyOS SDK)
+批量复制对象(HarmonyOS SDK)
+删除对象(HarmonyOS SDK)
+批量删除对象(HarmonyOS SDK)
+恢复归档或深度归档存储对象(HarmonyOS SDK)
+批量恢复归档或深度归档存储对象(HarmonyOS SDK)
+进度回调(HarmonyOS SDK)
+上传回调(HarmonyOS SDK)
+多段相关接口(HarmonyOS SDK)
+分段相关接口概述(HarmonyOS SDK)
+初始化分段上传任务(HarmonyOS SDK)
+上传段(HarmonyOS SDK)
+合并段(HarmonyOS SDK)
+列举已上传的段(HarmonyOS SDK)
+列举分段上传任务(HarmonyOS SDK)
+复制段(HarmonyOS SDK)
+取消分段上传任务(HarmonyOS SDK)
+对象元数据
+设置对象元数据(HarmonyOS SDK)
+获取对象元数据(HarmonyOS SDK)
+对象ACL
+设置对象ACL(HarmonyOS SDK)
+获取对象ACL(HarmonyOS SDK)
+对象存储类别
+设置对象存储类别(HarmonyOS SDK)
+获取对象存储类别(HarmonyOS SDK)
+其他接口(HarmonyOS SDK)
+生成带授权信息的URL(HarmonyOS SDK)
+生成带授权信息的表单上传参数(HarmonyOS SDK)
+自定义头域(HarmonyOS SDK)
+异常处理(HarmonyOS SDK)
+HTTP状态码(HarmonyOS SDK)
+OBS服务端错误码(HarmonyOS SDK)
+SDK公共结果对象(HarmonyOS SDK)
+日志分析(HarmonyOS SDK)
+常见问题(HarmonyOS SDK)
+如何获取账号ID和用户ID？(HarmonyOS SDK)
+如何理解Content-Type（MIME）？(HarmonyOS SDK)
+如何使对象可以被匿名用户访问？(HarmonyOS SDK)
+如何获取对象URL？(HarmonyOS SDK)
+如何定位上传回调失败的问题？(HarmonyOS SDK)
+场景代码示例
+常见问题
+产品咨询
+如何获取OBS的终端节点？
+我可以在OBS中存储多少数据？
+我如何选择将数据存储在哪个区域？
+OBS支持使用HTTPS协议访问吗？
+OBS中的数据可以让其他用户访问吗？
+访问OBS链接提示告警信息的原因和解决办法
+已删除的数据是否可以恢复？
+访问OBS域名失败，连接不上CA证书
+为什么OBS存储的数据丢失了？
+OBS是否支持流量监控？
+OBS上传下载速率的影响因素有哪些？
+对象存储与SAN存储和NAS存储相比较有什么优势？
+OBS的文件夹与文件系统的文件夹是否一样？
+OBS、EVS和SFS有什么区别？
+OBS网段查询及访问类型判断
+我的OBS桶性能是否会受其他用户业务的影响？
+OBS总览页数据不一致的原因是什么？
+境外数据传输回国场景下的丢包和网络稳定性问题
+增加重试机制以提高OBS访问成功率
+访问OBS时会报错499怎么处理？
+默认存储类别和存储资源包类别有什么关系？
+计费相关
+桶内无对象，为什么还会产生存储费用？
+桶内无对象为什么会产生流量？
+已购买资源包，为什么仍然扣费？
+配置CDN回源，并购买回源流量包，计费未走回源流量包
+账号欠费后已充值，为什么OBS资源仍然不可用？
+资源包是否必须购买？是否能指定给具体的桶使用？
+资源包是否支持退订或修改？
+资源包到期后OBS资源会如何处理？
+并行文件系统是否支持资源包？
+请求次数是如何计算的？
+是否支持购买请求次数？
+OBS存储资源包使用超量后是否会限制对桶的写入
+当月未用完的资源包用量是否会结转到下个月？
+哪些资源包会按月更新额度，哪些不会？
+购买了回源流量包是否还需要购买公网流出流量包？
+如何购买专属对象存储？
+OBS账单为什么会出现0.01元的计费？
+查询账单时，为什么会有大量的公网流出流量？
+Flexus OBS资源包与普通的OBS资源包有什么区别？
+权限相关
+给用户配置OBS系统权限或桶读写权限后仍然提示拒绝访问，请检查相应权限
+已配置OBS权限，仍然无法访问OBS（403 AccessDenied）
+桶策略和对象策略之间有什么关系？
+如何对OBS桶下面的文件夹进行权限控制？
+如何确认我已创建的桶是私有、公共读还是公共读写？
+为什么通过控制台设置匿名用户桶ACL后，旧配置中的delivered属性会被覆盖为false？
+桶和对象相关
+创建桶失败
+上传对象失败
+下载对象失败
+删除桶失败
+删除对象失败
+通过URL访问对象失败
+如何在浏览器中在线预览OBS中的对象？
+我可以修改对象名称吗？
+我可以在线编辑OBS中的对象吗？
+如何获取对象访问路径？
+我可以修改桶所在的区域吗？
+如何修改桶所属的企业项目？
+我可以在桶间进行文件复制吗？
+我可以在桶间进行文件移动吗？
+我可以上传同名对象到同一个文件夹中吗？
+OBS是否支持断点续传功能？
+OBS是否支持批量上传文件？
+OBS是否支持批量下载文件？
+OBS是否支持批量删除对象或清空桶？
+无法搜索到桶中对象或对象不存在返回403/404
+使用IE浏览器访问带有中文字符的对象URL地址报错如何处理？
+为什么配置了跨域访问OBS（CORS）仍然报错？
+如何查看桶内的文件夹大小？
+如何上传超过5GB的大对象？
+桶存储类别和对象存储类别可以不一致吗？
+数据安全、迁移和备份
+我的数据存在OBS中，如何保证安全性？
+OBS数据删除或覆盖后是否可以恢复?
+在使用访问密钥AK和SK访问OBS过程中，AK和SK是否可以更换或多个用户共享？
+如何迁移数据至OBS？
+OBS如何实现备份和容灾？
+如何在弹性文件服务SFS和对象存储服务OBS之间进行数据迁移？
+OBS会不会扫描我的数据用于其他用途？
+后台工程师能否导出我存储在OBS中的数据？
+OBS如何保证我的数据不会被盗用？
+OBS的持久性和可用性如何？
+OBS单AZ和多AZ有什么区别？
+OBS的数据冗余存储方式是什么？
+生命周期管理
+为什么我创建的生命周期规则没有生效？
+开启了多版本控制并通过生命周期规则删除了对象，为什么存储用量没有减少？
+生命周期规则是否支持对象后缀匹配进行对象删除或转换对象存储类别？
+报错“'Days' in the expiration action must be a non-zero positive integer greater than that in the transition action.”如何解决？
+修改了已配置的生命周期规则，新规则何时生效及原规则命中的对象如何处理？
+多版本控制
+我可以恢复已删除的对象吗？
+服务端加密
+如何访问或下载已加密的对象？
+被委托账号或用户为什么无法上传下载KMS加密对象？
+分享对象时，OBS的SSE-OBS服务端加密方式是否需要授权特殊权限？
+OBS是否支持对象加密上传？
+我对存储在OBS上的数据加密时，可支持哪些加密技术？
+为桶配置服务端加密后，OBS会对历史对象进行加密吗？
+OBS的服务端加密会收取加密的费用吗？
+OBS的SSE-KMS服务端加密方式是否支持匿名访问？
+跨区域复制
+创建跨区域复制规则后，为什么对象没有复制到目标桶中？
+删除对象操作会同步复制到跨区域复制的桶中吗？
+域名管理
+为什么通过自定义域名访问桶，提示NoSuchBucket，而通过OBS访问域名可以访问？
+CDN加速场景下访问OBS桶内对象变成强制下载
+OBS桶名和域名之间有什么联系？
+为什么会存在CNAME解析状态为未知的情况？
+为什么用户在华为云购买的域名才支持一键解析？
+静态网站托管
+哪些类型的网站适合使用OBS进行静态网站托管？
+如何获取桶的静态网站托管地址？
+前端Vue框架中当路由模式使用History模式时，刷新页面出现404如何解决？
+为桶配置静态网站托管和加速域名后，使用加速域名无法访问静态网站
+数据回源
+为什么镜像回源文件和源站文件的大小不一致？
+回源失败应该如何排查？
+为什么在桶中没有找到回源文件？
+为什么源站文件更新了而OBS桶中的文件未更新？
+可以使用镜像回源至内网服务或内网IP吗？
+事件通知
+为什么删除对象没有触发EG事件通知？
+图片处理
+如何通过URL访问图片处理服务？
+设置CDN加速后，处理过的图片存储在哪里？
+设置桶日志后，进行图片处理，发现有100网段的ip访问桶
+图片处理如何收费？
+每个桶支持创建多少个图片样式？
+并行文件系统
+并行文件系统挂载后，为何显示256T？
+文件列表是否支持排序？
+监控
+为什么OBS的云监控指标看不到5xx状态码统计数？
+OBS控制台使用相关
+控制台浏览器兼容性
+出现“客户端与服务器的时间相差15分钟”的报错
+下载一个对象名较长的对象到本地后，对象名称改变
+使用IE11浏览器下载对象时提示对象无法下载
+使用IE9浏览器无法打开OBS管理控制台界面
+错误码列表
+OBS Browser+和obsutil等工具相关
+使用obsutil下载文件夹前期速度正常，下载到90%后速度变慢
+使用obsutil下载文件到99%后失败
+obsutil上传下载速度慢
+obsutil cp命令如何开启增量上传、下载和复制？
+并行文件系统是否支持挂载到Windows服务器？
+s3fs、obsfs1.0、obsfs2.0之间的差异有哪些（挂载对象桶）？
+API和SDK等开发者相关
+使用OBS SDK上传超过5GB的大文件失败
+Java SDK报错okhttp3.RequestBody.create(java.lang.String,okhttp3.MediaType)
+PUT上传和POST上传有什么区别？
+追加上传对象是否支持并发场景下的锁机制?
+签名不匹配（SignatureDoesNotMatch）如何处理
+如何使用V4签名访问OBS
+Data+
+触发器配置不当导致“无限循环”触发Data+工作流如何处理？
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+约束限制
+桶级和对象级服务端加密
+相关文档
+展开导读
+0/0
+文档首页 / 对象存储服务 OBS / 用户指南 / 数据安全 / 服务端加密 / 服务端加密概述
+链接复制成功！
+服务端加密概述
+更新时间： 2026-09-08 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+如果您的业务对数据存储的安全性和合规性有较高要求，可使用OBS提供的服务端加密功能，对上传到OBS存储的数据进行加密保护。服务器端加密将对存储在OBS中的静态数据进行加密，即存储介质中存的是数据密文，防止存储介质（如硬盘等）被物理窃取或未授权访问时的数据泄露。在访问对象时，由OBS服务端对文件进行解密，然后返回解密后的数据。
+OBS支持SSE-KMS、SSE-OBS、SSE-C三种加密方式：
+表1 OBS的3种服务端加密方式
+对比维度
+SSE-KMS
+（KMS 托管密钥的服务器端加密）
+SSE-OBS
+（ OBS 托管密钥的服务器端加密 ）
+SSE-C
+（ 用户提供密钥的服务器端加密 ）
+使用场景
+密钥由经过安全认证的第三方硬件安全模块（HSM）产生，对密钥的关键操作都会进行访问控制及日志跟踪，适用于对合规性、安全性要求较高的场景。
+加解密时不需要与KMS交互，访问时延更低，性能较SSE-KMS更好，适用于仅需要基础的加密能力的场景，以及批量加密的场景。
+适用于需要用户保存和管理密钥的场景。
+密钥管理
+KMS服务生成和保管密钥，OBS使用密钥加密对象。
+OBS服务生成和保管密钥，并使用密钥加密对象。
+用户生成和保管密钥，OBS使用密钥加密对象。
+数据加密算法
+AES256、SM4
+AES256
+AES256
+支持设置加密范围
+桶级、对象级
+桶级、对象级
+对象级
+详细介绍
+详见 SSE-KMS加密
+详见 SSE-OBS加密
+详见 SSE-C加密
+说明：
+SSE-KMS支持区域以 管理控制台 实际上线区域为准。如果您在使用SSE-KMS时选择SM4加密算法，该算法仅支持华北-乌兰察布一区域。
+SSE-OBS中国站已全网上线。
+SSE-C以API接口实际支持的区域为准。
+约束限制
+一个对象每次上传，只支持一种服务端加密方式。对象上传后，对象的加密配置不可修改。
+当桶或者桶内对象开启了SSE-KMS服务端加密功能，需要使用IAM为请求者配置kms:cmk:get、kms:cmk:list、kms:cmk:create、kms:dek:create、kms:dek:encrypt、kms:dek:decrypt权限，才能上传下载对象。
+如果桶未配置服务端加密，那么访问加密对象必须使用HTTPS协议。
+使用中的密钥不可以删除，如果删除将导致加密对象不能下载。
+桶级和对象级服务端加密
+下表为桶级和对象级服务端加密的介绍和对比：
+表2 桶级和对象级服务端加密对比
+对比项
+桶级服务端加密
+对象级服务端加密
+使用场景
+如果您想要开启后所有对象上传时强制加密，可开启桶级的服务端加密。
+如果您只想对部分对象进行加密，或者每次上传对象时都根据业务需要选择加密方式和密钥，可使用对象级服务端加密。
+支持的加密方式
+SSE-KMS、SSE-OBS
+SSE-KMS、SSE-OBS、SSE-C
+支持设置的时间
+随时支持修改
+上传对象时配置，上传后不支持修改
+两者之间的相互影响
+桶未开启加密时，对象不强制加密，可以单独配置加密。
+桶开启加密时，OBS仅会对开启桶服务端加密之后上传的对象进行加密，不会改变开启前已有对象的加密状态。桶的加密配置会成为对象默认的加密配置，但对象仍可自定义加密配置。
+桶更改加密配置时，仅影响更改后上传对象的默认配置，不会改变更改前已有对象的加密配置。
+桶关闭加密时，不会影响桶中已有对象的加密状态，但后续上传对象不再进行强制加密，如有需要可在上传对象时进行单独加密。
+相关文档
+使用 云审计服务 （Cloud Trace Service，以下简称CTS）可以跟踪桶的加密配置操作，包括setBucketEncryption（设置桶服务端加密配置）、deleteBucketEncryption（删除桶服务端加密配置）。了解更多请参见 使用CTS审计OBS操作事件 。
+使 桶日志 功能，OBS会自动将桶的加密配置操作记录在日志中，包括REST.PUT.ENCRYPTION（设置桶的加密配置）、REST.GET.ENCRYPTION（获取桶的加密配置）、REST.DELETE.ENCRYPTION（删除桶的加密配置），并将生成的日志文件写入指定桶。了解更多请参见 使用桶日志记录OBS日志信息 。
+父主题： 服务端加密
+上一篇：服务端加密
+下一篇：SSE-KMS加密（KMS托管密钥）
+相关文档
+最新动态
+最新公告
+华为云新创建OBS桶默认禁止设置公开桶策略与公开ACL功能通知
+华为云OBS桶合规风险及治理建议
+图解对象存储服务
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+云宝助手
+用云指引、问题咨询、运维闭环，云宝助您轻松用云！
+秒懂你的诉求，文档查找更高效~
+文档看不懂？云宝帮你解答~
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+* 您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+* 您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+* 请针对您所遇到的问题给出具体的反馈
+0 /200
+提交 取消
+联系销售
+950808 转1
+950808 转1
+云宝助手
+产品问题咨询，做懂您的AI助手
+智能客服（已升级为云宝助手）
+点击右侧
+，直达AI助手
+建议反馈
+您的每一条建议声音，我们都认真对待
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

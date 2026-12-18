@@ -1,0 +1,103 @@
+{
+  "chunk_id": 17,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p6_t48",
+      "type": "paragraph",
+      "text": "theoretic equilibrium notions. Concretely, a minimal requirement",
+      "zh": "将是：纯策略 s(early) 构成一个纳什均衡——即，"
+    },
+    {
+      "id": "p6_t49",
+      "type": "paragraph",
+      "text": "will be for the pure strategy s(early) to be a Nash equilibrium—i.e.,",
+      "zh": "没有领导者有激励单独偏离该状态。"
+    },
+    {
+      "id": "p6_t50",
+      "type": "heading",
+      "level": 2,
+      "text": "3.4 Leveraging Multiple Leaders",
+      "zh": "3.4 利用多个领导者"
+    },
+    {
+      "id": "p6_t51",
+      "type": "paragraph",
+      "text": "no leader is incentivized to individually deviate from this state. A",
+      "zh": "更强的目标是让尽早提议成为占优策略——即无论其他领导者怎么做，领导者 𝑖 总是最好选择"
+    },
+    {
+      "id": "p6_t52",
+      "type": "paragraph",
+      "text": "So far, in a sense, our goal has been to design a mechanism to stronger goal is for early proposal to be the dominant strategy—that",
+      "zh": "至此，从某种意义上说，我们的目标一直是设计一个机制来"
+    },
+    {
+      "id": "p6_t53",
+      "type": "paragraph",
+      "text": "“police” the leader’s behavior of delaying its block. As is evident, is, regardless of what others do, it is always best for a leader 𝑖to",
+      "zh": "「监管」领导者拖延其区块的行为。正如所看到的，a𝑖 = early。展望未来，我们在定理 3.7 中的结果将表明"
+    },
+    {
+      "id": "p6_t54",
+      "type": "paragraph",
+      "text": "this requires non-trivial knowledge of exogenous leader utility, and play a𝑖= early. Looking ahead, our result in Theorem 3.7 will show",
+      "zh": "这需要对外生的领导者效用有非同小可的了解，以及"
+    },
+    {
+      "id": "p6_t55",
+      "type": "paragraph",
+      "text": "the ability to detect the leader’s action. a reward R that makes early proposal the dominant strategy.",
+      "zh": "检测领导者行动的能力。存在一个使尽早提议成为占优策略的奖励 R。"
+    },
+    {
+      "id": "p7_t0",
+      "type": "paragraph",
+      "text": "Leader competition. To provide a flavor of what kind of results Formally, consider a particular world with M in Γ. Consider we can expect through leader competition, we define a simple ®s = (s1, . . . , s𝐾) where all players play some pure strategy and 𝑖competitive setting below within our two-choice model. plays late. That is, s𝑗≠𝑖∈{s(early), s(late)} and s𝑖= s(late). We will",
+      "zh": "领导者竞争。为了展示通过领导者竞争可以获得怎样的结果，形式化地，考虑 Γ 中一个特定的带有 M 的世界。考虑我们在二选一模型内定义如下简单的竞争场景：⃗s = (s1, . . . , s𝐾)，其中所有玩家都采取某个纯策略，且 𝑖 行动 late。即 s𝑗≠𝑖 ∈ {s(early), s(late)} 且 s𝑖 = s(late)。我们稍后将"
+    },
+    {
+      "id": "p7_t1",
+      "type": "paragraph",
+      "text": "show that it is strictly better for 𝑖to switch to s(early). Let ®s′ denote",
+      "zh": "证明：对 𝑖 来说，切换到 s(early) 是严格更优的。令 ⃗s′ 表示"
+    },
+    {
+      "id": "p7_t2",
+      "type": "paragraph",
+      "text": "Definition 3.6 (Simple Competitive Setting). We say that a multithe strategy profile identical to ®s except that𝑖now plays s′ 𝑖= s(early).",
+      "zh": "定义 3.6（简单竞争场景）。我们说一个多领导者场景 Γ 是（简单）竞争的，如果以下条件成立：与 ⃗s 完全相同、只是 𝑖 现在采取 s′𝑖 = s(early) 的策略组合。"
+    },
+    {
+      "id": "p7_t3",
+      "type": "paragraph",
+      "text": "leader setting Γ is (simple) competitive if the following holds:",
+      "zh": "（承上）以下条件成立："
+    },
+    {
+      "id": "p7_t4",
+      "type": "paragraph",
+      "text": "Let 𝑈®s 𝑖and 𝑈®s′ denote the utility of 𝑖in ®s and ®s′ respectively.",
+      "zh": "令 𝑈⃗s_𝑖 与 𝑈⃗s′_𝑖 分别表示 𝑖 在 ⃗s 和 ⃗s′ 中的效用。"
+    },
+    {
+      "id": "p7_t5",
+      "type": "list",
+      "items": [
+        "𝑝𝑖(®a) = 0 if a𝑖= late and ∃𝑗with a𝑗= early."
+      ],
+      "zh_items": [
+        "𝑝𝑖(⃗a) = 0，若 a𝑖 = late 且存在 𝑗 满足 a𝑗 = early。"
+      ]
+    },
+    {
+      "id": "p7_t6",
+      "type": "note",
+      "text": "𝑖",
+      "zh": "𝑖（公式碎片，保留原文）"
+    }
+  ]
+}

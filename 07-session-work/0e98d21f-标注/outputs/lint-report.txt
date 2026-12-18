@@ -1,0 +1,58 @@
+生成时间: 2026-10-29 12:39:05
+
+### 1. 全量机械 lint（规范 §7.3 + quote 逐字子串）
+命令: python3 lint.py annotated .
+
+记录数 100
+
+ERROR 0 / WARN 0
+
+### 2. URL 与证据页一致性
+命令: python3 verify_url.py
+
+
+记录 100，URL 一致性问题 0
+多余页面: ['K-057b', 'K-060b', 'K-060c', 'K-061b', 'K-061c', 'K-061d', 'K-061e', 'K-062b', 'K-062c', 'K-064b', 'K-064c', 'K-064d', 'K-071b']
+
+vendor × domain 分布:
+| vendor | 身份与权限 | 对象存储公共访问 | 日志与审计 | 加密与密钥 | 网络与端口 | 合计 |
+| 阿里云 | 5 | 5 | 5 | 5 | 5 | 25 |
+| AWS | 5 | 5 | 5 | 5 | 5 | 25 |
+| 华为云 | 5 | 5 | 5 | 5 | 5 | 25 |
+| 腾讯云 | 5 | 5 | 5 | 5 | 5 | 25 |
+
+conflict_type 分布:
+{'无': 78, '粒度不同': 6, '版本不同': 1, '事实互斥': 13, '条件不同': 2}
+
+### 3. 20% 实网抽检（20 条重新抓取，确认 quote 仍在线）
+命令: python3 verify_live.py
+
+OK   K-001 len=1543 https://help.aliyun.com/zh/ram/policy-overview
+OK   K-006 len=8344 https://help.aliyun.com/zh/oss/user-guide/oss-bucket-acl
+OK   K-011 len=1217 https://help.aliyun.com/zh/actiontrail/support/time-range-that-actiontrail-supports-to-query-historical-events
+OK   K-018 len=3544 https://help.aliyun.com/zh/rds/apsaradb-rds-for-mysql/configure-tde-for-an-apsaradb-rds-for-mysql-instance
+OK   K-023 len=11103 https://help.aliyun.com/zh/ecs/user-guide/start-using-security-groups
+OK   K-026 len=999 https://cloud.tencent.com/document/product/598/13665
+OK   K-031 len=4625 https://cloud.tencent.com/document/product/436/13312
+OK   K-037 len=2478 https://cloud.tencent.com/document/product/614/41035
+OK   K-043 len=3411 https://cloud.tencent.com/document/product/236/41101
+OK   K-049 len=5274 https://cloud.tencent.com/document/product/214/6097
+OK   K-051 len=20662 https://support.huaweicloud.com/productdesc-iam/iam_01_0023.html
+OK   K-056 len=54485 https://support.huaweicloud.com/perms-cfg-obs/obs_40_0005.html
+OK   K-062 len=56001 https://support.huaweicloud.com/usermanual-obs/zh-cn_topic_0045829095.html
+OK   K-068 len=20391 https://support.huaweicloud.com/usermanual-rds-mysql/rds_05_0031.html
+OK   K-074 len=29120 https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0073379079.html
+OK   K-076 len=9485 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html
+OK   K-082 len=22097 https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+OK   K-087 len=60634 https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
+OK   K-093 len=15944 https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html
+OK   K-099 len=2421 https://docs.aws.amazon.com/vpc/latest/userguide/default-network-acl.html
+
+checked 20  problems 0
+
+### 4. answer 数值与 quote 一致性辅助检查（非规范项，仅供人审参考）
+命令: python3 check_answer_quote.py
+
+   Q: 存储桶的命名由存储桶名称（BucketName）和 APPID 两部分组成，两者以中划线“-”相连。存储桶的命名格式为 <BucketName-APPID> 。
+
+共 100 条，数值不一致嫌疑 9 条

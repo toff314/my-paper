@@ -1,0 +1,99 @@
+{
+  "chunk_id": 24,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p8_t41",
+      "type": "paragraph",
+      "text": "detectability models whether the mechanism can detect a leader’s cleaner. Next, in Section 4.2, we find cases where the general model action as early or late. We generalize this notion of “detecting effectively reduces to the simpler two-choice model. Section 4.3 shows when responsiveness is feasible and proves a general tight Threshold detection. Often, while the exact delay Δ chosen may lower bound on the budget required based on {𝜒Δ}. Finally, Sec- be hard to determine, it is easy to distinguish between a “small”tion 4.4 shows how to interpret this lower-bound in practice and delay (Δ ≤𝛿) and a “large” delay (Δ > 𝛿+ 𝜙) for some slack how 𝑑∼𝜒Δ itself can be provided to the mechanism. parameter 𝜙. This is because, intuitively, in most practical networks, a message sent sufficiently after another will almost never arrive",
+      "zh": "可检测性刻画的是机制能否将领导者的行动检测为早或晚。我们将这一「检测领导者行动」的概念推广。接下来，在第 4.2 节中，我们找到一般模型可有效化归为更简单的二选一模型的情形。第 4.3 节给出响应性何时可行的刻画，并证明一个基于 {𝜒Δ} 的一般紧预算下界。最后，第 4.4 节展示如何在实践中解释这一下界，以及 𝑑 ∼ 𝜒Δ 本身可以如何提供给机制。阈值检测。通常，虽然领导者选择的确切延迟 Δ 可能难以确定，但区分「小」延迟（Δ ≤ 𝛿）与「大」延迟（Δ > 𝛿 + 𝜙）（𝜙 为某个松弛参数）是容易的。这是因为，直观上，在大多数实际网络中，一条消息若远晚于另一条消息发送，就几乎永远不会更早到达。"
+    },
+    {
+      "id": "p9_t2",
+      "type": "heading",
+      "level": 2,
+      "text": "4.1 Practical Assumptions on Model Parameters",
+      "zh": "4.1 模型参数的实践假设"
+    },
+    {
+      "id": "p9_t3",
+      "type": "paragraph",
+      "text": "earlier. We show that such a “threshold” detection setting effectively",
+      "zh": "更早。我们证明这种「阈值」检测场景可有效"
+    },
+    {
+      "id": "p9_t4",
+      "type": "paragraph",
+      "text": "While, we keep the model as general as possible, for our feasibility reduces to the two-choice model.",
+      "zh": "化归为二选一模型。"
+    },
+    {
+      "id": "p9_t5",
+      "type": "paragraph",
+      "text": "As a concrete instantiation, for a fixed 𝛿,𝜙, suppose that for Δ ≤",
+      "zh": "作为一个具体的实例化，对固定的 𝛿、𝜙，假设对 Δ ≤"
+    },
+    {
+      "id": "p9_t6",
+      "type": "paragraph",
+      "text": "results, it will be helpful to make certain assumptions, motivated",
+      "zh": "我们将模型保持得尽可能一般，但为了可行性结果，对模型参数作出某些由实践启发的假设将有所帮助。"
+    },
+    {
+      "id": "p9_t7",
+      "type": "paragraph",
+      "text": "by practice, on the model parameters. 𝛿, the protocol always thinks that the leader acted honestly—that is, Decaying 𝑝(Δ). We assume that the probability of block accep- 𝜒Δ = 0 or “early”. On the other hand, when Δ > 𝛿+ 𝜙, the protocol tance 𝑝(Δ) is non-increasing in Δ and that limΔ→∞𝑝(Δ) = 0. This always detects dishonest behavior—that is, 𝜒Δ = 𝛿+𝜙= 𝐿, or “late”.",
+      "zh": "𝛿，协议始终认为领导者诚实行事——即 𝜒Δ = 0 或「early」。另一方面，当 Δ > 𝛿 + 𝜙 时，协议总能检测出不诚实行为——即 𝜒Δ = 𝛿 + 𝜙 = 𝐿，或「late」。衰减的 𝑝(Δ)。我们假设区块接受概率 𝑝(Δ) 关于 Δ 非递增，且 lim_{Δ→∞} 𝑝(Δ) = 0。"
+    },
+    {
+      "id": "p9_t8",
+      "type": "paragraph",
+      "text": "In the intermediate range, if the leader chooses 𝛿< Δ ≤𝛿+ 𝜙, the",
+      "zh": "在中间区间，若领导者选择 𝛿 < Δ ≤ 𝛿 + 𝜙，"
+    },
+    {
+      "id": "p9_t9",
+      "type": "paragraph",
+      "text": "models the realistic situation that a leader’s block is usually less likely to be accepted the longer it waits. Further, without loss of protocol provides partial detection—one example is a linear decay",
+      "zh": "这刻画了如下现实情形：领导者等待越久，其区块越不可能被接受。此外，不失一般性，协议提供部分检测——一个例子是线性衰减"
+    },
+    {
+      "id": "p9_t10",
+      "type": "paragraph",
+      "text": "represented by Pr𝜒Δ [𝑑= 0] = 1 −Δ−𝛿 and Pr𝜒Δ [𝑑= 𝐿] = Δ−𝛿",
+      "zh": "表示为 Pr_{𝜒Δ}[𝑑 = 0] = 1 − (Δ−𝛿)/𝜙 与 Pr_{𝜒Δ}[𝑑 = 𝐿] = (Δ−𝛿)/𝜙（公式保留原文）"
+    },
+    {
+      "id": "p9_t11",
+      "type": "paragraph",
+      "text": "generality, we can set 𝑝(0) = 1, i.e., a leader who immediately 𝜙.",
+      "zh": "一般性，我们可以设 𝑝(0) = 1，即立即提议的领导者"
+    },
+    {
+      "id": "p9_t12",
+      "type": "note",
+      "text": "𝜙",
+      "zh": "𝜙（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t13",
+      "type": "paragraph",
+      "text": "proposes will always have its block accepted. Of course, 𝑝(·) may Our first goal is to incentivize the leader to choose a small delay remain at 1 until some Δ′ before it starts to decrease. Δ ≤𝛿, since this corresponds to the best possible detection in our Importantly, we do not assume that our mechanism has knowl- threshold setting. The intuition for achieving this is exactly like our edge of 𝑝(·). This is equivalent to considering Γ that includes worlds two-choice model—heavily penalize the leader when it is detected with all possible 𝑝consistent with the above properties. as “late.” Concretely, for given fixed 𝛿and 𝜙, let Bounded MEV. While we allow specific realizations M of MEV 𝑚∗ 𝑤(Δ) −𝑚∗",
+      "zh": "提议的区块总会被接受。当然，𝑝(·) 可能在某个 Δ′ 之前一直保持为 1，之后才开始下降。我们的第一个目标是激励领导者选择小延迟 Δ ≤ 𝛿，因为这对应于我们阈值检测设定下最好的可能检测。实现这一点的直觉与二选一模型中完全一样——当领导者被检测为「late」时施加重罚。具体地，对给定的固定 𝛿 与 𝜙，令重要的，我们并不假设我们的机制知晓 𝑝(·)。这等价于考虑包含所有满足上述性质的 𝑝 的世界的 Γ。有界 MEV。虽然我们允许 MEV 的具体实现 M 无界，我们需要假设期望 MEV 𝐵 = sup sup"
+    },
+    {
+      "id": "p9_t14",
+      "type": "paragraph",
+      "text": "𝑤(𝛿)",
+      "zh": "𝑤(𝛿)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p9_t15",
+      "type": "paragraph",
+      "text": "to be unbounded, we will need to assume that the expected MEV 𝐵= sup sup",
+      "zh": "（考虑区块接受后）是有界的。特别地，对每个世界 𝑤 = (T, M, {𝜒Δ}, 𝑝(·))，定义函数：直观上，这表示领导者通过（原文此处截断）"
+    }
+  ]
+}

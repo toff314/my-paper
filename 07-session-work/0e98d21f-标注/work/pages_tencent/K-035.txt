@@ -1,0 +1,167 @@
+URL: https://cloud.tencent.com/document/product/436/6224
+
+对象存储 地域和访问域名_腾讯云
+腾讯云
+最新活动
+大模型
+产品
+解决方案
+定价
+企业中心
+云市场
+开发者
+客户支持
+合作与生态
+了解腾讯云
+搜索
+对象存储
+文档中心
+入门中心
+API 中心
+SDK 中心
+文档活动
+我的反馈
+帮你快速理解、总结文档 立即下载
+文档中心 > 对象存储 > 产品简介 > 地域和访问域名
+地域和访问域名
+最近更新时间： 2026-10-13 10:59:55
+本文档已由 AI 辅助审校
+微信扫一扫
+QQ
+新浪微博
+复制链接
+链接复制成功
+我的收藏
+本页目录：
+地域
+默认域名
+全球加速域名
+内网和外网访问
+地域
+地域（Region）是腾讯云托管机房的分布地区，对象存储（Cloud Object Storage，COS）的数据存放在这些地域的存储桶中。您可以通过 COS，将数据进行多地域存储。通常情况下，COS 建议您选择在与您业务最近的地域上创建存储桶，以满足低延迟、低成本以及合规性要求。
+例如，当您的业务分布在华南地区，那么选择在广州地域创建存储桶可以进一步提高对象的上传、下载速度。
+默认域名
+默认域名指 COS 的默认存储桶域名，用户在 创建存储桶 时，由系统根据存储桶名称和地域自动生成。不同地域的存储桶有不同的默认域名，详情可参见下表。
+说明：
+历史版本所支持的地域信息，请参见 历史版本地域列表 。
+金融云地域与公有云地域之间网络不互通。
+以下视频为您详细介绍地域和访问域名：
+中国大陆地域
+地域
+地域简称
+默认域名（上传/下载/管理）
+中国大陆
+公有云地域
+北京一区（已售罄）
+ap-beijing-1
+<BucketName-APPID>.cos.ap-beijing-1.myqcloud.com
+北京
+ap-beijing
+<BucketName-APPID>.cos.ap-beijing.myqcloud.com
+南京
+ap-nanjing
+<BucketName-APPID>.cos.ap-nanjing.myqcloud.com
+上海
+ap-shanghai
+<BucketName-APPID>.cos.ap-shanghai.myqcloud.com
+广州
+ap-guangzhou
+<BucketName-APPID>.cos.ap-guangzhou.myqcloud.com
+成都
+ap-chengdu
+<BucketName-APPID>.cos.ap-chengdu.myqcloud.com
+重庆
+ap-chongqing
+<BucketName-APPID>.cos.ap-chongqing.myqcloud.com
+金融云地域
+深圳金融
+ap-shenzhen-fsi
+<BucketName-APPID>.cos.ap-shenzhen-fsi.myqcloud.com
+上海金融
+ap-shanghai-fsi
+<BucketName-APPID>.cos.ap-shanghai-fsi.myqcloud.com
+北京金融
+ap-beijing-fsi
+<BucketName-APPID>.cos.ap-beijing-fsi.myqcloud.com
+中国香港及境外地域
+地域
+地域简称
+默认域名（上传/下载/管理）
+亚太
+公有云地域
+中国香港
+ap-hongkong
+<BucketName-APPID>.cos.ap-hongkong.myqcloud.com
+新加坡
+ap-singapore
+<BucketName-APPID>.cos.ap-singapore.myqcloud.com
+雅加达
+ap-jakarta
+<BucketName-APPID>.cos.ap-jakarta.myqcloud.com
+首尔
+ap-seoul
+<BucketName-APPID>.cos.ap-seoul.myqcloud.com
+曼谷
+ap-bangkok
+<BucketName-APPID>.cos.ap-bangkok.myqcloud.com
+东京
+ap-tokyo
+<BucketName-APPID>.cos.ap-tokyo.myqcloud.com
+大阪
+ap-osaka
+<BucketName-APPID>.cos.ap-osaka.myqcloud.com
+中东
+利雅得
+me-saudi-arabia
+<BucketName-APPID>.cos.me-saudi-arabia.myqcloud.com
+北美
+硅谷（美西）
+na-siliconvalley
+<BucketName-APPID>.cos.na-siliconvalley.myqcloud.com
+弗吉尼亚（美东）
+na-ashburn
+<BucketName-APPID>.cos.na-ashburn.myqcloud.com
+南美
+圣保罗
+sa-saopaulo
+<BucketName-APPID>.cos.sa-saopaulo.myqcloud.com
+欧洲
+法兰克福
+eu-frankfurt
+<BucketName-APPID>.cos.eu-frankfurt.myqcloud.com
+默认域名使用示例
+假设您通过主账号（APPID 为1250000000）登录 COS 控制台创建了一个存储桶，该存储桶的所属地域为 广州 地域，存储桶名称为 examplebucket 。那么该存储桶默认域名如下：
+examplebucket-1250000000.cos.ap-guangzhou.myqcloud.com
+说明：
+examplebucket-1250000000：表示该存储桶归属于 APPID 为1250000000的用户。APPID 是您在成功申请腾讯云账户后所得到的账号，由系统自动分配，具有固定性和唯一性，可在 账号信息 中查看。
+cos：指对象存储（Cloud Object Storage，COS）。
+ap-guangzhou：指存储桶的地域简称。
+myqcloud.com：腾讯云域名，固定字符。
+创建存储桶完成后，将一个图片文件 picture.jpg 上传到该存储桶，则图片 picture.jpg 的访问地址如下：
+examplebucket-1250000000.cos.ap-guangzhou.myqcloud.com/picture.jpg
+说明：
+假如您将图片的访问权限设置为 公有读私有写 ，将图片访问地址粘贴至浏览器打开，则可查看图片详情。
+如需将存储桶的默认域名替换为用户的自有域名，请参见 开启自定义源站域名 。
+如需使用自有域名加速访问 COS 资源，可为自有域名开启 CDN 加速，请参见 开启自定义 CDN 加速域名 。
+全球加速域名
+腾讯云对象存储（Cloud Object Storage，COS）的全球加速功能，借助腾讯全局流量调度的负载均衡系统，智能路由解析用户请求，选择最优网络访问链路，实现请求就近接入，为上传、下载数据加速。有关全球加速域名的介绍和使用示例，请参见 全球加速概述 和 内网全球加速 。
+全球加速域名格式形如： <BucketName-APPID>.cos.accelerate.myqcloud.com 。
+内网全球加速域名格式形如： <BucketName-APPID>.cos-internal.accelerate.tencentcos.cn 。
+内网和外网访问
+在云服务器（Cloud Virtual Machine，CVM）上，通过 COS 默认域名访问文件，若为同地域访问，可实现内网访问，此时上传和下载文件均产生内网流量，不会产生流量费用，但仍然有请求次数的收费。
+如果您在腾讯云内部署 CVM 服务用于内网访问 COS，那么首先需确保 CVM 与 COS 存储桶的所属地域相同，然后通过在 CVM 上使用 nslookup 命令解析 COS 域名，若返回内网 IP，则表明 CVM 和 COS 之间是内网访问，否则为外网访问。有关内网与外网访问的相关信息，详情请参见 内网访问 文档。
+如果您在腾讯云内部署的 CVM 服务，其地域与 COS 存储桶的所属地域不同，但属于 COS 可用地域范围，可通过 COS 内网全球加速域名访问文件，实现 CVM 与 COS 的跨地域访问，详情请参见 内网全球加速 。
+上一篇 : 基本概念 下一篇 : 规格与限制
+Copyright © 2013 -2026 Tencent Cloud. All Rights Reserved. 腾讯云 版权所有
+深圳市腾讯计算机系统有限公司 ICP备案/许可证号： 粤B2-20090059 粤公网安备44030502008569号
+腾讯云计算（北京）有限责任公司 京ICP证150476号 | 京ICP备11018762号
+中国站
+中文
+International
+文档“捉虫”活动
+检视指定产品文档，发现和反馈有效问题，奖！
+API专项"捉虫"
+反馈API文档问题，代金券、周边好礼奖不停！
+文档建议，你提了吗
+快来使用腾讯云产品文档，提出有效建议，奖！
+咨询

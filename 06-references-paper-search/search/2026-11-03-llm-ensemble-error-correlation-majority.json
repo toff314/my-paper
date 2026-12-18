@@ -1,0 +1,190 @@
+{
+  "query": "LLM ensemble error correlation majority voting gain",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4414817263",
+      "title": "Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information",
+      "authors": [
+        "Ai, Rui",
+        "Yuqi Pan",
+        "David Simchi‐Levi",
+        "Milind Tambe",
+        "Haifeng Xu"
+      ],
+      "abstract": "With the rapid progress of multi-agent large language model (LLM) reasoning, how to effectively aggregate answers from multiple LLMs has emerged as a fundamental challenge. Standard majority voting treats all answers equally, failing to consider latent heterogeneity and correlation across models. In this work, we design two new aggregation algorithms called Optimal Weight (OW) and Inverse Surprising Popularity (ISP), leveraging both first-order and second-order information. Our theoretical analysis shows these methods provably mitigate inherent limitations of majority voting under mild assumptions, leading to more reliable collective decisions. We empirically validate our algorithms on synthetic datasets, popular LLM fine-tuning benchmarks such as UltraFeedback and MMLU, and a real-world healthcare setting ARMMAN. Our algorithms consistently outperform standard baselines, establishing a robust, training-free framework for effective multi-agent LLM aggregation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-10-01",
+      "url": "https://doi.org/10.48550/arxiv.2510.01499",
+      "pdfUrl": "https://arxiv.org/pdf/2510.01499",
+      "citations": 0,
+      "score": 0.1737,
+      "titleHits": [
+        "llm",
+        "majority",
+        "voting"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204807558",
+      "title": "Layered LLM Defenses as an Ensemble: Access Tiers, Inference Cost, and the Measured Failure Correlation Between Defense Layers",
+      "authors": [
+        "Abrar Alotaibi",
+        "Muhammad Shahid Jabbar",
+        "Sadam Al-Azani",
+        "Moataz Ahmed"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7556858",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1657,
+      "titleHits": [
+        "llm",
+        "ensemble",
+        "correlation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404792811",
+      "title": "LLM-TOPLA: Efficient LLM Ensemble by Maximising Diversity",
+      "authors": [
+        "Selim Furkan Tekin",
+        "Fatih İlhan",
+        "Tiansheng Huang",
+        "Sihao Hu",
+        "Ling Liu"
+      ],
+      "abstract": "Combining large language models during training or at inference time has shown substantial performance gain over component LLMs.This paper presents LLM-TOPLA, a diversityoptimized LLM ensemble method with three unique properties: (i) We introduce the focal diversity metric to capture the diversityperformance correlation among component LLMs of an ensemble.(ii) We develop a diversity-optimized ensemble pruning algorithm to select the top-k sub-ensembles from a pool of N base LLMs.Our pruning method recommends top-performing LLM subensembles of size S, often much smaller than N .(iii) We generate new output for each prompt query by utilizing a learn-to-ensemble approach, which learns to detect and resolve the output inconsistency among all component LLMs of an ensemble.Extensive evaluation on four different benchmarks shows good performance gain over the best LLM ensemble methods: (i) In constrained solution set problems, LLM-TOPLA outperforms the best-performing ensemble (Mixtral) by 2.2% in accuracy on MMLU and the best-performing LLM ensemble (MoreAgent) on GSM8k by 2.1%.(ii) In generative tasks, LLM-TOPLA outperforms the top-2 performers (Llama70b/Mixtral) on SearchQA by 3.9x in F1, and on XSum by more than 38 in ROUGE-1.Our code and dataset, which contains outputs of 8 modern LLMs on 4 benchmarks is available at https: //github.com/git-disl/llm-topla",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.698",
+      "pdfUrl": "https://aclanthology.org/2024.findings-emnlp.698.pdf",
+      "citations": 14,
+      "score": 0.1643,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7170756370",
+      "title": "Are Diversity Metrics Measuring Diversity? A Capability-Controlled Audit of Majority-Vote Gain in LLM Ensembles",
+      "authors": [
+        "김동환"
+      ],
+      "abstract": "Majority voting over LLMs is widely assumed to benefit from diversity, and diversity measures are used to choose which models to combine. We ask whether five such measures track diversity or mainly re-express capability, auditing them as predictors of majority-vote gain over the best member across 31,900 subsets of 30 LLMs on MMLU-Pro (29 on TruthfulQA) under explicit capability controls. Three findings emerge. First, latent complementarity is ubiquitous: oracle gain is positive in 100% of subsets, yet simple voting beats the strongest member in only 9.98% of all canonical size-3 subsets (18.71% with held-out best selection); the pooled size-2-4 rate is 1.27%, partly reflecting deterministic even-size voting behavior. Second, a joint-correctness proxy (strict diversity) is nearly collinear with one minus mean accuracy (size-3 Spearman rho = +0.991 / +0.988); raw diversity-gain associations are strongly capability-entangled and, with one exception, unstable under control. Third, three linear contingency-table statistics are algebraically non-separable; after capability control, the empirically stable remainder is a modest residual pairwise co-failure association in which more shared error corresponds to lower gain. This direction is robust, but its magnitude is configuration-dependent. Joint rawspace linear regressions treating strict diversity, disagreement, and double-fault as independent predictors are rank-deficient by construction.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-22",
+      "url": "https://doi.org/10.48550/arxiv.2607.20768",
+      "pdfUrl": "https://arxiv.org/pdf/2607.20768",
+      "citations": 0,
+      "score": 0.1415,
+      "titleHits": [
+        "llm",
+        "majority",
+        "gain"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213999700",
+      "title": "Agreement Overstates Evidence: Error Dependence in LLM Judge Consensus",
+      "authors": [
+        "Elias Hossain",
+        "Niloofar Yousefi",
+        "Ser-Nam Lim"
+      ],
+      "abstract": "Consensus among LLM judges is often taken as strong evidence that a decision is correct. This assumes that judges make their errors independently. In practice, LLM judges are often trained and evaluated in similar ways, so they can make the same mistakes. We study how this dependency affects the reliability of consensus. We find substantial error correlation across both open-weight and frontier LLM judges. In our main bank of ten judges, the average pairwise correlation between judge errors is 0.21. As a result, the ten judges only provide roughly as much statistical information as 3.5 independent judges. The dependency is even stronger among the high-accuracy frontier judges we evaluate, including judges from different providers. In up to 28% of our comparisons, ignoring shared errors leads to the conclusion that one system is significantly better, while accounting for them does not. We also find that the pattern of errors matters. Errors shared by most judges and errors concentrated among a smaller group affect consensus differently and favor different voting methods. Measuring the overall amount of correlation alone is therefore insufficient. Our results suggest a simple approach: use a small set of trusted examples to estimate judge accuracy and identify shared mistakes. These shared errors should then be considered when analyzing the results, and the voting method should be chosen using trusted examples before it is applied to new data.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-18",
+      "url": "https://doi.org/10.48550/arxiv.2609.22512",
+      "pdfUrl": "https://arxiv.org/pdf/2609.22512",
+      "citations": 0,
+      "score": 0.1339,
+      "titleHits": [
+        "llm",
+        "error"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161139837",
+      "title": "Edit-level Majority Voting Mitigates Over-Correction in LLM-based Grammatical Error Correction",
+      "authors": [
+        "Takumi Goto",
+        "Yusuke Sakai",
+        "Taro Watanabe"
+      ],
+      "abstract": "Grammatical error correction using large language models often suffers from the over-correction issue. To mitigate this, we propose a training-free inference method that performs edit-level majority voting over multiple candidates generated by a single model, without requiring model modifications or additional training. Across nine benchmarks covering English, Czech, German, Ukrainian, Korean, Hindi, and Romanian, the proposed method outperforms both greedy and MBR decoding in most cases. Moreover, it yields stable correction quality regardless of the instruction prompts used. We release two repository supporting GEC datasets loading and LLM inference.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-13",
+      "url": "https://doi.org/10.48550/arxiv.2605.13624",
+      "pdfUrl": "https://arxiv.org/pdf/2605.13624",
+      "citations": 0,
+      "score": 0.1298,
+      "titleHits": [
+        "llm",
+        "error",
+        "majority",
+        "voting"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171534693",
+      "title": "State-dependent error correlations shape voting thresholds in committees of AI agents",
+      "authors": [
+        "Haifeng Li",
+        "Mo Hai"
+      ],
+      "abstract": "The aggregation benefit of a committee of artificial intelligence (AI) agents comes from complementary information across members. Classical voting guarantees assume independent errors. Language-model errors often co-occur on the same cases. We combine Sah-Stiglitz screening with error dependence that can differ between good and bad cases. In a homogeneous exchangeable Gaussian-copula model, shared errors create a positive asymptotic error floor for majority voting and can change the approval threshold that minimizes expected loss. We estimate a heterogeneous extension from 174,384 votes cast by 28 language models on four binary-screening benchmarks. Parameters estimated from odd-indexed items predicted committee loss on even-indexed items. For the sampled committee composition, the full-matrix dependence model increased identity-line R^2 from 0.840 under independence to 0.967. In a design-balanced analysis, cost-sensitive threshold selection under independence reduced scaled loss from 60.25 for majority to 52.50. Modeling dependence reduced it further to 50.77, an incremental improvement of 1.73 units (95% bootstrap CI, 0.68-2.33). The overall reduction from majority was 15.73% (95% bootstrap CI, 13.41-16.75%).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-27",
+      "url": "https://doi.org/10.48550/arxiv.2607.23931",
+      "pdfUrl": "https://arxiv.org/pdf/2607.23931",
+      "citations": 0,
+      "score": 0.1292,
+      "titleHits": [
+        "error",
+        "voting"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128608923",
+      "title": "Auditing Multi-Agent LLM Reasoning Trees Outperforms Majority Vote and LLM-as-Judge",
+      "authors": [
+        "Wei Yang",
+        "Shixuan Li",
+        "Gengshuo Liu",
+        "Heng Ping",
+        "Peiyu Zhang",
+        "Paul Bogdan",
+        "Jesse Thomason"
+      ],
+      "abstract": "Multi-agent systems (MAS) can substantially extend the reasoning capacity of large language models (LLMs).Most MAS frameworks aggregate agent outputs via simple majority voting, discarding the evidential structure of reasoning traces.Majority voting is brittle under confabulation consensus, where agents share correlated biases and converge on the same incorrect rationale.We introduce AGENTAUDI-TOR, which moves beyond frequency-based aggregation by organizing agent traces into a Reasoning Tree that explicitly represents agreements and divergences in their reasoning.AGENTAUDITOR resolves conflicts by comparing branch-level evidence at critical divergence points, turning global adjudication into efficient, localized verification.We further propose Anti-Consensus Preference Optimization (ACPO), which trains the adjudicator with evidence-verified preference supervision to reduce conformity to misleading majority cues.Across four MAS frameworks and multiple reasoning benchmarks, AGENTAUDITOR consistently improves aggregation performance over majority voting, with gains of up to 5% absolute accuracy while remaining token-efficient.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/2026.emnlp-main.2642",
+      "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2642.pdf",
+      "citations": 0,
+      "score": 0.1163,
+      "titleHits": [
+        "llm",
+        "majority"
+      ]
+    }
+  ]
+}

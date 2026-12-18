@@ -1,0 +1,107 @@
+{
+  "chunk_id": 11,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p5_t7",
+      "type": "paragraph",
+      "text": "EUleader h Uleader i is exactly equal to the previous easy bound.",
+      "zh": "EUleader[Uleader] 恰好等于前面那个简单的上界。"
+    },
+    {
+      "id": "p5_t8",
+      "type": "paragraph",
+      "text": "(a) = ET∼T; M∼M (T,M) (a) .",
+      "zh": "(a) = E_{T∼T; M∼M}[Uleader_{(T,M)}(a)]。（公式保留原文）"
+    },
+    {
+      "id": "p5_t9",
+      "type": "note",
+      "text": "𝑤",
+      "zh": "𝑤（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t10",
+      "type": "heading",
+      "level": 2,
+      "text": "3.3 Feasibility Results for a Single Leader",
+      "zh": "3.3 单领导者的可行性结果"
+    },
+    {
+      "id": "p5_t11",
+      "type": "paragraph",
+      "text": "Responsive reward. We now define a responsive reward R as one that incentivizes the leader to propose early. We consider two Detectable settings. For our first result, we look at settings where",
+      "zh": "响应式奖励。我们现在将激励领导者尽早提议的响应式奖励 R 定义如下。我们考虑两个可检测场景。对于第一个结果，我们考察领导者行动可以被检测的场景。"
+    },
+    {
+      "id": "p5_t12",
+      "type": "paragraph",
+      "text": "variations—a standard notion that considers the expected utility, the leader’s action can be detected. We show feasibility here but",
+      "zh": "变体——一个是考虑期望效用的标准概念，我们在这里证明可行性，但"
+    },
+    {
+      "id": "p5_t13",
+      "type": "paragraph",
+      "text": "and a point-wise or always responsive version that needs to hold only when there is a known upper bound on M(late) −M(early). over all (T, M) in the support. The intuition for this is simple—if the leader receives arbitrarily",
+      "zh": "另一个是需要在支撑集上所有 (T, M) 都成立的逐点（always responsive）版本，只有当已知 M(late) − M(early) 的上界时才成立。其直觉很简单——如果领导者从晚提议中获得任意大的未知 MEV，就不存在有限的惩罚"
+    },
+    {
+      "id": "p5_t14",
+      "type": "paragraph",
+      "text": "large unknown MEV from proposing late, there is no finite penalty",
+      "zh": "（可以阻止领导者晚提议）"
+    },
+    {
+      "id": "p5_t15",
+      "type": "paragraph",
+      "text": "Definition 3.2 (Responsive R). A reward function R is responsive",
+      "zh": "定义 3.2（响应式 R）。称奖励函数 R 是响应式的，"
+    },
+    {
+      "id": "p5_t16",
+      "type": "paragraph",
+      "text": "that the mechanism can apply to prevent the leader from doing so.",
+      "zh": "能够施加给领导者以阻止其晚提议。"
+    },
+    {
+      "id": "p5_t17",
+      "type": "paragraph",
+      "text": "w.r.t. setting Γ if for all 𝑤= (T, M) consistent with Γ, it holds that: Concretely, given a setting Γ, define 𝑚+",
+      "zh": "相对于场景 Γ，若对所有与 Γ 一致的 𝑤 = (T, M)，都有：具体地，给定场景 Γ，定义 𝑚+"
+    },
+    {
+      "id": "p5_t18",
+      "type": "paragraph",
+      "text": "Γ to be the supremum of",
+      "zh": "Γ 为下式的上确界："
+    },
+    {
+      "id": "p5_t19",
+      "type": "list",
+      "items": [
+        "EUleader (early) > 0; M(late) −M(early) over all (T, M) consistent with Γ and all M"
+      ],
+      "zh_items": [
+        "EUleader(early) > 0；对所有与 Γ 一致的 (T, M) 以及 M 支撑集中的所有 M，M(late) − M(early) 的上确界"
+      ]
+    },
+    {
+      "id": "p5_t20",
+      "type": "note",
+      "text": "𝑤",
+      "zh": "𝑤（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t21",
+      "type": "list",
+      "items": [
+        "EUleader (early) > EUleader in the support of M. Given a finite 𝑚+ Γ, the idea to achieving an"
+      ],
+      "zh_items": [
+        "EUleader(early) > EUleader。给定有限的 𝑚+Γ，实现一个"
+      ]
+    }
+  ]
+}

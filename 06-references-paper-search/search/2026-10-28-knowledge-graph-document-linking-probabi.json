@@ -1,0 +1,583 @@
+{
+  "query": "knowledge graph document linking probability retrieval",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4385990920",
+      "title": "MemeGraphs: Linking Memes to Knowledge Graphs",
+      "authors": [
+        "Vasiliki Kougia",
+        "Simon Fetzel",
+        "Thomas Kirchmair",
+        "Erion Çano",
+        "Sina Moayed Baharlou",
+        "Sahand Sharifzadeh",
+        "Benjamin Roth"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.1007/978-3-031-41676-7_31",
+      "pdfUrl": "",
+      "citations": 10,
+      "score": 0.2594,
+      "titleHits": [
+        "knowledge",
+        "linking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4244833938",
+      "title": "Inference networks for document retrieval",
+      "authors": [
+        "Howard R. Turtle",
+        "W. Bruce Croft"
+      ],
+      "abstract": "The use of inference networks to support document retrieval is introduced. A network-based retrieval model is described and compared to conventional probabilistic and Boolean models.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "1989-12-01",
+      "url": "https://doi.org/10.1145/96749.98006",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/96749.98006",
+      "citations": 218,
+      "score": 0.1685,
+      "titleHits": [
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3003265726",
+      "title": "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+      "authors": [
+        "Shaoxiong Ji",
+        "Shirui Pan",
+        "Erik Cambria",
+        "Pekka Marttinen",
+        "Philip S. Yu"
+      ],
+      "abstract": "Human knowledge provides a formal understanding of the world. Knowledge graphs that represent structural relations between entities have become an increasingly popular research direction toward cognition and human-level intelligence. In this survey, we provide a comprehensive review of the knowledge graph covering overall research topics about: 1) knowledge graph representation learning; 2) knowledge acquisition and completion; 3) temporal knowledge graph; and 4) knowledge-aware applications and summarize recent breakthroughs and perspective directions to facilitate future research. We propose a full-view categorization and new taxonomies on these topics. Knowledge graph embedding is organized from four aspects of representation space, scoring function, encoding models, and auxiliary information. For knowledge acquisition, especially knowledge graph completion, embedding methods, path inference, and logical rule reasoning are reviewed. We further explore several emerging topics, including metarelational learning, commonsense reasoning, and temporal knowledge graphs. To facilitate future research on knowledge graphs, we also provide a curated collection of data sets and open-source libraries on different tasks. In the end, we have a thorough outlook on several promising research directions.",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "publishedAt": "2021-04-26",
+      "url": "https://doi.org/10.1109/tnnls.2021.3070843",
+      "pdfUrl": "",
+      "citations": 2939,
+      "score": 0.1146,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221576456",
+      "title": "Verifiable Retrieval for Legal Reasoning through Structure-driven Knowledge Graph",
+      "authors": [
+        "Ibrahim Siddig",
+        "Sviatoslav Tugeev",
+        "Munir Georges"
+      ],
+      "abstract": "Any automation within reliability-critical contexts such as medicine or law has to be transparent and verifiable. Despite their advantages, current LLM-based systems do not meet these requirements due to their inherent black-box nature. Retrieval Augmented Generation (RAG) attempts to ground the generative process in the relevant interpretable documents, thereby reducing the risk of AI 'hallucinations' and potentially enabling verification of the initial generation context. However, as the number and size of potential sources increases, naive retrieval approaches tend to perform worse, ignoring critical context elements. In this paper we aim to tackle this problem in the context of German Legal Code. Using structure-driven parsing to create a Knowledge Graph (KG) for the source document navigation and retrieval, we compare several KG-informed chunking and retrieval strategies and evaluate their effect on the accuracy of retrieved citations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-09",
+      "url": "https://doi.org/10.48550/arxiv.2610.13695",
+      "pdfUrl": "https://arxiv.org/pdf/2610.13695",
+      "citations": 0,
+      "score": 0.1117,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411202739",
+      "title": "Optimizing document management and retrieval with multimodal transformers and knowledge graphs",
+      "authors": [
+        "Yali Chen",
+        "Bin Hu",
+        "Yajuan Liu"
+      ],
+      "abstract": "In the digital age, multimodal archival data is experiencing explosive growth, and how to efficiently and accurately retrieve information from it has become a key challenge. Traditional retrieval methods struggle to effectively handle multi-source heterogeneous multimodal data, leading to poor retrieval accuracy and efficiency. To address this issue, this paper proposes the MDKG-RL model, which organically integrates knowledge graph reasoning, deep reinforcement learning dynamic optimization, and multimodal Transformer architecture to achieve deep semantic understanding of multimodal data and intelligent optimization of retrieval strategies. The experiments, based on the ICDAR 2023 and AIDA Corpus datasets, show that MDKG-RL achieves a mean reciprocal rank (MRR) of 0.85, a normalized discounted cumulative gain (NDCG) of 0.88, and an entity linking accuracy of 92.4%. Compared to the baseline model, MRR improves by 13.3%, NDCG increases by 12.8%, and response time is reduced by 38.2%, significantly outperforming other comparison models. Ablation experiments also confirm the indispensability of each module. Visual analysis further demonstrates the model's clear advantages in retrieval accuracy and efficiency, though error analysis reveals its shortcomings in handling long-tail entities and cross-modal ambiguity. The MDKG-RL model provides an innovative and effective solution for multimodal archival retrieval, not only improving retrieval performance but also laying the foundation for future research. In the future, model performance and generalization capabilities can be further enhanced by expanding data, optimizing strategies, and extending application scenarios, thereby promoting the development and application of multimodal retrieval technology in the fields of information management and knowledge discovery.",
+      "venue": "PLoS ONE",
+      "publishedAt": "2025-06-11",
+      "url": "https://doi.org/10.1371/journal.pone.0323966",
+      "pdfUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0323966&type=printable",
+      "citations": 2,
+      "score": 0.1078,
+      "titleHits": [
+        "knowledge",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888160",
+      "title": "GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs",
+      "authors": [
+        "Costas Mavromatis",
+        "George Karypis"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) in Knowledge Graph Question Answering (KGQA) enhances the context of Large Language Models (LLMs) by incorporating information retrieved from the Knowledge Graph (KG).Most recent approaches rely on costly LLM calls to generate executable relation paths or traverse the KG, which is inefficient in complex KGQA tasks, such as those involving multi-hop or multi-entity questions.We introduce the GNN-RAG framework, which utilizes lightweight Graph Neural Networks (GNNs) for effective and efficient graph retrieval.The GNN learns to assign importance weights to nodes based on their relevance to the question, as well as the relevance of their neighboring nodes.This enables the framework to effectively handle context from distant nodes in the graph, improving retrieval performance.GNN-RAG retrieves the shortest paths connecting question entities to GNN answer candidates, providing this information as context for the LLM.Experimental results show that GNN-RAG achieves effective retrieval on two widely used KGQA benchmarks (WebQSP and CWQ), outperforming or matching GPT-4 performance with a 7B tuned LLM.Additionally, GNN-RAG excels on multi-hop and multi-entity questions outperforming LLM-based retrieval approaches by 8.9-15.5% points at answer F1.Furthermore, it surpasses long-context inference while using 9× fewer KG tokens.The code is provided in https://github.com/cmavro/GNN-RAG.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.856",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.856.pdf",
+      "citations": 79,
+      "score": 0.0976,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3132546272",
+      "title": "A Heterogeneous Geospatial Data Retrieval Method Using Knowledge Graph",
+      "authors": [
+        "Junnan Liu",
+        "Haiyan Liu",
+        "Xiaohui Chen",
+        "Xuan Guo",
+        "Qingbo Zhao",
+        "Jia Li",
+        "Lei Kang",
+        "Jianxiang Liu"
+      ],
+      "abstract": "Information resources have increased rapidly in the big data era. Geospatial data plays an indispensable role in spatially informed analyses, while data in different areas are relatively isolated. Therefore, it is inadequate to use relational data in handling many semantic intricacies and retrieving geospatial data. In light of this, a heterogeneous retrieval method based on knowledge graph is proposed in this paper. There are three advantages of this method: (1) the semantic knowledge of geospatial data is considered; (2) more information required by users could be obtained; (3) data retrieval speed can be improved. Firstly, implicit semantic knowledge is studied and applied to construct a knowledge graph, integrating semantics in multi-source heterogeneous geospatial data. Then, the query expansion rules and the mappings between knowledge and database are designed to construct retrieval statements and obtain related spatial entities. Finally, the effectiveness and efficiency are verified through comparative analysis and practices. The experiment indicates that the method could automatically construct database retrieval statements and retrieve more relevant data. Additionally, users could reduce the dependence on data storage mode and database Structured Query Language syntax. This paper would facilitate the sharing and outreach of geospatial knowledge for various spatial studies.",
+      "venue": "Sustainability",
+      "publishedAt": "2021-02-12",
+      "url": "https://doi.org/10.3390/su13042005",
+      "pdfUrl": "https://www.mdpi.com/2071-1050/13/4/2005/pdf?version=1613992277",
+      "citations": 12,
+      "score": 0.0909,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404188586",
+      "title": "StructuGraphRAG: Structured Document-Informed Knowledge Graphs for Retrieval-Augmented Generation",
+      "authors": [
+        "Xishi Zhu",
+        "Xiaoming Guo",
+        "Shengting Cao",
+        "Shenglin Li",
+        "Jiaqi Gong"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating external data sources beyond their training sets and querying predefined knowledge bases to generate accurate, context-rich responses. Most RAG implementations use vector similarity searches, but the effectiveness of this approach and the representation of knowledge bases remain underexplored. Emerging research suggests knowledge graphs as a promising solution. Therefore, this paper presents StructuGraphRAG, which leverages document structures to inform the extraction process and constructs knowledge graphs to enhance RAG for social science research, specifically using NSDUH datasets. Our method parses document structures to extract entities and relationships, constructing comprehensive and relevant knowledge graphs. Experimental results show that StructuGraphRAG outperforms traditional RAG methods in accuracy, comprehensiveness, and contextual relevance. This approach provides a robust tool for social science researchers, facilitating precise analysis of social determinants of health and justice, and underscores the potential of structured document-informed knowledge graph construction in AI and social science research.",
+      "venue": "Proceedings of the AAAI Symposium Series",
+      "publishedAt": "2024-11-08",
+      "url": "https://doi.org/10.1609/aaaiss.v4i1.31798",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/31798/33965",
+      "citations": 16,
+      "score": 0.0877,
+      "titleHits": [
+        "knowledge",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2804784869",
+      "title": "ELDEN: Improved Entity Linking Using Densified Knowledge Graphs",
+      "authors": [
+        "Priya Radhakrishnan",
+        "Partha Pratim Talukdar",
+        "Vasudeva Varma"
+      ],
+      "abstract": "Priya Radhakrishnan, Partha Talukdar, Vasudeva Varma. Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers). 2018.",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "publishedAt": "2018-01-01",
+      "url": "https://doi.org/10.18653/v1/n18-1167",
+      "pdfUrl": "https://www.aclweb.org/anthology/N18-1167.pdf",
+      "citations": 47,
+      "score": 0.0865,
+      "titleHits": [
+        "knowledge",
+        "linking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2547620388",
+      "title": "Knowledge Questions from Knowledge Graphs",
+      "authors": [
+        "Dominic Seyler",
+        "Mohamed Yahya",
+        "Klaus Berberich"
+      ],
+      "abstract": "We address the problem of automatically generating quiz-style knowledge questions from a knowledge graph such as DBpedia. Questions of this kind have ample applications, for instance, to educate users about or to evaluate their knowledge in a specific domain. To solve the problem, we propose a novel end-to-end approach. The approach first selects a named entity from the knowledge graph as an answer. It then generates a structured triple-pattern query, which yields the answer as its sole result. If a multiple-choice question is desired, the approach selects alternative answer options as distractors. Finally, our approach uses a template-based method to verbalize the structured query and yield a natural language question. A key challenge is estimating how difficult the generated question is to human users. To do this, we make use of historical data from the Jeopardy! quiz show and a semantically annotated Web-scale document collection, engineer suitable features, and train a logistic regression classifier to predict question difficulty. Experiments demonstrate the viability of our overall approach.",
+      "venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+      "publishedAt": "2017-09-29",
+      "url": "https://doi.org/10.1145/3121050.3121073",
+      "pdfUrl": "",
+      "citations": 60,
+      "score": 0.0836,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417534173",
+      "title": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
+      "authors": [
+        "Pavlović, Jovan",
+        "Krész, Miklós",
+        "Hajdu, László"
+      ],
+      "abstract": "Despite initial successes and a variety of architectures, retrieval-augmented generation systems still struggle to reliably retrieve and connect the multi-step evidence required for complicated reasoning tasks. Most of the standard RAG frameworks regard all retrieved information as equally reliable, overlooking the varying credibility and interconnected nature of large textual corpora. GraphRAG approaches offer potential improvement to RAG systems by integrating knowledge graphs, which structure information into nodes and edges, capture entity relationships, and enable multi-step logical traversal. However, GraphRAG is not always an ideal solution, as it depends on high-quality graph representations of the corpus. Such representations usually rely on manually curated knowledge graphs, which are costly to construct and update, or on automated graph-construction pipelines that are often unreliable. Moreover, systems following this paradigm typically use large language models to guide graph traversal and evidence retrieval. In this paper, we propose a novel RAG framework that uses a spreading activation algorithm to retrieve information from a corpus of documents connected by an automatically constructed heterogeneous knowledge graph. This approach reduces reliance on semantic knowledge graphs, which are often incomplete due to information loss during information extraction, avoids LLM-guided graph traversal, and improves performance on multi-hop question answering. Experiments show that our method achieves better or comparable performance to several state-of-the-art RAG methods and can be integrated as a plug-and-play module with different iterative RAG pipelines. When combined with chain-of-thought iterative retrieval, it yields up to a 39% absolute improvement in answer correctness over naive RAG, while achieving these results with small open-weight language models.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-17",
+      "url": "https://doi.org/10.48550/arxiv.2512.15922",
+      "pdfUrl": "https://arxiv.org/pdf/2512.15922",
+      "citations": 0,
+      "score": 0.0732,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416354085",
+      "title": "Knowledge graph-extended retrieval augmented generation for question answering",
+      "authors": [
+        "Jasper Linders",
+        "Jakub M. Tomczak"
+      ],
+      "abstract": "Abstract Large Language Models (LLMs) and Knowledge Graphs (KGs) offer a promising approach to robust and explainable Question Answering (QA). While LLMs excel at natural language understanding, they suffer from knowledge gaps and hallucinations. KGs provide structured knowledge but lack natural language interaction. Ideally, an AI system should be both robust to missing facts as well as easy to communicate with. This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort. The resulting approach can be classified as a specific form of a Retrieval Augmented Generation (RAG) with a KG, thus, it is dubbed Knowledge Graph-extended Retrieval Augmented Generation (KG-RAG). It includes a question decomposition module to enhance multi-hop information retrieval and answer explainability. Using In-Context Learning (ICL) and Chain-of-Thought (CoT) prompting, it generates explicit reasoning chains processed separately to improve truthfulness. Experiments on the MetaQA benchmark show increased accuracy for multi-hop questions, though with a slight trade-off in single-hop performance compared to LLM with KG baselines. These findings demonstrate KG-RAG’s potential to improve transparency in QA by bridging unstructured language understanding with structured knowledge retrieval.",
+      "venue": "Applied Intelligence",
+      "publishedAt": "2025-11-01",
+      "url": "https://doi.org/10.1007/s10489-025-06885-5",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10489-025-06885-5.pdf",
+      "citations": 40,
+      "score": 0.0654,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393410305",
+      "title": "3D shape knowledge graph for cross‐domain 3D shape retrieval",
+      "authors": [
+        "Rihao Chang",
+        "Yongtao Ma",
+        "Tong Hao",
+        "Weijie Wang",
+        "Weizhi Nie"
+      ],
+      "abstract": "Abstract The surge in 3D modelling has led to a pronounced research emphasis on the field of 3D shape retrieval. Numerous contemporary approaches have been put forth to tackle this intricate challenge. Nevertheless, effectively addressing the intricacies of cross‐modal 3D shape retrieval remains a formidable undertaking, owing to inherent modality‐based disparities. The authors present an innovative notion—termed “geometric words”—which functions as elemental constituents for representing entities through combinations. To establish the knowledge graph, the authors employ geometric words as nodes, connecting them via shape categories and geometry attributes. Subsequently, a unique graph embedding method for knowledge acquisition is devised. Finally, an effective similarity measure is introduced for retrieval purposes. Importantly, each 3D or 2D entity can anchor its geometric terms within the knowledge graph, thereby serving as a link between cross‐domain data. As a result, the authors’ approach facilitates multiple cross‐domain 3D shape retrieval tasks. The authors evaluate the proposed method's performance on the ModelNet40 and ShapeNetCore55 datasets, encompassing scenarios related to 3D shape retrieval and cross‐domain retrieval. Furthermore, the authors employ the established cross‐modal dataset (MI3DOR) to assess cross‐modal 3D shape retrieval. The resulting experimental outcomes, in conjunction with comparisons against state‐of‐the‐art techniques, clearly highlight the superiority of our approach.",
+      "venue": "CAAI Transactions on Intelligence Technology",
+      "publishedAt": "2024-04-02",
+      "url": "https://doi.org/10.1049/cit2.12326",
+      "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cit2.12326",
+      "citations": 8,
+      "score": 0.0617,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2091785715",
+      "title": "A Framework of Indexation and Document Video Retrieval based of the Conceptual Graphs",
+      "authors": [
+        "Mounir Zrigui",
+        "Mubarak Charhad",
+        "Anis Zouaghi"
+      ],
+      "abstract": "Most of the video indexing and retrieval systems suffer from the lack of a comprehensive video model capturing the image semantic richness, the conveyed signal information and the spatial relations between visual entities. To remedy such shortcomings, we present in this paper a video model integrating visual semantics, spatial and signal characterizations. It relies on an expressive representation formalism handling high-level video descriptions and a full-text query framework in an attempt to operate video indexing and retrieval beyond trivial low-level processes, semantic-based keyword annotation and retrieval frameworks.",
+      "venue": "Journal of Computing and Information Technology",
+      "publishedAt": "2010-01-01",
+      "url": "https://doi.org/10.2498/cit.1001478",
+      "pdfUrl": "",
+      "citations": 12,
+      "score": 0.0611,
+      "titleHits": [
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7134104170",
+      "title": "Graph perturbations for robust knowledge discovery and retrieval",
+      "authors": [
+        "Hanhua XIAO"
+      ],
+      "abstract": "Graph perturbation, rooted in classical perturbation theory, studies how small topology edits, i.e., adding or deleting edges, affects graph properties (e.g., density, centrality). This fundamental problem underpins applications like bioinformatics, privacy preservation and system defense. While much prior work targets perturbations that influence global graph statistics or model outputs, comparatively little addresses robustness for knowledge discovery and information retrieval. In these settings, graphs are attributed: nodes carry real-world semantics (e.g., locations, people) and edges encode interactions or relationships. This thesis proposes new formulations and algorithms that generate and leverage graph perturbations to make knowledge discovery and retrieval more robust. Specifically, we design novel problems and solutions for typical applications in the knowledge discovery and information retrieval. First, we audit outstanding fact (OF) mining on knowledge graphs for decision making. An OF is a striking claim by which some entities stand out from their peers on some attribute. OFs serve data journalism, fact checking, and recommendation. However, one could jump to conclusions by selecting truthful OFs while intentionally or inadvertently ignoring lateral contexts and data that render them less striking. This jumping-to-conclusion bias from unstable OFs may disorient the public, including voters and consumers, raising concerns about fairness and transparency in political and business competition. It is thus ethically imperative for several stakeholders to measure the robustness of OFs with respect to lateral contexts and data. Unfortunately, a capacity for such inspection of OFs mined from knowledge graphs (KGs) is missing. In this thesis, we propose a methodology that inspects the robustness of OFs in KGs by perturbation analysis. We define (1) entity perturbation, which detects outlying contexts by perturbing context entities in the OF; and (2) data perturbation, which considers plausible data that render an OF less striking. We compute the \\emph{expected} strikingness scores of OFs over perturbation relevance distributions and assess an OF as robust if its measured strikingness does not deviate significantly from the expected. We devise a suite of exact and sampling algorithms for perturbation analysis on large KGs. Extensive experiments reveal that our methodology accurately and efficiently detects frail OFs generated by existing mining approaches on KGs. We also show the effectiveness of our approaches through case and user studies. Second, motivated by the path pattern constraints in the first work and by the central role of subgraph counting in anti-financial-crime analytics, we study graph perturbations for subgraph counting. Considering that , we formulate the problem",
+      "venue": "Singapore Management University Institutional Knowledge (InK) (Singapore Management University)",
+      "publishedAt": "2025-11-01",
+      "url": "https://ink.library.smu.edu.sg/etd_coll/817",
+      "pdfUrl": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=1815&context=etd_coll",
+      "citations": 0,
+      "score": 0.0601,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1979963107",
+      "title": "Graph-based term weighting for information retrieval",
+      "authors": [
+        "Roi Blanco",
+        "Christina Lioma"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2011-06-28",
+      "url": "https://doi.org/10.1007/s10791-011-9172-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-011-9172-x.pdf",
+      "citations": 187,
+      "score": 0.0551,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404351611",
+      "title": "HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction",
+      "authors": [
+        "Bhaskarjit Sarmah",
+        "Dhagash B. Mehta",
+        "Benika Hall",
+        "Rohan Rao",
+        "Sunil Patel",
+        "Stefano Pasquali"
+      ],
+      "abstract": "Extraction and interpretation of intricate information from unstructured text data arising in financial applications, such as earnings call transcripts, present substantial challenges to large language models (LLMs) even using the current best practices to use Retrieval Augmented Generation (RAG) (referred to as VectorRAG techniques which utilize vector databases for information retrieval) due to challenges such as domain specific terminology and complex formats of the documents. We introduce a novel approach based on a combination, called HybridRAG, of the Knowledge Graphs (KGs) based RAG techniques (called GraphRAG) and VectorRAG techniques to enhance question-answer (Q&A) systems for information extraction from financial documents that is shown to be capable of generating accurate and contextually relevant answers. Using experiments on a set of financial earning call transcripts documents which come in the form of Q&A format, and hence provide a natural set of pairs of ground-truth Q&As, we show that HybridRAG which retrieves context from both vector database and KG outperforms both traditional VectorRAG and GraphRAG individually when evaluated at both the retrieval and generation stages in terms of retrieval accuracy and answer generation. The proposed technique has applications beyond the financial domain.",
+      "venue": "ACM International Conference on AI in Finance (ICAIF)",
+      "publishedAt": "2024-11-14",
+      "url": "https://doi.org/10.1145/3677052.3698671",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3677052.3698671",
+      "citations": 137,
+      "score": 0.0474,
+      "titleHits": [
+        "knowledge",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416379250",
+      "title": "Graph Retrieval-Augmented Generation: A Survey",
+      "authors": [
+        "Boci Peng",
+        "Yun Zhu",
+        "Yongchao Liu",
+        "Xiaohe Bo",
+        "Haizhou Shi",
+        "Chuntao Hong",
+        "Yan Zhang",
+        "Siliang Tang"
+      ],
+      "abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This article provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress, we set up a repository at https://github.com/pengboci/GraphRAG-Survey .",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2025-11-19",
+      "url": "https://doi.org/10.1145/3777378",
+      "pdfUrl": "",
+      "citations": 203,
+      "score": 0.0467,
+      "titleHits": [
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4408184619",
+      "title": "Knowledge graph enhanced retrieval-augmented generation for failure mode and effects analysis",
+      "authors": [
+        "Lukas Bahr",
+        "Christoph Wehner",
+        "Judith Wewerka",
+        "José Bittencourt",
+        "Ute Schmid",
+        "Rüdiger Daub"
+      ],
+      "abstract": "Failure mode and effects analysis (FMEA) is an essential tool for mitigating potential failures, particularly during the ramp-up phases of new products. However, its effectiveness is often limited by the reasoning capabilities of the FMEA tools, which are usually tabular structured. Meanwhile, large language models (LLMs) offer novel prospects for advanced natural language processing tasks. However, LLMs face challenges in tasks that require factual knowledge, a gap that retrieval-augmented generation (RAG) approaches aim to fill. RAG retrieves information from a non-parametric data store and uses a language model to generate responses. Building on this concept, we propose to enhance the non-parametric data store with a knowledge graph (KG). By integrating a KG into the RAG framework, we aim to leverage analytical and semantic question-answering capabilities for FMEA data. This paper contributes by presenting set-theoretic standardization and a schema for FMEA data, an algorithm for creating vector embeddings from the FMEA-KG, and a KG-enhanced RAG framework. Our approach is validated through a user experience design study, and we measure the precision and performance of the context retrieval recall. • This paper proposes integrating knowledge graphs within a retrieval-augmented generation (KG-RAG) framework, utilizing a query search to deliver user-friendly and analytic question answering on failure mode and effects analysis (FMEA) data. • It builds on a set-theoretic standardization of FMEA, enabling any FMEA to be converted into a KG. An FMEA schema is proposed to facilitate this transposition. Additionally, an algorithm is suggested for traversing the FMEA-KG to generate vector embeddings. • A user experience design study and performance measurements of context recall and precision validate the approach. Initial results indicate that (i) the query search outperforms RAG approaches that rely solely on vector search for retrieving numerical information, and (ii) well-defined vector embeddings of the FMEA-KG are crucial for effective information retrieval in expert domain data.",
+      "venue": "Journal of Industrial Information Integration",
+      "publishedAt": "2025-03-06",
+      "url": "https://doi.org/10.1016/j.jii.2025.100807",
+      "pdfUrl": "",
+      "citations": 63,
+      "score": 0.039,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416810422",
+      "title": "Beyond Traditional Retrieval Systems: Leveraging AI with Documents, Knowledge Graphs and Databases",
+      "authors": [
+        "Antony Seabra",
+        "Claudio Cavalcante",
+        "Sérgio Lifschitz"
+      ],
+      "abstract": "This study explores techniques for retrieving data from documents, knowledge graphs, and databases using Large Language Models (LLMs), specifically leveraging OpenAI’s GPT models as foundational frameworks for embeddings and conversational models in question-answering (QA) systems. Our research focuses on the utilization of Prompt Engineering, Retrieval-Augmented Generation (RAG), and Text-to-SQL techniques to effectively extract information from these diverse data sources without the need for model retraining. A key aspect of our study is the emphasis on explainability, demonstrating how these techniques can reveal the rationale behind retrieved information and enhance the understanding of results. We highlight the challenges encountered in specific use cases during our tests and present effective strategies and solutions to overcome them. Our findings demonstrate the potential of LLMs to surpass traditional search and retrieval systems, paving the way for more efficient and comprehensible information systems.",
+      "venue": "Computer science Key (lock)",
+      "publishedAt": "2025-11-15",
+      "url": "https://doi.org/10.5121/csit.2025.152214",
+      "pdfUrl": "https://doi.org/10.5121/csit.2025.152214",
+      "citations": 0,
+      "score": 0.035,
+      "titleHits": [
+        "knowledge",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406031095",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "authors": [
+        "Haoyu Han",
+        "Yu Wang",
+        "Harry Shomer",
+        "Kai Guo",
+        "Jiayuan Ding",
+        "Lei, Yongjia",
+        "Mahantesh M. Halappanavar",
+        "Ryan A. Rossi",
+        "Subhabrata Mukherjee",
+        "Xianfeng Tang",
+        "Qi He",
+        "Zhigang Hua",
+        "Bo Long",
+        "Zhao, Tong",
+        "Neil Shah",
+        "Amin Javari",
+        "Yinglong Xia",
+        "Jiliang Tang"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is a powerful technique that enhances downstream task execution by retrieving additional information, such as knowledge, skills, and tools from external sources. Graph, by its intrinsic \"nodes connected by edges\" nature, encodes massive heterogeneous and relational information, making it a golden resource for RAG in tremendous real-world applications. As a result, we have recently witnessed increasing attention on equipping RAG with Graph, i.e., GraphRAG. However, unlike conventional RAG, where the retriever, generator, and external data sources can be uniformly designed in the neural-embedding space, the uniqueness of graph-structured data, such as diverse-formatted and domain-specific relational knowledge, poses unique and significant challenges when designing GraphRAG for different domains. Given the broad applicability, the associated design challenges, and the recent surge in GraphRAG, a systematic and up-to-date survey of its key concepts and techniques is urgently desired. Following this motivation, we present a comprehensive and up-to-date survey on GraphRAG. Our survey first proposes a holistic GraphRAG framework by defining its key components, including query processor, retriever, organizer, generator, and data source. Furthermore, recognizing that graphs in different domains exhibit distinct relational patterns and require dedicated designs, we review GraphRAG techniques uniquely tailored to each domain. Finally, we discuss research challenges and brainstorm directions to inspire cross-disciplinary opportunities. Our survey repository is publicly maintained at https://github.com/Graph-RAG/GraphRAG/.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-31",
+      "url": "https://doi.org/10.48550/arxiv.2501.00309",
+      "pdfUrl": "https://arxiv.org/pdf/2501.00309",
+      "citations": 34,
+      "score": 0.0273,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406482986",
+      "title": "Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching",
+      "authors": [
+        "Chuangtao Ma",
+        "Chakrabarti, Sriom",
+        "Arijit Khan",
+        "Bálint Molnár"
+      ],
+      "abstract": "Traditional similarity-based schema matching methods are incapable of resolving semantic ambiguities and conflicts in domain-specific complex mapping scenarios due to missing commonsense and domain-specific knowledge. The hallucination problem of large language models (LLMs) also makes it challenging for LLM-based schema matching to address the above issues. Therefore, we propose a Knowledge Graph-based Retrieval-Augmented Generation model for Schema Matching, referred to as the KG-RAG4SM. In particular, KG-RAG4SM introduces novel vector-based, graph traversal-based, and query-based graph retrievals, as well as a hybrid approach and ranking schemes that identify the most relevant subgraphs from external large knowledge graphs (KGs). We showcase that KG-based retrieval-augmented LLMs are capable of generating more accurate results for complex matching cases without any re-training. Our experimental results show that KG-RAG4SM outperforms the LLM-based state-of-the-art (SOTA) methods (e.g., Jellyfish-8B) by 35.89% and 30.50% in terms of precision and F1 score on the MIMIC dataset, respectively; KG-RAG4SM with GPT-4o-mini outperforms the pre-trained language model (PLM)-based SOTA methods (e.g., SMAT) by 69.20% and 21.97% in terms of precision and F1 score on the Synthea dataset, respectively. The results also demonstrate that our approach is more efficient in end-to-end schema matching, and scales to retrieve from large KGs. Our case studies on the dataset from the real-world schema matching scenario exhibit that the hallucination problem of LLMs for schema matching is well mitigated by our solution.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-01-15",
+      "url": "https://doi.org/10.48550/arxiv.2501.08686",
+      "pdfUrl": "https://arxiv.org/pdf/2501.08686",
+      "citations": 2,
+      "score": 0.0269,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390692489",
+      "title": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+      "authors": [
+        "Shirui Pan",
+        "Linhao Luo",
+        "Yufei Wang",
+        "Chen Chen",
+        "Jiapu Wang",
+        "Xindong Wu"
+      ],
+      "abstract": "Large language models (LLMs), such as ChatGPT and GPT4, are making new waves in the field of natural language processing and artificial intelligence, due to their emergent ability and generalizability. However, LLMs are black-box models, which often fall short of capturing and accessing factual knowledge. In contrast, Knowledge Graphs (KGs), Wikipedia and Huapu for example, are structured knowledge models that explicitly store rich factual knowledge. KGs can enhance LLMs by providing external knowledge for inference and interpretability. Meanwhile, KGs are difficult to construct and evolve by nature, which challenges the existing methods in KGs to generate new facts and represent unseen knowledge. Therefore, it is complementary to unify LLMs and KGs together and simultaneously leverage their advantages. In this article, we present a forward-looking roadmap for the unification of LLMs and KGs. Our roadmap consists of three general frameworks, namely,1) KG-enhanced LLMs,which incorporate KGs during the pre-training and inference phases of LLMs, or for the purpose of enhancing understanding of the knowledge learned by LLMs;2) LLM-augmented KGs,that leverage LLMs for different KG tasks such as embedding, completion, construction, graph-to-text generation, and question answering; and3) Synergized LLMs + KGs, in which LLMs and KGs play equal roles and work in a mutually beneficial way to enhance both LLMs and KGs for bidirectional reasoning driven by both data and knowledge. We review and summarize existing efforts within these three frameworks in our roadmap and pinpoint their future research directions.",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "publishedAt": "2024-01-10",
+      "url": "https://doi.org/10.1109/tkde.2024.3352100",
+      "pdfUrl": "",
+      "citations": 1365,
+      "score": 0.0205,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4200629808",
+      "title": "ISEEQ: Information Seeking Question Generation Using Dynamic Meta-Information Retrieval and Knowledge Graphs",
+      "authors": [
+        "Manas Gaur",
+        "Kalpa Gunaratna",
+        "Vijay Srinivasan",
+        "Hongxia Jin"
+      ],
+      "abstract": "Conversational Information Seeking (CIS) is a relatively new research area within conversational AI that attempts to seek information from end-users in order to understand and satisfy the users' needs. If realized, such a CIS system has far-reaching benefits in the real world; for example, CIS systems can assist clinicians in pre-screening or triaging patients in healthcare. A key open sub-problem in CIS that remains unaddressed in the literature is generating Information Seeking Questions (ISQs) based on a short initial query from the end-user. To address this open problem, we propose Information SEEking Question generator (ISEEQ), a novel approach for generating ISQs from just a short user query, given a large text corpus relevant to the user query. Firstly, ISEEQ uses a knowledge graph to enrich the user query. Secondly, ISEEQ uses the knowledge-enriched query to retrieve relevant context passages to ask coherent ISQs adhering to a conceptual flow. Thirdly, ISEEQ introduces a new deep generative-adversarial reinforcement learning-based approach for generating ISQs. We show that ISEEQ can generate high-quality ISQs to promote the development of CIS agents. ISEEQ significantly outperforms comparable baselines on five ISQ evaluation metrics across four datasets having user queries from diverse domains. Further, we argue that ISEEQ is transferable across domains for generating ISQs, as it shows the acceptable performance when trained and tested on different pairs of domains. A qualitative human evaluation confirms that ISEEQ generated ISQs are comparable in quality to human-generated questions, and it outperformed the best comparable baseline.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2022-06-28",
+      "url": "https://doi.org/10.1609/aaai.v36i10.21312",
+      "pdfUrl": "",
+      "citations": 57,
+      "score": 0.0186,
+      "titleHits": [
+        "knowledge",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404448053",
+      "title": "Knowledge graph-based system for technical document retrieval : a deductive reasoning-focused exploration",
+      "authors": [
+        "Matthias Sesboüé"
+      ],
+      "abstract": "Ces travaux de recherche industrielle explorent les systèmes fondés sur les graphes de connaissances (KGBS) pour la Recherche d'Informations (RI). Ils ont été menés en partenariat avec l'entreprise TraceParts. Notre cas d'utilisation considère un corpus de documents techniques composé de modèles CAO et de leurs descriptions. Plutôt que d'exploiter les modèles CAO directement, nous nous concentrons sur leurs textes descriptifs. Aujourd'hui, les graphes de connaissances (KG) deviennent omniprésents dans les systèmes d'information et les applications des entreprises. De nombreux domaines de recherche, tels que la RI, ont adopté les KG. Ces artefacts numériques agrègent des données hétérogènes et représentent les connaissances dans un format interprétable par nos ordinateurs. Ce sont des graphes destinés à accumuler et à transmettre les connaissances du monde réel, dont les nœuds représentent des entités d'intérêt et les arêtes les relations entre ces entités. Les projets d'ingénierie et de construction produisent une multitude de documents techniques. Les systèmes de RI sont essentiels pour les industries de ces domaines afin de retrouver efficacement leurs documents. Ces derniers sont complexes, hétérogènes et spécialisés. Bien que ces industries manipulent des documents avec un contenu textuel, ces textes et leurs métadonnées contiennent des concepts et du vocabulaire spécifiques à chaque domaine. Les KG ouverts et les ontologies existantes décrivent des concepts généraux et manquent des connaissances plus fines requises par les applications de RI. Par conséquent, les outils de RI et de gestion des connaissances nécessitent des KG spécifiques à chaque domaine, construits à partir de documents ou étendant des KG existants. Nous explorons tout d'abord les KG, les ontologies et leur relation. Cette revue de littérature nous amène à proposer notre propre définition de KG. Nous considérons les ontologies comme une composante d'un KG et adoptons une perspective fondée sur le Web Sémantique en proposant des technologies issues des normes du Consortium World Wide Web. Nous explorons également la signification théorique et pratique du terme \"sémantique\" avant de poursuivre notre revue de la littérature avec la RI, en mettant l'accent sur la RI fondée sur les KG. Nous mettons en avant des similitudes et distinctions dans les utilisations des KG. Nos contributions introduisent d'abord une architecture pour les KGBS. Cette architecture organise l'acquisition, la modélisation et la consommation des connaissances autour du KG. Nous démontrons que les standards du Web Sémantique fournissent une approche pour chaque composante de notre architecture. Nous utilisons cette dernière pour organiser la présentation de la suite de notre travail. Chacune de nos contributions aborde respectivement l'acquisition, la modélisation et la consommation des connaissances. Pour nos travaux, nous n'avons pas de KG préconstruit ou d'accès à des experts du domaine pour le construire. Par conséquent, nous abordons l'acquisition de connaissances en concevant notre approche d'apprentissage automatique d'ontologies (OLAF). Nous utilisons OLAF pour construire des chaînes de traitements et apprendre automatiquement des ontologies à partir de texte. Nous implémentons notre approche sous forme d'une bibliothèque Python open-source et construisons deux ontologies pour évaluer la pertinence, la facilité d'utilisation et la modularité de notre outil. Nous nous concentrons ensuite sur la modélisation des connaissances, en présentant notre ontologie de RI dont nous démontrons l'utilisation avec un système de RI fondé sur du raisonnement déductif OWL en temps réel. La démonstration de notre ontologie de RI illustre par une implémentation fondée sur le Web Sémantique de notre définition de KG. Enfin, nous mettons en œuvre à échelle industrielle une approche fondée sur les KG avec des données provenant de la plateforme de contenue CAO www.traceparts.com.",
+      "venue": "theses.fr (ABES)",
+      "publishedAt": "2024-09-05",
+      "url": "https://doi.org/10.70675/2e1eece2z8ec6z4077z9beez1b998c238a6e",
+      "pdfUrl": "https://theses.hal.science/tel-04778111/document",
+      "citations": 0,
+      "score": 0.0047,
+      "titleHits": [
+        "knowledge",
+        "graph",
+        "document",
+        "retrieval"
+      ]
+    }
+  ]
+}

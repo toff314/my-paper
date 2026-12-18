@@ -1,0 +1,297 @@
+{
+  "query": "multi-agent LLM ensemble answer fusion",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7204452572",
+      "title": "Candidate supply and answer selection shape the value of LLM judging in multi-agent systems",
+      "authors": [
+        "Jia-Hao Ji",
+        "Sijie Li",
+        "Jiabei Cheng",
+        "Zixi She",
+        "Jin-Tai Yu",
+        "Zhiyuan Yuan"
+      ],
+      "abstract": "Multi-agent systems (MAS) sometimes already have the potential to answer correctly, but still report a wrong answer. Explaining this outcome is difficult because generation, communication and final answer-selection rules usually change simultaneously. We conceptualize multi-agent reasoning as an evolutionary pipeline of candidate generation, peer communication and terminal selection, wherein consensus without quality control can exhibit patterns of memetic drift. We study two questions: (1) when an LLM judge provides effective selection pressure by supplying a signal of answer correctness for candidates generated in a multi-agent system, and (2) when using that signal improves the reported answer. To map judge reliability, we analysed 15,336 questions from MMLU-Pro, GPQA, MedXpertQA and MuSR, with Humanity's Last Exam analysed separately. To test these rules, we replayed 81,390 fixed candidate pools drawn from 16,278 questions across five benchmarks. We report three findings. (1) A correct answer is often already present among the generated candidates, but the system can still converge on and report a wrong answer. (2) Judge reliability is not a fixed trait of the model, but varies with the task, the generator and how rare the correct answer is. (3) Combining answer frequency with the judge's evaluation changed only the final answer-selection rule and raised accuracy from 63.82% to 70.82-70.95%, primarily by rescuing correct answers that were outnumbered by popular errors. In the systems studied here, the value of generating more candidates depends on whether those extra samples make correct answers present, frequent or recognisable. By isolating generation, recognition and selection, these findings establish a diagnostic basis for designing multi-agent architectures that protect generated correct answers from being lost.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-26",
+      "url": "https://doi.org/10.48550/arxiv.2608.25937",
+      "pdfUrl": "https://arxiv.org/pdf/2608.25937",
+      "citations": 0,
+      "score": 0.2129,
+      "titleHits": [
+        "multi-agent",
+        "llm",
+        "answer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399835892",
+      "title": "Multi-LLM QA with Embodied Exploration",
+      "authors": [
+        "Bhrij Patel",
+        "Vishnu Sashank Dorbala",
+        "Amrit Singh Bedi",
+        "Dinesh Manocha"
+      ],
+      "abstract": "Large language models (LLMs) have grown in popularity due to their natural language interface and pre trained knowledge, leading to rapidly increasing success in question-answering (QA) tasks. More recently, multi-agent systems with LLM-based agents (Multi-LLM) have been utilized increasingly more for QA. In these scenarios, the models may each answer the question and reach a consensus or each model is specialized to answer different domain questions. However, most prior work dealing with Multi-LLM QA has focused on scenarios where the models are asked in a zero-shot manner or are given information sources to extract the answer. For question answering of an unknown environment, embodied exploration of the environment is first needed to answer the question. This skill is necessary for personalizing embodied AI to environments such as households. There is a lack of insight into whether a Multi-LLM system can handle question-answering based on observations from embodied exploration. In this work, we address this gap by investigating the use of Multi-Embodied LLM Explorers (MELE) for QA in an unknown environment. Multiple LLM-based agents independently explore and then answer queries about a household environment. We analyze different aggregation methods to generate a single, final answer for each query: debating, majority voting, and training a central answer module (CAM). Using CAM, we observe a $46\\%$ higher accuracy compared against the other non-learning-based aggregation methods. We provide code and the query dataset for further research.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-16",
+      "url": "https://doi.org/10.48550/arxiv.2406.10918",
+      "pdfUrl": "https://arxiv.org/pdf/2406.10918",
+      "citations": 0,
+      "score": 0.195,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407308796",
+      "title": "Dynamic Optimizations of LLM Ensembles with Two-Stage Reinforcement Learning Agents",
+      "authors": [
+        "Selim Furkan Tekin",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Ling Liu"
+      ],
+      "abstract": "The advancement of LLMs and their accessibility have triggered renewed interest in multi-agent reinforcement learning as robust and adaptive frameworks for dynamically changing environments. This paper introduces \\texttt{RL-Focal}, a two-stage RL agent framework that routes and ensembles LLMs. \\textit{First}, we develop the Decider RL-agent, which learns to dynamically select an ensemble of small size ($m_i$) among $N$ LLMs ($m_i \\ll N$) for incoming queries from a user-defined downstream task $i$, by maximizing both error-diversity and reasoning-performance of the selected ensemble through iterative updates of task-adaptive rewards and policy. \\textit{Second}, to enable effective fusion of dynamically selected LLMs, we develop the stage-2 Fusion RL-agent, which learns to resolve reasoning conflicts from different LLMs and dynamically adapt to different ensemble teams composed by the Decider Agent for different downstream tasks. {\\em Third}, we introduce the focal diversity metric to better model the error correlations among multiple LLMs further improving the generalization performance of the Decider Agent, which actively prunes the ensemble combinations. By focal diversity, we enhance performance across tasks by effectively promoting reward-aware and policy-adaptive ensemble selection and inference fusion. Extensive evaluations on five benchmarks show that RL-Focal achieves the performance improvement of 8.48\\% with an ensemble of small size compared to the best individual LLM in a pool and offers stronger robustness. Code is available \\href{https://github.com/git-disl/RL-Focal}{here}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-06",
+      "url": "https://doi.org/10.48550/arxiv.2502.04492",
+      "pdfUrl": "https://arxiv.org/pdf/2502.04492",
+      "citations": 0,
+      "score": 0.1475,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140136108",
+      "title": "Harnessing Consistency for Robust Test-Time LLM Ensemble",
+      "authors": [
+        "Zhichen Zeng",
+        "Qi Yu",
+        "Xiao Lin",
+        "Ruizhong Qiu",
+        "Xuying Ning",
+        "Tianxin Wei",
+        "Yuchen Yan",
+        "Jingrui He",
+        "Hanghang Tong"
+      ],
+      "abstract": "Different large language models (LLMs) exhibit diverse strengths and weaknesses, and LLM ensemble serves as a promising approach to integrate their complementary capabilities.Despite substantial progress in improving ensemble quality, limited attention has been paid to the robustness of ensembles against potential erroneous signals, which often arise from heterogeneous tokenization schemes and varying model expertise.Our analysis shows that ensemble failures typically arise from both the token level and the model level: the former reflects severe disagreement in token predictions, while the latter involves low confidence and pronounced disparities among models.In light of this, we propose CORE, a plug-and-play technique that harnesses model consistency for robust LLM ensemble, which can be seamlessly integrated with diverse ensemble methods.Token-level consistency captures fine-grained disagreements by applying a low-pass filter to downweight uncertain tokens with high inconsistency, often due to token misalignment, thereby improving robustness at a granular level.Model-level consistency models global agreement by promoting model outputs with high self-confidence and minimal divergence from others, enhancing robustness at a coarser level.Extensive experiments across diverse benchmarks, model combinations, and ensemble strategies demonstrate that CORE consistently improves ensemble performance and robustness.",
+      "venue": "Findings of the Association for Computational Linguistics: EACL",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.findings-eacl.182",
+      "pdfUrl": "https://aclanthology.org/2026.findings-eacl.182.pdf",
+      "citations": 0,
+      "score": 0.1367,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2603.24481",
+      "title": "Multi-Agent Reasoning with Consistency Verification Improves Uncertainty Calibration in Medical MCQA",
+      "authors": [
+        "John Ray B. Martinez"
+      ],
+      "abstract": "Miscalibrated confidence scores are a practical obstacle to deploying AI in clinical settings. A model that is always overconfident offers no useful signal for deferral. We present a multi-agent framework that combines domain-specific specialist agents with Two-Phase Verification (Wu et al., 2024) and S-Score Weighted Fusion to improve both calibration and discrimination in medical multiple-choice question answering. Four specialist agents (respiratory, cardiology, neurology, gastroenterology) generate independent diagnoses using Qwen2.5-7B-Instruct. Each diagnosis undergoes a two-phase self-verification process that measures internal consistency and produces a Specialist Confidence Score (S-score). The S-scores drive a weighted fusion strategy that selects the final answer and calibrates the reported confidence. We evaluate on high-disagreement subsets of MedQA-USMLE and MedMCQA (100 and 250 questions). All results are specific to this filtered regime. On MedQA-250, the full system achieves ECE = 0.091 (74.4% reduction over the single-specialist baseline) and AUROC = 0.630 (+0.056) at 59.2% accuracy. Calibration gains of 49-74% hold across all four settings. Ablation analysis reveals that Two-Phase Verification drives ECE reduction while multi-agent reasoning drives AUROC improvement, suggesting that consistency checking and ensemble aggregation address different failure modes of LLM uncertainty. Whether the resulting confidence signal is sufficient to support clinical deferral decisions in practice remains a direction for future investigation.",
+      "venue": "cs.AI cs.CL",
+      "publishedAt": "2026-03-25",
+      "url": "http://arxiv.org/abs/2603.24481v2",
+      "pdfUrl": "https://arxiv.org/pdf/2603.24481",
+      "citations": 0,
+      "score": 0.1292,
+      "titleHits": [
+        "multi-agent"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404792811",
+      "title": "LLM-TOPLA: Efficient LLM Ensemble by Maximising Diversity",
+      "authors": [
+        "Selim Furkan Tekin",
+        "Fatih İlhan",
+        "Tiansheng Huang",
+        "Sihao Hu",
+        "Ling Liu"
+      ],
+      "abstract": "Combining large language models during training or at inference time has shown substantial performance gain over component LLMs.This paper presents LLM-TOPLA, a diversityoptimized LLM ensemble method with three unique properties: (i) We introduce the focal diversity metric to capture the diversityperformance correlation among component LLMs of an ensemble.(ii) We develop a diversity-optimized ensemble pruning algorithm to select the top-k sub-ensembles from a pool of N base LLMs.Our pruning method recommends top-performing LLM subensembles of size S, often much smaller than N .(iii) We generate new output for each prompt query by utilizing a learn-to-ensemble approach, which learns to detect and resolve the output inconsistency among all component LLMs of an ensemble.Extensive evaluation on four different benchmarks shows good performance gain over the best LLM ensemble methods: (i) In constrained solution set problems, LLM-TOPLA outperforms the best-performing ensemble (Mixtral) by 2.2% in accuracy on MMLU and the best-performing LLM ensemble (MoreAgent) on GSM8k by 2.1%.(ii) In generative tasks, LLM-TOPLA outperforms the top-2 performers (Llama70b/Mixtral) on SearchQA by 3.9x in F1, and on XSum by more than 38 in ROUGE-1.Our code and dataset, which contains outputs of 8 modern LLMs on 4 benchmarks is available at https: //github.com/git-disl/llm-topla",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.698",
+      "pdfUrl": "https://aclanthology.org/2024.findings-emnlp.698.pdf",
+      "citations": 14,
+      "score": 0.1217,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414359719",
+      "title": "Efficient Dynamic Ensembling for Multiple LLM Experts",
+      "authors": [
+        "Jinwu Hu",
+        "Yufeng Wang",
+        "Shuhai Zhang",
+        "Kai Zhou",
+        "Guohao Chen",
+        "Yu Hui Hu",
+        "Bin Xiao",
+        "Mingkui Tan"
+      ],
+      "abstract": "LLMs have demonstrated impressive performance across various language tasks. However, the strengths of LLMs can vary due to different architectures, model sizes, areas of training data, etc. Therefore, ensemble reasoning for the strengths of different LLM experts is critical to achieving consistent and satisfactory performance on diverse inputs across a wide range of tasks. However, existing LLM ensemble methods are either computationally intensive or incapable of leveraging complementary knowledge among LLM experts for various inputs. In this paper, we propose an efficient Dynamic Ensemble Reasoning paradigm, called DER to integrate the strengths of multiple LLM experts conditioned on dynamic inputs. Specifically, we model the LLM ensemble reasoning problem as a Markov Decision Process, wherein an agent sequentially takes inputs to request knowledge from an LLM candidate and passes the output to a subsequent LLM candidate. Moreover, we devise a reward function to train a DER-Agent to dynamically select an optimal answering route given the input questions, aiming to achieve the highest performance with as few computational resources as possible. Last, to fully transfer the expert knowledge from the prior LLMs, we develop a Knowledge Transfer Prompt that enables the subsequent LLM candidates to transfer complementary knowledge effectively. Experiments demonstrate that our method uses fewer computational resources to achieve better performance compared to state-of-the-art baselines. Code and appendix are available at https://github.com/Fhujinwu/DER.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2025-09-01",
+      "url": "https://doi.org/10.24963/ijcai.2025/900",
+      "pdfUrl": "https://www.ijcai.org/proceedings/2025/0900.pdf",
+      "citations": 2,
+      "score": 0.1173,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416036322",
+      "title": "RLAE: Reinforcement Learning-Assisted Ensemble for LLMs",
+      "authors": [
+        "Yuqian Fu",
+        "Yuanheng Zhu",
+        "Jiajun Chai",
+        "Guojun Yin",
+        "Wei Lin",
+        "Qichao Zhang",
+        "Dongbin Zhao"
+      ],
+      "abstract": "Ensembling large language models (LLMs) can effectively combine diverse strengths of different models, offering a promising approach to enhance performance across various tasks.However, existing methods typically rely on fixed weighting strategies that fail to adapt to the dynamic, context-dependent characteristics of LLM capabilities.In this work, we propose Reinforcement Learning-Assisted Ensemble for LLMs (RLAE), a novel framework that reformulates LLM ensemble through the lens of a Markov Decision Process (MDP).Our approach introduces a RL agent that dynamically adjusts ensemble weights by considering both input context and intermediate generation states, with the agent being trained using rewards that directly correspond to the quality of final outputs.We implement RLAE using both single-agent and multi-agent reinforcement learning algorithms (RLAE PPO and RLAE MAPPO ), demonstrating substantial improvements over conventional ensemble methods.Extensive evaluations on a diverse set of tasks show that RLAE outperforms existing approaches by up to 3.3% accuracy points, offering a more effective framework for LLM ensembling.Furthermore, our method exhibits superior generalization capabilities across different tasks without the need for retraining, while simultaneously achieving lower time latency.The source code is available at here.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.680",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.680.pdf",
+      "citations": 2,
+      "score": 0.1128,
+      "titleHits": [
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151067131",
+      "title": "An Inspectable LLM Council for Multi-Model Research Answer Aggregation",
+      "authors": [
+        "Shuai Wu",
+        "Xue Li",
+        "Yanna Feng",
+        "Yufang Li",
+        "Zhijun Wang",
+        "Ran Wang"
+      ],
+      "abstract": "Long-form research questions often require answers that combine complementary details, reconcile conflicting estimates, and retain qualifications across several large language model (LLM) outputs. We present an inspectable LLM Council with two synthesis stages: an analyst organizes three independent candidate answers into a structured textual state, and a separately invoked writer composes the final response from the question and that state. We evaluate the workflow on 100 closed-book tasks from the Deep Research Accuracy, Completeness, and Objectivity (DRACO) benchmark, retaining 600 final answers, 100 analyst states, and 720 whole-answer judgments. Under the primary rubric judge, Council scores 70.98, exceeding GPT and Gemini by 6.18 and 8.34 points; its 0.47-point difference from Claude has a 95% paired interval of $[-0.69,1.61]$. In the four-arm fusion comparison, Council scores 1.87 points above direct fusion (95% paired interval $[0.33,3.48]$) and covers 51.1% of positive criteria covered by exactly one candidate, compared with 43.7% for direct fusion. On an exploratory 68-task subset with matching returned model labels, direct fusion scores higher. The full comparison characterizes workflows that differ in structure and generation budget; estimating the analyst stage's effect requires a controlled component study. Traced cases show how selected estimates, provenance qualifications, and selection decisions pass through the saved state into final answers.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-03",
+      "url": "https://doi.org/10.48550/arxiv.2604.02923",
+      "pdfUrl": "https://arxiv.org/pdf/2604.02923",
+      "citations": 0,
+      "score": 0.1069,
+      "titleHits": [
+        "llm",
+        "answer"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414304057",
+      "title": "MedAide: Information fusion and anatomy of medical intents via LLM-based agent collaboration",
+      "authors": [
+        "Dingkang Yang",
+        "Jinjie Wei",
+        "Mingcheng Li",
+        "Jiyao Liu",
+        "Lihao Liu",
+        "Ming Hu",
+        "Junjun He",
+        "Yakun Ju",
+        "Wei Zhou",
+        "Yang Liu",
+        "Lihua Zhang"
+      ],
+      "abstract": "",
+      "venue": "Information Fusion",
+      "publishedAt": "2025-09-17",
+      "url": "https://doi.org/10.1016/j.inffus.2025.103743",
+      "pdfUrl": "",
+      "citations": 18,
+      "score": 0.1067,
+      "titleHits": [
+        "llm",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400210724",
+      "title": "Content Knowledge Identification with Multi-agent Large Language Models (LLMs)",
+      "authors": [
+        "Kaiqi Yang",
+        "Yucheng Chu",
+        "Taylor Darwin",
+        "Ahreum Han",
+        "Hang Li",
+        "Hongzhi Wen",
+        "Yasemin Copur‐Gencturk",
+        "Jiliang Tang",
+        "Hui Liu"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.1007/978-3-031-64299-9_23",
+      "pdfUrl": "",
+      "citations": 17,
+      "score": 0.1014,
+      "titleHits": [
+        "multi-agent"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214992185",
+      "title": "MERGE: Multi-LLM Ensemble for Retrieval via Generative Enrichment",
+      "authors": [
+        "Tzu-I Ho",
+        "Yung-Yu Shih",
+        "Shang‐Yu Su",
+        "Dongzhe Wang",
+        "Yun-Nung Chen"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly used to enrich user queries in information retrieval (IR) so that a standard retriever such as BM25 can bridge vocabulary gaps with the target corpus. Any single LLM, however, is limited by its training data and architectural biases, and its enrichment behavior depends on hand-crafted prompts that must be re-engineered for each new model -- an expensive and poorly scalable process. We present MERGE (Multi-LLM Ensemble for Retrieval via Generative Enrichment), a two-stage framework: three heterogeneous 7-8B open-source LLMs independently produce candidate expansions, and a larger LLM generatively synthesizes them into a single query. To make prompt engineering scalable across the ensemble, we integrate a task-grounded Automatic Prompt Optimization (APO) loop into both stages. Unlike APO methods that judge candidates with an LLM evaluator, our loop scores each candidate by its downstream retrieval performance and runs a small tournament between the current champion prompt and optimizer-proposed drafts, terminating once the champion survives two consecutive rounds; a history-augmented variant additionally feeds the recent tournament trajectory back to the optimizer. MERGE is retriever-agnostic and issues a single BM25 pass with no rank fusion, no supervised document expansion, and no re-indexing. On five BEIR benchmarks (NQ, SciFact, FiQA, Touche-2020, DBPedia), MERGE improves BM25 nDCG@10 over the original queries by +2.1 to +14.9 points and matches or outperforms strong LLM-based query-expansion baselines despite using only compact open-source models. Ablations confirm that the Stage-2 ensemble beats any single Stage-1 LLM, and that task-grounded APO converts large seed-prompt regressions into consistent gains without hand-tuning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-29",
+      "url": "https://doi.org/10.48550/arxiv.2609.37574",
+      "pdfUrl": "https://arxiv.org/pdf/2609.37574",
+      "citations": 0,
+      "score": 0.092,
+      "titleHits": [
+        "llm",
+        "ensemble"
+      ]
+    }
+  ]
+}

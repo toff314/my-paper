@@ -1,0 +1,74 @@
+{
+ "chunk_id": 35,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p16_t44",
+   "type": "paragraph",
+   "text": "Now, for ®Δ∗to not be a Nash equilibrium, we need,",
+   "zh": "现在，为使 ⃗Δ* 不构成纳什均衡，我们需要，"
+  },
+  {
+   "id": "p16_t45",
+   "type": "paragraph",
+   "text": "eM(Δ∗)",
+   "zh": "eM(Δ*)"
+  },
+  {
+   "id": "p16_t46",
+   "type": "paragraph",
+    "text": "eM(0) · 𝑄(Δ∗) >",
+    "zh": "eM(0) · 𝑄(Δ*) >"
+  },
+  {
+   "id": "p16_t47",
+   "type": "paragraph",
+   "text": "𝐾",
+   "zh": "𝐾（公式碎片，保留原文）"
+  },
+  {
+   "id": "p16_t48",
+   "type": "paragraph",
+   "text": "To show this is true, we combine Eqs. (3) and (5) directly to get:",
+   "zh": "为证明这是真的，我们直接把式 (3) 与式 (5) 结合，得到："
+  },
+  {
+   "id": "p16_t49",
+   "type": "paragraph",
+    "text": "eM(0) · 𝑄(Δ∗) · 𝐾eM(Δ∗)",
+    "zh": "eM(0) · 𝑄(Δ*) · 𝐾eM(Δ*)"
+  },
+  {
+   "id": "p16_t50",
+   "type": "paragraph",
+    "text": "𝐾−(𝐾−1)𝑒−𝑐ΨΔ · 𝐾−(𝐾−1)𝑒−𝑐ΨΔ 1> · 𝐾= 1",
+    "zh": "𝐾−(𝐾−1)𝑒−𝑐ΨΔ · 𝐾−(𝐾−1)𝑒−𝑐ΨΔ 1> · 𝐾= 1"
+  },
+  {
+   "id": "p16_t51",
+   "type": "paragraph",
+   "text": "𝐾",
+   "zh": "𝐾（公式碎片，保留原文）"
+  },
+  {
+   "id": "p16_t52",
+   "type": "paragraph",
+    "text": "Since this holds for all Δ∗> 0, no pure strategy profile ®Δ∗can be a Nash equilibrium. This establishes uniqueness of the honest equilibrium at ®0 and completes the proof. □A.3.2 Joint Proposal Designs. We only provide brief intuition here.",
+    "zh": "由于这对所有 Δ* > 0 都成立，因此没有任何纯策略组合 ⃗Δ* 能构成纳什均衡。这确立了 ⃗0 处诚实均衡的唯一性，并完成了证明。□ A.3.2 联合提议设计。我们在此仅给出简要直观说明。"
+  },
+  {
+   "id": "p16_t53",
+   "type": "paragraph",
+    "text": "First, consider the uniqueness analysis from the proof of Theorem 5.1. Under the profile ®Δ∗, the conditions under which a player wants to deviate are exactly as before—it will receive the same reward for deviating to 0 and does not care about leftover MEV reward captured by other players in a joint proposal. This means that the same MEV condition from Theorem 5.1 will also establish here, the non-existence of equilibrium at ®Δ∗≠®0. However, the condition for ®0 itself to be an equilibrium is stricter.",
+    "zh": "首先，考虑定理 5.1 证明中的唯一性分析。在组合 ⃗Δ* 下，参与者想要偏离的条件与之前完全相同——它偏离到 0 会得到相同的奖励，并且不关心联合提议中其他参与者获取的剩余 MEV 奖励。这意味着，定理 5.1 中相同的 MEV 条件在此同样可以确立：在 ⃗Δ* ≠ ⃗0 处不存在均衡。然而，⃗0 本身成为均衡的条件更为严格。"
+  },
+  {
+   "id": "p16_t54",
+   "type": "paragraph",
+    "text": "To see why, consider the profile ®0 and suppose that player 1 wishes to deviate to playing Δ1. To receive non-zero utility, its timestampΔ1 + 𝜓1 only needs to be lower than smaller than 𝐾−𝜅others(instead of all 𝐾in the case with just one winner). This means that it is incentivized to deviate under a larger set of parameters, making the Nash equilibrium condition stricter.",
+    "zh": "要理解这一点，考虑组合 ⃗0，并假设参与者 1 希望偏离到采用 Δ1。为获得非零效用，其时间戳 Δ1 + 𝜓1 只需小于 𝐾 − 𝜅others 即可（而不是在只有一个赢家的情况下小于全部 𝐾）。这意味着它在更大的参数集合下都有偏离的激励，从而使纳什均衡条件更为严格。"
+  }
+ ]
+}

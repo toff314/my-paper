@@ -1,0 +1,9 @@
+# VECD 定向复核检索（第三批）
+# 目的：确认是否存在「整体框架级」撞车，而不只是组件级重叠
+evidence constrained distillation black box teacher
+claim level conflict resolution multiple llm answers
+distillation from proprietary api models knowledge cutoff
+evolving knowledge benchmark question answering temporal
+cloud documentation version aware question answering
+teacher reliability estimation black box ensemble
+factuality benchmark multi source evidence aggregation

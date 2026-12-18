@@ -1,0 +1,607 @@
+{
+  "query": "distillation from proprietary api models knowledge cutoff",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4411112895",
+      "title": "Can’t Hide Behind the API: Stealing Black-Box Commercial Embedding Models",
+      "authors": [
+        "Manveer Singh Tamber",
+        "Jasper Xian",
+        "Jimmy Lin"
+      ],
+      "abstract": "Embedding models that generate dense vector representations of text are widely used and hold significant commercial value.Companies such as OpenAI and Cohere offer proprietary embedding models via paid APIs, but despite being \"hidden\" behind APIs, these models are not protected from theft.We present, to our knowledge, the first effort to \"steal\" these models for retrieval by training thief models on text-embedding pairs obtained from the APIs.Our experiments demonstrate that it is possible to replicate the retrieval effectiveness of commercial embedding models with a cost of under $300.Notably, our methods allow for distilling from multiple teachers into a single robust student model, and for distilling into presumably smaller models with fewer dimension vectors, yet competitive retrieval effectiveness.Our findings raise important considerations for deploying commercial embedding models and suggest measures to mitigate the risk of model theft.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.104",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.104.pdf",
+      "citations": 2,
+      "score": 0.1283,
+      "titleHits": [
+        "api",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160503633",
+      "title": "Continual Distillation of Teachers from Different Domains",
+      "authors": [
+        "Nicolas Michel",
+        "Maorong Wang",
+        "Jiangpeng He",
+        "Toshihiko Yamasaki"
+      ],
+      "abstract": "Deep learning models continue to scale, with some requiring more storage than many large-scale datasets. Thus, we introduce a new paradigm: Continual Distillation (CD), where a student learns sequentially from a stream of teacher models without retaining access to earlier teachers. CD faces two challenges: teacher training data is unavailable, and teachers have varying expertise. We show that external unlabeled data enables Unseen Knowledge Transfer (UKT), allowing the student to acquire information from domains not present in the training data, while known to the teacher. We also show that sequential distillation causes Unseen Knowledge Forgetting (UKF) when transferred knowledge is lost after training on later teachers. To better trade off between UKT and UKF, we propose Self External Data Distillation (SE2D), a method that preserves logits on external data to stabilize learning across heterogeneous teachers. Experiments on multiple benchmarks show that SE2D reduces UKF and improves cross-domain generalization. The code and implementation for this work are publicly available at: https://github.com/Nicolas1203/continual_distillation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-10",
+      "url": "https://doi.org/10.48550/arxiv.2605.04059",
+      "pdfUrl": "https://arxiv.org/pdf/2605.04059",
+      "citations": 0,
+      "score": 0.0913,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403324109",
+      "title": "ReasoningRank: Teaching Student Models to Rank through Reasoning-Based Knowledge Distillation",
+      "authors": [
+        "Yuelyu Ji",
+        "Zhuochun Li",
+        "Rui Meng",
+        "Daqing He"
+      ],
+      "abstract": "Reranking documents based on their relevance to a given query is a critical task in information retrieval. Traditional reranking methods often lack transparency and rely on proprietary models, hindering reproducibility and interpretability. We propose Reason-to-Rank (R2R), a novel open-source reranking approach that enhances transparency by generating two types of reasoning: direct relevance reasoning, which explains how a document addresses the query, and comparison reasoning, which justifies the relevance of one document over another. We leverage large language models (LLMs) as teacher models to generate these explanations and distill this knowledge into smaller, openly available student models. Our student models are trained to generate meaningful reasoning and rerank documents, achieving competitive performance across multiple datasets, including MSMARCO and BRIGHT. Experiments demonstrate that R2R not only improves reranking accuracy but also provides valuable insights into the decision-making process. By offering a structured and interpretable solution with openly accessible resources, R2R aims to bridge the gap between effectiveness and transparency in information retrieval, fostering reproducibility and further research in the field.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-10-07",
+      "url": "https://doi.org/10.48550/arxiv.2410.05168",
+      "pdfUrl": "https://arxiv.org/pdf/2410.05168",
+      "citations": 1,
+      "score": 0.0817,
+      "titleHits": [
+        "distillation",
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7124262579",
+      "title": "Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning",
+      "authors": [
+        "Shaotian Yan",
+        "Kaiyuan Liu",
+        "Chen Shen",
+        "Bing Wang",
+        "Sinan Fan",
+        "jun zhang",
+        "Yue Wu",
+        "Zheng Wang",
+        "Jieping Ye"
+      ],
+      "abstract": "In this report, we introduce DASD-4B-Thinking, a lightweight yet highly capable, fully open-source reasoning model. It achieves SOTA performance among open-source models of comparable scale across challenging benchmarks in mathematics, scientific reasoning, and code generation -- even outperforming several larger models. We begin by critically reexamining a widely adopted distillation paradigm in the community: SFT on teacher-generated responses, also known as sequence-level distillation. Although a series of recent works following this scheme have demonstrated remarkable efficiency and strong empirical performance, they are primarily grounded in the SFT perspective. Consequently, these approaches focus predominantly on designing heuristic rules for SFT data filtering, while largely overlooking the core principle of distillation itself -- enabling the student model to learn the teacher's full output distribution so as to inherit its generalization capability. Specifically, we identify three critical limitations in current practice: i) Inadequate representation of the teacher's sequence-level distribution; ii) Misalignment between the teacher's output distribution and the student's learning capacity; and iii) Exposure bias arising from teacher-forced training versus autoregressive inference. In summary, these shortcomings reflect a systemic absence of explicit teacher-student interaction throughout the distillation process, leaving the essence of distillation underexploited. To address these issues, we propose several methodological innovations that collectively form an enhanced sequence-level distillation training pipeline. Remarkably, DASD-4B-Thinking obtains competitive results using only 448K training samples -- an order of magnitude fewer than those employed by most existing open-source efforts. To support community research, we publicly release our models and the training dataset.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-14",
+      "url": "https://doi.org/10.48550/arxiv.2601.09088",
+      "pdfUrl": "https://arxiv.org/pdf/2601.09088",
+      "citations": 0,
+      "score": 0.0749,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416539380",
+      "title": "PerceptionLM: Open-Access Data and Models for Detailed Visual Understanding",
+      "authors": [
+        "Jang Hyun Cho",
+        "Andrea Madotto",
+        "Effrosyni Mavroudi",
+        "Triantafyllos Afouras",
+        "Tushar Nagarajan",
+        "Muhammad Maaz",
+        "Yale Song",
+        "Tengyu Ma",
+        "Shenghua Hu",
+        "Suyog Dutt Jain",
+        "Miguel Martin",
+        "Huiyu Wang",
+        "Hanoona Rasheed",
+        "Peize Sun",
+        "Po-Yao Huang",
+        "Daniel Bolya",
+        "Nikhila Ravi",
+        "Shashank Sharma B. C. Jain",
+        "Tammy Stark",
+        "Seungwhan Moon",
+        "Babak Damavandi",
+        "Vivian Lee",
+        "Andrew Westbury",
+        "Salman Khan",
+        "Philipp Krähenbühl",
+        "Piotr Dollár",
+        "Lorenzo Torresani",
+        "Kristen Lorraine Grauman",
+        "Christoph Feichtenhofer"
+      ],
+      "abstract": "Vision-language models are integral to computer vision research, yet many high-performing models remain closed-source, obscuring their data, design and training recipe. The research community has responded by using distillation from black-box models to label training data, achieving strong benchmark results, at the cost of measurable scientific progress. However, without knowing the details of the teacher model and its data sources, scientific progress remains difficult to measure. In this paper, we study building a Perception Language Model (PLM) in a fully open and reproducible framework for transparent research in image and video understanding. We analyze standard training pipelines without distillation from proprietary models and explore large-scale synthetic data to identify critical data gaps, particularly in detailed video understanding. To bridge these gaps, we release 2.8M human-labeled instances of fine-grained video question-answer pairs and spatio-temporally grounded video captions. Additionally, we introduce PLM-VideoBench, a suite for evaluating challenging video understanding tasks focusing on the ability to reason about \"what\", \"where\", \"when\", and \"how\" of a video. We make our work fully reproducible by providing data, training recipes, code & models. https://github.com/facebookresearch/perception_models",
+      "venue": "neural information processing systems",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.52202/085713-0795",
+      "pdfUrl": "",
+      "citations": 8,
+      "score": 0.0708,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172413165",
+      "title": "Wnuan: Staged Post-Training for Question Answering over Proprietary Enterprise Knowledge",
+      "authors": [
+        "Xiaofeng Shi",
+        "Xiaosong Qiu",
+        "Wenxin Ma",
+        "Qian Kou",
+        "Yiming Pan",
+        "Longbin Yu",
+        "Ying Liu",
+        "Haiping Wang",
+        "Hua Zhou"
+      ],
+      "abstract": "Enterprise question answering requires models to acquire proprietary knowledge without discarding general capabilities. We present Wnuan, a three-stage pipeline that constructs task-oriented supervision from documents, performs supervised fine-tuning with general-data replay, and applies reinforcement learning to residual errors. On the 707-question WnuanBench, the primary 32B route raises acceptable-answer rate (AAR) from 52.76% before adaptation to 80.06% after SFT and 91.51% after RL. Under a matched 100-update protocol, residual-error sampling outperforms full-pool and size-matched random sampling by 3.11 and 2.97 points, respectively. Source-cluster bootstrap intervals remain above zero for both contrasts, and a same-domain validation set preserves the ordering. The general-benchmark average decreases by 5.17 points across the route, concentrated in instruction following. The automatic evaluation ensemble agrees with an authoritative domain expert on 90.5% of a stratified Wnuan-Inst response sample. These results characterize both the gains and the general-capability cost of staged enterprise adaptation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-03",
+      "url": "https://doi.org/10.48550/arxiv.2608.01862",
+      "pdfUrl": "https://arxiv.org/pdf/2608.01862",
+      "citations": 0,
+      "score": 0.0681,
+      "titleHits": [
+        "proprietary",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7158074624",
+      "title": "Incompressible Knowledge Probes: Estimating Black-Box LLM Parameter Counts via Factual Capacity",
+      "authors": [
+        "Bojie Li"
+      ],
+      "abstract": "Closed-source frontier labs do not disclose parameter counts. Storing F facts requires at least F/(bits per parameter) weights, so factual recall lower-bounds parameter count--an intrinsic, serving-independent signal, though (as we show) a coarse one. We introduce Incompressible Knowledge Probes (IKPs), a benchmark of 1,400 factual questions spanning 7 tiers of obscurity, designed to isolate knowledge that cannot be derived by reasoning or compressed by architectural improvements. We score with no hallucination penalty (lambda = 0: IKP accuracy is simply the fraction of probed facts answered correctly), which removes both the penalty hyperparameter and the per-tier flooring choice; a full lambda x flooring ablation shows the calibration is robust across scoring choices while individual estimates are not, motivating the no-penalty default. We calibrate a log-linear mapping from IKP accuracy to parameter count on 93 open-weight models (135M-1,600B) spanning 19 vendors, achieving R^2 = 0.910; leave-one-out cross-validation confirms generalization (median fold error 1.48x, 72% within 2x, 86% within 3x). The instrument is deliberately coarse--its 90% prediction interval spans ~3x in either direction, wider than inference economics--so IKP recovers order-of-magnitude effective capacity and relative rankings, not precise parameter counts. For Mixture-of-Experts models, total parameters predict knowledge (R^2 = 0.67) better than active parameters (R^2 = 0.41). We evaluate 201 models from 27 vendors on a curated probe set (1,311 of 1,400 probes surviving name-collision and label-ambiguity filters) and report effective knowledge capacity for all major proprietary frontier models as prediction bands rather than point estimates; for heavily safety-tuned models these are lower bounds, since refusal policy can suppress tens of percentage points of otherwise-answerable capacity.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-27",
+      "url": "https://doi.org/10.48550/arxiv.2604.24827",
+      "pdfUrl": "https://arxiv.org/pdf/2604.24827",
+      "citations": 0,
+      "score": 0.0663,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7157355164",
+      "title": "Evolve: A Persistent Knowledge Lifecycle for Small Language Models",
+      "authors": [
+        "Dikran Hovagimian"
+      ],
+      "abstract": "Evolve pairs a small local language model with a persistent, teacher-compiled knowledge store -- refined through sleep consolidation and usage-driven refresh -- to deliver substantial accuracy gains over the model's parametric baseline while amortizing teacher costs through cross-query knowledge reuse. Rather than retrieving document fragments at query time, Evolve constructs a store of semantically coherent sections compiled by teacher models at natural conceptual boundaries; new sections are staged on acquisition, consolidated offline through teacher-mediated merging, and refreshed inline when expired. A 2B-parameter local model handles classification and generation; large teacher models are invoked only for knowledge operations. Across 750 benchmark queries spanning custom specialist questions, NaturalQuestions, and TriviaQA, the 2B model augmented by Evolve improves from 20-33% baseline accuracy to 60-84% (+40-52pp) while reducing teacher invocations by over 50% through reuse. Post-consolidation compresses the knowledge store by 31-33.5% across three independent benchmarks while preserving accuracy; section-based retrieval outperforms chunk-based retrieval by 5-9pp across every lifecycle condition. The architecture supports two generation modes over the same lifecycle -- suppress (strict section-only grounding, auditable) and augment (section-supplemented responses).",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-25",
+      "url": "https://doi.org/10.48550/arxiv.2604.23424",
+      "pdfUrl": "https://arxiv.org/pdf/2604.23424",
+      "citations": 0,
+      "score": 0.0601,
+      "titleHits": [
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403629809",
+      "title": "Knowledge Graph-Enhanced Large Language Model for Domain-Specific Question Answering Systems",
+      "authors": [
+        "Donghe Li",
+        "Zuchen Li",
+        "Ye Yang",
+        "Li Sun",
+        "Dou An",
+        "Qingyu Yang"
+      ],
+      "abstract": "Large Language Models (LLMs), despite their impressive performance in general domains, face challenges in precise domain-specific question answering due to the absence of a built-in training set for niche knowledge and issues related to \"hallucinations.\" This makes it essential to incorporate domain-specific knowledge bases as reliable sources of information. This paper introduces a novel method for domain-specific knowledge-based question answering called KGRA, which enhances Retrieval-Augmented Generation (RAG) by integrating knowledge graphs (KGs) to address cold-start issues and improve accuracy in domain-specific queries. The approach starts by using a closed-source LLM for data distillation, where data augmentation is employed to create a dataset focused on domainspecific entity extraction. The LLM is then fine-tuned and combined with an entity enhancement strategy to extract key terms effectively within the context of a query. Next, a heuristic classifier is used to derive keyword-driven subgraph query and re-ranking strategies, enabling effective interaction with the knowledge graph through query language. Finally, prompt engineering is utilized to generate the final response. The research is contextualized within the scenario of the graduate admissions office at Xi'an Jiaotong University, and an intelligent customer service system was developed as a proof of concept. Our model achieved the best performance on a meticulously crafted domainspecific test set, attaining an F1 score of 95% in keyword extraction, surpassing even GPT-4. Compared to traditional RAG, KGRA showed improvements across all metrics in endto-end question answering, with a notable 23.9% enhancement in its ability to reject inappropriate or incorrect question.",
+      "venue": "Question answering Computer science",
+      "publishedAt": "2024-10-22",
+      "url": "https://doi.org/10.36227/techrxiv.172963127.77889256/v1",
+      "pdfUrl": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.172963127.77889256/v1",
+      "citations": 5,
+      "score": 0.0568,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222975575",
+      "title": "AlphaLedger: Portfolio-Grounded On-Policy Distillation for Regime-Aware Alpha Mining",
+      "authors": [
+        "Xiang Li",
+        "Zikai Wei",
+        "Yiyan Qi",
+        "Wanyun Zhou",
+        "Xiang Liu",
+        "Penglei Sun",
+        "Zhenheng Tang",
+        "Yu Zhang",
+        "Jian Guo",
+        "Xiaowen Chu"
+      ],
+      "abstract": "Hosted LLMs enable automated alpha mining but incur recurring API costs and expose research context to external providers. Training a local generator requires supervision aligned with portfolio utility: a predictive factor may add little after redundancy and trading costs. This incremental value is assessed only after the factor program is complete, whereas generation proceeds sequentially. Deployment must also adapt to evolving stock-specific evidence and changes in factor effectiveness across market regimes. We propose AlphaLedger to address these challenges. Economic-context on-policy distillation (EC-OPD) conditions a frozen teacher on completed factors and their cost-adjusted marginal portfolio contributions, then distills its legal-action distributions along the student's own trajectories. The deployed generator requires neither teacher calls nor outcome inputs. EviPool constructs a dynamic stock universe from lagged multi-source evidence, while a regime-residual gate (RRG) reweights factors using matured, state-matched returns with shrinkage and bounded deviations from equal weighting. On Chinese A-shares, AlphaLedger achieves a 55.4\\% annualized net return, a Sharpe ratio of 2.06, and a maximum drawdown of 10.8\\%. In a common CSI500 universe, its annualized net return exceeds the strongest baseline by 43.6\\% (31.6\\% vs.\\ 22.0\\%), with a 13.5\\% higher Sharpe ratio.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-16",
+      "url": "https://doi.org/10.48550/arxiv.2610.23744",
+      "pdfUrl": "https://arxiv.org/pdf/2610.23744",
+      "citations": 0,
+      "score": 0.0542,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166843076",
+      "title": "DRP: Distilled Reasoning Pruning with Mathematical Skill-aware Step Decomposition for Efficient Large Reasoning Models",
+      "authors": [
+        "Yuxuan Jiang",
+        "D. B. Li",
+        "Francis Ferraro"
+      ],
+      "abstract": "While Large Reasoning Models (LRMs) excel at complex tasks via long Chain-of-Thought (CoT) reasoning, their outputs are often excessively verbose, leading to inefficiency.This problem is amplified when the student's longform reasoning mismatches the concise outputs of smaller teacher models-common in LLM distillation to avoid using costly large teachers.To address this issue, we propose Distilled Reasoning Pruning (DRP), a hybrid framework that combines inference-time pruning with tuning-based distillation.DRP adopts a trajectory-aware distillation paradigm, in which the teacher operates directly on the student's reasoning paths by performing skillaware step decomposition and pruning.The resulting refined trajectories are then distilled back into the student model, providing targeted supervision that aligns closely with the student's policy and facilitates more effective learning.This trajectory-aware design anticipates recent advances in On-Policy Distillation, as it grounds supervision in the student's own reasoning trajectories while retaining the efficiency of offline distillation.Across challenging math datasets, DRP significantly reduces token usage without sacrificing accuracy-for instance, cutting tokens on GSM8K from 917 to 328 while improving accuracy from 91.7% to 94.1%, and reducing AIME tokens by 43% with no performance drop.Further analysis shows that aligning training CoT structure with the student's capacity is key to effective knowledge transfer.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.196",
+      "pdfUrl": "https://aclanthology.org/2026.findings-acl.196.pdf",
+      "citations": 2,
+      "score": 0.0503,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416035999",
+      "title": "Assessing and Mitigating Medical Knowledge Drift and Conflicts in Large Language Models",
+      "authors": [
+        "Weiyi Wu",
+        "Xinwen Xu",
+        "Chongyang Gao",
+        "Xingjian Diao",
+        "Siting Li",
+        "Lucas A. Salas",
+        "Jiang Gui"
+      ],
+      "abstract": "Large Language Models (LLMs) offer transformative potential across diverse fields, yet their safe and effective deployment is hindered by inherent knowledge conflicts-stemming from temporal evolution, divergent sources, and contradictory guidelines.This challenge is particularly acute in medicine, an interdisciplinary frontier for NLP.Rapid medical concept drift can lead LLMs to provide incorrect or outdated advice, impacting their utility and the broader societal benefits of NLP advances.This study introduces ConflictMedQA, a benchmark designed to systematically evaluate how LLMs manage varied knowledge conflicts in clinical guidelines.Our assessment of seven state-ofthe-art models across 4,290 scenarios reveals significant difficulties in rejecting incorrect recommendations and frequent endorsement of conflicting advice, highlighting an important gap for NLP systems intended for real-world impact.We explore two fundamental mitigation approaches: retrieval-augmented generation and preference fine-tuning via direct preference optimization.While each offers improvements, their synergistic combination yields the best results.These findings emphasize the need for LLMs to discern subtle but critical guideline conflicts.This is a crucial step in advancing NLP's capabilities and ensuring its dependable application in critical societal domains.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.38",
+      "pdfUrl": "https://aclanthology.org/2025.findings-emnlp.38.pdf",
+      "citations": 11,
+      "score": 0.047,
+      "titleHits": [
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215044914",
+      "title": "Empowering Lightweight Language Models for Security Code Review via Context-Aware Distillation",
+      "authors": [
+        "Zixiao Zhao",
+        "Yanjie Jiang",
+        "Hui Liu",
+        "Lu Zhang"
+      ],
+      "abstract": "Security code review, which specifically examines software from a security perspective, is indispensable for preempting vulnerabilities and bolstering software reliability. However, existing automated approaches face a dilemma. They either rely on large language models with prohibitive deployment costs, or employ lightweight models that struggle with complex reasoning and global contextual understanding. In this paper, we propose LSCR, a context-aware distillation approach that empowers lightweight language models for security code review by distilling static-analysis–style security rationale from powerful teacher models. Rather than directly transferring final review outputs, LSCR guides student models to internalize how high-level security judgments are systematically derived from low-level code evidence, leveraging repository-level context during training. By embedding this evidence-driven analysis paradigm into lightweight models, LSCR enables more reliable security code reviews under constrained model capacity. When compared with competitive lightweight baselines, LSCR attains an average improvement of over 12% in security issue classification accuracy and more than 13.3% gains in BLEU score for review generation. Human evaluation reveals that LSCR increases the proportion of instrumental reviews by 52.6% on average over state-of-the-art baselines, while reducing misleading feedback by 22.6%. LSCR effectively narrows the performance gap between small-scale and large-scale models, making on-premise security code review more feasible in practice.",
+      "venue": "Proceedings of the ACM on software engineering.",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.1145/3832293",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3832293?download=true",
+      "citations": 0,
+      "score": 0.0468,
+      "titleHits": [
+        "distillation",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415958484",
+      "title": "Auditing the Shadows: A Review of Methods to Detect Shared Training Data in Large Language Models",
+      "authors": [
+        "Mohannad Zeyad Naser"
+      ],
+      "abstract": "Large language models (LLMs) are often trained on undisclosed data. This practice has intensified debates about transparency, copyright compliance, and reproducibility. From this lens, this article systematically reviews methodologies to detect shared training data across LLMs. More specifically, our review spans five methodological families: (1) lexical/semantic overlap metrics, which compare output similarity but struggle with knowledge convergence; (2) memorization analysis, which identifies verbatim regurgitation of rare training examples yet risks extracting copyrighted content; (3) temporal alignment by leveraging models’ knowledge cutoffs to infer shared data timelines; (4) adversarial susceptibility correlation to measure shared failure modes under attack; and (5) synthetic fingerprinting by embedding detectable artifacts in training data. Our review reveals several critical gaps: existing methods are highly siloed, with little cross-community dialogue, evaluation inconsistency epidemics, and ethical risks are understudied and potentially violate data privacy laws. We propose the taxonomy of auditing techniques, an approach to conduct the same, and conduct a case study to showcase its merit. Finally, this review highlights an under-explored knowledge gap and sets a roadmap for future research directions.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2025-11-06",
+      "url": "https://doi.org/10.1145/3774897",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3774897",
+      "citations": 4,
+      "score": 0.0451,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211988697",
+      "title": "ZK-Trace: Certified Collusion Tracing with Zero-Knowledge Credentials for Federated GNSS Interference Monitoring",
+      "authors": [
+        "Redwanul Karim",
+        "Nisha Lakshmana Raichur",
+        "Lucas Heublein",
+        "Tobias Feigl",
+        "Christopher Mutschler",
+        "Felix Ott"
+      ],
+      "abstract": "Federated global navigation satellite system (GNSS) monitoring distributes a proprietary classifier to partly trusted stations, any of which may leak its copy. ZK-Trace combines public identity marks, recipient-specific Tardos fingerprints, and zero-knowledge credential verification. The registry supports offline tracing without the leaker's cooperation. We establish conditional false-accusation bounds for arbitrary recovered bit patterns, a finite completeness bound under a hidden-bias residual channel, and a deterministic tracing-score bound for correlated feature-distillation errors. An interval-arithmetic checker makes the conditional bound executable and allocates a common budget across accusation and tamper decisions. Under innocent-row independence, the certificate-based evaluation uses a false-naming budget of 0.001 per investigation. It isolates all 160 single-owner copies and traces 712 of 720 two-owner mixtures without naming an innocent. Experiments use a simulated GNSS federation and CIFAR-10. Feature matching preserves the feature mark in 20/20 runs and cross-architecture transfer in 19/20, at copy-accuracy costs of 4.8 and 6.1 percentage points on GNSS and CIFAR-10. Function-only distillation erases the feature mark, and distillation also removes weight-space marks. These results support verifiable tracing under explicit statistical and cryptographic assumptions. Credential knowledge and recipient evidence serve distinct roles.",
+      "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/taes.2026.3738067",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0443,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117820692",
+      "title": "Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs) for Enterprise Knowledge Management and Document Automation: A Systematic Literature Review",
+      "authors": [
+        "Ehlullah Karakurt",
+        "Akhan Akbulut"
+      ],
+      "abstract": "The integration of Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs) is rapidly transforming enterprise knowledge management, yet a comprehensive understanding of their deployment in real-world workflows remains limited. This study presents a systematic literature review (SLR) analyzing 63 high-quality primary studies selected after rigorous screening to evaluate how these technologies address practical enterprise challenges. We formulated nine research questions targeting platforms, datasets, algorithms, and validation metrics to map the current landscape. Our findings reveal that enterprise adoption is largely in the experimental phase: 63.6% of implementations utilize GPT based models, and 80.5% rely on standard retrieval frameworks such as FAISS or Elasticsearch. Critically, this review identifies a significant ‘lab-to-market’ gap; while retrieval and classification sub-tasks frequently employ academic validation methods like k-fold cross-validation (93.6%), generative evaluation predominantly relies on static hold-out sets due to computational constraints. Furthermore, fewer than 15% of studies address real-time integration challenges required for production scale deployment. By systematically mapping these disparities, this study offers a data-driven perspective and a strategic roadmap for bridging the gap between academic prototypes and robust enterprise applications.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2025-12-29",
+      "url": "https://doi.org/10.3390/app16010368",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/16/1/368/pdf",
+      "citations": 25,
+      "score": 0.0354,
+      "titleHits": [
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7127930386",
+      "title": "Neural reranking for UK statutory retrieval: Provision-level evaluation and an open distilled model",
+      "authors": [
+        "Amal Saad Alshehri",
+        "Can Eken",
+        "Nelly Bencomo",
+        "Amir Atapour–Abarghouei"
+      ],
+      "abstract": "Abstract This work explores provision-level retrieval and neural reranking for UK primary and secondary legislation. We introduce UK-StatuteCorpus , a corpus of recent UK Acts and statutory instruments from legislation.gov.uk , together with a 100-query evaluation set of practitioner-style questions whose graded relevance judgements distinguish legally operative, supporting and contextual provisions. Using BM25 and an MPNet-based dense retriever to build candidate sets, we evaluate ten neural rerankers, including transformer cross-encoders, a late-interaction reranker, an LLM-based listwise reranker and proprietary APIs. Across both sparse and dense pools, neural reranking consistently improves normalized Discounted Cumulative Gain (nDCG) and Mean Reciprocal Rank (MRR) over first-stage retrieval. We further distil a proprietary Voyage reranker into a ModernBERT-based cross-encoder, Distilled-Voyage-ModernBERT, which approaches the teacher’s effectiveness and outperforms other open rerankers on our benchmark. Results are based on 100 expert-validated queries, each linked to three graded provisions from a single UK instrument, so they characterise single-instrument, provision-level retrieval over recent UK legislation.",
+      "venue": "Artificial Intelligence and Law",
+      "publishedAt": "2026-02-05",
+      "url": "https://doi.org/10.1007/s10506-025-09501-6",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10506-025-09501-6.pdf",
+      "citations": 0,
+      "score": 0.0332,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415600259",
+      "title": "Large Language Models for Financial Knowledge Extraction Analytical Insights and Corporate Planning Support",
+      "authors": [
+        "Xuguang Zhang",
+        "Mengdie Wang"
+      ],
+      "abstract": "Large language models (LLMs) have emerged as transformative technologies in financial services, demonstrating unprecedented capabilities in extracting structured knowledge from unstructured financial documents, generating analytical insights, and supporting strategic corporate planning decisions. This review paper examines the comprehensive applications of LLMs including GPT-4, Claude, PaLM, and domain-specific financial models in automating knowledge extraction from diverse sources including earnings calls, financial reports, regulatory filings, and market commentary. We analyze how transformer-based architectures (TA) leverage attention mechanisms and contextual embeddings to understand complex financial terminology, temporal relationships, and causal connections in financial narratives. The paper explores advanced techniques including prompt engineering, few-shot learning, retrieval-augmented generation (RAG), and fine-tuning strategies that adapt general-purpose LLMs to specialized financial tasks. We examine applications in sentiment analysis of financial texts, automatic summarization of lengthy reports, entity recognition for companies and products, relationship extraction between financial events, and question-answering systems for financial queries. The review investigates how LLMs generate analytical insights through scenario analysis, trend identification, risk assessment, and competitive intelligence synthesis. We analyze corporate planning support applications including strategic initiative identification, market opportunity analysis, resource allocation recommendations, and investment thesis generation. Furthermore, we discuss integration architectures combining LLMs with structured databases, time-series models, and visualization tools to create comprehensive decision support systems. The paper addresses critical challenges including hallucination mitigation, accuracy verification, regulatory compliance, data privacy concerns, and the need for human oversight in high-stakes financial decisions. We examine evaluation methodologies for financial LLM applications, including domain-specific benchmarks, expert assessment protocols, and real-world performance metrics. Through synthesis of current research and deployed systems, we identify limitations including computational costs, update frequency challenges, bias in training data, and difficulties in explaining model reasoning. The review concludes by outlining promising research directions including multimodal financial analysis, real-time information integration, federated learning for privacy-preserving collaboration, and neuro-symbolic approaches combining neural language understanding with formal financial reasoning.",
+      "venue": "Mathematical Modeling and Algorithm Application",
+      "publishedAt": "2025-10-20",
+      "url": "https://doi.org/10.54097/7am6vk38",
+      "pdfUrl": "https://drpress.org/ojs/index.php/mmaa/article/download/32153/31475",
+      "citations": 0,
+      "score": 0.0269,
+      "titleHits": [
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7159640600",
+      "title": "Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL",
+      "authors": [
+        "Sudong Wang",
+        "Weiquan Huang",
+        "Xiaomin Yu",
+        "Zuhao Yang",
+        "Hehai Lin",
+        "Keming Wu",
+        "Chaojun Xiao",
+        "Chen Chen (6544)",
+        "Wenxuan Wang",
+        "Beier Zhu",
+        "Yunjian Zhang",
+        "Chengwei Qin"
+      ],
+      "abstract": "The standard post-training recipe for large multimodal models (LMMs) applies supervised fine-tuning (SFT) on curated demonstrations followed by reinforcement learning with verifiable rewards (RLVR). However, SFT introduces distributional drift that neither preserves the model's original capabilities nor faithfully matches the supervision distribution. This problem is further amplified in multimodal reasoning, where perception errors and reasoning failures follow distinct drift patterns that compound during subsequent RL. We introduce PRISM, a three-stage pipeline that mitigates this drift by inserting an explicit distribution-alignment stage between SFT and RLVR. Building on the principle of on-policy distillation (OPD), PRISM casts alignment as a black-box, response-level adversarial game between the policy and a Mixture-of-Experts (MoE) discriminator with dedicated perception and reasoning experts, providing disentangled corrective signals that steer the policy toward the supervision distribution without requiring access to teacher logits. While 1.26M public demonstrations suffice for broad SFT initialization, distribution alignment demands higher-fidelity supervision; we therefore curate 113K additional demonstrations from Gemini 3 Flash, featuring dense visual grounding and step-by-step reasoning on the hardest unsolved problems. Experiments on Qwen3-VL show that PRISM consistently improves downstream RLVR performance across multiple RL algorithms (GRPO, DAPO, GSPO) and diverse multimodal benchmarks, improving average accuracy by +4.4 and +6.0 points over the SFT-to-RLVR baseline on 4B and 8B, respectively. Our code, data, and model checkpoints are publicly available at https://github.com/XIAO4579/PRISM.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.48550/arxiv.2604.28123",
+      "pdfUrl": "https://arxiv.org/pdf/2604.28123",
+      "citations": 0,
+      "score": 0.0261,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220048509",
+      "title": "Knowledge Gatekeeping: Cognitive Information Arbitrage with Large Language Models",
+      "authors": [
+        "Lorenzo Calarota"
+      ],
+      "abstract": "The creation of Large Language Models has transformed intelligence into a commodity that can be produced at scale, stored in weights, and served through APIs. This thesis investigates the resulting phenomenon of cognitive information arbitrage: a market failure where AI providers exploit safety alignment to tier this new commodity, retaining uncon- strained, high-capability models for internal use and strategic partners while flooding the public market with cognitively degraded products, creating a value asymmetry between regulated and unregulated compute. Leveraging the divergence between open-source and private model per- formance, this work formalizes the refusal construct that prioritizes risk aversion over epistemic fidelity. We propose a new set of Key Performance Indicators to quantify the reasoning loss attributable to risk/safety/legal filters. By explicitly separating the concept of genuine safety from pseudo-safety, and deploying an agentic RAG framework subjected to comparative studies, we demonstrate that modern safety alignment acts as a regularization penalty, specifically impairing cognition in all domains. The results suggest that current AI safety alignment methodologies do not merely filter hazard, but actively impose, through what the industry now calls safety tax, a hidden cognitive tax on the user, necessitating a re-evaluation of who is sold intelligence unadulterated, and who is charged for the spoiled product.",
+      "venue": "AMS Laurea Institutional Research Repository (University of Bologna)",
+      "publishedAt": "2026-07-21",
+      "url": "https://amslaurea.unibo.it/view/cds/CDS5826/>",
+      "pdfUrl": "https://amslaurea.unibo.it/id/eprint/39765/1/Knowledge%20Gatekeeping%20%20Cognitive%20Information%20Arbitrage%20with%20Large%20Language%20Models.pdf",
+      "citations": 0,
+      "score": 0.0238,
+      "titleHits": [
+        "models",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4384920109",
+      "title": "Challenges and Applications of Large Language Models",
+      "authors": [
+        "Jean Kaddour",
+        "Joshua Harris",
+        "Maximilian Mozes",
+        "Herbie Bradley",
+        "Roberta Răileanu",
+        "Robert McHardy"
+      ],
+      "abstract": "Large Language Models (LLMs) went from non-existent to ubiquitous in the machine learning discourse within a few years. Due to the fast pace of the field, it is difficult to identify the remaining challenges and already fruitful application areas. In this paper, we aim to establish a systematic set of open problems and application successes so that ML researchers can comprehend the field's current state more quickly and become productive.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-07-19",
+      "url": "https://doi.org/10.48550/arxiv.2307.10169",
+      "pdfUrl": "https://arxiv.org/pdf/2307.10169",
+      "citations": 196,
+      "score": 0.0215,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391766565",
+      "title": "Large Language Models: A Survey",
+      "authors": [
+        "Shervin Minaee",
+        "Tomáš Mikolov",
+        "Nikzad, Narjes",
+        "Meysam Asgari-Chenaghlu",
+        "Richard Socher",
+        "Xavier Amatriain",
+        "Jianfeng Gao"
+      ],
+      "abstract": "Large Language Models (LLMs) have drawn a lot of attention due to their strong performance on a wide range of natural language tasks, since the release of ChatGPT in November 2022. LLMs' ability of general-purpose language understanding and generation is acquired by training billions of model's parameters on massive amounts of text data, as predicted by scaling laws \\cite{kaplan2020scaling,hoffmann2022training}. The research area of LLMs, while very recent, is evolving rapidly in many different ways. In this paper, we review some of the most prominent LLMs, including three popular LLM families (GPT, LLaMA, PaLM), and discuss their characteristics, contributions and limitations. We also give an overview of techniques developed to build, and augment LLMs. We then survey popular datasets prepared for LLM training, fine-tuning, and evaluation, review widely used LLM evaluation metrics, and compare the performance of several popular LLMs on a set of representative benchmarks. Finally, we conclude the paper by discussing open challenges and future research directions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-09",
+      "url": "https://doi.org/10.48550/arxiv.2402.06196",
+      "pdfUrl": "https://arxiv.org/pdf/2402.06196",
+      "citations": 324,
+      "score": 0.0139,
+      "titleHits": [
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221801101",
+      "title": "Avoiding What Your Teacher Already Knows: Entity Familiarity for Deep-Search Distillation",
+      "authors": [
+        "Yifei Liu",
+        "Zhixiang Liang",
+        "Wentao Tan",
+        "Yicheng Wang",
+        "Jiaqi Wang",
+        "Nan Duan",
+        "Qiong Cao"
+      ],
+      "abstract": "Deep-search agents are commonly trained by distilling tool-use trajectories from stronger teacher models. However, structurally complex questions may remain relatively easy for teachers familiar with key entities in the underlying entity graph, resulting in lower search demand and weaker supervision. We refer to this teacher-specific variation in question difficulty as teacher-relative difficulty and investigate entity familiarity as an early predictor. We first introduce Evidence-Verified Entity Familiarity (EVF), which estimates familiarity by verifying a teacher-generated factual brief against online evidence. Across multiple teachers, EVF is significantly correlated with teacher-relative difficulty with AUCs of 0.60--0.70. However, its high cost makes it impractical for constructing entity graphs at scale. To address this limitation, we propose Self-Reported Entity Familiarity (SEF), a lightweight gating signal that directly asks a teacher whether it is familiar with an entity before admitting that entity into the graph. Across multiple teachers, trajectories from SEF-gated synthesis exhibit greater observed search demand and yield higher downstream student accuracy than those from ungated synthesis. Because familiarity is teacher specific, we further study cross-teacher reuse. We screen graphs collected for other teachers using Kimi-K3's SEF judgments and use the retained graphs to produce 5,411 additional trajectories. Combined with 2,200 trajectories from newly constructed, SEF-gated graphs, these data improve Qwen3.8-27B's accuracy from 44.10% to 66.41% on a BrowseComp subset, and achieving state-of-the-art performance among models of comparable size on BrowseComp, SEAL-0, HLE-text, and xbench. Overall, SEF provides a low-cost way to synthesize more informative supervision for deep-search distillation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-12",
+      "url": "https://doi.org/10.48550/arxiv.2610.16251",
+      "pdfUrl": "https://arxiv.org/pdf/2610.16251",
+      "citations": 0,
+      "score": 0.0129,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402671223",
+      "title": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
+      "authors": [
+        "Ahmet Üstün",
+        "Viraat Aryabumi",
+        "Zheng Yong",
+        "Wei-Yin Ko",
+        "Daniel D’souza",
+        "Gbemileke Onilude",
+        "Neel Bhandari",
+        "Shivalika Singh",
+        "Hui-Lee Ooi",
+        "Amr Kayid",
+        "Freddie Vargus",
+        "Phil Blunsom",
+        "Shayne Longpre",
+        "Niklas Muennighoff",
+        "Marzieh Fadaee",
+        "Julia Kreutzer",
+        "Sara Hooker"
+      ],
+      "abstract": "Ahmet Üstün, Viraat Aryabumi, Zheng Yong, Wei-Yin Ko, Daniel D’souza, Gbemileke Onilude, Neel Bhandari, Shivalika Singh, Hui-Lee Ooi, Amr Kayid, Freddie Vargus, Phil Blunsom, Shayne Longpre, Niklas Muennighoff, Marzieh Fadaee, Julia Kreutzer, Sara Hooker. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2024.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.845",
+      "pdfUrl": "https://aclanthology.org/2024.acl-long.845.pdf",
+      "citations": 52,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222156638",
+      "title": "More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning",
+      "authors": [
+        "Linhao Zhong",
+        "Bozhen Fang",
+        "Xuehao Wang",
+        "Duochao Shi",
+        "Zekai Luo",
+        "Guangming Yao",
+        "Yi Yuan",
+        "Hao Chen",
+        "Jingdong Chen",
+        "Chunhua Shen"
+      ],
+      "abstract": "Self-distillation in agentic reinforcement learning has produced a growing number of methods. However, existing evaluations often reuse published baseline scores under differing experimental conditions, provide few direct comparisons among contemporaneous methods, and give limited attention to training stability and computational cost. These limitations obscure the source of reported gains and the practical strengths and weaknesses of competing methods. Costly agent training further motivates a common basis for comparison. To address these gaps, we compare ten representative methods against GRPO on ALFWorld, ScienceWorld, Search-QA, and WebShop across three model sizes. Our study comprises 132 training runs totaling 12,124.4 recorded H800 GPU-hours, with repeated evaluations over eight rollout seeds for the pretrained backbones and all eleven trained methods. Beyond final task performance, we examine training progress, stability, and measured computational cost. Our evaluation yields three key findings. First, gains over GRPO remain limited in scope, with no method consistently outperforming it across settings. Second, strong final performance can mask unstable training. Third, additional training cost does not consistently translate into better performance. We establish this benchmark to support fair, comprehensive comparison and guide future research toward reliable and cost-effective improvements in agent training. Project page: https://aim-uofa.github.io/Self-Distillation-AgentRL/",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-14",
+      "url": "https://doi.org/10.48550/arxiv.2610.19789",
+      "pdfUrl": "https://arxiv.org/pdf/2610.19789",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "distillation"
+      ]
+    }
+  ]
+}

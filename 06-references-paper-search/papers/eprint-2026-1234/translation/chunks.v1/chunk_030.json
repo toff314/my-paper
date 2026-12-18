@@ -1,0 +1,99 @@
+{
+  "chunk_id": 30,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p10_t44",
+      "type": "paragraph",
+      "text": "≤𝐵. 𝛾= sup sup .",
+      "zh": "≤ 𝐵。𝛾 = sup sup（公式碎片，保留原文）。"
+    },
+    {
+      "id": "p10_t45",
+      "type": "paragraph",
+      "text": "TVD(𝜒𝑤 Δ , 𝜒𝑤 0 ) Δ",
+      "zh": "TVD(𝜒𝑤_Δ, 𝜒𝑤_0)/Δ（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t46",
+      "type": "note",
+      "text": "𝑤∈Γ Δ>0",
+      "zh": "𝑤∈Γ, Δ>0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p10_t47",
+      "type": "paragraph",
+      "text": "Since R needs to be 0-responsive over all of Γ, taking the supremum over all Δ > 0 and all worlds 𝑤gives us the desired result. □ The proof is deferred to Section A.2.5.",
+      "zh": "由于 R 需要在整个 Γ 上都是 0-响应式的，对所有 Δ > 0 和所有世界 𝑤 取上确界，即得所求结果。□ 证明推迟到 A.2.5 节。"
+    },
+    {
+      "id": "p11_t0",
+      "type": "paragraph",
+      "text": "Perfect knowledge of the distribution. If the network latency an honest report. Note that doing so effectively means that ℓobdistribution is perfectly known, we achieve can responsiveness with servers (with less than ℓ/2 dishonest colluders) together simulate a",
+      "zh": "对分布的完美知识。如果网络延迟分布被完美已知，我们就能以与定理 4.3 的 TV 距离下界相匹配的预算实现响应性。ℓ 个观察者的集合（其中不诚实合谋者少于 ℓ/2）共同模拟一个"
+    },
+    {
+      "id": "p11_t1",
+      "type": "paragraph",
+      "text": "budget that matches the TV distance lower bound from Theorem 4.3. single honest observer. In the worse case, there is no advantage in Let 𝑓Ψ be the known density of Ψ. The idea now is to penalize the",
+      "zh": "令 𝑓Ψ 为 Ψ 的已知密度。现在的想法是惩罚领导者，如果观察 𝑑 更可能来自 Δ > 0 而非 Δ = 0。为简单起见，考虑具有单一世界且 𝜒Δ = Δ + Ψ 的 Γ。在最坏情形下，减少方差没有好处，我们第 4.4.1 节的结果直接适用。"
+    },
+    {
+      "id": "p11_t2",
+      "type": "paragraph",
+      "text": "reducing variance, and our results from Section 4.4.1 directly apply.",
+      "zh": "（承上）诚实报告的情形。"
+    },
+    {
+      "id": "p11_t3",
+      "type": "paragraph",
+      "text": "leader if it is more likely that the observation 𝑑could have come",
+      "zh": "领导者：如果观察 𝑑 更可能来自"
+    },
+    {
+      "id": "p11_t4",
+      "type": "heading",
+      "level": 2,
+      "text": "5 General Model with Multiple Leaders",
+      "zh": "5 多领导者的一般模型"
+    },
+    {
+      "id": "p11_t5",
+      "type": "paragraph",
+      "text": "from Δ > 0 compared to Δ = 0. For simplicity, consider Γ with a single world with 𝜒Δ = Δ + Ψ.",
+      "zh": "Δ > 0（相比 Δ = 0）。"
+    },
+    {
+      "id": "p11_t6",
+      "type": "paragraph",
+      "text": "We now extend our general formalism to a setting with multiple",
+      "zh": "我们现在把一般形式化框架扩展到有多个领导者的场景，"
+    },
+    {
+      "id": "p11_t7",
+      "type": "paragraph",
+      "text": "Define 𝐵∗as the minimal budget from our lower bound and suppose",
+      "zh": "定义 𝐵* 为我们的下界所给出的最小预算，并假设"
+    },
+    {
+      "id": "p11_t8",
+      "type": "paragraph",
+      "text": "leaders. and demonstrate the inherent advantage of such a protocol",
+      "zh": "并展示此类协议在激励响应性方面的内在优势。"
+    },
+    {
+      "id": "p11_t9",
+      "type": "paragraph",
+      "text": "that it is achieved uniquely at Δ∗. Let I𝑑denote the indicator variable",
+      "zh": "它唯一地在 Δ* 处取得。令 I𝑑 表示指示变量"
+    },
+    {
+      "id": "p11_t10",
+      "type": "paragraph",
+      "text": "in incentivizing responsiveness.",
+      "zh": "（承上）领导者。"
+    }
+  ]
+}

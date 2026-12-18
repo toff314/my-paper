@@ -1,0 +1,102 @@
+{
+  "chunk_id": 23,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p8_t26",
+      "type": "paragraph",
+      "text": "leader is always incentivized to delay its proposal. To maintain generality, we can define T and M as being sampled from distributions can be defined exactly as Definition 3.3 from our two-choice model.",
+      "zh": "可以恰如二选一模型中的定义 3.3 那样定义。"
+    },
+    {
+      "id": "p8_t27",
+      "type": "paragraph",
+      "text": "T and M over the set G+ = {𝑔: R≥0 →R≥0 | 𝑔is non-decreasing}. Game description. As before, the mechanism designer will not Further, we useeT(Δ) = E[T(Δ)] and eM(Δ) = E[M(Δ)] to denote know the utility distributions. Instead, it will be provided a setting the expected exogenous utilities for a particular (T, M). Γ, which effectively denotes which tuples (T, M, {𝜒Δ}, 𝑝(·)) are Note that similar to our two-slot model, these distributions will possible. Nature picks one of these “worlds” 𝑤(unknown to others). typically be unknown to the mechanism designer. We emphasize the Given Γ, the designer will choose its reward function R(·, ·). The",
+      "zh": "为保持一般性，我们可以把 T 和 M 定义为从 G+ = {𝑔: R≥0 → R≥0 | 𝑔 非递减} 上的分布 T 与 M 中抽样。博弈描述。与之前一样，机制设计者不会知道效用分布，而是被提供一个场景 Γ，它有效地指明哪些元组 (T, M, {𝜒Δ}, 𝑝(·)) 是可能的。自然选取其中一个「世界」𝑤（对其他人未知）。给定 Γ，设计者选择其奖励函数 R(·, ·)。进一步，我们用 eT(Δ) = E[T(Δ)] 与 eM(Δ) = E[M(Δ)] 表示对特定 (T, M) 的期望外生效用。"
+    },
+    {
+      "id": "p8_t28",
+      "type": "paragraph",
+      "text": "leader then learns Γ, R and chooses Δ ≥0 by which to delay its",
+      "zh": "领导者随后知晓 Γ、R，并选择其拖延"
+    },
+    {
+      "id": "p8_t29",
+      "type": "paragraph",
+      "text": "practical nature of such a general model considering the challenge",
+      "zh": "提议所用的 Δ ≥ 0。最后，从自然所选世界 𝑤 中的分布抽样各取值，领导者获得如前所述的总效用。我们将在分析中使用领导者的期望效用"
+    },
+    {
+      "id": "p8_t30",
+      "type": "paragraph",
+      "text": "and inherent fickleness in estimating the distribution of MEV. proposal. Finally, values are sampled from the distributions in the Now, if the leader chooses delay Δ, its expected utility can be world 𝑤chosen by nature, and the leader receives total utility as computed as: described earlier. We will consider the leader’s expected utility",
+      "zh": "（式 (1)）。现在，若领导者选择延迟 Δ，其期望效用可计算为：我们强调这一一般模型的实践意义——考虑到估计 MEV 分布的挑战"
+    },
+    {
+      "id": "p8_t31",
+      "type": "paragraph",
+      "text": "(Eq. (1)) in our analysis.",
+      "zh": "与固有的善变（fickleness）。"
+    },
+    {
+      "id": "p8_t32",
+      "type": "paragraph",
+      "text": "EUleader(Δ) = 𝑝(Δ) · E [T(Δ) + M(Δ) + R(T(Δ),𝑑)]",
+      "zh": "EUleader(Δ) = 𝑝(Δ) · E[T(Δ) + M(Δ) + R(T(Δ), 𝑑)]（公式保留原文）"
+    },
+    {
+      "id": "p8_t33",
+      "type": "list",
+      "items": [
+        "Responsive R. We now define the properties we want from R."
+      ],
+      "zh_items": [
+        "响应式 R。我们现在定义希望 R 具备的性质。"
+      ]
+    },
+    {
+      "id": "p8_t34",
+      "type": "paragraph",
+      "text": "where T ∼T, M ∼M, 𝑝(Δ) is the probability that the block is Specifically, we define a 𝛿-responsive R as one where the leader is",
+      "zh": "具体地，我们把 𝛿-响应式 R 定义为能激励领导者选择不超过 𝛿 的延迟的 R。换言之，这实际上实现了最多带 𝛿 松弛的响应性。"
+    },
+    {
+      "id": "p8_t35",
+      "type": "paragraph",
+      "text": "accepted by the protocol, and 𝑑denotes the “perceived” value of incentivized to choose a delay no larger than 𝛿. In other words, thisΔ (which generalizes our detectability notion). We discuss these effectively leads to responsiveness with at most 𝛿slack. parameters in more detail next. Definition 4.1 (𝛿-responsive R). A reward function R is𝛿-responsive Probability of block acceptance. For a delay Δ ≥0 chosen by the w.r.t. Γ if there exists Δ∗≤𝛿such that for all (T, M, {𝜒Δ}, 𝑝(·)) leader, we use 𝑝(Δ) to denote the probability that the leader’s block consistent with Γ, the following hold: is accepted. This models the intuition that if the leader waits for too • EUleader(Δ∗) > 0; long, the consensus protocol will move forward without waiting for • EUleader(Δ∗) > EUleader(Δ′) for all Δ′ > 𝛿. the leader. Here, as opposed to simply modeling a maximum delayΔmax, we allow for any Δ ≥0 and consider a more general notion",
+      "zh": "其中 T ∼ T，M ∼ M，𝑝(Δ) 是区块被协议接受的概率，𝑑 表示 Δ 的「感知」值（它推广了我们的可检测性概念）。接下来我们更详细地讨论这些参数。定义 4.1（𝛿-响应式 R）。若存在 Δ* ≤ 𝛿，使得对所有与 Γ 一致的 (T, M, {𝜒Δ}, 𝑝(·))，以下条件成立，则称奖励函数 R 相对于 Γ 是 𝛿-响应式的：• EUleader(Δ*) > 0；• EUleader(Δ*) > EUleader(Δ′) 对所有 Δ′ > 𝛿 成立。区块被接受的概率。对领导者选择的延迟 Δ ≥ 0，我们用 𝑝(Δ) 表示领导者区块被接受的概率。这刻画了如下直觉：若领导者等待过久，共识协议将不等它而继续前进。与简单地建模最大延迟 Δmax 不同，这里我们允许任意 Δ ≥ 0，并考虑更一般的概念。"
+    },
+    {
+      "id": "p8_t36",
+      "type": "paragraph",
+      "text": "As a non-triviality condition, we will only consider 𝛿such that",
+      "zh": "作为一个非平凡性条件，我们只考虑满足"
+    },
+    {
+      "id": "p8_t37",
+      "type": "paragraph",
+      "text": "using the probability 𝑝(Δ) for block acceptance. We emphasize 𝑝(𝛿) > 0—otherwise, especially when 𝑝(·) is decaying (see Secthat this generalization also enables us to capture responsiveness tion 4.1), the leader is already incentivized to never delay by more",
+      "zh": "𝑝(𝛿) > 0 的 𝛿——否则，特别是在 𝑝(·) 衰减的情形（见第 4.1 节）中，领导者已经被激励为永远拖延不超过 𝛿。"
+    },
+    {
+      "id": "p8_t38",
+      "type": "paragraph",
+      "text": "in partially synchronous and asynchronous protocols, for which than 𝛿since its block will never be accepted. a Δmax assumption often cannot be made. For our results, we will Subsection structure. Having described the general model, we consider natural settings where e.g., 𝑝decreases with larger Δ.",
+      "zh": "我们强调这一推广还使我们能够刻画部分同步与异步协议中的响应性，对这些协议往往无法作出 Δmax 假设。对于我们的结果，我们将考虑自然的场景，例如 𝑝 随 Δ 增大而减小。本节其余部分的结构。在描述完一般模型后，"
+    },
+    {
+      "id": "p8_t39",
+      "type": "paragraph",
+      "text": "now provide an outline for the rest of this section. First, in Sec-",
+      "zh": "我们先给出本节其余部分的概览。首先，在第 4.1 节中，我们详述使我们的分析"
+    },
+    {
+      "id": "p8_t40",
+      "type": "paragraph",
+      "text": "Generalized detectability. Recall that in our two-choice model, tion 4.1, we detail practical assumptions that make our analysis",
+      "zh": "可行的实践假设。广义可检测性。回顾在二选一模型中，"
+    }
+  ]
+}

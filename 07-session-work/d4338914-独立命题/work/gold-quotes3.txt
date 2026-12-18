@@ -1,0 +1,110 @@
+######## 临时密钥
+######## 系统策略
+######## 日志主题
+URL: https://cloud.tencent.com/document/product/614/41035
+Q  : 腾讯云 CLS 新建日志主题的默认存储时间是多少？
+QUOTE: 存储时间：默认为30天，可自定义设置日志存储时间，日志过期后将自动清除。
+FILE: gold-200.jsonl
+
+URL: https://cloud.tencent.com/document/product/614/17413
+Q  : 腾讯云 CLS 每个日志集下最多可以创建多少个日志主题？
+QUOTE: 每个日志集下最多可以创建500个日志主题及指标主题
+FILE: gold-200.jsonl
+
+URL: https://cloud.tencent.com/document/product/614/41035
+Q  : 腾讯云 CLS 新建日志主题的日志存储时间默认是多少天？
+QUOTE: 存储时间：默认为30天，可自定义设置日志存储时间，日志过期后将自动清除。
+FILE: gold-200.jsonl
+
+URL: https://cloud.tencent.com/document/product/682/18933
+######## 跟踪集
+URL: https://cloud.tencent.com/document/product/629/11937
+Q  : 腾讯云操作审计（CloudAudit）是否需要用户先手动开通才能查看账号的操作活动？
+QUOTE: 不需要。您无需进行任何操作即可查看账号活动。
+FILE: gold-200.jsonl
+
+URL: https://cloud.tencent.com/document/product/629/60625
+Q  : 腾讯云操作审计的跟踪集可以把日志投递到哪几类存储？
+QUOTE: 消息队列 CKafka：可以使用已有的 CKafka 实例或新增 CKafka 实例投递。选择所属地域、CKafka 实例及实例 Topic。更多信息请参见 消息队列 CKafka 。
+FILE: gold-200.jsonl
+
+######## 访问日志
+URL: https://help.aliyun.com/zh/oss/user-guide/logging
+Q  : 阿里云 OSS 日志转存功能开启期间，访问日志文件按什么周期生成？
+QUOTE: 在您关闭日志转存功能前，OSS 的日志文件会每隔 1 小时生成一次。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/vpc/vpc-flow-logs
+Q  : 阿里云 VPC 默认是否记录网络流量日志？
+QUOTE: 阿里云 VPC 默认不记录网络日志。若需满足等保要求， 开启 VPC 流日志功能 即可记录并分析出入弹性网卡的流量信息，实现安全合规监控。
+FILE: gold-200.jsonl
+
+URL: https://docs.aws.amazon.com/AmazonS3/latest/userguide/enable-server-access-logging.html
+Q  : Amazon S3 服务器访问日志（server access logging）在新建桶上默认是否启用？
+QUOTE: By default, Amazon S3 doesn't collect server access logs.
+FILE: gold-200.jsonl
+
+URL: https://support.huaweicloud.com/usermanual-obs/zh-cn_topic_0045829095.html
+######## 优先级
+URL: https://cloud.tencent.com/document/product/213/15377
+Q  : 腾讯云 CVM 绑定多个安全组时优先级如何判定？
+QUOTE: 安全组内规则的优先级：位置越上，优先级越高。当一个云服务器绑定多个安全组时，安全组优先级数字越小，优先级越高。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/oss/user-guide/block-public-access
+Q  : 阿里云 OSS Bucket 开启阻止公共访问后，ACL 为 public-read 的 Bucket 内对象还能被匿名读取吗？
+QUOTE: 开启后，已有的公共访问权限会被忽略，且无法创建新的公共访问权限。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/oss/user-guide/block-public-access
+Q  : 阿里云 OSS 的 OSS 全局与单个 Bucket 都开启了阻止公共访问且设置不一致时，以哪一级为准？
+QUOTE: OSS 支持在以下四个维度开启阻止公共访问，当不同维度的设置不一致时，遵循以下优先级：OSS全局 ＞ 单个Bucket > 单个接入点 > 单个对象FC接入点
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/ecs/user-guide/security-group-rules
+######## 网络 ACL
+URL: https://support.huaweicloud.com/usermanual-vpc/acl_0002.html
+Q  : 华为云网络 ACL 在没有任何自定义允许规则时的默认行为是什么？
+QUOTE: 当网络ACL中没有其他允许流量出入的自定义规则时，则匹配默认规则，拒绝任何流量流入或流出子网。
+FILE: gold-200.jsonl
+
+URL: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+Q  : AWS 默认网络 ACL 的默认行为是什么？
+QUOTE: The default network ACL is configured to allow all traffic to flow in and out of the subnets to which it is associated.
+FILE: gold-200.jsonl
+
+URL: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+Q  : AWS 自定义网络 ACL 创建后未添加规则时的行为是什么？
+QUOTE: A custom network ACL denies all traffic until you add rules to allow traffic.
+FILE: gold-200.jsonl
+
+URL: https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html
+######## 服务密钥
+URL: https://help.aliyun.com/zh/kms/key-management-service/user-guide/manage-keys-2
+Q  : 阿里云服务密钥（alias/acs/*）能否手动删除或禁用？
+QUOTE: 服务密钥（alias/acs/* 前缀，由 OSS、RDS 等云产品自动创建）由阿里云管理完整生命周期，不支持手动删除或禁用。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/kms/key-management-service/user-guide/key-management-faq
+Q  : 阿里云服务密钥如何收费？
+QUOTE: 针对每个阿里云账号，阿里云KMS在每个地域下为每一类云产品免费提供一个服务密钥。服务密钥由云产品管理生命周期，不再使用该服务密钥时无需任何操作，保留即可，保留服务密钥不会收取您的任何费用。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/rds/apsaradb-rds-for-postgresql/configure-disk-encryption-for-an-apsaradb-rds-for-postgresql-instance
+Q  : 阿里云 RDS 托管服务密钥的别名、规格及轮转状态是什么？
+QUOTE: RDS托管密钥别名为alias/acs/rds。RDS托管的服务密钥（Default Service CMK）规格为Aliyun_AES_256，默认未开启密钥轮转服务。
+FILE: gold-200.jsonl
+
+URL: https://help.aliyun.com/zh/kms/key-management-service/delete-a-key
+######## 待删除
+######## pending
+URL: https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html
+Q  : 调用 AWS STS AssumeRole 时，DurationSeconds 参数可设置的最大值是多少秒？
+QUOTE: You can specify a parameter value of up to 43200 seconds (12 hours), depending on the maximum session duration setting for your role.
+FILE: gold-200.jsonl
+
+URL: https://support.huaweicloud.com/api-dew/DeleteKey.html
+Q  : 华为云 KMS 计划删除密钥（DeleteKey）的 pending_days 取值范围是多少天？
+QUOTE: 功能介绍：计划多少天后删除密钥，可设置7天～1096天内删除密钥。
+FILE: gold-200.jsonl
+

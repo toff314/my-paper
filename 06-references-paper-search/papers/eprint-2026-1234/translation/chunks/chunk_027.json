@@ -1,0 +1,129 @@
+{
+  "chunk_id": 27,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t92",
+      "type": "paragraph",
+      "text": "Γ cannot be responsive. Consider any responsive R′. Then, observe that",
+      "zh": "Γ 的奖励都不可能是响应式的。考虑任意响应式 R′。那么注意，"
+    },
+    {
+      "id": "p13_t93",
+      "type": "paragraph",
+      "text": "putting the two properties from the theorem statement together, we know Rlate(𝑡1) < −𝑡1 −𝑚+",
+      "zh": "把定理陈述中的两个性质结合起来，我们可知 Rlate(𝑡1) < −𝑡1 −𝑚+"
+    },
+    {
+      "id": "p13_t94",
+      "type": "paragraph",
+      "text": "Γ and consequently,",
+      "zh": "Γ，从而，"
+    },
+    {
+      "id": "p13_t95",
+      "type": "paragraph",
+      "text": "Uleader (T,M) (late) < 𝑚1 −𝑚+",
+      "zh": "Uleader_{(T,M)}(late) < 𝑚1 − 𝑚+（公式保留原文）"
+    },
+    {
+      "id": "p13_t96",
+      "type": "note",
+      "text": "Γ",
+      "zh": "Γ（公式碎片，保留原文）"
+    },
+    {
+      "id": "p13_t97",
+      "type": "paragraph",
+      "text": "for all 𝑚1 ≥0. In turn, budget(R) > 𝑚+",
+      "zh": "对所有 𝑚1 ≥ 0 成立。进而 budget(R) > 𝑚+"
+    },
+    {
+      "id": "p13_t98",
+      "type": "paragraph",
+      "text": "Γ which is a contradiction.",
+      "zh": "Γ，这与假设矛盾。"
+    },
+    {
+      "id": "p13_t99",
+      "type": "paragraph",
+      "text": "□",
+      "zh": "□（证毕）"
+    },
+    {
+      "id": "p14_t0",
+      "type": "paragraph",
+      "text": "Theorem A.1. Consider an undetectable setting Γ that only contains worlds with M = 0 (i.e., no unknown exogenous utility / MEV).",
+      "zh": "定理 A.1。考虑一个不可检测的设定 Γ，其中只包含 M = 0 的世界（即没有未知的外生效用 / MEV）。"
+    },
+    {
+      "id": "p14_t1",
+      "type": "paragraph",
+      "text": "A reward function R is always responsive w.r.t. Γ if and only if it has the form R(𝑡) = −𝑡+𝑔(𝑡) where 𝑔: R≥0 →R≥0 is strictly decreasing.",
+      "zh": "奖励函数 R 关于 Γ 总是响应式的，当且仅当它具有形式 R(𝑡) = −𝑡+𝑔(𝑡)，其中 𝑔: R≥0 →R≥0 严格递减。"
+    },
+    {
+      "id": "p14_t2",
+      "type": "paragraph",
+      "text": "Proof. Consider a reward R that is always responsive. Since",
+      "zh": "证明。考虑一个「总是响应」的奖励 R。由于"
+    },
+    {
+      "id": "p14_t3",
+      "type": "paragraph",
+      "text": "there is no MEV, the second condition for responsiveness is equivalent to 𝑡0 + R(𝑡0) > 𝑡1 + R(𝑡1) for all (𝑡0,𝑡1). Now, define 𝑔(𝑡) = R(𝑡) +𝑡and rewrite the previous condition as𝑔(𝑡0) > 𝑔(𝑡1) where 𝑡0 < 𝑡1. In other words, 𝑔is strictly decreasing.",
+      "zh": "由于不存在 MEV，响应性的第二个条件等价于对所有 (𝑡0,𝑡1) 都有 𝑡0 + R(𝑡0) > 𝑡1 + R(𝑡1)。现在定义 𝑔(𝑡) = R(𝑡) +𝑡，并把前一个条件改写为 𝑔(𝑡0) > 𝑔(𝑡1)，其中 𝑡0 < 𝑡1。换言之，𝑔 严格递减。"
+    },
+    {
+      "id": "p14_t4",
+      "type": "paragraph",
+      "text": "Note further that the first condition for responsiveness is equivalent to 𝑔(𝑡) > 0. In effect, R is responsive if and only if it has the form R(𝑡) = −𝑡+ 𝑔(𝑡) where 𝑔is strictly decreasing. □",
+      "zh": "进一步注意，响应性的第一个条件等价于 𝑔(𝑡) > 0。因此，R 是响应式的，当且仅当它具有形式 R(𝑡) = −𝑡+ 𝑔(𝑡)，其中 𝑔 严格递减。□"
+    },
+    {
+      "id": "p14_t5",
+      "type": "heading",
+      "level": 2,
+      "text": "A.2 General Model for a Single Leader",
+      "zh": "A.2 单领导者的一般模型"
+    },
+    {
+      "id": "p14_t6",
+      "type": "paragraph",
+      "text": "(Section 4)",
+      "zh": "（第 4 节）"
+    },
+    {
+      "id": "p14_t7",
+      "type": "paragraph",
+      "text": "This appendix expands on results from Section 4.",
+      "zh": "本附录详细展开第 4 节的结果。"
+    },
+    {
+      "id": "p14_t8",
+      "type": "paragraph",
+      "text": "A.2.1 Unbounded MEV leads to infinite budget.",
+      "zh": "A.2.1 MEV 无界导致预算无限。"
+    },
+    {
+      "id": "p14_t9",
+      "type": "paragraph",
+      "text": "Lemma A.2. No reward R can be responsive in settings where the expected MEV 𝑚∗ Γ (see Section 4.1) is unbounded.",
+      "zh": "引理 A.2。在期望 MEV 𝑚∗ Γ（见第 4.1 节）无界的设定中，没有任何奖励 R 能是响应式的。"
+    },
+    {
+      "id": "p14_t10",
+      "type": "paragraph",
+      "text": "Proof. It is sufficient to prove this impossibility in the setting easiest for the mechanism—that is, when Δ is perfectly detectable(𝜒Δ = Δ). First, observe that the only way 𝑚∗ Γ is unbounded is if limΔ→∞𝑚∗ Γ(Δ) = ∞. Let R be any reward with a finite budget 𝐵. Now, since 𝑚∗ Γ is unbounded, there exists a sufficiently large Δ′ such that 𝑚∗ Γ(Δ′) −𝑚∗ Γ(0) > 𝐵, and as a result, some world in Γ where eM(Δ′) −eM(0) >𝐵. Therefore, it is not possible to prevent the leader from choosingΔ′ over a delay of 0 with a budget of only 𝐵. □",
+      "zh": "证明。只需在对机制最有利的设定——即 Δ 完全可检测（𝜒Δ = Δ）时——证明这种不可能性即可。首先注意，𝑚∗ Γ 无界的唯一可能是 limΔ→∞𝑚∗ Γ(Δ) = ∞。设 R 为任意具有有限预算 𝐵 的奖励。现在，由于 𝑚∗ Γ 无界，存在足够大的 Δ′，使得 𝑚∗ Γ(Δ′) −𝑚∗ Γ(0) > 𝐵，从而在 Γ 中存在某个世界满足 eM(Δ′) −eM(0) > 𝐵。因此，仅凭预算 𝐵，无法阻止领导者选择 Δ′ 而非 0 时延。□"
+    },
+    {
+      "id": "p14_t11",
+      "type": "paragraph",
+      "text": "A.2.2 Fully detectable setting.",
+      "zh": "A.2.2 完全可检测的设定。"
+    }
+  ]
+}

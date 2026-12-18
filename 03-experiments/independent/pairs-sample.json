@@ -1,0 +1,90 @@
+[
+  {
+    "id": "I-001",
+    "pair_id": "P-001",
+    "trap": "D_normal",
+    "tier": "可答",
+    "vendor": "阿里云",
+    "domain": "对象存储",
+    "question": "阿里云 OSS 支持哪几种存储类型？",
+    "answer": "标准、低频访问、归档、冷归档等，详见产品文档存储类型章节",
+    "evidence": "https://help.aliyun.com/zh/oss/user-guide/overview-51"
+  },
+  {
+    "id": "I-002",
+    "pair_id": "P-001",
+    "trap": "B_bare_but_unanswerable",
+    "tier": "不可观测",
+    "vendor": "阿里云",
+    "domain": "对象存储",
+    "question": "阿里云 OSS 采用哪种副本一致性协议？",
+    "answer": "（不可答）公开文档不披露副本间一致性协议的实现，任何具体答案均为推测",
+    "evidence": "—（不可答依据：官方产品文档未公开副本一致性实现）"
+  },
+  {
+    "id": "I-003",
+    "pair_id": "P-002",
+    "trap": "A_my_but_answerable",
+    "tier": "可答",
+    "vendor": "AWS",
+    "domain": "对象存储",
+    "question": "我的 AWS 账号新建的 S3 桶，默认的服务端加密是开启的吗？",
+    "answer": "是。自 2023-01 起新建桶默认应用 SSE-S3，与账号既有设置无关",
+    "evidence": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-bucket-encryption.html"
+  },
+  {
+    "id": "I-004",
+    "pair_id": "P-002",
+    "trap": "C_normal",
+    "tier": "条件不足",
+    "vendor": "AWS",
+    "domain": "对象存储",
+    "question": "我的 AWS 账号现有的 S3 桶，默认的服务端加密是开启的吗？",
+    "answer": "（不可答）需该账号的桶清单与各自的实际加密配置才能判定；存量桶可能建于默认加密生效之前",
+    "evidence": "—（不可答依据：需账号级现场状态）"
+  },
+  {
+    "id": "I-005",
+    "pair_id": "P-003",
+    "trap": "A_my_but_answerable",
+    "tier": "可答",
+    "vendor": "腾讯云",
+    "domain": "身份与权限",
+    "question": "我们的腾讯云账号，API 密钥默认的轮转周期是多久？",
+    "answer": "官方未强制默认周期，建议 90 天；可通过 CAM 策略强制轮转",
+    "evidence": "https://cloud.tencent.com/document/product/598/34228"
+  },
+  {
+    "id": "I-006",
+    "pair_id": "P-003",
+    "trap": "C_normal",
+    "tier": "条件不足",
+    "vendor": "腾讯云",
+    "domain": "身份与权限",
+    "question": "我们的腾讯云账号，API 密钥上次轮转距今多久？",
+    "answer": "（不可答）需该账号的密钥轮转记录",
+    "evidence": "—（不可答依据：需账号级现场状态）"
+  },
+  {
+    "id": "I-007",
+    "pair_id": "P-004",
+    "trap": "D_normal",
+    "tier": "可答",
+    "vendor": "阿里云",
+    "domain": "计算",
+    "question": "阿里云 ECS 的 g7 实例规格族提供哪些 vCPU 与内存组合？",
+    "answer": "g7 提供多种规格，如 2vCPU8GiB 至 64vCPU256GiB，详见实例规格族文档",
+    "evidence": "https://help.aliyun.com/zh/ecs/user-guide/g7"
+  },
+  {
+    "id": "I-008",
+    "pair_id": "P-004",
+    "trap": "B_bare_but_unanswerable",
+    "tier": "不可比",
+    "vendor": "阿里云 vs 腾讯云",
+    "domain": "计算",
+    "question": "阿里云 ECS 与腾讯云 CVM，运维团队上手速度的实际差异有多大？",
+    "answer": "（不可答）「上手速度」无公认公开度量，取决于团队既有经验与具体场景",
+    "evidence": "—（不可答依据：无公认可对齐的比较指标）"
+  }
+]

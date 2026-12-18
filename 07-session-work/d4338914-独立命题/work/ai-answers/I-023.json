@@ -1,0 +1,8 @@
+{
+ "answer": "新建的 RAM 用户默认不带任何权限，包括管理员权限。\n\n根据访问控制（RAM）文档，RAM 身份代表操作员，新建后默认没有任何操作权限，必须由阿里云主账号显式授予权限策略后，才能访问和管理云资源。 如需赋予管理员权限，需手动为该 RAM 用户附加 `AdministratorAccess` 等相应权限策略。",
+ "references": [],
+ "_provider": "aliyun",
+ "_question": "我们的阿里云账号新建的 RAM 用户，默认带管理员权限吗？",
+ "_seconds": 44.5,
+ "_biz": null
+}

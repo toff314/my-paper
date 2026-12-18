@@ -1,0 +1,595 @@
+{
+  "query": "distillation evidence verification claim student teacher",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4387225640",
+      "title": "Unsupervised Pretraining for Fact Verification by Language Model Distillation",
+      "authors": [
+        "Adrián Bazaga",
+        "Píetro Lió",
+        "Gos Micklem"
+      ],
+      "abstract": "Fact verification aims to verify a claim using evidence from a trustworthy knowledge base. To address this challenge, algorithms must produce features for every claim that are both semantically meaningful, and compact enough to find a semantic alignment with the source information. In contrast to previous work, which tackled the alignment problem by learning over annotated corpora of claims and their corresponding labels, we propose SFAVEL (Self-supervised Fact Verification via Language Model Distillation), a novel unsupervised pretraining framework that leverages pre-trained language models to distil self-supervised features into high-quality claim-fact alignments without the need for annotations. This is enabled by a novel contrastive loss function that encourages features to attain high-quality claim and evidence alignments whilst preserving the semantic relationships across the corpora. Notably, we present results that achieve a new state-of-the-art on FB15k-237 (+5.3% Hits@1) and FEVER (+8% accuracy) with linear evaluation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2309.16540",
+      "pdfUrl": "https://arxiv.org/pdf/2309.16540",
+      "citations": 0,
+      "score": 0.2905,
+      "titleHits": [
+        "distillation",
+        "verification"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212128292",
+      "title": "The Transfer Boundary: An Assurance-Case Pattern for Bounding Claims in Knowledge Distillation",
+      "authors": [
+        "Rogério Figurelli"
+      ],
+      "abstract": "Knowledge distillation is commonly described as a process in which a large teacher model transfers knowledge to a smaller student. The phrase is useful, but it can conceal an interpretive leap. Distillation evaluations measure heterogeneous relations: task performance, predictive agreement, probability distributions, intermediate representations, invariances, counterfactual mechanisms, out-of-distribution behavior, or formally bounded output discrepancies. These relations need not move together, and evidence for one does not automatically establish another. This paper proposes the Transfer Boundary as a domain-specific assurance-case pattern for bounding statements about what a student inherited from a teacher. The proposal is intentionally not a new theory of evidence, model equivalence, or knowledge distillation. It adapts mature ideas from structured assurance cases, claims–arguments–evidence reasoning, conformance, and equivalence verification to a narrower semantic problem: how should heterogeneous teacher–student measurements be converted into claims of transfer without exceeding the property, equivalence relation, scope, assumptions, and counterevidence actually tested? We formalize a Transfer Evidence Assertion and a Transfer Claim as typed objects, define a partial ordering of claim strength, distinguish local correspondence from cross-property promotion, and introduce a fail-closed Transfer Boundary Pattern that yields PERMITTED, RESTRICTED, UNSUPPORTED, CONTRADICTED, or UNRESOLVED interpretations. Three worked cases show why high output fidelity can coexist with weak evidence for mechanism preservation, why representation similarity does not by itself establish global capability continuity, and why formal ε-equivalence remains a property-scoped result rather than a certificate of undifferentiated knowledge transfer. The primary null hypothesis is that ordinary assurance-case methods can be applied directly with no material benefit from a specialized pattern. We therefore specify a comparative validation protocol measuring unsupported-claim detection, scope reconstruction, inter-rater agreement, reproducibility, and analysis cost. The contribution is a falsifiable engineering and scientific-communication artifact: a way to make the semantic distance between measurement and transfer claim explicit, not a license to infer hidden identity from visible similarity.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-09-10",
+      "url": "https://doi.org/10.5281/zenodo.22688870",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.2185,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203700215",
+      "title": "BIT-AGMC-001 - AI-Generated Model Commons: Model Lineage, Distillation, Proprietary Adaptation, Derived Discovery and Bounded Claim Charter (F0-F6 Closure Package, R1)",
+      "authors": [
+        "Quang Trịnh Bùi"
+      ],
+      "abstract": "BIT-AGMC-001 is a pre-canonical charter and verification archive for describing AI model derivation and model-assisted claims without collapsing lineage, permission, contribution, discovery, verification, invention, priority, ownership or adjudication into a single label. The deposit contains seven read-only, separately versioned stages (F0-F6): constitutional scope and typed lineage; teacher-student capability lineage and typed distillation events; action-specific permission-basis separation; proprietary adaptation and trade-secret-preserving evidence; recursive descendant graphs, multi-teacher and merge relations, scoped contribution materiality and anti-origin-laundering; separation of AI-generated candidates, discovery, verification, reproducibility, invention-candidate and priority evidence; and independent audit, contest, successor correction, withdrawal and bounded non-coercive remedy. Core separations include: No Direct Teacher Access != No Teacher Lineage; Private Adaptation != Independent Origin; Generated != Verified != Admissible != Invented != Legally Owned; Audit != Adjudication; Correction != Erasure; and Closure != Truth Settled. Status: R1 - PRECANONICAL_CLOSED_WITH_SCOPE. F0-F6 close the author's present independent charter-building cycle. AuthorityEmitted=0. F7 public-registry infrastructure is FUTURE_HOLD / NOT BUILT. This archive does not adjudicate real disputes, determine legal ownership, certify model lineage, or attribute misconduct to any person or organization. Future researchers and institutions may extend the field through separately versioned successor work without rewriting the archived F0-F6 lineage.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-18",
+      "url": "https://doi.org/10.5281/zenodo.22003408",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1577,
+      "titleHits": [
+        "distillation",
+        "claim"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162107115",
+      "title": "Toward Understanding Adversarial Distillation: Why Robust Teachers Fail",
+      "authors": [
+        "Hongsin Lee",
+        "Hye Won Chung"
+      ],
+      "abstract": "Adversarial Distillation aims to enhance student robustness by guiding the student with a robust teacher's soft labels within the min-max adversarial training framework, yet its success is notoriously inconsistent: a more robust teacher often fails to improve, or even harms, the student's robust generalization. In this paper, we identify a key mechanism of this teacher dependency: the misalignment between the teacher's supervisory confidence and the student's representational limitations on a consistent subset of training data -- the Robustly Unlearnable Set. We present a theoretical framework analyzing the feature learning dynamics of a two-layer neural network, demonstrating that this mismatch creates a dichotomy in distillation outcomes. We prove that when a teacher provides confident supervision on unlearnable samples, it compels the student to memorize spurious noise patterns that eventually overpower the learned robust signal, thereby driving robust overfitting. Conversely, a teacher that exhibits high uncertainty on these samples effectively suppresses noise memorization, allowing the student to rely solely on the learnable signal for robust generalization. We empirically validate our theory across both synthetic simulations and real-image classification datasets, confirming that robust overfitting is driven by the teacher's interaction with unlearnable samples. Finally, we demonstrate that a teacher's predictive entropy on unlearnable samples serves as a strong indicator of student robustness, validating our theoretical framework and offering a principled guideline for robust teacher selection.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-21",
+      "url": "https://doi.org/10.48550/arxiv.2605.21999",
+      "pdfUrl": "https://arxiv.org/pdf/2605.21999",
+      "citations": 0,
+      "score": 0.1136,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221150716",
+      "title": "Distillation for Incrimination and Distillation for Capabilities",
+      "authors": [
+        "Sebastian Prasanna",
+        "Jacqueline Tay",
+        "Alek Westover"
+      ],
+      "abstract": "Powerful misaligned AI models might recognize alignment evaluations and strategically behave well on them, rendering direct audits uninformative. However, distilling such a model into a weaker benign student places the teacher in a Distillation Double Bind: if misalignment transfers, the student may conceal it less effectively, revealing evidence about the teacher; if it does not, the student may learn useful capabilities while remaining benign. We introduce two distinct distillation approaches, one targeting each outcome. Distillation for Incrimination (DFI) aims to transfer misalignment but not the ability to conceal it. Distilling AuditBench's secret-keeping models into their underlying instruction-tuned model produces students that are significantly more likely than their teachers to admit their hidden behavior when asked, suggesting that knowledge of the behavior transferred more readily than the propensity to conceal it. Confession gains largely disappear when the student does not share the teacher's pretrained base, so DFI should target the teacher's own pre-RL checkpoint, which is weaker than the teacher but shares its base model. Distillation for Capabilities (DFC) aims to transfer capabilities but not misalignment. Among several techniques we evaluate, two are effective: inoculation prompting and training for more epochs on fewer unique examples. Both preserve the capability gains of standard distillation while substantially reducing the subliminal transfer of an animal preference, our proxy for misalignment. Together, these findings demonstrate two ways distillation can be used for AI safety: incriminating misaligned models, and extracting their capabilities without their misalignment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-07",
+      "url": "https://doi.org/10.48550/arxiv.2610.11012",
+      "pdfUrl": "https://arxiv.org/pdf/2610.11012",
+      "citations": 0,
+      "score": 0.1123,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386556105",
+      "title": "Knowledge Distillation Layer that Lets the Student Decide",
+      "authors": [
+        "Ada Gorgun",
+        "Yeti Z. Gürbüz",
+        "A. Aydın Alatan"
+      ],
+      "abstract": "Typical technique in knowledge distillation (KD) is regularizing the learning of a limited capacity model (student) by pushing its responses to match a powerful model's (teacher). Albeit useful especially in the penultimate layer and beyond, its action on student's feature transform is rather implicit, limiting its practice in the intermediate layers. To explicitly embed the teacher's knowledge in feature transform, we propose a learnable KD layer for the student which improves KD with two distinct abilities: i) learning how to leverage the teacher's knowledge, enabling to discard nuisance information, and ii) feeding forward the transferred knowledge deeper. Thus, the student enjoys the teacher's knowledge during the inference besides training. Formally, we repurpose 1x1-BN-ReLU-1x1 convolution block to assign a semantic vector to each local region according to the template (supervised by the teacher) that the corresponding region of the student matches. To facilitate template learning in the intermediate layers, we propose a novel form of supervision based on the teacher's decisions. Through rigorous experimentation, we demonstrate the effectiveness of our approach on 3 popular classification benchmarks. Code is available at: https://github.com/adagorgun/letKD-framework",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-09-06",
+      "url": "https://doi.org/10.48550/arxiv.2309.02843",
+      "pdfUrl": "https://arxiv.org/pdf/2309.02843",
+      "citations": 0,
+      "score": 0.1093,
+      "titleHits": [
+        "distillation",
+        "student"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223059966",
+      "title": "Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation",
+      "authors": [
+        "Jike Zhong",
+        "Ming Li",
+        "Yuxiang Lai",
+        "Xi Xiao",
+        "Sheng Zhang",
+        "Ritwick Chaudhry",
+        "Tianle Chen",
+        "Jingyu Xie",
+        "Zheda Mai",
+        "Shao-Yuan Lo",
+        "Konstantinos Psounis",
+        "Yuanyuan Lei"
+      ],
+      "abstract": "On-policy distillation (OPD) trains agents on their own trajectories using supervision from a stronger teacher. We uncover a counterintuitive phenomenon in multi-turn agentic tasks: a smaller, initially weaker student can substantially outperform its teacher during training, only to regress as distillation continues. We term this phenomenon distillation overshoot. Through decision- and task-level analyses, we trace overshoot to two competing effects of OPD: repairing weak student decisions and eroding successful student choices that the teacher disfavors. Early in training, repair outpaces erosion, allowing the student to combine the teacher's corrections with its own strengths and surpass the teacher. As training continues, erosion overtakes repair, causing these gains to vanish. Motivated by this finding, we propose Success-Preserving On-Policy Distillation (SPOD), which selectively masks conflicting teacher supervision on successful student choices and introduces a soft probability floor to counteract their erosion, while retaining teacher guidance elsewhere. SPOD requires only binary episode success and model probabilities already available during OPD. Across two model families and three agentic benchmarks, SPOD consistently outperforms ordinary OPD and evaluated variants, improving final success by up to 15.2 percentage points and surpassing the teacher by up to 20.0 points. Moreover, SPOD's final checkpoints outperform even ordinary OPD's best intermediate checkpoints in all six settings, demonstrating that beyond-teacher gains can be not only preserved but further extended. Code: https://github.com/Jike338/SPOD",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-18",
+      "url": "https://doi.org/10.48550/arxiv.2610.25034",
+      "pdfUrl": "https://arxiv.org/pdf/2610.25034",
+      "citations": 0,
+      "score": 0.1069,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214788515",
+      "title": "Teacher-Student Gaps Are Not Enough: Outcome-Guided On-Policy Distillation for Multi-Turn Autonomous Agents",
+      "authors": [
+        "Tong Zhang",
+        "Zhou Liu",
+        "Yihao Liu",
+        "Jiahua Bao",
+        "Xuchen Li",
+        "Honglin Lin",
+        "Tao Cheng",
+        "Zhihan Yu",
+        "Kai Tang",
+        "Xiaoxi Jiang",
+        "Guanjun Jiang"
+      ],
+      "abstract": "On-policy distillation (OPD) trains a student on its own trajectories with dense teacher supervision. Recent work on OPD for multi-turn autonomous agents often treats large teacher-student token-level distributional gaps as promising intervention points, linking larger gaps to a greater need for correction. Yet, our empirical analysis reveals a supervision-benefit mismatch: large gaps can be benign, while small gaps can be outcome-critical. Teacher-student gaps capture differences at the current turn, whereas the benefit of teacher guidance depends on how the current student interacts with the environment afterward. The student may still succeed despite choosing an action that differs from the teacher's, while a teacher-preferred action may lead to a state from which the student cannot complete the task. Local gaps alone are therefore not enough to determine whether teacher guidance benefits the current student. Effective supervision should instead emphasize guidance that the current student can translate into better final task outcomes. Accordingly, we propose Outcome-Guided On-Policy Distillation (OG-OPD), which applies trajectory-relative weighting to teacher supervision and calibrates these weights using final task outcomes from paired student continuations. This calibration selectively strengthens supervision on the student's original trajectories at turns where teacher guidance benefits the current student. Across ALFWorld, ScienceWorld, and WebShop, OG-OPD consistently outperforms baselines under diverse settings. It improves task success rates by 3.6-17.7 percentage points over vanilla OPD and by up to 7.0 percentage points over the strongest baseline.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2609.35319",
+      "pdfUrl": "https://arxiv.org/pdf/2609.35319",
+      "citations": 0,
+      "score": 0.0916,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390305965",
+      "title": "Less or More From Teacher: Exploiting Trilateral Geometry For Knowledge Distillation",
+      "authors": [
+        "Chengming Hu",
+        "Haolun Wu",
+        "Xuan Li",
+        "Chen Ma",
+        "Xi Chen",
+        "Yan Jun",
+        "Boyu Wang",
+        "Xue Liu"
+      ],
+      "abstract": "Knowledge distillation aims to train a compact student network using soft supervision from a larger teacher network and hard supervision from ground truths. However, determining an optimal knowledge fusion ratio that balances these supervisory signals remains challenging. Prior methods generally resort to a constant or heuristic-based fusion ratio, which often falls short of a proper balance. In this study, we introduce a novel adaptive method for learning a sample-wise knowledge fusion ratio, exploiting both the correctness of teacher and student, as well as how well the student mimics the teacher on each sample. Our method naturally leads to the intra-sample trilateral geometric relations among the student prediction ($S$), teacher prediction ($T$), and ground truth ($G$). To counterbalance the impact of outliers, we further extend to the inter-sample relations, incorporating the teacher's global average prediction $\\bar{T}$ for samples within the same class. A simple neural network then learns the implicit mapping from the intra- and inter-sample relations to an adaptive, sample-wise knowledge fusion ratio in a bilevel-optimization manner. Our approach provides a simple, practical, and adaptable solution for knowledge distillation that can be employed across various architectures and model sizes. Extensive experiments demonstrate consistent improvements over other loss re-weighting methods on image classification, attack detection, and click-through rate prediction.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-12-22",
+      "url": "https://doi.org/10.48550/arxiv.2312.15112",
+      "pdfUrl": "https://arxiv.org/pdf/2312.15112",
+      "citations": 2,
+      "score": 0.0866,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2981819252",
+      "title": "Knowledge Distillation via Route Constrained Optimization",
+      "authors": [
+        "Jin Jie Xiao",
+        "Baoyun Peng",
+        "Yichao Wu",
+        "Yu Liu",
+        "Jiaheng Liu",
+        "Ding Liang",
+        "Junjie Yan",
+        "Xiaolin Hu"
+      ],
+      "abstract": "Distillation-based learning boosts the performance of the miniaturized neural network based on the hypothesis that the representation of a teacher model can be used as structured and relatively weak supervision, and thus would be easily learned by a miniaturized model. However, we find that the representation of a converged heavy model is still a strong constraint for training a small student model, which leads to a higher lower bound of congruence loss. In this work, we consider the knowledge distillation from the perspective of curriculum learning by teacher's routing. Instead of supervising the student model with a converged teacher model, we supervised it with some anchor points selected from the route in parameter space that the teacher model passed by, as we called route constrained optimization (RCO). We experimentally demonstrate this simple operation greatly reduces the lower bound of congruence loss for knowledge distillation, hint and mimicking learning. On close-set classification tasks like CIFAR and ImageNet, RCO improves knowledge distillation by 2.14% and 1.5% respectively. For the sake of evaluating the generalization, we also test RCO on the open-set face recognition task MegaFace. RCO achieves 84.3% accuracy on one-to-million task with only 0.8 M parameters, which push the SOTA by a large margin.",
+      "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "publishedAt": "2019-10-01",
+      "url": "https://doi.org/10.1109/iccv.2019.00143",
+      "pdfUrl": "",
+      "citations": 194,
+      "score": 0.0704,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133232845",
+      "title": "On student-teacher deviations in distillation: does it pay to disobey?",
+      "authors": [
+        "Vaishnavh Nagarajan",
+        "Aditya Krishna Menon",
+        "Srinadh Bhojanapalli",
+        "Hossein Mobahi",
+        "Sanjiv Kumar"
+      ],
+      "abstract": "Knowledge distillation (KD) has been widely used to improve the test accuracy of a \"student\" network, by training it to mimic the soft probabilities of a trained \"teacher\" network. Yet, it has been shown in recent work that, despite being trained to fit the teacher's probabilities, the student may not only significantly deviate from the teacher probabilities, but may also outdo than the teacher in performance. Our work aims to reconcile this seemingly paradoxical observation. Specifically, we characterize the precise nature of the student-teacher deviations, and argue how they can co-occur with better generalization. First, through experiments on image and language data, we identify that these probability deviations correspond to the student systematically exaggerating the confidence levels of the teacher. Next, we theoretically and empirically establish another form of exaggeration in some simple settings: KD exaggerates the implicit bias of gradient descent in converging faster along the top eigendirections of the data. Finally, we tie these two observations together: we demonstrate that the exaggerated bias of KD can simultaneously result in both (a) the exaggeration of confidence and (b) the improved generalization of the student, thus offering a resolution to the apparent paradox. Our analysis brings existing theory and practice closer by considering the role of gradient descent in KD and by demonstrating the exaggerated bias effect in both theoretical and empirical settings.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.52202/075280-0261",
+      "pdfUrl": "",
+      "citations": 9,
+      "score": 0.0702,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161046900",
+      "title": "Adaptive Teacher Exposure for Self-Distillation in LLM Reasoning",
+      "authors": [
+        "Zihao Han",
+        "Tiangang Zhang",
+        "Huaibin Wang",
+        "Yilun Sun"
+      ],
+      "abstract": "On-policy self-distillation has become a strong recipe for LLM reasoning, where a privileged teacher supervises the student's own rollouts while conditioning on the reference solution. A design choice shared by nearly all such methods, however, has gone unquestioned: the teacher always sees the full reference reasoning. We argue that this default itself is part of the problem and identify a teacher-side exposure mismatch: when the teacher conditions on reasoning far beyond the student's current competence, the resulting token targets become too strong to absorb. A controlled fixed-exposure sweep makes this concrete on two fronts: 1) full exposure is not reliably the best choice, and 2) student-teacher mismatch grows monotonically as the teacher sees more privileged reasoning. This motivates treating teacher exposure not as a fixed hyperparameter but as a learnable training-time control variable. We therefore propose Adaptive Teacher Exposure for Self-Distillation (ATESD). ATESD models the reveal ratio with a lightweight Beta-policy controller conditioned on compact training-state statistics, and uses one sampled exposure for a short hold window of student updates. To make this exposure controller learnable, we optimize it with a discounted learning-progress reward that scores each held decision by its effect on the student's future improvement rather than its immediate loss change, addressing the delayed credit assignment induced by on-policy distillation. Experiments on AIME 24, AIME 25, and HMMT 25 across Qwen3-{1.7B, 4B, 8B} show that ATESD consistently outperforms competitive self-distillation and RL baselines, improving over OPSD by +0.95, +2.05, and +2.33 Average@12 points respectively, and establishing adaptive teacher exposure as an effective new axis for reasoning self-distillation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-12",
+      "url": "https://doi.org/10.48550/arxiv.2605.11458",
+      "pdfUrl": "https://arxiv.org/pdf/2605.11458",
+      "citations": 0,
+      "score": 0.0699,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222940051",
+      "title": "Beyond the Answer: Student-Conditioned Trace Construction for Reasoning Distillation",
+      "authors": [
+        "Shaoang Li",
+        "Yanhang Shi",
+        "Yufei Li",
+        "Mingfu Liang",
+        "Frank Shyu",
+        "Sandeep Pandey",
+        "Luke Simon",
+        "Xi Liu",
+        "Jian Li"
+      ],
+      "abstract": "A reasoning trace can accompany a correct answer without providing effective supervision for a particular student. We study how to construct traces that improve learning beyond answer-only supervision by considering both their intermediate content and their accessibility to the target learner. We introduce ReDiST, a student-conditioned trace-construction and distillation framework for evidence-rich reasoning. Starting from the student's own attempts, ReDiST revises answer-correct drafts against the supplied evidence and repairs unsuccessful drafts with additional guidance from the verified answer. A frozen student-matched reader screens and ranks original and edited candidates using answer recovery and verified-answer probability, given the question, evidence, and candidate trace. We distill the selected targets while balancing trace and final-answer supervision with an auxiliary answer loss. Construction and selection occur offline, and inference uses only the distilled student. Experiments on question-answering benchmarks show that ReDiST can improve both source-task and cross-benchmark performance over answer-only, original-trace, and the evaluated trace-selection and rewriting baselines. Across supervision recipes, performance rankings can differ between source and transfer benchmarks, highlighting the importance of evaluating trace teaching utility across distributions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-16",
+      "url": "https://doi.org/10.48550/arxiv.2610.23831",
+      "pdfUrl": "https://arxiv.org/pdf/2610.23831",
+      "citations": 0,
+      "score": 0.0654,
+      "titleHits": [
+        "distillation",
+        "student"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220388840",
+      "title": "Spend Teacher Tokens Where They Matter: Success-Referenced On-Policy Distillation",
+      "authors": [
+        "Xiang Chen",
+        "苏伏涛",
+        "Kong Wang",
+        "Jiayi Chen",
+        "TanLin Li"
+      ],
+      "abstract": "On-policy distillation (OPD) combines student-generated rollouts with dense token-level supervision from a teacher, but providing such supervision for every rollout requires substantial teacher computation. We introduce Success-Referenced On-Policy Distillation (SR-OPD), which reduces this cost by selecting which prompts and rollouts receive teacher supervision. When the student produces both successful and failed rollouts for the same prompt, a successful rollout can serve as a natural reference for selecting failed rollouts. SR-OPD therefore focuses on such prompts and prioritizes failed rollouts whose hidden-state trajectories show sustained divergence from a successful reference, while accounting for estimated teacher-input cost. Across three teacher-student pairs and six mathematical reasoning benchmarks, SR-OPD uses only 3.46-5.02% of the teacher-input tokens required by Vanilla OPD in the one-pass setting while maintaining comparable reasoning performance. Under a controlled setting matched to 5% of Vanilla OPD's teacher-input budget, further experiments support both key design choices: focusing supervision on prompts with both successful and failed rollouts, and using successful rollouts to guide failure selection. These results indicate that a student's own successful behavior can serve as a useful reference for allocating teacher supervision under a fixed teacher-input budget.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.48550/arxiv.2610.02678",
+      "pdfUrl": "https://arxiv.org/pdf/2610.02678",
+      "citations": 0,
+      "score": 0.059,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160893647",
+      "title": "ErrOPD: When Does On-Policy Distillation Transfer Teacher Errors?",
+      "authors": [
+        "Xin Li",
+        "Hao Jiang",
+        "Annan Wang",
+        "Yichi Zhang",
+        "Chau Yuen"
+      ],
+      "abstract": "A distilled student can copy its teacher's mistakes along with its skills. On-policy distillation (OPD), used in recent post-training recipes, has the teacher grade every token of the student's own outputs. Which teacher errors does it pass on? We build ErrOPD, a testbed whose teachers are fine-tuned to close a JSON list one item early, an error their students almost never make. The answer depends on the KL direction: across four model families, forward-KL OPD transmits the error within the training budget (+13-23 points), while reverse-KL OPD at our reference learning rate adds under 0.05 points. A duplicated ID and, where the decision arises, two SQL errors show the same split. The reverse-KL update scales with the student's own probability of a token, and an intervention tests this: giving reverse KL forward KL's gradient magnitude at the error decision alone makes it transmit on two model pairs. Reverse-KL OPD can delay such errors rather than block them: some runs adopt the error with longer training, and Qwen3 students that already make it, even rarely, adopt it within the budget. Because greedy evaluation on Qwen3 misses the inherited error, distilled students should also be audited on sampled outputs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.48550/arxiv.2605.08737",
+      "pdfUrl": "https://arxiv.org/pdf/2605.08737",
+      "citations": 0,
+      "score": 0.0573,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4376653518",
+      "title": "Improving Defensive Distillation using Teacher Assistant",
+      "authors": [
+        "Maniratnam Mandal",
+        "Suna Gao"
+      ],
+      "abstract": "Adversarial attacks pose a significant threat to the security and safety of deep neural networks being applied to modern applications. More specifically, in computer vision-based tasks, experts can use the knowledge of model architecture to create adversarial samples imperceptible to the human eye. These attacks can lead to security problems in popular applications such as self-driving cars, face recognition, etc. Hence, building networks which are robust to such attacks is highly desirable and essential. Among the various methods present in literature, defensive distillation has shown promise in recent years. Using knowledge distillation, researchers have been able to create models robust against some of those attacks. However, more attacks have been developed exposing weakness in defensive distillation. In this project, we derive inspiration from teacher assistant knowledge distillation and propose that introducing an assistant network can improve the robustness of the distilled model. Through a series of experiments, we evaluate the distilled models for different distillation temperatures in terms of accuracy, sensitivity, and robustness. Our experiments demonstrate that the proposed hypothesis can improve robustness in most cases. Additionally, we show that multi-step distillation can further improve robustness with very little impact on model accuracy.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-05-14",
+      "url": "https://doi.org/10.48550/arxiv.2305.08076",
+      "pdfUrl": "https://arxiv.org/pdf/2305.08076",
+      "citations": 0,
+      "score": 0.0469,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214095543",
+      "title": "Teaching a Moving Student: Rethinking the Curriculum of On-Policy Distillation",
+      "authors": [
+        "Lingxiang Hu",
+        "Tianle Xia",
+        "Yiding Sun",
+        "Ming Xu",
+        "Linfang Shang",
+        "Xu Lan",
+        "Ning Zheng",
+        "Wei Xu",
+        "Jie Jiang"
+      ],
+      "abstract": "In on-policy distillation (OPD), the student determines which states receive teacher supervision. As its policy evolves, earlier response prefixes become less likely even though teacher-student disagreement on them persists. Under matched trajectory and optimization budgets, neither more queries nor more frequent rollout resampling is uniformly beneficial. Current-policy rollouts outperform initial-policy rollouts at shorter response budgets, but this ranking reverses at longer budgets. Replaying initial-policy rollouts after current-policy training improves accuracy, whereas replaying fixed recent rollouts does not reproduce the gain. We propose R-OPD, a gradient-triggered curriculum that adaptively selects when to revisit initial-student trajectories. When changes in mean gradients fall within minibatch-level variation for two consecutive comparisons, training switches from the next iteration onward to initial-policy replay. Across eight mathematics benchmarks and three training-data orders, R-OPD improves average accuracy over continued current-policy sampling by 2.25/4.44 percentage points at 16K/32K for a 0.6B student and 2.81/6.15 points for a 1.7B student. With a 30B-A3B teacher, it improves 8B accuracy by 4.05 points at 32K. At 32K, R-OPD exceeds a fixed schedule of 40 current-policy updates followed by 20 replay updates by 1.39/1.66/1.85 points for 0.6B/1.7B/8B. At the same generation cap, R-OPD also produces longer responses, suggesting that well-timed revisits help students use more of their reasoning capacity.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-06",
+      "url": "https://doi.org/10.48550/arxiv.2609.25048",
+      "pdfUrl": "https://arxiv.org/pdf/2609.25048",
+      "citations": 0,
+      "score": 0.0414,
+      "titleHits": [
+        "distillation",
+        "student"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216025290",
+      "title": "LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation",
+      "authors": [
+        "Jaeyun Shin",
+        "Hangeol Chang",
+        "Jong Chul Ye"
+      ],
+      "abstract": "Multimodal on-policy distillation (OPD) aims to improve visual grounding while preserving the strong reasoning capabilities of language models. Recent multi-teacher approaches combine LLM and VLM teachers to provide complementary supervision. However, directly using a VLM's full predictive distribution entangles its visual grounding signal with its own language prior, preventing the grounding information from being transferred independently. Conversely, increasing the strength of visual supervision can improve perception but may overemphasize visual evidence and degrade language reasoning. To address this trade-off, we introduce LEGO-OPD, which selectively composes factors from a Language Expert and a Grounding expert into One teacher distribution for multimodal OPD. Under a generalized Bayesian formulation, the language expert provides a prior over candidate tokens, while the grounding expert contributes a visual likelihood that updates this prior, rather than transferring its complete predictive distribution. This factorized composition allows language reasoning and visual grounding to be controlled independently. We further introduce adaptive calibration to determine how strongly the visual likelihood should update the language prior at each decoding prefix. Specifically, LEGO-OPD uses the grounding expert's image-induced prediction shift as a prefix-dependent reference, preventing both insufficient and excessive visual supervision. Experiments with Qwen3 models show that LEGO-OPD consistently outperforms the evaluated single- and multi-teacher OPD baselines on both multimodal and text-only reasoning tasks. Moreover, it improves the initial student's visual perception while preserving text-only reasoning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-29",
+      "url": "https://doi.org/10.48550/arxiv.2610.00333",
+      "pdfUrl": "https://arxiv.org/pdf/2610.00333",
+      "citations": 0,
+      "score": 0.0368,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169759356",
+      "title": "A Lightweight Student Network with Dynamic Multi-Teacher Distillation for Optical Remote Sensing Object Detection",
+      "authors": [
+        "Jiarui Cai",
+        "Xudong Su",
+        "Hu Deng",
+        "Jun Deng"
+      ],
+      "abstract": "Optical remote sensing object detection faces challenges such as large variations in scale, slender and direction-sensitive targets, complex backgrounds, and limited deployment resources. This paper proposes a lightweight geometrically decoupled student network with a dynamic multi-teacher distillation framework. Based on YOLO11n, the student detector keeps the original classification branch while redesigning the regression branches at different scales. Lightweight regression towers are used for the shallow and deep branches, whereas a geometrically decoupled regression tower is introduced only at the intermediate branch to enhance localization for slender and orientation-sensitive objects with limited extra cost. A geometry-adaptive box loss is further employed to stabilize localization training. For knowledge transfer, three specialized teachers are constructed for semantic classification, geometric regression, and structural topology supervision. A branch-decoupled adaptive weighting strategy dynamically integrates their complementary knowledge for classification and regression distillation. Experiments on DIOR show that the proposed model reduces parameters by 6.8% and GFLOPs by 13.9%, while improving mAP50 by 0.23 percentage points over YOLO11n. Validation on NWPU VHR-10 and deployment tests using PT, ONNX, and TensorRT further demonstrate improved accuracy-efficiency trade-offs and practical inference acceleration.",
+      "venue": "Sensors",
+      "publishedAt": "2026-07-20",
+      "url": "https://doi.org/10.3390/s26144599",
+      "pdfUrl": "https://www.mdpi.com/1424-8220/26/14/4599/pdf?version=1784554103",
+      "citations": 0,
+      "score": 0.031,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164539611",
+      "title": "Rubric-Guided Self-Distillation: Post-Training Without Rubric Verifiers",
+      "authors": [
+        "MohammadHossein Rezaei",
+        "Anas Mahmoud",
+        "Zihao Wang",
+        "Utkarsh Tyagi",
+        "Advait Gosai",
+        "Razvan-Gabriel Dumitru",
+        "Aakash Sabharwal",
+        "Liu, Bing, 1975-",
+        "Y He"
+      ],
+      "abstract": "Rubrics have emerged as an alternative to RLVR in open-ended domains where a single ground-truth final answer is not available. Existing rubric-based training methods rely on an LLM verifier that scores each rollout against rubrics. This introduces substantial training-time overhead, exposes optimization to verifier-specific biases, and reduces rubric feedback to a sparse end-of-trajectory signal. We propose Rubric-Guided Self-Distillation (RGSD), a verifier-free training method in which the base policy, conditioned on the rubric, serves as the teacher for the unconditioned student. RGSD distills the rubric-conditioned teacher distribution into the student token-by-token, replacing sparse trajectory-level rewards with dense per-token learning signals and removing the LLM judge from the training loop entirely. Across Qwen-2.5 (3B, 7B) and Qwen3-Thinking (4B, 8B) models on medical and science domains, RGSD achieves rubric satisfaction comparable to judge-based GRPO while using one on-policy rollout per prompt and no training-time verifier calls. Ablations show that raw rubrics provide a stronger teacher enrichment signal than self-generated reference responses, while a stronger GRPO judge can outperform RGSD in some settings, positioning RGSD as a complementary verifier-free alternative when verifier cost or reliability is the bottleneck.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-10",
+      "url": "https://doi.org/10.48550/arxiv.2606.12507",
+      "pdfUrl": "https://arxiv.org/pdf/2606.12507",
+      "citations": 0,
+      "score": 0.0286,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223287247",
+      "title": "A compact teacher-student knowledge-distillation framework for lumbar MRI segmentation",
+      "authors": [
+        "Yasemin Sarı"
+      ],
+      "abstract": "Accurate segmentation of lumbar magnetic resonance imaging (MRI) is important for quantitative assessment of degenerative spine disease, but it remains challenging because spinal structures show low contrast, variable morphology, and severe pixel-class imbalance. This study evaluates a compact teacher-student knowledge-distillation framework for multi-class lumbar MRI segmentation. The student network integrates a Res2Net encoder-decoder, a lightweight transformer bottleneck, and deep supervision; a manifold-constrained hyper-skip (MHC) module is evaluated as an optional constrained skip-fusion variant rather than assumed to be the sole source of improvement. A UNet++ teacher transfers soft probability, class-focused, and boundary-weighted information to guide boundary-sensitive anatomical regions. Under five-fold case-level GroupKFold validation on the primary public axial lumbar MRI dataset, the MHC full-KD variant achieved Dice 0.9141 ± 0.0021, foreground Dice 0.8934 ± 0.0026, IoU 0.8519 ± 0.0033, and HD95 3.1451 ± 0.2101. A no-MHC student trained with the same full distillation objective achieved essentially the same Dice (0.9141 ± 0.0021) with lower HD95 and lower measured latency, indicating that the full distillation objective, rather than the MHC block alone, explained most of the performance recovery toward the teacher. Replication on the 2026 Medical Lumbar Spine 3D Axial MRI Dataset achieved Dice 0.8960 ± 0.0032 and IoU 0.8224 ± 0.0047. A fixed label-harmonized train-on-primary/test-on-2026 transfer stress test achieved macro Dice 0.7002 ± 0.0181 and foreground Dice 0.6280 ± 0.0225. The results suggest that compact class-aware distillation can support reproducible lumbar MRI segmentation for future computer-aided measurement pipelines, while prospective and strict cross-institutional validation remain necessary.",
+      "venue": "Medical Engineering & Physics",
+      "publishedAt": "2026-10-23",
+      "url": "https://doi.org/10.1088/1873-4030/aeb892",
+      "pdfUrl": "https://iopscience.iop.org/article/10.1088/1873-4030/aeb892/pdf",
+      "citations": 0,
+      "score": 0.0268,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221025203",
+      "title": "UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Taojie Zhu",
+        "Jing Jin",
+        "Yuan Xia",
+        "Chenyang Ding",
+        "Qunshan He",
+        "Wanke Xia",
+        "Tao Sun",
+        "Yan Chen",
+        "Jian Wang",
+        "Jinjie Gu",
+        "Tao Feng"
+      ],
+      "abstract": "On-policy distillation from multiple teachers combines expertise from different domains in a single student, but conflicting gradients can hinder this integration. Gradient corrections directly constrain parameter updates under plain SGD. With optimizers such as AdamW, however, momentum, adaptive scaling, and weight decay can turn a corrected gradient into an update that increases a domain loss to first order. To address this gap, we propose Update Projection for Multi-Teacher On-Policy Distillation (UP-MOPD). UP-MOPD lets the original mixed gradient update the optimizer state and generate a candidate displacement, then projects only violating candidates before they are committed to the parameters. The projection gives the unique feasible update closest to the candidate in Euclidean distance. In experiments combining medical and general domains, UP-MOPD improves IFEval-loose accuracy late in training by 2.96 points over vanilla M-OPD. It achieves an average score of 60.03 across eight metrics, compared with 59.00 for gradient projection and 59.15 for update rejection. On a public benchmark covering mathematics, code, and instruction following, it achieves the best average across six tasks (32.67), leads on LiveCodeBench v5, and ties for the best IFEval result.These results support projecting optimizer updates to reduce interference between domains.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-06",
+      "url": "https://doi.org/10.48550/arxiv.2610.08398",
+      "pdfUrl": "https://arxiv.org/pdf/2610.08398",
+      "citations": 0,
+      "score": 0.0216,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2986015886",
+      "title": "Correlation Congruence for Knowledge Distillation",
+      "authors": [
+        "Baoyun Peng",
+        "Jin Jie Xiao",
+        "Dongsheng Li",
+        "Shunfeng Zhou",
+        "Yichao Wu",
+        "Jiaheng Liu",
+        "Zhaoning Zhang",
+        "Yu Liu"
+      ],
+      "abstract": "Most teacher-student frameworks based on knowledge distillation (KD) depend on a strong congruent constraint on instance level. However, they usually ignore the correlation between multiple instances, which is also valuable for knowledge transfer. In this work, we propose a new framework named correlation congruence for knowledge distillation (CCKD), which transfers not only the instance-level information but also the correlation between instances. Furthermore, a generalized kernel method based on Taylor series expansion is proposed to better capture the correlation between instances. Empirical experiments and ablation studies on image classification tasks (including CIFAR-100, ImageNet-1K) and metric learning tasks (including ReID and Face Recognition) show that the proposed CCKD substantially outperforms the original KD and other SOTA KD-based methods. The CCKD can be easily deployed in the majority of the teacher-student framework such as KD and hint-based learning methods.",
+      "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "publishedAt": "2019-10-01",
+      "url": "https://doi.org/10.1109/iccv.2019.00511",
+      "pdfUrl": "",
+      "citations": 608,
+      "score": 0.0185,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164525911",
+      "title": "Teacher-student knowledge distillation for efficient deployment of vision-language-action models in robotic manipulation",
+      "authors": [
+        "Kallioras Elias"
+      ],
+      "abstract": "ΠερίληψηΤα σύγχρονα μοντέλα ΄Ορασης-Γλώσσας-Δράσης (VLA) εκπαιδεύονται σε κοστοβόρα σύνολα δεδομένων ρομποτικών επιδείξεων μέσω κλωνοποίησης συμπεριφοράς, με αποτέλεσμα περιορισμένη ποικιλομορφία και γενίκευση σε σχέση με την πολυπλοκότητα του πραγματικού κόσμου.Επιπλέον, οι υπολογιστικές απαιτήσεις για ρομποτικό έλεγχο σε πραγματικό χρόνο περιορίζουν θεμελιωδώς την επεκτασιμότητα.Ενώ πρόσφατες προσεγγίσεις αξιοποιούν βίντεο ανθρωπίνων επιδείξεων μέσω προεκπαίδευσης σε λανθάνουσες δράσεις, αντιμετωπίζουν προκλήσεις επεκτασιμότητας λόγω ανισορροπίας δεδομένων και περιορισμών ταχύτητας εκτέλεσης.Καθώς το πεδίο προχωρά προς εκπαίδευση VLA σε δεδομένα διαδικτυακής κλίμακας, ανακύπτει η ανάγκη για μεθόδους που επιτρέπουν τη μεταφορά γνώσης από μεγάλα μοντέλα υψηλής χωρητικότητας σε συμπαγή μοντέλα κατάλληλα για έλεγχο σε πραγματικό χρόνο.Η παρούσα διπλωματική εργασία προτείνει ένα σχήμα απόσταξης Δασκάλου-Μαθητή που προβλέπει και αντιμετωπίζει αυτή την πρόκληση επεκτασιμότητας, όπου ένα μοντέλο-Δάσκαλος (LAPA) προεκπαιδευμένο με λανθάνουσες δράσεις σε πολυτροπικά δεδομένα, μεταφέρει γενική εννοιολογική γνώση σε μοντέλα-Μαθητές (OpenVLA και SmolVLA) που ταυτόχρονα μαθαίνουν συγκεκριμένες δεξιότητες χειρισμού από επιδείξεις ειδικών.Για να προσομοιώσουμε μελλοντικά σενάρια επεκτασιμότητας, αξιολογούμε την απόσταξη σε μοντέλα-Μαθητές διαφορετικών μεγεθών, αρχιτεκτονικών και κατανομών δεδομένων προεκπαίδευσης, χρησιμοποιώντας αντιθετική μάθηση (contrastive learning) μέσω συνάρτησης απώλειας InfoNCE για ευθυγράμμιση αναπαραστάσεων και αποτελεσματική μεταφορά γνώσης μεταξύ Δασκάλου και Μαθητή.Κρίσιμα, επιπλέον παράμετροι απαιτούνται μόνο κατά την εκπαίδευση, επιτρέποντας στα μοντέλα-Μαθητές να διατηρήσουν την αρχική αποδοτικότητά τους κατά την εκτέλεση.Επικυρώνουμε τη μεθοδολογία μας στο LIBERO-Spatial, καταδεικνύοντας βελτιωμένα ποσοστά επιτυχίας 4.7% για το OpenVLA και 10.4% για το SmolVLA σε σύγκριση με τα αντίστοιχα μοντέλα εκπαιδευμένα με απλή κλωνοποίηση συμπεριφοράς.Αναλυτικά πειράματα αποκαλύπτουν τον κρίσιμο ρόλο διαφόρων υπερπαραμέτρων στην αποτελεσματικότητα της απόσταξης γνώσης.Επιπλέον, πειράματα μάθησης με λίγα δεδομένα (few-shot) δείχνουν ότι τα αποσταγμένα μοντέλα εκδηλώνουν θεμελιωδώς διαφορετικά μοτίβα συμπεριφοράς, επιδεικνύοντας αντικειμενοστρεφή συμπεριφορά και κατανόηση των σταδίων χειρισμού που υποδηλώνει βαθύτερη κατανόηση της εργασίας (task) κληρονομημένη από αναπαραστάσεις του Δασκάλου, ενώ τα μοντέλα εκπαιδευμένα με απλή κλωνοποίηση συμπεριφοράς συχνά εμφανίζουν δυσλειτουργικά μοτίβα εκτέλεσης.Μέσω Ανάλυσης Κύριων Συνιστωσών επιβεβαιώνεται η επιτυχής ευθυγράμμιση μεταξύ αναπαραστάσεων Δασκάλου και Μαθητή.Αυτή η εργασία δείχνει ότι η απόσταξη γνώσης προσφέρει βιώσιμη λύση στις αναπόφευκτες μελλοντικές προκλήσεις της ανάπτυξης των VLA μοντέλων, επιτρέποντας συνεχή κλιμάκωση διατηρώντας υπολογιστική αποδοτικότητα για πρακτικές εφαρμογές.Η προτεινόμενη αρχιτεκτονική αντιμετωπίζει εκ των προτέρων μελλοντικά σενάρια όπου μεγάλα μοντέλα προεκπαιδευμένα σε δεδομένα διαδικτυακής κλίμακας πρέπει να μεταφέρουν γνώση σε συμπαγείς παραλλαγές τους, ανοίγοντας το δρόμο για ικανότερα και αποδοτικότερα ρομποτικά συστήματα για πραγματικές εφαρμογές.",
+      "venue": "DSpace - NTUA (National Technical University of Athens)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.26240/heal.ntua.32620",
+      "pdfUrl": "https://dspace.lib.ntua.gr/xmlui/bitstream/123456789/64926/1/Teacher-Student%20Knowledge%20Distillation%20for%20Efficient%20Deployment%20of%20Vision-Language-Action%20Models%20in%20Robotic%20Manipulation.pdf",
+      "citations": 0,
+      "score": 0.012,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390590783",
+      "title": "Uninformed Teacher-Student for hard-samples distillation in weakly supervised mitosis localization",
+      "authors": [
+        "Claudio Fernandez‐Martín",
+        "Julio Silva-Rodríguez",
+        "Umay Kiraz",
+        "Sandra Morales",
+        "Emiel A. M. Janssen",
+        "Valery Naranjo"
+      ],
+      "abstract": "BACKGROUND AND OBJECTIVE: Mitotic activity is a crucial biomarker for diagnosing and predicting outcomes for different types of cancers, particularly breast cancer. However, manual mitosis counting is challenging and time-consuming for pathologists, with moderate reproducibility due to biopsy slide size, low mitotic cell density, and pattern heterogeneity. In recent years, deep learning methods based on convolutional neural networks (CNNs) have been proposed to address these limitations. Nonetheless, these methods have been hampered by the available data labels, which usually consist only of the centroids of mitosis, and by the incoming noise from annotated hard negatives. As a result, complex algorithms with multiple stages are often required to refine the labels at the pixel level and reduce the number of false positives. METHODS: This article presents a novel weakly supervised approach for mitosis detection that utilizes only image-level labels on histological hematoxylin and eosin (H&E) images, avoiding the need for complex labeling scenarios. Also, an Uninformed Teacher-Student (UTS) pipeline is introduced to detect and distill hard samples by comparing weakly supervised localizations and the annotated centroids, using strong augmentations to enhance uncertainty. Additionally, an automatic proliferation score is proposed that mimicks the pathologist-annotated mitotic activity index (MAI). The proposed approach is evaluated on three publicly available datasets for mitosis detection on breast histology samples, and two datasets for mitotic activity counting in whole-slide images. RESULTS: The proposed framework achieves competitive performance with relevant prior literature in all the datasets used for evaluation without explicitly using the mitosis location information during training. This approach challenges previous methods that rely on strong mitosis location information and multiple stages to refine false positives. Furthermore, the proposed pipeline for hard-sample distillation demonstrates promising dataset-specific improvements. Concretely, when the annotation has not been thoroughly refined by multiple pathologists, the UTS model offers improvements of up to ∼4% in mitosis localization, thanks to the detection and distillation of uncertain cases. Concerning the mitosis counting task, the proposed automatic proliferation score shows a moderate positive correlation with the MAI annotated by pathologists at the biopsy level on two external datasets. CONCLUSIONS: The proposed Uninformed Teacher-Student pipeline leverages strong augmentations to distill uncertain samples and measure dissimilarities between predicted and annotated mitosis. Results demonstrate the feasibility of the weakly supervised approach and highlight its potential as an objective evaluation tool for tumor proliferation.",
+      "venue": "Computerized Medical Imaging and Graphics",
+      "publishedAt": "2024-01-04",
+      "url": "https://doi.org/10.1016/j.compmedimag.2024.102328",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0895611124000053",
+      "citations": 13,
+      "score": 0.009,
+      "titleHits": [
+        "distillation",
+        "student",
+        "teacher"
+      ]
+    }
+  ]
+}

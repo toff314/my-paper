@@ -1,0 +1,129 @@
+{
+ "chunk_id": 10,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p6_t25",
+   "type": "paragraph",
+   "text": "In other words, R does not incentivize playing early in the world𝑤(T′,M′) which contradicts the assumption that R is responsive. □",
+   "zh": "换言之，R 在世界𝑤(T′,M′) 中并不能激励提前行动，这与 R 具有响应性的假设相矛盾。□"
+  },
+  {
+   "id": "p6_t26",
+   "type": "paragraph",
+   "text": "Fee burning. From the results above, observe that any responsive R (in both the detectable and undetectable settings) includes a −𝑡",
+   "zh": "费用销毁。从上述结果可以观察到，任何具有响应性的 R（在可检测与不可检测两种设定下）都包含一个 −𝑡"
+  },
+  {
+   "id": "p6_t27",
+   "type": "paragraph",
+   "text": "term. Consequently, as a corollary, it is not hard to see that a responsive R with minimum budget essentially “burns” all observable",
+   "zh": "项。因此，作为推论不难看出，具有最小预算的响应式 R 本质上会“销毁”所有可观测的"
+  },
+  {
+   "id": "p6_t28",
+   "type": "paragraph",
+   "text": "utility (e.g., transaction fees). This is perhaps not surprising and",
+   "zh": "效用（例如交易费用）。这或许并不令人意外，"
+  },
+  {
+   "id": "p6_t29",
+   "type": "paragraph",
+   "text": "is in fact a core reason why the same R can work without any restriction on the distribution T (including when it is unbounded).",
+   "zh": "而这实际上正是同一个 R 能够在不对分布 T 施加任何限制（包括 T 无界的情形）下依然有效的核心原因。"
+  },
+  {
+   "id": "p6_t30",
+   "type": "heading",
+   "level": 2,
+   "text": "3.4 Leveraging Multiple Leaders",
+   "zh": "3.4 利用多个领导者"
+  },
+  {
+   "id": "p6_t31",
+   "type": "paragraph",
+   "text": "So far, in a sense, our goal has been to design a mechanism to",
+   "zh": "到目前为止，从某种意义上说，我们的目标一直是设计一种机制来"
+  },
+  {
+   "id": "p6_t32",
+   "type": "paragraph",
+   "text": "“police” the leader’s behavior of delaying its block. As is evident,",
+   "zh": "“监管”领导者延迟其区块的行为。显而易见，"
+  },
+  {
+   "id": "p6_t33",
+   "type": "paragraph",
+   "text": "this requires non-trivial knowledge of exogenous leader utility, and",
+   "zh": "这需要关于外生领导者效用的非平凡知识，以及"
+  },
+  {
+   "id": "p6_t34",
+   "type": "paragraph",
+   "text": "the ability to detect the leader’s action.",
+   "zh": "检测领导者行为的能力。"
+  },
+  {
+   "id": "p6_t35",
+   "type": "paragraph",
+   "text": "effectively make the leaders compete with each other for their reward. As an illustration, rewarding only the first received proposal incentivizes the leaders to not delay their proposal—otherwise, they risk losing to other leaders. In this section, we design responsive rewards for multi-leader settings, even in cases that are infeasible with a single leader. As an added benefit, we show significant other advantages of using multiple leaders—on simplicity of the mechanism, budget requirements, and robustness. Multiple leader preliminaries. Since early proposal can be incentivized in detectable settings even with a single leader, here we will focus on undetectable settings to demonstrate the advantage of using multiple leaders. First, we observe that there are several ways that consensus protocols may use multiple leaders. As one example, each leader may propose its own block with only one of them being selected.",
+   "zh": "有效地让领导者们为各自的奖励而相互竞争。举例来说，只奖励最先收到的提案会激励领导者不延迟其提案——否则他们就有输给其他领导者的风险。在本节中，我们为多领导者设定设计响应式奖励，即使在单领导者情形下不可行的情况中也是如此。作为额外的好处，我们展示了使用多个领导者的其他显著优势——在机制的简洁性、预算需求和鲁棒性方面。多领导者预备知识。由于在可检测设定下即使只有一个领导者也能激励提前提案，因此这里我们将聚焦于不可检测设定，以展示使用多个领导者的优势。首先，我们观察到共识协议可能有多种使用多个领导者的方式。例如，每个领导者可以提出自己的区块，而其中只有一个会被选中。"
+  },
+  {
+   "id": "p6_t36",
+   "type": "paragraph",
+   "text": "Another possibility is that multiple leaders propose but the final block is jointly decided by all proposers (e.g., as the union of all transactions). For the purpose of this section, we will focus on protocols where one block proposal is fully selected. In our general multi-leader model in Section 5, we discuss other approaches.",
+   "zh": "另一种可能是，多个领导者都提出提案，但最终区块由所有提议者共同决定（例如作为所有交易的并集）。就本节而言，我们将聚焦于只完整选中一个区块提案的协议。在第 5 节的一般多领导者模型中，我们会讨论其他方式。"
+  },
+  {
+   "id": "p6_t37",
+   "type": "paragraph",
+   "text": "Multi-leader model. Our model extends the basic one from Section 3.2 to support multiple leaders; we only detail the changes here.",
+   "zh": "多领导者模型。我们的模型将 3.2 节的基本模型扩展为支持多个领导者；这里我们只详述其中的改动。"
+  },
+  {
+   "id": "p6_t38",
+   "type": "paragraph",
+   "text": "First, we model 𝐾competing leaders that will each propose a block.",
+   "zh": "首先，我们建模 𝐾 个相互竞争的领导者，每个领导者都将提出一个区块。"
+  },
+  {
+   "id": "p6_t39",
+   "type": "paragraph",
+   "text": "Actions and strategies. Let a𝑖∈{early, late} denote the action taken by the 𝑖-th leader; denote the combined action vector by®a = (a1, . . . , a𝐾). We also allow leaders to randomize between the two choices. In particular, define a strategy s = s(𝜙) as a tuple(𝜙, 1 −𝜙) where a = early is played with probability 𝜙and a = late is played with probability 1 −𝜙. We use s𝑖to denote leader 𝑖’s strategy and ®s = (s1, . . . , s𝐾) to denote the combined strategy profile. s(a) denotes the pure strategy of (a single leader) playing a and ®s(a) denotes the corresponding pure strategy profile where all leaders play a. Probability of selection. Given an action vector ®a, we use 𝑝𝑖(®a) to denote the probability that 𝑖’s proposal is selected (e.g., by being the first proposal to receive enough votes). Note that 𝑝𝑖may depend on factors specific to the chosen consensus protocol as well as network latencies. Without loss of generality, we have Í 𝑖𝑝𝑖(®a) = 1. For our multi-leader setting, we expand Γ to also include ®𝑝= (𝑝1, . . . , 𝑝𝐾).",
+   "zh": "动作与策略。令 a𝑖∈{early, late} 表示第 𝑖 个领导者采取的动作；用 ®a = (a1, . . . , a𝐾) 表示组合动作向量。我们也允许领导者在两种选择之间随机化。特别地，定义策略 s = s(𝜙) 为元组 (𝜙, 1 −𝜙)，其中以概率 𝜙 采取 a = early，以概率 1 −𝜙 采取 a = late。我们用 s𝑖 表示领导者 𝑖 的策略，用 ®s = (s1, . . . , s𝐾) 表示组合策略剖面。s(a) 表示（单个领导者）采取 a 的纯策略，®s(a) 表示所有领导者都采取 a 的相应纯策略剖面。被选中的概率。给定动作向量 ®a，我们用 𝑝𝑖(®a) 表示 𝑖 的提案被选中（例如成为第一个获得足够票数的提案）的概率。注意 𝑝𝑖 可能取决于所选共识协议特有的因素以及网络时延。不失一般性，我们有 Í 𝑖𝑝𝑖(®a) = 1。对于我们的多领导者设定，我们将 Γ 扩展为同时包含 ®𝑝= (𝑝1, . . . , 𝑝𝐾)。"
+  },
+  {
+   "id": "p6_t40",
+   "type": "paragraph",
+   "text": "Responsive reward. R now represents the reward given to the leader whose proposal is selected; other leaders receive no utility.",
+   "zh": "响应式奖励。R 现在表示给予其提案被选中的领导者的奖励；其他领导者不获得任何效用。"
+  },
+  {
+   "id": "p6_t41",
+   "type": "paragraph",
+   "text": "The goal of a responsive R in the multi-leader setting is to incentivize all leaders to play early, i.e., the conditions in Definition 3.2 need to hold individually for all leaders. A nicer way to capture this goal is through standard gametheoretic equilibrium notions. Concretely, a minimal requirement will be for the pure strategy s(early) to be a Nash equilibrium—i.e., no leader is incentivized to individually deviate from this state. A stronger goal is for early proposal to be the dominant strategy—that is, regardless of what others do, it is always best for a leader 𝑖to play a𝑖= early. Looking ahead, our result in Theorem 3.7 will show a reward R that makes earl_6y proposal the dominant strategy.",
+   "zh": "在多领导者设定下，响应式 R 的目标是激励所有领导者都采取提前行动，即定义 3.2 中的条件需要对所有领导者分别成立。刻画这一目标的一种更优雅方式是通过标准的博弈论均衡概念。具体而言，一个最低要求是纯策略 s(early) 构成纳什均衡——即没有任何领导者有动机单方面偏离这一状态。更强的目标是让提前提案成为占优策略——也就是说，无论其他人怎么做，领导者 𝑖 采取 a𝑖= early 总是最优的。往后看，我们在定理 3.7 中的结果将给出一个奖励 R，使提前提案成为占优策略。"
+  },
+  {
+   "id": "p7_t0",
+   "type": "paragraph",
+   "text": "we can expect through leader competition, we define a simple",
+   "zh": "我们可以预期，通过领导者之间的竞争，我们定义一个简单的"
+  },
+  {
+   "id": "p7_t1",
+   "type": "paragraph",
+   "text": "competitive setting below within our two-choice model.",
+   "zh": "竞争性设定，如下所示，置于我们的二选一模型之内。"
+  },
+  {
+   "id": "p7_t2",
+   "type": "paragraph",
+   "text": "Definition 3.6 (Simple Competitive Setting). We say that a multileader setting Γ is (simple) competitive if the following holds:",
+   "zh": "定义 3.6（简单竞争性设定）。如果下列条件成立，我们称多领导者设定 Γ 是（简单）竞争性的："
+  }
+ ]
+}

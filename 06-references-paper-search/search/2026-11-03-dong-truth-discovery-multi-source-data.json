@@ -1,0 +1,190 @@
+{
+  "query": "Dong truth discovery multi-source data",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W3042036561",
+      "title": "Truth Discovery in Streaming Data and Crowdsourcing Applications",
+      "authors": [
+        "Yi Yang"
+      ],
+      "abstract": "[NOTE: Chapter 6 is embargoed until June 16, 2021] With the development of Internet and cellular network, it becomes much easier for people to receive information from multiple data sources. However, the data from different sources describing the same entity or object is usually conflicting and erroneous. Therefore, it is important to assess the data veracity, resolve the conflicts and extract the trustworthy information among the multi-source data for the downstream applications. In this thesis, I focus on the truth discovery models to assess data veracity. Truth discovery is an emerging technique that estimates the most trustworthy information (also known as truth) of each object from the multi-source data. Specifically, a truth discovery model is usually an unsupervised learning model that learns the unknown source reliability from the observed multi-source data to better estimate object truth. This thesis advances truth discovery in applications where data is collected from data streams and crowdsourcing applications, specifically studies how to use object correlation in streaming data truth discovery and how to improve the accuracy and efficiency of streaming data truth discovery. For crowdsourcing applications, the thesis presents two truth discovery models that can better model human behaviors in the truth discovery steps. As most truth discovery methods are unsupervised learning models in which the ground truths of objects are unknown, the thesis also discusses how to use a small set of ground truths to guide the source reliability estimation and develops a semi-supervised truth discovery model to better discover object truths.",
+      "venue": "Tuwhera (Auckland University of Technology)",
+      "publishedAt": "2020-01-01",
+      "url": "https://hdl.handle.net/10292/13402",
+      "pdfUrl": "https://openrepository.aut.ac.nz/bitstreams/f1a3e7d9-e74e-4e15-bd9d-4d5c6b74a246/download",
+      "citations": 0,
+      "score": 0.2287,
+      "titleHits": [
+        "truth",
+        "discovery",
+        "data"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2951361729",
+      "title": "A Survey on Truth Discovery",
+      "authors": [
+        "Yaliang Li",
+        "Jing Gao",
+        "Chuishi Meng",
+        "Qi Li",
+        "Lü Su",
+        "Bo Zhao",
+        "Wei Fan",
+        "Jiawei Han"
+      ],
+      "abstract": "Thanks to information explosion, data for the objects of interest can be collected from increasingly more sources. However, for the same object, there usually exist conflicts among the collected multi-source information. To tackle this challenge, truth discovery, which integrates multi-source noisy information by estimating the reliability of each source, has emerged as a hot topic. Several truth discovery methods have been proposed for various scenarios, and they have been successfully applied in diverse application domains. In this survey, we focus on providing a comprehensive overview of truth discovery methods, and summarizing them from different aspects. We also discuss some future directions of truth discovery research. We hope that this survey will promote a better understanding of the current progress on truth discovery, and offer some guidelines on how to apply these approaches in application domains.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2015-05-11",
+      "url": "https://doi.org/10.48550/arxiv.1505.02463",
+      "pdfUrl": "https://arxiv.org/pdf/1505.02463",
+      "citations": 55,
+      "score": 0.165,
+      "titleHits": [
+        "truth",
+        "discovery"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7218173360",
+      "title": "A SURVEY ON TRUTH DISCOVERY METHODS FOR BIG DATA",
+      "authors": [
+        "Dr. A. aloysius2, Mr. Bastin thiyagaraj1,"
+      ],
+      "abstract": "Increasingly large numbers of embedded Smart phones, Sensors, PCs, Tablets, Computers connected to network, internet Medical data, Business transactions, Data are captured by sensors, Social media/networks, Banking, Marketing, Government data, etc are generating enormous amounts of unstructured data. This data creates new opportunities to extract more value for the areas for which it is needed. Recently, the Big Data is a challenging one by a dramatic increase of data from the physical world. One important property of Big Data is its wide variety, i.e., data about the same object can be obtained from various sources. Most of the time sources provide conflicted data for the same object. It is the challenging one to identify the “True Information” from the noisy information. To overcome such difficulties, Truth discovery methods are developed by estimating weight of the each source that is reliability of the sources. This survey focuses on the methods which are used to find out the true information from the conflicted data and comparisons of methods are used to select the appropriate method based on the types of data. Key Words: Truth Discovery, Big data, Jaccard distance, Levenshtein distance",
+      "venue": "International Journal of Engineering Technology and Computer Research",
+      "publishedAt": "2017-06-28",
+      "url": "https://ijetcr.org/index.php/ijetcr/article/view/395",
+      "pdfUrl": "https://ijetcr.org/index.php/ijetcr/article/download/395/396",
+      "citations": 0,
+      "score": 0.1249,
+      "titleHits": [
+        "truth",
+        "discovery",
+        "data"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2743382114",
+      "title": "SmartMTD: A Graph-Based Approach for Effective Multi-Truth Discovery",
+      "authors": [
+        "Xiu Susie Fang",
+        "Quan Z. Sheng",
+        "Xianzhi Wang",
+        "Anne H. H. Ngu"
+      ],
+      "abstract": "The Big Data era features a huge amount of data that are contributed by numerous sources and used by many critical data-driven applications. Due to the varying reliability of sources, it is common to see conflicts among the multi-source data, making it difficult to determine which data sources to trust. Recently, truth discovery has emerged as a means of addressing this challenging issue by determining data veracity jointly with estimating the reliability of data sources. A fundamental issue with current truth discovery methods is that they generally assume only one true value for each object, while in reality, objects may have multiple true values. In this paper, we propose a graph-based approach, called SmartMTD, to unravel the truth discovery problem beyond the single-truth assumption, or the multi-truth discovery problem. SmartMTD models and quantifies two types of source relations to estimate source reliability precisely and to detect malicious agreement among sources for effective multi-truth discovery. In particular, two graphs are constructed based on the modeled source relations. They are further used to derive the two aspects of source reliability (i.e., positive precision and negative precision) via random walk computation. Empirical studies on two large real-world datasets demonstrate the effectiveness of our approach.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2017-08-07",
+      "url": "https://doi.org/10.48550/arxiv.1708.02018",
+      "pdfUrl": "https://arxiv.org/pdf/1708.02018",
+      "citations": 2,
+      "score": 0.1124,
+      "titleHits": [
+        "truth",
+        "discovery"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2109793383",
+      "title": "Truth Discovery Algorithms: An Experimental Evaluation",
+      "authors": [
+        "Dalia Attia Waguih",
+        "Laure Berti‐Équille"
+      ],
+      "abstract": "A fundamental problem in data fusion is to determine the veracity of multi-source data in order to resolve conflicts. While previous work in truth discovery has proved to be useful in practice for specific settings, sources' behavior or data set characteristics, there has been limited systematic comparison of the competing methods in terms of efficiency, usability, and repeatability. We remedy this deficit by providing a comprehensive review of 12 state-of-the art algorithms for truth discovery. We provide reference implementations and an in-depth evaluation of the methods based on extensive experiments on synthetic and real-world data. We analyze aspects of the problem that have not been explicitly studied before, such as the impact of initialization and parameter setting, convergence, and scalability. We provide an experimental framework for extensively comparing the methods in a wide range of truth discovery scenarios where source coverage, numbers and distributions of conflicts, and true positive claims can be controlled and used to evaluate the quality and performance of the algorithms. Finally, we report comprehensive findings obtained from the experiments and provide new insights for future research.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2014-09-23",
+      "url": "https://doi.org/10.48550/arxiv.1409.6428",
+      "pdfUrl": "https://arxiv.org/pdf/1409.6428",
+      "citations": 49,
+      "score": 0.1025,
+      "titleHits": [
+        "truth",
+        "discovery"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2809863218",
+      "title": "Truth discovery on inconsistent relational data",
+      "authors": [
+        "Jizhou Sun",
+        "Jianzhong Li",
+        "Hong Gao",
+        "Hongzhi Wang"
+      ],
+      "abstract": "In this era of big data, data are often collected from multiple sources that have different reliabilities, and there is inevitable conflict with respect to the various information obtained when it relates to the the same object. One important task is to identify the most trustworthy value out of all the conflicting claims, and this is known as truth discovery. Existing truth discovery methods simultaneously identify the most trustworthy information and source reliability degrees and are based on the idea that more reliable sources often provide more trustworthy information, and vice versa. However, there are often semantic constrains defined upon relational database, which can be violated by a single data source. To remove violations, an important task is to repair data to satisfy the constrains, and this is known as data cleaning. The two problems above may coexist, but considering them together can provide some benefits, and to the authors knowledge, this has not yet been the focus of any research. In this paper, therefore, a schema-decomposing based method is proposed to simultaneously discover the truth and to clean the data, with the aim of improving accuracy. Experimental results using real world data sets of notebooks and mobile phones, as well as simulated data sets, demonstrate the effectiveness and efficiency of our proposed method.",
+      "venue": "Tsinghua Science & Technology",
+      "publishedAt": "2018-06-01",
+      "url": "https://doi.org/10.26599/tst.2018.9010004",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/5971803/8400382/08400431.pdf",
+      "citations": 8,
+      "score": 0.1022,
+      "titleHits": [
+        "truth",
+        "discovery",
+        "data"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2368253142",
+      "title": "Towards Confidence in the Truth",
+      "authors": [
+        "Houping Xiao",
+        "Jing Gao",
+        "Qi Li",
+        "Fenglong Ma",
+        "Lü Su",
+        "Yunlong Feng",
+        "Aidong Zhang"
+      ],
+      "abstract": "The demand for automatic extraction of true information (i.e., truths) from conflicting multi-source data has soared recently. A variety of truth discovery methods have witnessed great successes via jointly estimating source reliability and truths. All existing truth discovery methods focus on providing a point estimator for each object's truth, but in many real-world applications, confidence interval estimation of truths is more desirable, since confidence interval contains richer information. To address this challenge, in this paper, we propose a novel truth discovery method (ETCIBoot) to construct confidence interval estimates as well as identify truths, where the bootstrapping techniques are nicely integrated into the truth discovery procedure. Due to the properties of bootstrapping, the estimators obtained by ETCIBoot are more accurate and robust compared with the state-of-the-art truth discovery approaches. Theoretically, we prove the asymptotical consistency of the confidence interval obtained by ETCIBoot. Experimentally, we demonstrate that ETCIBoot is not only effective in constructing confidence intervals but also able to obtain better truth estimates.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2016-08-08",
+      "url": "https://doi.org/10.1145/2939672.2939831",
+      "pdfUrl": "http://dl.acm.org/ft_gateway.cfm?id=2939831&type=pdf",
+      "citations": 60,
+      "score": 0.1,
+      "titleHits": [
+        "truth"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2377151214",
+      "title": "A Truth Discovery Approach with Theoretical Guarantee",
+      "authors": [
+        "Houping Xiao",
+        "Jing Gao",
+        "Zhaoran Wang",
+        "Shiyu Wang",
+        "Lü Su",
+        "Han Liu"
+      ],
+      "abstract": "In the information age, people can easily collect information about the same set of entities from multiple sources, among which conflicts are inevitable. This leads to an important task, truth discovery, i.e., to identify true facts (truths) via iteratively updating truths and source reliability. However, the convergence to the truths is never discussed in existing work, and thus there is no theoretical guarantee in the results of these truth discovery approaches. In contrast, in this paper we propose a truth discovery approach with theoretical guarantee. We propose a randomized gaussian mixture model (RGMM) to represent multi-source data, where truths are model parameters. We incorporate source bias which captures its reliability degree into RGMM formulation. The truth discovery task is then modeled as seeking the maximum likelihood estimate (MLE) of the truths. Based on expectation-maximization (EM) techniques, we propose population-based (i.e., on the limit of infinite data) and sample-based (i.e., on a finite set of samples) solutions for the MLE. Theoretically, we prove that both solutions are contractive to an ε-ball around the MLE, under certain conditions. Experimentally, we evaluate our method on both simulated and real-world datasets. Experimental results show that our method achieves high accuracy in identifying truths with convergence guarantee.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2016-08-08",
+      "url": "https://doi.org/10.1145/2939672.2939816",
+      "pdfUrl": "http://dl.acm.org/ft_gateway.cfm?id=2939816&type=pdf",
+      "citations": 35,
+      "score": 0.0967,
+      "titleHits": [
+        "truth",
+        "discovery"
+      ]
+    }
+  ]
+}

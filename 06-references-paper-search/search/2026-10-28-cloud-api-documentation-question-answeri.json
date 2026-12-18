@@ -1,0 +1,595 @@
+{
+  "query": "cloud api documentation question answering benchmark",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4391380604",
+      "title": "RESTBERTa: a Transformer-based question answering approach for semantic search in Web API documentation",
+      "authors": [
+        "Sebastian Kotstein",
+        "Christian Decker"
+      ],
+      "abstract": "Abstract To enable machines to process state-of-practice Web API documentation, we propose a Transformer model for the generic task of identifying a Web API element within a syntax structure that matches a natural language query. We solve this semantic-search task with Transformer-based question answering and demonstrate the applicability of our approach to two different tasks, namely the discovery of endpoints and the identification of parameters in payload schemas. With samples from 2321 OpenAPI documentation, we prepare different datasets and fine-tune pre-trained BERT models to these two tasks. We evaluate the generalizability and the robustness of our fine-tuned models. We achieve accuracies of 81.95% for the parameter-matching and 88.44% for the endpoint-discovery task.",
+      "venue": "Cluster Computing",
+      "publishedAt": "2024-01-31",
+      "url": "https://doi.org/10.1007/s10586-023-04237-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10586-023-04237-x.pdf",
+      "citations": 9,
+      "score": 0.3196,
+      "titleHits": [
+        "api",
+        "documentation",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7152741289",
+      "title": "Evaluating Repository-level Software Documentation via Question Answering and Feature-Driven Development",
+      "authors": [
+        "Xinchen Wang",
+        "Ruida Hu",
+        "Cuiyun Gao",
+        "Pengfei Gao",
+        "Chao Peng"
+      ],
+      "abstract": "Software documentation is crucial for repository comprehension. While Large Language Models (LLMs) advance documentation generation from code snippets to entire repositories, existing benchmarks have two key limitations: (1) they lack a holistic, repository-level assessment, and (2) they rely on unreliable evaluation strategies, such as LLM-as-a-judge, which suffers from vague criteria and limited repository-level knowledge. To address these issues, we introduce SWD-Bench, a novel benchmark for evaluating repository-level software documentation. Inspired by documentation-driven development, our strategy evaluates documentation quality by assessing an LLM's ability to understand and implement functionalities using the documentation, rather than by directly scoring it. This is measured through function-driven Question Answering (QA) tasks. SWD-Bench comprises three interconnected QA tasks: (1) Functionality Detection, to determine if a functionality is described; (2) Functionality Localization, to evaluate the accuracy of locating related files; and (3) Functionality Completion, to measure the comprehensiveness of implementation details. We construct the benchmark, containing 4,170 entries, by mining high-quality Pull Requests and enriching them with repository-level context. Experiments reveal limitations in current documentation generation methods and show that source code provides complementary value. Notably, documentation from the best-performing method improves the issue-solving rate of SWE-Agent by 20.00%, which demonstrates the practical value of high-quality documentation in supporting documentation-driven development.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-08",
+      "url": "https://doi.org/10.48550/arxiv.2604.06793",
+      "pdfUrl": "https://arxiv.org/pdf/2604.06793",
+      "citations": 0,
+      "score": 0.2841,
+      "titleHits": [
+        "documentation",
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3139263896",
+      "title": "The openEO API–Harmonising the Use of Earth Observation Cloud Services Using Virtual Data Cube Functionalities",
+      "authors": [
+        "Matthias Schramm",
+        "Edzer J Pebesma",
+        "Milutin Milenković",
+        "Luca Foresta",
+        "Jeroen Dries",
+        "Alexander W. Jacob",
+        "Wolfgang Wagner",
+        "Matthias Mohr",
+        "Markus Neteler",
+        "Miha Kadunc",
+        "Tomasz Miksa",
+        "Pieter Kempeneers",
+        "Jan Verbesselt",
+        "Bernhard Gößwein",
+        "Claudio Navacchi",
+        "Stefaan Lippens",
+        "Johannes Reiche"
+      ],
+      "abstract": "At present, accessing and processing Earth Observation (EO) data on different cloud platforms requires users to exercise distinct communication strategies as each backend platform is designed differently. The openEO API (Application Programming Interface) standardises EO-related contracts between local clients (R, Python, and JavaScript) and cloud service providers regarding data access and processing, simplifying their direct comparability. Independent of the providers’ data storage system, the API mimics the functionalities of a virtual EO raster data cube. This article introduces the communication strategy and aspects of the data cube model applied by the openEO API. Two test cases show the potential and current limitations of processing similar workflows on different cloud platforms and a comparison of the result of a locally running workflow and its openEO-dependent cloud equivalent. The outcomes demonstrate the flexibility of the openEO API in enabling complex scientific analysis of EO data collections on cloud platforms in a homogenised way.",
+      "venue": "Remote Sensing",
+      "publishedAt": "2021-03-16",
+      "url": "https://doi.org/10.3390/rs13061125",
+      "pdfUrl": "https://www.mdpi.com/2072-4292/13/6/1125/pdf?version=1616681412",
+      "citations": 88,
+      "score": 0.1561,
+      "titleHits": [
+        "cloud",
+        "api"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7148176485",
+      "title": "DAInfer+: Neurosymbolic Inference of API Specifications from Documentation via Embedding Models",
+      "authors": [
+        "Maryam Masoudian",
+        "Anshunkang Zhou",
+        "Chengpeng Wang",
+        "Charles Zhang"
+      ],
+      "abstract": "Modern software systems heavily rely on various libraries, which require understanding the API semantics in static analysis. However, summarizing API semantics remains challenging due to complex implementations or unavailable library code. This paper presents DAInfer+, a novel approach for inferring API specifications from library documentation. We employ Natural Language Processing (NLP) to interpret informal semantic information provided by the documentation, which enables us to reduce the specification inference to an optimization problem. Specifically, we investigate the effectiveness of sentence embedding models and Large Language Models (LLMs) in deriving memory operation abstractions from API descriptions. These abstractions are used to retrieve data-flow and aliasing relations to generate comprehensive API specifications. To solve the optimization problem efficiently, we propose neurosymbolic optimization, yielding precise data-flow and aliasing specifications. Our evaluation of popular Java libraries shows that zero-shot sentence embedding models outperform few-shot prompted LLMs in robustness, capturing fine-grained semantic nuances more effectively. While our initial attempts using two-stage LLM prompting yielded promising results, we found that the embedding-based approach proved superior. Specifically, these models achieve over 82% recall and 85% precision for data-flow inference and 88% recall and 79% precision for alias relations, all within seconds. These results demonstrate the practical value of DAInfer+ in library-aware static analysis.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-30",
+      "url": "http://arxiv.org/abs/2603.28060",
+      "pdfUrl": "https://arxiv.org/pdf/2603.28060",
+      "citations": 0,
+      "score": 0.1424,
+      "titleHits": [
+        "api",
+        "documentation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1818180064",
+      "title": "Cloud computing synopsis and recommendations",
+      "authors": [
+        "Mark L. Badger",
+        "T Grance",
+        "Robert Patt-Corner",
+        "Jeffrey Voas"
+      ],
+      "abstract": "Cloud computing allows computer users to conveniently rent access to fully featured applications, to software development and deployment environments, and to computing infrastructure assets such as network-accessible data storage and processing.This document reprises the NIST-established definition of cloud computing, describes cloud computing benefits and open issues, presents an overview of major classes of cloud technology, and provides guidelines and recommendations on how organizations should consider the relative opportunities and risks of cloud computing.Cloud computing has been the subject of a great deal of commentary.Attempts to describe cloud computing in general terms, however, have been problematic because cloud computing is not a single kind of system, but instead spans a spectrum of underlying technologies, configuration possibilities, service models, and deployment models.This document describes cloud systems and discusses their strengths and weaknesses.Depending on an organization's requirements, different technologies and configurations are appropriate.To understand which part of the spectrum of cloud systems is most appropriate for a given need, an organization should consider how clouds can be deployed (deployment models), what kinds of services can be provided to customers (service models), the economic opportunities and risks of using cloud services (economic considerations), the technical characteristics of cloud services such as performance and reliability (operational characteristics), typical terms of service (service level agreements), and the security opportunities and risks (security).Deployment Models.A cloud computing system may be deployed privately or hosted on the premises of a cloud customer, may be shared among a limited number of trusted partners, may be hosted by a third party, or may be a publically accessible service, i.e., a public cloud.Depending on the kind of cloud deployment, the cloud may have limited private computing resources, or may have access to large quantities of remotely accessed resources.The different deployment models present a number of tradeoffs in how customers can control their resources, and the scale, cost, and availability of resources. Service Models.A cloud can provide access to software applications such as email or office productivity tools (the Software as a Service, or SaaS, service model), or can provide an environment for customers to use to build and operate their own software (the Platform as a Service, or PaaS, service model), or can provide network access to traditional computing resources such as processing power and storage (the Infrastructure as a Service, or IaaS, service model).The different service models have different strengths and are suitable for different customers and business objectives.Generally, interoperability and portability of customer workloads is more achievable in the IaaS service model because the building blocks of IaaS offerings are relatively well-defined, e.g., network protocols, CPU instruction sets, and legacy device interfaces. Economic Considerations.In outsourced and public deployment models, cloud computing provides convenient rental of computing resources: users pay service charges while using a service but need not pay large up-front acquisition costs to build a computing infrastructure.The reduction of up-front costs reduces the risks for pilot projects and experimental efforts, thus reducing a barrier to organizational flexibility, or agility.In outsourced and public deployment models, cloud computing also can provide elasticity, that is, the ability for customers to quickly request, receive, and later release as many resources as needed.By using an elastic cloud, customers may be able to avoid excessive costs from overprovisioning, i.e., building enough capacity for peak demand and then not using the capacity in non-peak periods.Whether or not cloud computing reduces overall costs for an organization depends on a careful analysis of all the costs of operation, compliance, and security, including costs to migrate to and, if necessary, migrate from a cloud.",
+      "venue": "Outreach Implementation",
+      "publishedAt": "2012-01-01",
+      "url": "https://doi.org/10.6028/nist.sp.800-146",
+      "pdfUrl": "https://doi.org/10.6028/nist.sp.800-146",
+      "citations": 291,
+      "score": 0.1103,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202170744",
+      "title": "How Much Does It Cost to Answer My Question? Benchmarking Cloud VLM-based VQA Systems",
+      "authors": [
+        "Henri Vanhuynegem",
+        "Weitao Xu",
+        "Yiran Shen",
+        "Guohao Lan"
+      ],
+      "abstract": "Vision-language models (VLMs) are becoming a practical backend for mobile visual question answering (VQA) systems, enabling smartphones and smart glasses to answer users' questions about the physical world. Since modern VLMs remain difficult to run on mobile and edge devices, VQA systems increasingly offload inference to cloud-based VLMs. This gives mobile devices access to stronger computation, but it also makes visual input preparation a key system variable: how the image is prepared before offloading affects not only answer quality but also payload size, token cost, and system latency. Proprietary APIs expose little control over model internals or serving behavior, leaving client-side preprocessing as the main practical optimization space for downstream developers. Many such techniques have been proposed for visual offloading, yet their cost-quality impact on commercial cloud VLMs has never been studied. To fill this gap, we present VQABench, the first systematic benchmark that treats client-side input preprocessing as a controlled variable for cloud-VLM-based VQA. We evaluate 12 preprocessing techniques across three VQA datasets and four commercial VLMs from three providers, totaling 95,168 API calls. Our results show that preprocessing is not universally beneficial: its effectiveness depends on the target model, API paradigm, provider token-accounting rule, and task formulation. A poorly selected preprocessing strategy can increase deployment cost or latency while degrading answer accuracy. Overall, our benchmark clarifies when preprocessing helps, when it fails, and why, providing insights to guide future research and real-world deployment of VQA systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-08",
+      "url": "https://doi.org/10.48550/arxiv.2608.07861",
+      "pdfUrl": "https://arxiv.org/pdf/2608.07861",
+      "citations": 0,
+      "score": 0.1097,
+      "titleHits": [
+        "cloud",
+        "question"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2922447196",
+      "title": "Benchmarking Web API Quality – Revisited",
+      "authors": [
+        "David Bermbach",
+        "Erik Wittern"
+      ],
+      "abstract": "Modern applications increasingly interact with web APIs – reusable components, deployed and operated outside the application, and accessed over the network. Their existence, arguably, spurs application innovations, making it easy to integrate data or functionalities. While previous work has analyzed the ecosystem of web APIs and their design, little is known about web API quality at runtime. This gap is critical, as qualities including availability, latency, or provider security preferences can severely impact applications and user experience. In this paper, we revisit a 3-month, geo-distributed benchmark of popular web APIs, originally performed in 2015. We repeat this benchmark in 2018 and compare results from these two benchmarks regarding availability and latency. We furthermore introduce new results from assessing provider security preferences, collected both in 2015 and 2018, and results from our attempts to reach out to API providers with the results from our 2015 experiments. Our extensive experiments show that web API qualities vary 1.) based on the geo-distribution of clients, 2.) during our individual experiments, and 3.) between the two experiments. Our findings provide evidence to foster the discussion around web API quality, and can act as a basis for the creation of tools and approaches to mitigate quality issues.",
+      "venue": "Journal of Web Engineering",
+      "publishedAt": "2020-10-25",
+      "url": "https://doi.org/10.13052/jwe1540-9589.19563",
+      "pdfUrl": "",
+      "citations": 21,
+      "score": 0.106,
+      "titleHits": [
+        "api"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202420287",
+      "title": "DocAttriBench: Benchmarking Answer Grounding in Document Visual Question Answering",
+      "authors": [
+        "Luca De Grandis",
+        "Silvia Cappelletti",
+        "William Raccagni",
+        "Marcella Cornia",
+        "Lorenzo Baraldi",
+        "Rita Cucchiara"
+      ],
+      "abstract": "Answer grounding in document visual question answering remains an open challenge: most benchmarks lack grounding annotations or provide limited-quality labels, while constructing grounded datasets still requires costly manual effort. We introduce DocAttriBench (DAB), a large-scale benchmark for fine-grained, element-level source attribution in Document VQA, grounding answers to specific layout elements such as text blocks, tables, and images. To build DAB, we propose a Mask-based Perplexity-Derived Attribution method (MAPPET) that combines document layout and language modeling to identify the most informative element for each answer. MAPPET measures the increase in perplexity after masking candidate elements and attributes the answer to the element contributing most to model confidence. Applying MAPPET to multiple existing Document VQA datasets yields DAB, with 237k documents and 296k question-answer pairs with element-level grounding. We benchmark grounding-capable multimodal LLMs on DAB, evaluating answer accuracy, attribution accuracy, and overall answer quality. Results show that while larger models generally achieve higher answer accuracy, even the strongest models often fail to localize the supporting elements. DAB provides a scalable benchmark for developing grounded, verifiable, and trustworthy Document VQA models. Dataset and code are available at https://aimagelab.github.io/DocAttriBench/.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-17",
+      "url": "https://doi.org/10.48550/arxiv.2609.20574",
+      "pdfUrl": "https://arxiv.org/pdf/2609.20574",
+      "citations": 0,
+      "score": 0.0929,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415797636",
+      "title": "AllClear: A Comprehensive Dataset and Benchmark for Cloud Removal in Satellite Imagery",
+      "authors": [
+        "Hangyu Zhou",
+        "Chia-Hsiang Kao",
+        "Cheng Perng Phoo",
+        "Utkarsh Mall",
+        "Bharath Hariharan",
+        "Kavita Bala"
+      ],
+      "abstract": "Clouds in satellite imagery pose a significant challenge for downstream applications. A major challenge in current cloud removal research is the absence of a comprehensive benchmark and a sufficiently large and diverse training dataset. To address this problem, we introduce the largest public dataset -- $\\textit{AllClear}$ for cloud removal, featuring 23,742 globally distributed regions of interest (ROIs) with diverse land-use patterns, comprising 4 million images in total. Each ROI includes complete temporal captures from the year 2022, with (1) multi-spectral optical imagery from Sentinel-2 and Landsat 8/9, (2) synthetic aperture radar (SAR) imagery from Sentinel-1, and (3) auxiliary remote sensing products such as cloud masks and land cover maps. We validate the effectiveness of our dataset by benchmarking performance, demonstrating the scaling law -- the PSNR rises from $28.47$ to $33.87$ with $30\\times$ more data, and conducting ablation studies on the temporal length and the importance of individual modalities. This dataset aims to provide comprehensive coverage of the Earth's surface and promote better cloud removal results.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-1696",
+      "pdfUrl": "",
+      "citations": 7,
+      "score": 0.0895,
+      "titleHits": [
+        "cloud",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414690660",
+      "title": "OPENXRD: A Comprehensive Benchmark Framework for LLM/MLLM XRD Question Answering",
+      "authors": [
+        "Ali Vosoughi",
+        "Shahnazari, Ayoub",
+        "Xi, Yufeng",
+        "Zeliang Zhang",
+        "Hess, Griffin",
+        "Chenliang Xu",
+        "Niaz Abdolrahim"
+      ],
+      "abstract": "We introduce OPENXRD, a comprehensive benchmarking framework for evaluating large language models (LLMs) and multimodal LLMs (MLLMs) in crystallography question answering. The framework measures context assimilation, or how models use fixed, domain-specific supporting information during inference. The framework includes 217 expert-curated X-ray diffraction (XRD) questions covering fundamental to advanced crystallographic concepts, each evaluated under closed-book (without context) and open-book (with context) conditions, where the latter includes concise reference passages generated by GPT-4.5 and refined by crystallography experts. We benchmark 74 state-of-the-art LLMs and MLLMs, including GPT-4, GPT-5, O-series, LLaVA, LLaMA, QWEN, Mistral, and Gemini families, to quantify how different architectures and scales assimilate external knowledge. Results show that mid-sized models (7B--70B parameters) gain the most from contextual materials, while very large models often show saturation or interference and the largest relative gains appear in small and mid-sized models. Expert-reviewed materials provide significantly higher improvements than AI-generated ones even when token counts are matched, confirming that content quality, not quantity, drives performance. OPENXRD offers a reproducible diagnostic benchmark for assessing reasoning, knowledge integration, and guidance sensitivity in scientific domains, and provides a foundation for future multimodal and retrieval-augmented crystallography systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-07-12",
+      "url": "https://doi.org/10.48550/arxiv.2507.09155",
+      "pdfUrl": "https://arxiv.org/pdf/2507.09155",
+      "citations": 1,
+      "score": 0.0873,
+      "titleHits": [
+        "question",
+        "answering",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415795271",
+      "title": "Gorilla: Large Language Model Connected with Massive APIs",
+      "authors": [
+        "Shishir G. Patil",
+        "Tianjun Zhang",
+        "Xin Wang",
+        "Joseph Gonzalez"
+      ],
+      "abstract": "Large Language Models (LLMs) have seen an impressive wave of advances recently, with models now excelling in a variety of tasks, such as mathematical reasoning and program synthesis. However, their potential to effectively use tools via API calls remains unfulfilled. This is a challenging task even for today's state-of-the-art LLMs such as GPT-4, largely due to their inability to generate accurate input arguments and their tendency to hallucinate the wrong usage of an API call. We release Gorilla, a finetuned LLaMA-based model that surpasses the performance of GPT-4 on writing API calls. When combined with a document retriever, Gorilla demonstrates a strong capability to adapt to test-time document changes, enabling flexible user updates or version changes. It also substantially mitigates the issue of hallucination, commonly encountered when prompting LLMs directly. To evaluate the model's ability, we introduce APIBench, a comprehensive dataset consisting of HuggingFace, TorchHub, and TensorHub APIs. The successful integration of the retrieval system with Gorilla demonstrates the potential for LLMs to use tools more accurately, keep up with frequently updated documentation, and consequently increase the reliability and applicability of their outputs. Gorilla's code, model, data, and demo are available at https://gorilla.cs.berkeley.edu",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-4020",
+      "pdfUrl": "",
+      "citations": 226,
+      "score": 0.0833,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4390961129",
+      "title": "CloudEval-YAML: A Practical Benchmark for Cloud Configuration Generation",
+      "authors": [
+        "Yifei Xu",
+        "Chen, Yuning",
+        "Xumiao Zhang",
+        "Xianshang Lin",
+        "Hu, Pan",
+        "Yunfei Ma",
+        "Songwu Lu",
+        "Wan Du",
+        "Zhuoqing Morley Mao",
+        "Ennan Zhai",
+        "Dennis Cai"
+      ],
+      "abstract": "Among the thriving ecosystem of cloud computing and the proliferation of Large Language Model (LLM)-based code generation tools, there is a lack of benchmarking for code generation in cloud-native applications. In response to this need, we present CloudEval-YAML, a practical benchmark for cloud configuration generation. CloudEval-YAML tackles the diversity challenge by focusing on YAML, the de facto standard of numerous cloud-native tools. We develop the CloudEval-YAML benchmark with practicality in mind: the dataset consists of hand-written problems with unit tests targeting practical scenarios. We further enhanced the dataset to meet practical needs by rephrasing questions in a concise, abbreviated, and bilingual manner. The dataset consists of 1011 problems that take more than 1200 human hours to complete. To improve practicality during evaluation, we build a scalable evaluation platform for CloudEval-YAML that achieves a 20 times speedup over a single machine. To the best of our knowledge, the CloudEval-YAML dataset is the first hand-written dataset targeting cloud-native applications. We present an in-depth evaluation of 12 LLMs, leading to a deeper understanding of the problems and LLMs, as well as effective methods to improve task performance and reduce cost.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-11-10",
+      "url": "https://doi.org/10.48550/arxiv.2401.06786",
+      "pdfUrl": "https://arxiv.org/pdf/2401.06786",
+      "citations": 9,
+      "score": 0.0679,
+      "titleHits": [
+        "cloud",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7159582760",
+      "title": "SpecVQA: A Benchmark for Spectral Understanding and Visual Question Answering in Scientific Images",
+      "authors": [
+        "Jialu Shen",
+        "Han Lyu",
+        "Suyang Zhong",
+        "Hanzheng Li",
+        "Haoyi Tao",
+        "Nan Wang",
+        "Changhong Chen",
+        "Xi Fang"
+      ],
+      "abstract": "Spectra are a prevalent yet highly information-dense form of scientific imagery, presenting substantial challenges to multimodal large language models (MLLMs) due to their unstructured and domain-specific characteristics. Here we introduce SpecVQA, a professional scientific-image benchmark for evaluating multimodal models on scientific spectral understanding, covering 7 representative spectrum types with expert-annotated question-answer pairs. The aim comprises two aspects: spectra scientific QA evaluation and corresponding underlying task evaluation. SpecVQA contains 620 figures and 3100 QA pairs curated from peer-reviewed literature, targeting both direct information extraction and domain-specific reasoning. To effectively reduce token length while preserving essential curve characteristics, we propose a spectral data sampling and interpolation reconstruction approach. Ablation studies further confirm that the approach achieves substantial performance improvements on the proposed benchmark. We test the capability of prominent MLLMs in scientific spectral understanding on our benchmark and present a leaderboard. This work represents an essential step toward enhancing spectral understanding in multimodal large models and suggests promising directions for extending visual-language models to broader scientific research and data analysis.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.48550/arxiv.2604.28039",
+      "pdfUrl": "https://arxiv.org/pdf/2604.28039",
+      "citations": 0,
+      "score": 0.0673,
+      "titleHits": [
+        "question",
+        "answering",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403674165",
+      "title": "Benchmarking OpenAI's APIs and Large Language Models for Repeatable, Efficient Question Answering Across Multiple Documents",
+      "authors": [
+        "Elena Filipovska",
+        "Ana Mladenovska",
+        "Merxhan Bajrami",
+        "Jovana Dobreva",
+        "Vellislava Hillman",
+        "Petre Lameski",
+        "Eftim Zdravevski"
+      ],
+      "abstract": "The rapid growth of document volumes and complexity in various domains necessitates advanced automated methods to enhance the efficiency and accuracy of information extraction and analysis.This paper aims to evaluate the efficiency and repeatability of OpenAI's APIs and other Large Language Models (LLMs) in automating question-answering tasks across multiple documents, specifically focusing on analyzing Data Privacy Policy (DPP) documents of selected EdTech providers.We test how well these models perform on large-scale text processing tasks using the OpenAI's LLM models (GPT 3.5 Turbo, GPT 4, GPT 4o) and APIs in several frameworks: direct API calls (i.e., one-shot learning), LangChain, and Retrieval Augmented Generation (RAG) systems.We also evaluate a local deployment of quantized versions (with FAISS) of LLM models (Llama-2-13B-chat-GPTQ).Through systematic evaluation against predefined use cases and a range of metrics, including response format, execution time, and cost, our study aims to provide insights into the optimal practices for document analysis.Our findings demonstrate that using OpenAI's LLMs via API calls is a workable workaround for accelerating document analysis when using a local GPU-powered infrastructure is not a viable solution, particularly for long texts.On the other hand, the local deployment is quite valuable for maintaining the data within the private infrastructure.Our findings show that the quantized models retain substantial relevance even with fewer parameters than ChatGPT and do not impose processing restrictions on the number of tokens.This study offers insights on maximizing the use of LLMs for better efficiency and data governance in addition to confirming their usefulness in improving document analysis procedures.",
+      "venue": "Annals of Computer Science and Information Systems",
+      "publishedAt": "2024-10-23",
+      "url": "https://doi.org/10.15439/2024f3979",
+      "pdfUrl": "https://annals-csis.org/Volume_39/drp/pdf/3979.pdf",
+      "citations": 7,
+      "score": 0.0626,
+      "titleHits": [
+        "question",
+        "answering"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214313045",
+      "title": "Benchmarking Virtualized Compute Instances in Amazon's Cloud for High-Performance Applications",
+      "authors": [
+        "Harika Naidu Beesabathuni"
+      ],
+      "abstract": "This paper presents a performance evaluation of virtualized compute instances within Amazon's Elastic Compute Cloud (EC2) infrastructure, with particular emphasis on their suitability for high-performance computing (HPC) applications. Cloud computing has emerged as a flexible and cost-effective alternative to traditional computing infrastructures, enabling on-demand access to virtualized computational resources. However, the performance implications of virtualization, especially for scientific and communication-intensive workloads, remain an important concern for researchers and practitioners. To address this issue, a comprehensive benchmarking methodology is employed to evaluate the computational, memory, storage, and parallel processing capabilities of Amazon EC2 instances. A range of benchmarking tools, including microbenchmarks and workload-oriented evaluations, are used to measure critical performance metrics such as resource provisioning time, computational throughput, memory hierarchy behavior, disk I/O performance, communication overhead, and application execution characteristics. The experimental results are compared with conventional high-performance computing systems to assess performance differences across workload categories and system configurations. Furthermore, the study investigates the cost-performance trade-offs associated with cloud-based execution and identifies limitations introduced by virtualization and shared infrastructure. The findings provide practical insights into the applicability of commodity cloud environments for scientific computing workloads and highlight scenarios in which cloud resources may complement or substitute traditional HPC systems.",
+      "venue": "International Journal of Intelligent Systems and Data Science",
+      "publishedAt": "2026-09-25",
+      "url": "https://doi.org/10.67231/czkw8a57",
+      "pdfUrl": "https://journals.femington.com/ijisds/article/download/410/138",
+      "citations": 0,
+      "score": 0.0619,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7111976028",
+      "title": "Noves innovacions en serveis de confiança compatibles eIDAS: Cloud and API Management",
+      "authors": [
+        "Bernal de Oliveira, Arthur"
+      ],
+      "abstract": "In the last two decades we have seen the rise and establishment of Cloud technologies and as-a-Service products. The Cloud has become the standard on where companies publish, store and develop their products and as-a-Service architectures have became the business model to go. But the appearance of these two new ways of develop and make business has made many companies go through a process of refactor and reinventing their products in order to fit with the new line that technology has taken. This is the case with TrustedX, on TrustedX we have a product that allows to make digital signatures and has been around for many years. On this project we try to adapt the TrustedX system to these new tendencies and create a product that allows digital signatures and works as-a-Service as well as add some valuable new features. The project will be developed by three students of the FIB (Marc Mendez, Xialoei Lin, Arthur Bernal) and will consist of two parts, a common one where the development of the technologies that will allow TrustedX to work as-a-Service will be made, and a specific one for each student that will add new features to this new product. The project will be supervised by professor Francisco Jordan who will be the director of the project. The specific part of this project will consist on creating a way to unify, manage and administrate the APIs that our project will have with the creation and deployment of an API manager and a GUI Administration app for users, client admins and system admins.",
+      "venue": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+      "publishedAt": "2020-06-01",
+      "url": "https://hdl.handle.net/2117/336047",
+      "pdfUrl": "http://hdl.handle.net/2117/336047",
+      "citations": 0,
+      "score": 0.0526,
+      "titleHits": [
+        "cloud",
+        "api"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4394597297",
+      "title": "Cloud-Native-Bench: an Extensible Benchmarking Framework to Streamline Cloud Performance Tests",
+      "authors": [
+        "Michiel Van Kenhove",
+        "Merlijn Sebrechts",
+        "Filip De Turck",
+        "Bruno Volckaert"
+      ],
+      "abstract": "The shift to the cloud among organizations has surged enormously over the last decade. As a result, an overwhelming amount of new cloud-based technologies emerged, making it increasingly more challenging to compare the different technologies and to identify the ideal technology that aligns best with a specific use case. The performance and resource usage of a system or software technology can be assessed by running benchmarks. Performing benchmarks has proven to be a time-consuming and error-prone task, especially when executing multiple consecutive tests on the same system. This sparked curiosity in exploring the feasibility of automating this manual benchmarking process. This paper proposes Cloud-NativeBench (CNB), a novel open source benchmarking framework implemented as a Kubernetes operator that fully automates the benchmarking cycle. The entire process, including benchmark deployment, the consecutive execution of benchmarks in a queue, results collection, and statistical data analysis, is fully automated. The framework is designed to be extensible without the need to adapt the operator itself, enabling users to develop fine-tuned custom benchmarks according to their specific use cases. A detailed evaluation shows the ease-of-use of Cloud-Native-Bench and how it streamlines the process of running benchmarks in cloud-native environments. Experiments show the importance of running benchmarks on cloud technologies. For example, employing a different web server technology can increase the mean throughput by 252%.",
+      "venue": "IEEE International Conference on Cloud Networking",
+      "publishedAt": "2023-11-01",
+      "url": "https://doi.org/10.1109/cloudnet59005.2023.10490079",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0501,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140171824",
+      "title": "Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents",
+      "authors": [
+        "Ruiying Ma",
+        "Shreya Shankar",
+        "Ruiqi Chen",
+        "Yiming Lin",
+        "Sepanta Zeighami",
+        "Rajoshi Ghosh",
+        "Abhinav Gupta",
+        "Anushrut Gupta",
+        "Tanmai Gopal",
+        "Aditya Parameswaran"
+      ],
+      "abstract": "However, building reliable data agents remains difficult because real enterprise data is fragmented across many heterogeneous database systems, with duplicated and inconsistent data, and key information often buried in unstructured text, requiring agents to go beyond just writing SQL or data science scripts to answer questions. Existing benchmarks tackle only individual pieces of this end-to-end workflow (e.g., text-to-SQL over a single database) and are increasingly saturated and contaminated. We present a new benchmark for LLM agents, the Data Agent Benchmark (DAB), grounded in a study of enterprises building production data agents across six industries. DAB comprises 104 queries across 17 datasets and 4 database management systems. On DAB, the best state-of-the-art agent achieves only 57% pass@1. We analyze agent failure modes and distill takeaways for future data-agent development. Our benchmark and experiment code are published at github.com/ucbepic/DataAgentBench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-21",
+      "url": "https://doi.org/10.48550/arxiv.2603.20576",
+      "pdfUrl": "https://arxiv.org/pdf/2603.20576",
+      "citations": 0,
+      "score": 0.0416,
+      "titleHits": [
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133348938",
+      "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+      "authors": [
+        "Yilun Wang",
+        "Guangba Yu",
+        "Haiyu Huang",
+        "Yujie Huang",
+        "Zirui Wang",
+        "Pengfei Chen",
+        "Michael R. Lyu"
+      ],
+      "abstract": "LLM agents are increasingly explored for automating root cause analysis (RCA) in cloud-native systems, creating a need to evaluate both diagnostic correctness and the quality of the supporting investigation. Existing static benchmarks offer repeatable inputs but limited system-facing interaction, while live testbeds expose realistic tools but hinder controlled comparison because incident evidence varies across runs; both paradigms focus primarily on final answers. To address these limitations, we present Cloud-OpsBench, an evaluation infrastructure for interactive and evidence-grounded cloud RCA. It comprises 754 runtime-verified cases across 57 fault types on two microservice workloads spanning application services and Kubernetes platform layers. Each fault is captured as a state snapshot and replayed through standard diagnostic interfaces, with outcome labels and diagnostic evidence graphs that enable matched comparisons and process-level analysis. Across ten LLM agents, the strongest Joint RCA Accuracy (JRA) reaches 0.76 on OnlineBoutique and 0.68 on TrainTicket, while the corresponding Evidence Closure Rates (ECR) are only 0.38 and 0.15. This outcome--process gap shows that final-answer correctness alone substantially overestimates agents' ability to perform evidence-grounded diagnosis.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-28",
+      "url": "https://doi.org/10.48550/arxiv.2603.00468",
+      "pdfUrl": "https://arxiv.org/pdf/2603.00468",
+      "citations": 1,
+      "score": 0.0377,
+      "titleHits": [
+        "cloud",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2100618668",
+      "title": "Performance Analysis of Cloud Computing Services for Many-Tasks Scientific Computing",
+      "authors": [
+        "Alexandru Iosup",
+        "Simon Ostermann",
+        "M.N. Yigitbasi",
+        "Radu Prodan",
+        "Thomas Fahringer",
+        "Dick H. J. Epema"
+      ],
+      "abstract": "Cloud computing is an emerging commercial infrastructure paradigm that promises to eliminate the need for maintaining expensive computing facilities by companies and institutes alike. Through the use of virtualization and resource time sharing, clouds serve with a single set of physical resources a large user base with different needs. Thus, clouds have the potential to provide to their owners the benefits of an economy of scale and, at the same time, become an alternative for scientists to clusters, grids, and parallel production environments. However, the current commercial clouds have been built to support web and small database workloads, which are very different from typical scientific computing workloads. Moreover, the use of virtualization and resource time sharing may introduce significant performance penalties for the demanding scientific computing workloads. In this work, we analyze the performance of cloud computing services for scientific computing workloads. We quantify the presence in real scientific computing workloads of Many-Task Computing (MTC) users, that is, of users who employ loosely coupled applications comprising many tasks to achieve their scientific goals. Then, we perform an empirical evaluation of the performance of four commercial cloud computing services including Amazon EC2, which is currently the largest commercial cloud. Last, we compare through trace-based simulation the performance characteristics and cost models of clouds and other scientific computing platforms, for general and MTC-based scientific computing workloads. Our results indicate that the current clouds need an order of magnitude in performance improvement to be useful to the scientific community, and show which improvements should be considered first to address this discrepancy between offer and demand.",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "publishedAt": "2011-02-24",
+      "url": "https://doi.org/10.1109/tpds.2011.66",
+      "pdfUrl": "",
+      "citations": 867,
+      "score": 0.0377,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4289979017",
+      "title": "A configurable method for benchmarking scalability of cloud-native applications",
+      "authors": [
+        "Sören Henning",
+        "Wilhelm Hasselbring"
+      ],
+      "abstract": "Abstract Cloud-native applications constitute a recent trend for designing large-scale software systems. However, even though several cloud-native tools and patterns have emerged to support scalability, there is no commonly accepted method to empirically benchmark their scalability. In this study, we present a benchmarking method, allowing researchers and practitioners to conduct empirical scalability evaluations of cloud-native applications, frameworks, and deployment options. Our benchmarking method consists of scalability metrics, measurement methods, and an architecture for a scalability benchmarking tool, particularly suited for cloud-native applications. Following fundamental scalability definitions and established benchmarking best practices, we propose to quantify scalability by performing isolated experiments for different load and resource combinations, which asses whether specified service level objectives (SLOs) are achieved. To balance usability and reproducibility, our benchmarking method provides configuration options, controlling the trade-off between overall execution time and statistical grounding. We perform an extensive experimental evaluation of our method’s configuration options for the special case of event-driven microservices. For this purpose, we use benchmark implementations of the two stream processing frameworks Kafka Streams and Flink and run our experiments in two public clouds and one private cloud. We find that, independent of the cloud platform, it only takes a few repetitions (≤ 5) and short execution times (≤ 5 minutes) to assess whether SLOs are achieved. Combined with our findings from evaluating different search strategies, we conclude that our method allows to benchmark scalability in reasonable time.",
+      "venue": "Empirical Software Engineering",
+      "publishedAt": "2022-08-06",
+      "url": "https://doi.org/10.1007/s10664-022-10162-1",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10664-022-10162-1.pdf",
+      "citations": 43,
+      "score": 0.0349,
+      "titleHits": [
+        "cloud"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7124470819",
+      "title": "Q&A-LF : A French Question-Answering Benchmark for Measuring Fine-Grained Lexical Knowledge",
+      "authors": [
+        "RALI/Département d’informatique et de recherche opérationnelle, Université de Montréal, Canada",
+        "Alexander Petrov",
+        "Alessandra Mancas",
+        "RALI/Département d’informatique et de recherche opérationnelle, Université de Montréal, Canada",
+        "Viviane Binet",
+        "RALI/Département d’informatique et de recherche opérationnelle, Université de Montréal, Canada",
+        "Antoine Venant",
+        "OLST/Département de linguistique et de traduction, Université de Montréal, Canada",
+        "François Lareau",
+        "OLST/Département de linguistique et de traduction, Université de Montréal, Canada",
+        "Yves Lepage",
+        "Philippe Langlais",
+        "RALI/Département d’informatique et de recherche opérationnelle, Université de Montréal, Canada"
+      ],
+      "abstract": "We introduce Q&A-LF, a French, questionanswering benchmark designed to assess the extent to which large language models capture fine-grained lexical knowledge.We investigate the ability of ChatGPT-4o mini, Qwen2.5-14B,Llama3.0-8B, and Llama3.1-8B to answer questions based on lexical functions from Meaning-Text Theory.Using various prompting setups with different levels of examples and context, we find that Qwen and ChatGPT generally outperform Llama models, achieving up to 70% accuracy, while Llama models reach just above 60%.We identify LFs that are particularly easy or especially challenging for the models.We further investigate whether providing sentence-level context and one-shot prompting improve performance, especially on semantically complex functions.",
+      "venue": "International conference Recent advances in natural language processing",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.26615/978-954-452-098-4-110",
+      "pdfUrl": "https://doi.org/10.26615/978-954-452-098-4-110",
+      "citations": 0,
+      "score": 0.0274,
+      "titleHits": [
+        "question",
+        "answering",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389519341",
+      "title": "FACTIFY3M: A benchmark for multimodal fact verification with explainability through 5W Question-Answering",
+      "authors": [
+        "Megha Chakraborty",
+        "Khushbu Pahwa",
+        "Anku Rani",
+        "Shreyas Chatterjee",
+        "Dwip Dalal",
+        "Harshit Dave",
+        "Ritvik Garimella",
+        "Preethi Gurumurthy",
+        "Adarsh Mahor",
+        "Samahriti Mukherjee",
+        "Aditya Pakala",
+        "Ishan Paul",
+        "Janvita Reddy",
+        "Arghya Sarkar",
+        "Kinjal Sensharma",
+        "Aman R. Chadha",
+        "Amit Sheth",
+        "Amitava Das"
+      ],
+      "abstract": "Megha Chakraborty, Khushbu Pahwa, Anku Rani, Shreyas Chatterjee, Dwip Dalal, Harshit Dave, Ritvik G, Preethi Gurumurthy, Adarsh Mahor, Samahriti Mukherjee, Aditya Pakala, Ishan Paul, Janvita Reddy, Arghya Sarkar, Kinjal Sensharma, Aman Chadha, Amit Sheth, Amitava Das. Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing. 2023.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.945",
+      "pdfUrl": "https://aclanthology.org/2023.emnlp-main.945.pdf",
+      "citations": 5,
+      "score": 0.0181,
+      "titleHits": [
+        "question",
+        "answering",
+        "benchmark"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2614773467",
+      "title": "Cloud-Based Benchmarking of Medical Image Analysis",
+      "authors": [
+        "Katharina Grünberg",
+        "Oscar Alfonso Jiménez–del–Toro",
+        "Jakab András",
+        "Georg Langs",
+        "T S Fernandez",
+        "Marianne Winterstein",
+        "M Weber",
+        "Markus Krenn"
+      ],
+      "abstract": "regulations and therefore free for general use.",
+      "venue": "Springer eBooks",
+      "publishedAt": "2017-01-01",
+      "url": "https://doi.org/10.1007/978-3-319-49644-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/978-3-319-49644-3.pdf?pdf=button",
+      "citations": 19,
+      "score": 0.0,
+      "titleHits": [
+        "cloud"
+      ]
+    }
+  ]
+}

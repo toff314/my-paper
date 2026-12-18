@@ -1,0 +1,98 @@
+{
+  "chunk_id": 1,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p1_t12",
+      "type": "paragraph",
+      "text": "Proposed mitigations. Several techniques, many ad-hoc in nasystems, increasingly aim to provide the property of (optimistic) responsiveness [6, 21, 31, 41]. Roughly speaking, a protocol is respon- ture, have been proposed to deter timing games. As a general theme, sive if it can confirm transactions in time proportional to the actual these involve some mechanism to penalize the leader when a denetwork delay instead of a worst-case bound. Typically, these proto- layed proposal is detected by the protocol—a detailed comparison is cols are responsive under optimistic or “happy path” conditions (e.g., given in Section 1.2. The most concrete design among these penaltywhen the leader does not equivocate). In real network settings, the based approaches was put forth and analyzed in very recent work actual delay is typically much smaller on average than the worst- by Alpturer et al. [2]. However, we find that implementing their case bound—this means that by being able to adapt to network design requires strong assumptions and significant knowledge on conditions, responsive protocols can yield practical improvements part of the mechanism designer. This includes knowing how the in both protocol latency and throughput. It is not surprising that MEV increases with time, the exact distribution of peer-to-peer responsive designs underpin layer-1 blockchains like Aptos, Monad, network latency among consensus nodes, and assuming limited and Sui, and an upcoming upgrade on Solana. malicious behavior among parties tasked with detecting delayed While responsiveness has received significant attention in the proposals. As a result, major hurdles exist for practical deployment. consensus literature, minimal work has been done to understand Our approach: multiple competing leaders. We employ a difthe incentives behind it. This is despite common acknowledgment ferent approach to deter timing games—multiple competing leaders. that for blockchain systems in particular, significant monetary in- The intuition is simple: instead of designing a mechanism to detect centives can lead to timing games [11, 35] where block proposals are and penalize a single leader’s delayed proposal, we make multiple delayed on purpose, resulting in a potential loss of responsiveness. leaders compete with each other for rewards. Then, if one leader delays its proposal to capture more MEV, it may lose out to an- We model M(a) for action a as arising from an unknown distribuother who does not delay and therefore has its proposal confirmed. tion (but restricted to a specific class), but state it here as a concrete The incentives faced by leaders in this design resemble those faced function for clarity.",
+      "zh": "提议的缓解措施。已有若干技术（许多尚处于萌芽阶段、较为临时）被提出来遏制时机博弈。其共同思路是：为系统提供（乐观的）响应性这一性质的协议日益增多 [6, 21, 31, 41]。这些机制大致都包含某种在协议检测到拖延的提议时惩罚领导者的做法——第 1.2 节给出了详细比较。粗略地说，一个协议是响应式的，如果它能在与实际网络延迟成正比的时间内确认交易，这些基于惩罚的方法中最具体的设计由 Alpturer 等人 [2] 在最近的工作中提出并分析。然而我们发现，实现他们的设计需要很强的假设和机制设计者掌握大量知识，而不是依赖于一个最坏情况上界。通常，这些协议在乐观或「快乐路径」（happy path）条件下（例如领导者不作双签时）是响应式的。这包括：知道 MEV 如何随时间增长、共识节点之间点对点网络延迟的精确分布，以及假设被委以检测延迟提议的参与方中只有有限的恶意行为。在实际网络环境中，实际延迟在平均值上通常远小于最坏情况上界——这意味着，通过能够适应网络条件，响应式协议能在协议延迟和吞吐量两方面带来实际收益。因此，实际部署存在重大障碍。响应式设计支撑了 Aptos、Monad、Sui 等第一层区块链以及 Solana 即将到来的一次升级，这并不令人意外。虽然响应性在共识文献中受到大量关注，但对于理解其背后激励的工作却少之又少。我们的方法：多个相互竞争的领导者。我们采用一种尽管人们普遍承认、特别是对于区块链系统而言，有……（原文此处截断）"
+    },
+    {
+      "id": "p2_t2",
+      "type": "paragraph",
+      "text": "by players in the Prisoner’s Dilemma, but with the game-theoretic Leveraging multiple leaders (Section 3.4). We show how a forces pushing toward the optimal outcome (“propose early”) rather",
+      "zh": "博弈论力量推向最优结果（「尽早提议」）的一侧，正如囚徒困境中的参与者所面对的那样，只不过这里的方向是（原文此处截断）"
+    },
+    {
+      "id": "p2_t3",
+      "type": "paragraph",
+      "text": "multi-leader design allows us to not only circumvent the previous",
+      "zh": "利用多个领导者（第 3.4 节）。我们展示了多领导者设计如何使我们不仅能够绕开之前的不可能性结论，"
+    },
+    {
+      "id": "p2_t4",
+      "type": "paragraph",
+      "text": "than the worse outcome (“delay”) from the system’s perspective.",
+      "zh": "从系统角度看则是更差的结果（「拖延」）。"
+    },
+    {
+      "id": "p2_t5",
+      "type": "paragraph",
+      "text": "impossibility, but also do so with zero budget! The core idea is",
+      "zh": "而且是以零预算实现的！核心思想是"
+    },
+    {
+      "id": "p2_t6",
+      "type": "paragraph",
+      "text": "While multi-leader designs have been considered previously for to make leaders race with each other—only the earliest leader’s other goals like performance, censorship-resistance, and privacy,",
+      "zh": "虽然多领导者设计此前已被出于性能、抗审查性和隐私等其他目标而考虑过，"
+    },
+    {
+      "id": "p2_t7",
+      "type": "paragraph",
+      "text": "proposal receives any utility from the block. In practice, this will",
+      "zh": "让领导者相互竞赛——只有最早提议的领导者的提议才能获得该区块的任何效用。在实践中，这将是"
+    },
+    {
+      "id": "p2_t8",
+      "type": "paragraph",
+      "text": "our work shows that they also have significant advantages in this",
+      "zh": "但我们的工作表明，在响应性这一"
+    },
+    {
+      "id": "p2_t9",
+      "type": "paragraph",
+      "text": "be the leader whose proposal gets e.g., enough attestations earliest",
+      "zh": "其提议（例如）最早获得足够多见证（attestation）的领导者，"
+    },
+    {
+      "id": "p2_t10",
+      "type": "paragraph",
+      "text": "new context of responsiveness. In particular, we design mechanisms",
+      "zh": "新语境下，它们同样具有显著优势。特别地，我们设计了机制"
+    },
+    {
+      "id": "p2_t11",
+      "type": "paragraph",
+      "text": "and is confirmed by the consensus protocol.",
+      "zh": "并被共识协议确认。"
+    },
+    {
+      "id": "p2_t12",
+      "type": "paragraph",
+      "text": "to deter timing games even when MEV is unbounded and with",
+      "zh": "用以遏制时机博弈，即便 MEV 无界、且对网络延迟"
+    },
+    {
+      "id": "p2_t13",
+      "type": "paragraph",
+      "text": "Within our simple two-choice model, suppose that a leader who",
+      "zh": "在我们简单的二选一模型中，假设一位领导者"
+    },
+    {
+      "id": "p2_t14",
+      "type": "paragraph",
+      "text": "minimal to no knowledge of the network latency. Our mechanism plays early will always have its proposal chosen ahead of another is also simpler—it requires no sophisticated detection of delays, no leader who plays late. Then, under a suitable MEV bound, we show payments, and no stake held from leaders. We emphasize that this that for all leaders, proposing early is the strictly dominant stratis in stark contrast with single-leader designs, for which we show egy—i.e., the strongest-possible justification for choosing a given that these components are necessary.",
+      "zh": "早早行动的领导者，其提议总会被优先于晚行动的领导者选中。那么，在适当的 MEV 上界下，我们证明：对所有领导者而言，尽早提议是严格占优策略——即对选择某一既定策略所能提供的最强论证。我们的机制也更简单——它不需要复杂的延迟检测、不需要付款、也不需要扣押领导者的质押。我们强调，这与单领导者设计形成鲜明对比：对后者我们证明了这些组成部分是必需的。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p2_t15",
+      "type": "paragraph",
+      "text": "strategy. Notably, our mechanism needs no budget for rewarding",
+      "zh": "策略。值得注意的是，我们的机制在奖励（或惩罚）领导者方面不需要任何预算，"
+    }
+  ]
+}

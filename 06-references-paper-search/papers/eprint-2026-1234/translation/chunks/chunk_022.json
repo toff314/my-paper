@@ -1,0 +1,133 @@
+{
+  "chunk_id": 22,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p12_t20",
+      "type": "paragraph",
+      "text": "An interesting open direction is to design consensus protocols that balance both cooperation and competition between parties.",
+      "zh": "一个有趣的开放方向是设计能够在各方之间的合作与竞争之间取得平衡的共识协议。"
+    },
+    {
+      "id": "p12_t21",
+      "type": "paragraph",
+      "text": "This would allow for appropriately navigating tradeoffs between performance and incentive-compatibility.",
+      "zh": "这将使人们能够恰当地权衡性能与激励相容性之间的取舍。"
+    },
+    {
+      "id": "p12_t22",
+      "type": "heading",
+      "level": 2,
+      "text": "Conclusion",
+      "zh": "结论"
+    },
+    {
+      "id": "p12_t23",
+      "type": "paragraph",
+      "text": "We presented a framework for designing responsive mechanisms to incentivize responsiveness in consensus protocols and deter timing games. For single-leader protocols, we showed a general lower bound on the budget required for such responsive mechanisms, and explicit constructions for a number of different settings. We then investigated multi-leader designs to show their fundamental advantage in incentivizing responsiveness through leader competition.",
+      "zh": "我们提出了一个用于设计响应式机制的框架，以激励共识协议中的响应性并遏制时序博弈。对于单领导者协议，我们给出了此类响应式机制所需预算的一般下界，并针对若干不同设定给出了显式构造。随后我们研究了多领导者设计，以展示其通过领导者竞争来激励响应性的根本优势。"
+    },
+    {
+      "id": "p12_t24",
+      "type": "heading",
+      "level": 2,
+      "text": "References",
+      "zh": "参考文献"
+    },
+    {
+      "id": "p12_t25",
+      "type": "note",
+      "text": "[1] Ittai Abraham, Yuval Efron, and Ling Ren. 2025. The Latency Cost Of Censorship Resistance. Cryptology ePrint Archive, Paper 2025/2136. https://eprint.iacr.org/2025/2136",
+      "zh": "[1] Ittai Abraham, Yuval Efron, and Ling Ren. 2025. The Latency Cost Of Censorship Resistance. Cryptology ePrint Archive, Paper 2025/2136. https://eprint.iacr.org/2025/2136"
+    },
+    {
+      "id": "p12_t26",
+      "type": "note",
+      "text": "[2] Kaya Alpturer, Kushal Babel, and Aditya Saraf. 2025. Timing Games in Responsive Consensus Protocols. arXiv:2510.25144",
+      "zh": "[2] Kaya Alpturer, Kushal Babel, and Aditya Saraf. 2025. Timing Games in Responsive Consensus Protocols. arXiv:2510.25144"
+    },
+    {
+      "id": "p12_t27",
+      "type": "note",
+      "text": "[3] Kaya Alpturer and S. Matthew Weinberg. 2024. Optimal RANDAO Manipulation",
+      "zh": "[3] Kaya Alpturer and S. Matthew Weinberg. 2024. Optimal RANDAO Manipulation"
+    },
+    {
+      "id": "p13_t0",
+      "type": "note",
+      "text": "[4] Yackolley Amoussou-Guenou, Bruno Biais, Maria Potop-Butucaru, and Sara Tucci Piergiovanni. 2020. Rational vs Byzantine Players in Consensus-based Blockchains. In AAMAS. International Foundation for Autonomous Agents and Multiagent Systems, 43–51.",
+      "zh": "[4] Yackolley Amoussou-Guenou, Bruno Biais, Maria Potop-Butucaru, and Sara Tucci Piergiovanni. 2020. Rational vs Byzantine Players in Consensus-based Blockchains. In AAMAS. International Foundation for Autonomous Agents and Multiagent Systems, 43–51."
+    },
+    {
+      "id": "p13_t1",
+      "type": "note",
+      "text": "[5] Hagit Attiya, Cynthia Dwork, Nancy A. Lynch, and Larry J. Stockmeyer. 1994.",
+      "zh": "[5] Hagit Attiya, Cynthia Dwork, Nancy A. Lynch, and Larry J. Stockmeyer. 1994."
+    },
+    {
+      "id": "p13_t2",
+      "type": "term",
+      "text": "Bounds on the Time to Reach Agreement in the Presence of Timing Uncertainty. J. ACM 41, 1 (1994), 122–152.",
+      "zh": "Bounds on the Time to Reach Agreement in the Presence of Timing Uncertainty. J. ACM 41, 1 (1994), 122–152.",
+      "explain": "参考文献[5]的续行，给出计时不确定性下达成一致所需时间上界的论文出处。"
+    },
+    {
+      "id": "p13_t3",
+      "type": "note",
+      "text": "[6] Kushal Babel, Andrey Chursin, George Danezis, Anastasios Kichidis, Lefteris Kokoris-Kogias, Arun Koshy, Alberto Sonnino, and Mingwei Tian. 2025. Mysticeti: Reaching the Latency Limits with Uncertified DAGs. In NDSS.",
+      "zh": "[6] Kushal Babel, Andrey Chursin, George Danezis, Anastasios Kichidis, Lefteris Kokoris-Kogias, Arun Koshy, Alberto Sonnino, and Mingwei Tian. 2025. Mysticeti: Reaching the Latency Limits with Uncertified DAGs. In NDSS."
+    },
+    {
+      "id": "p13_t4",
+      "type": "note",
+      "text": "[7] Kushal Babel, Philip Daian, Mahimna Kelkar, and Ari Juels. 2023. Clockwork Finance: Automated Analysis of Economic Security in Smart Contracts. In IEEE S&P. 2499–2516.",
+      "zh": "[7] Kushal Babel, Philip Daian, Mahimna Kelkar, and Ari Juels. 2023. Clockwork Finance: Automated Analysis of Economic Security in Smart Contracts. In IEEE S&P. 2499–2516."
+    },
+    {
+      "id": "p13_t5",
+      "type": "note",
+      "text": "[8] Michael Ben-Or. 1985. Fast Asynchronous Byzantine Agreement (Extended Abstract). In PODC. ACM, 149–151.",
+      "zh": "[8] Michael Ben-Or. 1985. Fast Asynchronous Byzantine Agreement (Extended Abstract). In PODC. ACM, 149–151."
+    },
+    {
+      "id": "p13_t6",
+      "type": "note",
+      "text": "[9] Jonah Brown-Cohen, Arvind Narayanan, Alexandros Psomas, and S. Matthew Weinberg. 2019. Formal Barriers to Longest-Chain Proof-of-Stake Protocols. In EC. ACM, 459–473.",
+      "zh": "[9] Jonah Brown-Cohen, Arvind Narayanan, Alexandros Psomas, and S. Matthew Weinberg. 2019. Formal Barriers to Longest-Chain Proof-of-Stake Protocols. In EC. ACM, 459–473."
+    },
+    {
+      "id": "p13_t7",
+      "type": "note",
+      "text": "[10] Christian Cachin, Jovana Micic, and Nathalie Steinhauer. 2022. Quick Order",
+      "zh": "[10] Christian Cachin, Jovana Micic, and Nathalie Steinhauer. 2022. Quick Order"
+    },
+    {
+      "id": "p13_t8",
+      "type": "term",
+      "text": "Fairness. In FC. 316–333.",
+      "zh": "Fairness. In FC. 316–333.",
+      "explain": "参考文献[10]的续行，标明该论文发表于 FC 会议第 316–333 页。"
+    },
+    {
+      "id": "p13_t9",
+      "type": "note",
+      "text": "[11] ChorusOne Team. 2025. Timing Games on Solana: Validator Incentives, Network",
+      "zh": "[11] ChorusOne Team. 2025. Timing Games on Solana: Validator Incentives, Network"
+    },
+    {
+      "id": "p13_t10",
+      "type": "term",
+      "text": "Impacts, and Agave’s Hidden Inefficiencies. https://x.com/ChorusOne/status/1955615856580301252",
+      "zh": "Impacts, and Agave’s Hidden Inefficiencies. https://x.com/ChorusOne/status/1955615856580301252",
+      "explain": "参考文献[11]的续行，补全论文标题并给出原始推文链接。"
+    },
+    {
+      "id": "p13_t11",
+      "type": "note",
+      "text": "[12] Philip Daian, Steven Goldfeder, Tyler Kell, Yunqi Li, Xueyuan Zhao, Iddo Bentov,",
+      "zh": "[12] Philip Daian, Steven Goldfeder, Tyler Kell, Yunqi Li, Xueyuan Zhao, Iddo Bentov,"
+    }
+  ]
+}

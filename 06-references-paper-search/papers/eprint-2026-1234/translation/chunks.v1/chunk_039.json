@@ -1,0 +1,103 @@
+{
+  "chunk_id": 39,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t44",
+      "type": "paragraph",
+      "text": "Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 −𝑡1) −𝑚+",
+      "zh": "Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 − 𝑡1) − 𝑚+（公式保留原文）"
+    },
+    {
+      "id": "p13_t45",
+      "type": "note",
+      "text": "[23] Idit Keidar, Oded Naor, Ouri Poupko, and Ehud Shapiro. 2023. Cordial Miners: Γ",
+      "zh": "[23] Idit Keidar, Oded Naor, Ouri Poupko, and Ehud Shapiro. 2023. Cordial Miners: Γ（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t46",
+      "type": "term",
+      "text": "Fast and Efficient Consensus for Every Eventuality. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 26:1–26:22.",
+      "zh": "Fast and Efficient Consensus for Every Eventuality. In DISC (LIPIcs). Schloss Dagstuhl - Leibniz-Zentrum für Informatik, 26:1–26:22.",
+      "explain": "Cordial Miners 论文，文献 [23]，面向所有情形的高效共识协议，属于异步无领导者协议类别。"
+    },
+    {
+      "id": "p13_t47",
+      "type": "paragraph",
+      "text": "for all (𝑡0,𝑡1). Now, this is guaranteed exactly when Rlate(𝑡1) is",
+      "zh": "对所有 (𝑡0, 𝑡1) 成立。现在，当 Rlate(𝑡1) 严格小于"
+    },
+    {
+      "id": "p13_t48",
+      "type": "term",
+      "text": "[24] Mahimna Kelkar, Fan Zhang, Steven Goldfeder, and Ari Juels. 2020. Order- Fairness for Byzantine Consensus. In CRYPTO. 451–480.",
+      "zh": "[24] Mahimna Kelkar, Fan Zhang, Steven Goldfeder, and Ari Juels. 2020. Order- Fairness for Byzantine Consensus. In CRYPTO. 451–480.",
+      "explain": "本文作者 Kelkar 等关于拜占庭共识顺序公平性的论文，文献 [24]，提出按网络多数收到顺序排列交易的目标，与本文领导者竞争思路呼应。"
+    },
+    {
+      "id": "p13_t49",
+      "type": "paragraph",
+      "text": "strictly less than the infimum of the RHS over all 𝑡0. This gives,",
+      "zh": "右端在所有 𝑡0 上的下确界时，上式恰好成立。这给出，"
+    },
+    {
+      "id": "p13_t50",
+      "type": "paragraph",
+      "text": "\u0001 −𝑡1 −𝑚+",
+      "zh": "−𝑡1 − 𝑚+（公式碎片，保留原文）"
+    },
+    {
+      "id": "p13_t51",
+      "type": "paragraph",
+      "text": "\u0000Rearly(𝑡0) + 𝑡0",
+      "zh": "Rearly(𝑡0) + 𝑡0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p13_t52",
+      "type": "term",
+      "text": "Solana",
+      "zh": "Solana",
+      "explain": "高性能公链 Solana，本文多次作为时机博弈与区块生产供应链的实证案例引用（如 [11, 29]）。"
+    },
+    {
+      "id": "p13_t53",
+      "type": "paragraph",
+      "text": "Rlate(𝑡1) < inf",
+      "zh": "Rlate(𝑡1) < inf（公式碎片，保留原文）"
+    },
+    {
+      "id": "p13_t54",
+      "type": "note",
+      "text": "[25] Quentin Kniep, Jakub Sliwinski, and Roger Wattenhofer. 2025. Γ",
+      "zh": "[25] Quentin Kniep, Jakub Sliwinski, and Roger Wattenhofer. 2025. Γ（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t55",
+      "type": "note",
+      "text": "Alpenglow Consensus. https://drive.google.com/file/d/1Rlr3PdHsBmPahOInP6- 𝑡0≤𝑡1",
+      "zh": "Alpenglow Consensus. https://drive.google.com/file/d/1Rlr3PdHsBmPahOInP6- 𝑡0≤𝑡1（文献条目，保留原文）"
+    },
+    {
+      "id": "p13_t56",
+      "type": "term",
+      "text": "Pl0bMzdayltdV/view",
+      "zh": "Pl0bMzdayltdV/view",
+      "explain": "Solana Alpenglow 共识设计文档的 Google Drive 链接尾部，文献 [25]。"
+    },
+    {
+      "id": "p13_t57",
+      "type": "paragraph",
+      "text": "for all 𝑡1, which are exactly the conditions in the theorem statement",
+      "zh": "对所有 𝑡1 成立，这正是定理陈述中的条件。"
+    },
+    {
+      "id": "p13_t58",
+      "type": "term",
+      "text": "[26] Jason Milionis, Ciamac C. Moallemi, and Tim Roughgarden. 2024. Automated Market Making and Arbitrage Profits in the Presence of Fees. In FC (1) (Lecture Notes in Computer Science). Springer, 159–171. [27] Andrew Miller, Ahmed E. Kosba, Jonathan Katz, and Elaine Shi. 2015. Nonout- sourceable Scratch-Off Puzzles to Discourage Bitcoin Mining Coalitions. In CCS. ACM, 680–691.",
+      "zh": "[26] Jason Milionis, Ciamac C. Moallemi, and Tim Roughgarden. 2024. Automated Market Making and Arbitrage Profits in the Presence of Fees. In FC (1) (Lecture Notes in Computer Science). Springer, 159–171. [27] Andrew Miller, Ahmed E. Kosba, Jonathan Katz, and Elaine Shi. 2015. Nonoutsourceable Scratch-Off Puzzles to Discourage Bitcoin Mining Coalitions. In CCS. ACM, 680–691.",
+      "explain": "两条文献条目（[26] 存在费用时自动做市与套利利润、[27] 阻止比特币挖矿联盟的不可外包刮刮卡谜题），参考文献保留原文。"
+    }
+  ]
+}

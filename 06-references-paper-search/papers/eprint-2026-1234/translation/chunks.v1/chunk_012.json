@@ -1,0 +1,106 @@
+{
+  "chunk_id": 12,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p5_t22",
+      "type": "paragraph",
+      "text": "(late).",
+      "zh": "（late）。（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t23",
+      "type": "note",
+      "text": "𝑤 𝑤",
+      "zh": "𝑤 𝑤（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t24",
+      "type": "paragraph",
+      "text": "always responsive R is to set a heavy penalty for late proposal that",
+      "zh": "总是响应式 R 的做法是：对晚提议设置一个超过任何额外 MEV 的重罚。"
+    },
+    {
+      "id": "p5_t25",
+      "type": "paragraph",
+      "text": "The first condition ensures that the leader wants to propose a block is larger than any additional MEV received. Concretely, we can set instead of staying silent. The second condition incentivizes early Rearly(𝑡) = −𝑡+ 𝜖and Rlate(𝑡) = −𝑡−𝑚+",
+      "zh": "第一个条件确保领导者愿意提议区块而不是保持沉默；第二个条件激励尽早提议而非晚提议。具体地，我们可以设 Rearly(𝑡) = −𝑡 + 𝜖 且 Rlate(𝑡) = −𝑡 − 𝑚+"
+    },
+    {
+      "id": "p5_t26",
+      "type": "paragraph",
+      "text": "Γ for any small 𝜖> 0. It is",
+      "zh": "Γ，对任意小的 𝜖 > 0。不难看出，"
+    },
+    {
+      "id": "p5_t27",
+      "type": "paragraph",
+      "text": "proposal over late proposal. not hard to see that for such an R, due to the high penalty in Rlate, We also consider a stronger notion—always or point-wise re- a leader will always be worse off choosing late. Note that there is",
+      "zh": "对于这样的 R，由于 Rlate 中的高额惩罚，领导者选择 late 总会更糟。注意对 T 无需任何限制，因为它的实现值是可观察的。我们还考虑一个更强的概念——「总是」或逐点响应性，即条件需对外生效用的所有实现都成立。具体地，若对所有世界 (T, M) 及支撑集中的所有 (T, M)，都有：(i) Uleader_{(T,M)}(early) > 0；且 (ii) Uleader_{(T,M)}(early) > Uleader_{(T,M)}(late)。下面的定理 3.4 刻画了可检测场景中所有「总是响应式」的奖励函数。此外，它还表明这样的 R 的最小预算为 𝑚+Γ。"
+    },
+    {
+      "id": "p5_t28",
+      "type": "paragraph",
+      "text": "no restriction needed on T since its realization is observable.",
+      "zh": "（承上）其条件的成立无需依赖 T 的实现，因为 T 的实现是可观察的。"
+    },
+    {
+      "id": "p5_t29",
+      "type": "paragraph",
+      "text": "sponsiveness where the conditions need to hold for all realizations of exogenous utility. Concretely, R is always responsive if Theorem 3.4 below characterizes all reward functions that are for all worlds (T, M) and all (T, M) in the support, it holds that always responsive in the detectable setting. Further, it shows that(i) Uleader (T,M) (early) > 0; and (ii) Uleader (T,M) (early) > Uleader the minimal budget of such an R is 𝑚+ Γ.",
+      "zh": "（承上）只要有可能，我们将在结果中努力达到这一点。定理 3.4：考虑一个具有有限 𝑚+Γ 的可检测场景 Γ。当领导者可能比机制更了解世界时，「总是响应式」的 R 特别有用。"
+    },
+    {
+      "id": "p5_t30",
+      "type": "paragraph",
+      "text": "(T,M) (late). Whenever possible, we will try to achieve this within our results. Theorem 3.4. Consider a detectable setting Γ with finite𝑚+ Γ. Then, An always responsive R is particularly useful when the leader R = (Rearly, Rlate) is always responsive iff. the following hold: may have more knowledge about the world than the mechanism.",
+      "zh": "R = (Rearly, Rlate) 是「总是响应式」的，当且仅当以下条件成立："
+    },
+    {
+      "id": "p5_t31",
+      "type": "list",
+      "items": [
+        "Rearly(𝑡) > −𝑡 for all 𝑡;"
+      ],
+      "zh_items": [
+        "Rearly(𝑡) > −𝑡，对所有 𝑡 成立；"
+      ]
+    },
+    {
+      "id": "p5_t32",
+      "type": "paragraph",
+      "text": "For example, such an R incentivizes early proposal even when",
+      "zh": "例如，这样的 R 即使在"
+    },
+    {
+      "id": "p5_t33",
+      "type": "list",
+      "items": [
+        "Rlate(𝑡) < inf𝑥≤𝑡(Rearly(𝑥) + 𝑥) −𝑡−𝑚+ for all 𝑡."
+      ],
+      "zh_items": [
+        "Rlate(𝑡) < inf_{𝑥≤𝑡}(Rearly(𝑥) + 𝑥) − 𝑡 − 𝑚+Γ，对所有 𝑡 成立。"
+      ]
+    },
+    {
+      "id": "p5_t34",
+      "type": "paragraph",
+      "text": "the leader knows the exact exogenous realization (T, M) but the",
+      "zh": "领导者知道精确的外生实现 (T, M) 而"
+    },
+    {
+      "id": "p5_t35",
+      "type": "note",
+      "text": "Γ",
+      "zh": "Γ（公式碎片，保留原文）"
+    },
+    {
+      "id": "p5_t36",
+      "type": "paragraph",
+      "text": "mechanism does not. Over all such responsive R, the infimum of the required budget is",
+      "zh": "机制不知道时，也能激励尽早提议。在所有这样的响应式 R 中，所需预算的下确界为"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "chunk_id": 13,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p7_t43",
+      "type": "paragraph",
+      "text": "In particular, when all leaders play late in ®s (i.e., 𝐸= 0), a leader does not want to individually switch to early (i.e., resulting in ®s′) exactly when 𝑈®s 𝑖> 𝑈®s′ 𝑖. Over all worlds in Γ, the profile ®s(late) is an equilibrium exactly when eMΓ > 𝐾. Note further in this case, the equilibrium ®s(late) dominates ®s(early).",
+      "zh": "特别地，当所有领导者在 ®s 中都选择晚提议（即 𝐸= 0）时，某个领导者不愿单独转向早提议（即得到 ®s′）恰好当且仅当 𝑈®s 𝑖> 𝑈®s′ 𝑖。在 Γ 中的所有世界上，策略组合 ®s(late) 是均衡恰好当且仅当 eMΓ > 𝐾。还需注意，在这种情况下，均衡 ®s(late) 支配 ®s(early)。"
+    },
+    {
+      "id": "p7_t44",
+      "type": "paragraph",
+      "text": "□",
+      "zh": "□（证毕）"
+    },
+    {
+      "id": "p7_t45",
+      "type": "paragraph",
+      "text": "3.4.1 Discussion. Theorem 3.7 shows that leader competition allows incentivizing early proposal in undetectable settings even in",
+      "zh": "3.4.1 讨论。定理 3.7 表明，领导者竞争使得在不可检测的场景中也能激励早提议，即使"
+    },
+    {
+      "id": "p7_t46",
+      "type": "paragraph",
+      "text": "the presence of MEV despite this not being feasible with a single",
+      "zh": "即使在存在 MEV 的情况下（也成立）。"
+    },
+    {
+      "id": "p7_t47",
+      "type": "paragraph",
+      "text": "leader. We now discuss several other advantages of the undetectable",
+      "zh": "我们现在讨论不可检测的多领导者场景相对于甚至可检测的单领导者场景的其他几项优势。"
+    },
+    {
+      "id": "p7_t48",
+      "type": "paragraph",
+      "text": "multi-leader setting to even the detectable single-leader setting.",
+      "zh": "多领导者场景相对于甚至可检测的单领导者场景。"
+    },
+    {
+      "id": "p7_t49",
+      "type": "paragraph",
+      "text": "Budget comparison. Observe that the MEV doesn’t even need",
+      "zh": "预算比较。注意，MEV 甚至不需要"
+    },
+    {
+      "id": "p7_t50",
+      "type": "paragraph",
+      "text": "to be bounded in absolute terms—the only requirement is on the ratio between the MEV for proposing late vs early. Further, the",
+      "zh": "按绝对值有界——唯一的要求是晚提议与早提议的 MEV 之间的比值。此外，"
+    },
+    {
+      "id": "p7_t51",
+      "type": "paragraph",
+      "text": "budget requirement of the reward mechanism is zero! This itself is",
+      "zh": "奖励机制的预算需求为零！这本身"
+    },
+    {
+      "id": "p7_t52",
+      "type": "paragraph",
+      "text": "significant—in the single leader setting, even in the best-case scenario where the leader action can be detected, the budget required",
+      "zh": "就很重要——在单领导者场景中，即便在领导者行为可被检测的最佳情形下，所需的预算"
+    },
+    {
+      "id": "p7_t53",
+      "type": "paragraph",
+      "text": "is proportional to the bound on the MEV.",
+      "zh": "（其预算）与 MEV 的上界成正比。"
+    },
+    {
+      "id": "p7_t54",
+      "type": "paragraph",
+      "text": "Robustness to changes in MEV. In the single-leader setting, since the MEV bound is explicitly embedded into the mechanism R,",
+      "zh": "对 MEV 变化的鲁棒性。在单领导者场景中，由于 MEV 上界被显式嵌入机制 R 中，"
+    },
+    {
+      "id": "p7_t55",
+      "type": "paragraph",
+      "text": "handling any changes to the distributions over repeated runs will",
+      "zh": "处理分布随多次运行发生的变化，"
+    },
+    {
+      "id": "p7_t56",
+      "type": "paragraph",
+      "text": "require explicit updates to the mechanism’s penalty. In contrast,",
+      "zh": "需要显式更新机制的惩罚项。相比之下，"
+    },
+    {
+      "id": "p7_t57",
+      "type": "paragraph",
+      "text": "the mechanism in the multi-leader setting can remain unchanged.",
+      "zh": "多领导者场景中的机制可以保持不变。"
+    },
+    {
+      "id": "p7_t58",
+      "type": "paragraph",
+      "text": "Advantage with knowledgeable leaders. So far, we model the",
+      "zh": "面对消息灵通的领导者的优势。到目前为止，我们把"
+    },
+    {
+      "id": "p7_t59",
+      "type": "paragraph",
+      "text": "world chosen by nature to be hidden from both the leader(s) and the",
+      "zh": "自然选择的世界对领导者以及"
+    },
+    {
+      "id": "p8_t0",
+      "type": "paragraph",
+      "text": "available MEV than the mechanism? In the extreme case, suppose that the leader knows not just the exact world, but also the realizations M(early) and M(late) before it make its decision. These are still hidden from the mechanism as before. Observe that in the single-leader case, even with full detection, the mechanism’s budget will need to depend on the maximum value of M(late)−M(early) over all realizations instead of the expectation eM(late) −eM(early). This is because the leader’s knowledge of the world forces a requirement on the mechanism to be point-wise(i.e., always) responsive. Note that this may result in a significantly larger budget requirement. In contrast, in the multi-leader setting, the same mechanism from Theorem 3.7 with 0 budget will suffice.",
+      "zh": "可获得更多 MEV 的情况？在极端情形下，假设领导者在做出决定之前不仅知道确切的世界，还知道 M(early) 与 M(late) 的实现值。这些信息仍像之前一样对机制隐藏。注意，在单领导者情形下，即使具备完全检测能力，机制的预算也需要取决于 M(late)−M(early) 在所有实现值上的最大值，而不是期望 eM(late) −eM(early)。这是因为领导者对世界的知识迫使机制必须满足逐点（即始终）响应的要求。注意，这可能导致显著更大的预算需求。相比之下，在多领导者场景中，定理 3.7 中同样的机制、零预算即可满足。"
+    },
+    {
+      "id": "p8_t1",
+      "type": "heading",
+      "level": 2,
+      "text": "4 General Model with a Single Leader",
+      "zh": "4 单领导者的一般模型"
+    },
+    {
+      "id": "p8_t2",
+      "type": "paragraph",
+      "text": "We formalize our general model in this section. Here, the leader can now choose any arbitrary delay Δ ≥0 when proposing its block.",
+      "zh": "我们在本节形式化一般模型。这里，领导者在提议其区块时可以任选延迟 Δ ≥ 0。"
+    }
+  ]
+}

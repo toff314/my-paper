@@ -1,0 +1,538 @@
+{
+  "query": "evidence constrained distillation black box teacher",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7167921739",
+      "title": "Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment",
+      "authors": [
+        "Vinay Kumar Chaganti"
+      ],
+      "abstract": "High-volume structured extraction pays a large model's latency on every item, so distilling the task into a small on-device model is attractive: comparable output at a fraction of the time and cost. We measure what that distillation actually delivers, per sub-task. Each news article is mapped to one JSON object with a short summary and five categorical labels. We distill an 8B reasoning teacher (deepseek-r1:8b) into a 0.6B student (Qwen3-0.6B; QLoRA, three seeds), and add two teacher controls: a same-size non-reasoning teacher and a larger managed pipeline. A blinded, reference-free, three-judge panel scores every arm against the full article, alongside two non-distillation baselines, few-shot prompting and constrained decoding. The student runs at about 0.8 s per article against the teacher's 39 s, and recovers 58% of the base-to-teacher gap on summary quality, beating its primary baseline (constrained decoding) by +16.8 points and few-shot prompting by a secondary +4.9. A same-size non-reasoning teacher trains a student no better than the untuned base, so the summary gain follows from the teacher's reasoning nature rather than its scale. Capabilities then split by teacher: the reasoning teacher transfers writing quality and the managed pipeline transfers label diversity, while a same-size instruction teacher's students stay more grounded on the 22 short, thin-source articles in the 93-item test set (74 versus 55 faithful), where the reasoning-lineage student fabricates. That grounding difference is a consistent ordering rather than a significant aggregate effect, and the subgroup is small, so we report it as a direction. Because no single engine wins every field, the deliverable is a per-field routing map for on-device enrichment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-09",
+      "url": "https://doi.org/10.48550/arxiv.2607.08268",
+      "pdfUrl": "https://arxiv.org/pdf/2607.08268",
+      "citations": 0,
+      "score": 0.0945,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162107115",
+      "title": "Toward Understanding Adversarial Distillation: Why Robust Teachers Fail",
+      "authors": [
+        "Hongsin Lee",
+        "Hye Won Chung"
+      ],
+      "abstract": "Adversarial Distillation aims to enhance student robustness by guiding the student with a robust teacher's soft labels within the min-max adversarial training framework, yet its success is notoriously inconsistent: a more robust teacher often fails to improve, or even harms, the student's robust generalization. In this paper, we identify a key mechanism of this teacher dependency: the misalignment between the teacher's supervisory confidence and the student's representational limitations on a consistent subset of training data -- the Robustly Unlearnable Set. We present a theoretical framework analyzing the feature learning dynamics of a two-layer neural network, demonstrating that this mismatch creates a dichotomy in distillation outcomes. We prove that when a teacher provides confident supervision on unlearnable samples, it compels the student to memorize spurious noise patterns that eventually overpower the learned robust signal, thereby driving robust overfitting. Conversely, a teacher that exhibits high uncertainty on these samples effectively suppresses noise memorization, allowing the student to rely solely on the learnable signal for robust generalization. We empirically validate our theory across both synthetic simulations and real-image classification datasets, confirming that robust overfitting is driven by the teacher's interaction with unlearnable samples. Finally, we demonstrate that a teacher's predictive entropy on unlearnable samples serves as a strong indicator of student robustness, validating our theoretical framework and offering a principled guideline for robust teacher selection.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-21",
+      "url": "https://doi.org/10.48550/arxiv.2605.21999",
+      "pdfUrl": "https://arxiv.org/pdf/2605.21999",
+      "citations": 0,
+      "score": 0.0655,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214746538",
+      "title": "TeacherGRPO: Closing the Capacity Gap in Reasoning Distillation via Teacher Alignment",
+      "authors": [
+        "Zhenyu Lei",
+        "Zihan Chen",
+        "Yaochen Zhu",
+        "Shangbin Feng",
+        "Zaiyi Zheng",
+        "Ruocheng Guo",
+        "Yushun Dong",
+        "Jundong Li"
+      ],
+      "abstract": "Reasoning distillation from powerful teacher models to smaller students faces the Gap Curse: as teachers grow more sophisticated, their complex distributions increasingly diverge from what students can approximate, causing performance degradation. Existing mitigation strategies either filter out challenging examples through data selection or introduce weaker intermediate assistant models, inherently compromising supervision coverage or quality. We propose Teacher Alignment, which directly adapts the teacher toward the student's distribution without discarding data or degrading reasoning quality. However, naive alignment through standard knowledge distillation triggers catastrophic collapse of the teacher's reasoning capabilities. To address this, we reformulate teacher alignment as reinforcement learning and introduce TeacherGRPO, built on Group Relative Policy Optimization with two key innovations: (i) Curriculum Selective Alignment applies dual token- and distribution-level curricula to focus rewards on high-signal reasoning gaps while filtering noise from trivial tokens and uncertain tail distributions, and (ii) Importance-Adaptive Length Regularization selectively penalizes verbose redundancy while preserving pedagogically critical reasoning steps. The aligned teacher then distills knowledge to students via standard pipelines. Extensive experiments show TeacherGRPO significantly outperforms baselines across diverse reasoning benchmarks and distillation methods. Our code is available at https://github.com/LzyFischer/TeacherGRPO.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-27",
+      "url": "https://doi.org/10.48550/arxiv.2609.33426",
+      "pdfUrl": "https://arxiv.org/pdf/2609.33426",
+      "citations": 0,
+      "score": 0.0632,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7104817253",
+      "title": "A Metamorphic Testing Perspective on Knowledge Distillation for Language Models of Code: Does the Student Deeply Mimic the Teacher?",
+      "authors": [
+        "Awal, Md. Abdul",
+        "Rochan, Mrigank",
+        "Roy, Chanchal K."
+      ],
+      "abstract": "Transformer-based language models of code have achieved state-of-the-art performance across a wide range of software analytics tasks, but their practical deployment remains limited due to high computational costs, slow inference speeds, and significant environmental impact. To address these challenges, recent research has increasingly explored knowledge distillation as a method for compressing a large language model of code (the teacher) into a smaller model (the student) while maintaining performance. However, the degree to which a student model deeply mimics the predictive behavior and internal representations of its teacher remains largely unexplored, as current accuracy-based evaluation provides only a surface-level view of model quality and often fails to capture more profound discrepancies in behavioral fidelity between the teacher and student models. To address this gap, we empirically show that the student model often fails to deeply mimic the teacher model, resulting in up to 285% greater performance drop under adversarial attacks, which is not captured by traditional accuracy-based evaluation. Therefore, we propose MetaCompress, a metamorphic testing framework that systematically evaluates behavioral fidelity by comparing the outputs of teacher and student models under a set of behavior-preserving metamorphic relations. We evaluate MetaCompress on two widely studied tasks, using compressed versions of popular language models of code, obtained via three different knowledge distillation techniques: Compressor, AVATAR, and MORPH. The results show that MetaCompress identifies up to 62% behavioral discrepancies in student models, underscoring the need for behavioral fidelity evaluation within the knowledge distillation pipeline and establishing MetaCompress as a practical framework for testing compressed language models of code derived through knowledge distillation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-11-07",
+      "url": "https://arxiv.org/abs/2511.05476",
+      "pdfUrl": "https://arxiv.org/pdf/2511.05476",
+      "citations": 0,
+      "score": 0.0476,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214993669",
+      "title": "Explainability-preserving, Privacy-aware Multi-teacher Distillation for Regulated Enterprise AI",
+      "authors": [
+        "Kiran Kumar Banisetti",
+        "Padma Banisetti",
+        "Raghavendra Maganti"
+      ],
+      "abstract": "Knowledge distillation is widely used to compress large models into smaller student models that are easier to deploy. In regulated enterprise environments, however, compression alone is insufficient. Deployed systems may also need explanation support, bounded information transfer, documentation, traceability, and human oversight, especially in finance, healthcare, insurance, and public administration.This paper proposes a conceptual framework for explainability-preserving, privacy-aware multi-teacher distillation for regulated enterprise AI. The framework integrates four design layers: a multi-teacher distillation layer, an explainability-preservation layer, a privacy-aware training layer, and a governance and documentation layer. Rather than treating predictive transfer as the sole objective, the framework defines distillation as a constrained and auditable knowledge-transfer process in which a compact student model is designed to preserve task performance while also supporting selected explanation behavior, restricted transfer of sensitive information, and operational accountability.The paper makes four contributions. First, it synthesizes literature on knowledge distillation, multi-teacher learning, explainable AI, privacy-preserving machine learning, and AI governance into a unified design perspective for regulated deployment. Second, it identifies key design requirements for multi-objective distillation, including explanation alignment, teacher aggregation, privacy threat modeling, and traceability. Third, it provides not only a modular architecture and a reproducible objective template, but also one bounded illustrative instantiation for a credit-risk decision-support example covering aggregation, explanation, privacy, and governance choices. Fourth, it outlines an evaluation structure for future empirical validation in regulated use cases.The paper does not claim empirical performance gains, formal privacy guarantees for all deployments, or legal compliance. Instead, it provides a structured conceptual foundation and one internally specified illustrative profile intended to make future technical assessment more concrete.",
+      "venue": "Journal of Artificial Intelligence & Research",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.55662/jair.2026.6207",
+      "pdfUrl": "https://thesciencebrigade.com/JAIR/article/download/901/778",
+      "citations": 0,
+      "score": 0.0469,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7135039751",
+      "title": "From Images to Words: Efficient Cross-Modal Knowledge Distillation to Language Models from Black-box Teachers",
+      "authors": [
+        "Ayan Sengupta",
+        "Shantanu Dixit",
+        "Md Shad Akhtar",
+        "Tanmoy Chakraborty"
+      ],
+      "abstract": "Knowledge distillation (KD) methods are pivotal in compressing large pre-trained language models into smaller models, ensuring computational efficiency without significantly dropping performance. Traditional KD techniques assume homogeneity in modalities between the teacher (source) and the student (target) models. On the other hand, existing multimodal knowledge distillation methods require modality-specific pre-training of the teacher model, which is computationally infeasible in most cases. In this paper, we introduce ARMADA, an efficient cross-modal knowledge distillation framework designed to transfer knowledge from large vision-language models, including black-box models, to language-only models. Unlike existing KD techniques that rely on the internal structures of multimodal teachers or require computationally expensive pre-training, ARMADA leverages novel alignment techniques to distil knowledge without altering the teacher model, ensuring efficiency and scalability. We empirically validate ARMADA on twelve natural language understanding, eight complex generative reasoning and five instruction-tuning tasks, demonstrating consistent performance improvements in large models such as DeBERTa-v2-1.4B, OPT-1.3B, LLaMA-{3B, 7B, 8B}. ARMADA achieves up to 3.4% improvement on language understanding tasks and 2.6% boost in generative reasoning, all without requiring expensive multimodal pre-training or fine-tuning of the teacher model. Our findings challenge conventional knowledge distillation paradigms by demonstrating that even vision-language models, despite lacking direct textual understanding, can significantly enhance language models when distilled appropriately.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-11",
+      "url": "https://doi.org/10.48550/arxiv.2603.10877",
+      "pdfUrl": "https://arxiv.org/pdf/2603.10877",
+      "citations": 0,
+      "score": 0.0438,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7169759356",
+      "title": "A Lightweight Student Network with Dynamic Multi-Teacher Distillation for Optical Remote Sensing Object Detection",
+      "authors": [
+        "Jiarui Cai",
+        "Xudong Su",
+        "Hu Deng",
+        "Jun Deng"
+      ],
+      "abstract": "Optical remote sensing object detection faces challenges such as large variations in scale, slender and direction-sensitive targets, complex backgrounds, and limited deployment resources. This paper proposes a lightweight geometrically decoupled student network with a dynamic multi-teacher distillation framework. Based on YOLO11n, the student detector keeps the original classification branch while redesigning the regression branches at different scales. Lightweight regression towers are used for the shallow and deep branches, whereas a geometrically decoupled regression tower is introduced only at the intermediate branch to enhance localization for slender and orientation-sensitive objects with limited extra cost. A geometry-adaptive box loss is further employed to stabilize localization training. For knowledge transfer, three specialized teachers are constructed for semantic classification, geometric regression, and structural topology supervision. A branch-decoupled adaptive weighting strategy dynamically integrates their complementary knowledge for classification and regression distillation. Experiments on DIOR show that the proposed model reduces parameters by 6.8% and GFLOPs by 13.9%, while improving mAP50 by 0.23 percentage points over YOLO11n. Validation on NWPU VHR-10 and deployment tests using PT, ONNX, and TensorRT further demonstrate improved accuracy-efficiency trade-offs and practical inference acceleration.",
+      "venue": "Sensors",
+      "publishedAt": "2026-07-20",
+      "url": "https://doi.org/10.3390/s26144599",
+      "pdfUrl": "https://www.mdpi.com/1424-8220/26/14/4599/pdf?version=1784554103",
+      "citations": 0,
+      "score": 0.0431,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4381328595",
+      "title": "LightTS: Lightweight Time Series Classification with Adaptive Ensemble Distillation",
+      "authors": [
+        "David Campos",
+        "Miao Zhang",
+        "Bin Yang",
+        "Tung Kieu",
+        "Chenjuan Guo",
+        "Christian S. Jensen"
+      ],
+      "abstract": "Due to the sweeping digitalization of processes, increasingly vast amounts of time series data are being produced. Accurate classification of such time series facilitates decision making in multiple domains. State-of-the-art classification accuracy is often achieved by ensemble learning where results are synthesized from multiple base models. This characteristic implies that ensemble learning needs substantial computing resources, preventing their use in resource-limited environments, such as in edge devices. To extend the applicability of ensemble learning, we propose the LightTS framework that compresses large ensembles into lightweight models while ensuring competitive accuracy. First, we propose adaptive ensemble distillation that assigns adaptive weights to different base models such that their varying classification capabilities contribute purposefully to the training of the lightweight model. Second, we propose means of identifying Pareto optimal settings w.r.t. model accuracy and model size, thus enabling users with a space budget to select the most accurate lightweight model. We report on experiments using 128 real-world time series sets and different types of base models that justify key decisions in the design of LightTS and provide evidence that LightTS is able to outperform competitors.",
+      "venue": "Proceedings of the ACM on Management of Data",
+      "publishedAt": "2023-06-13",
+      "url": "https://doi.org/10.1145/3589316",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3589316",
+      "citations": 109,
+      "score": 0.0419,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172304960",
+      "title": "Outcome-Guided Distillation: A Teacher-Student Framework to Advance VLM Reasoning in Autonomous Driving",
+      "authors": [
+        "Zeyu Dong",
+        "Yimin Zhu",
+        "Yu Wu",
+        "Yu Sun"
+      ],
+      "abstract": "End-to-end (E2E) autonomous driving aims to learn a direct mapping from visual observations to control actions. However, these E2E models often act as black boxes and struggle with complex scenarios. To address this, recent works incorporate Vision-Language Models (VLMs) to provide explicit reasoning, enhancing both interpretability and driving robustness. These approaches typically rely on pre-generated annotations, which suffer from potentially flawed labels and require costly human labor. In this work, we propose a new framework that integrates structured reasoning and geometric precision through a teacher-student architecture. The teacher model introduces reflective reasoning, where the VLM generates logical explanations and then reflectively refines the reasoning under the supervision of ground-truth action. This enhances zero-shot generalization without intermediate labels. The student model distills the teacher's reasoning capabilities via supervised fine-tuning. We also design a separate waypoint decoder that interprets textual reasoning into continuous trajectories. Our proposed solution integrates two goals: providing explicit reasoning for interpretability and delivering robust and accurate driving performance. It leverages the synergy between these two objectives within a staged inference engine to enhance driving performance and explicitly uses the reasoning to guide driving prediction. Evaluated on Waymo benchmarks, our framework outperforms classical reasoning-based baselines in zero-shot reasoning, waypoint accuracy, and inference efficiency. Our experiments validate this design, demonstrating that the reasoning text makes a significant contribution to driving inference, resulting in around a 24% improvement in performance compared to an identical model that lacks reasoning. Our work advances reasoning-driven autonomous driving toward interpretable and deployable systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-31",
+      "url": "https://doi.org/10.48550/arxiv.2607.29052",
+      "pdfUrl": "https://arxiv.org/pdf/2607.29052",
+      "citations": 0,
+      "score": 0.0418,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161046900",
+      "title": "Adaptive Teacher Exposure for Self-Distillation in LLM Reasoning",
+      "authors": [
+        "Zihao Han",
+        "Tiangang Zhang",
+        "Huaibin Wang",
+        "Yilun Sun"
+      ],
+      "abstract": "On-policy self-distillation has become a strong recipe for LLM reasoning, where a privileged teacher supervises the student's own rollouts while conditioning on the reference solution. A design choice shared by nearly all such methods, however, has gone unquestioned: the teacher always sees the full reference reasoning. We argue that this default itself is part of the problem and identify a teacher-side exposure mismatch: when the teacher conditions on reasoning far beyond the student's current competence, the resulting token targets become too strong to absorb. A controlled fixed-exposure sweep makes this concrete on two fronts: 1) full exposure is not reliably the best choice, and 2) student-teacher mismatch grows monotonically as the teacher sees more privileged reasoning. This motivates treating teacher exposure not as a fixed hyperparameter but as a learnable training-time control variable. We therefore propose Adaptive Teacher Exposure for Self-Distillation (ATESD). ATESD models the reveal ratio with a lightweight Beta-policy controller conditioned on compact training-state statistics, and uses one sampled exposure for a short hold window of student updates. To make this exposure controller learnable, we optimize it with a discounted learning-progress reward that scores each held decision by its effect on the student's future improvement rather than its immediate loss change, addressing the delayed credit assignment induced by on-policy distillation. Experiments on AIME 24, AIME 25, and HMMT 25 across Qwen3-{1.7B, 4B, 8B} show that ATESD consistently outperforms competitive self-distillation and RL baselines, improving over OPSD by +0.95, +2.05, and +2.33 Average@12 points respectively, and establishing adaptive teacher exposure as an effective new axis for reasoning self-distillation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-12",
+      "url": "https://doi.org/10.48550/arxiv.2605.11458",
+      "pdfUrl": "https://arxiv.org/pdf/2605.11458",
+      "citations": 0,
+      "score": 0.041,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416034701",
+      "title": "Staged Knowledge Distillation Through Least-to-Most Prompting: Optimizing Teacher Guidance via Difficulty-Aware Training",
+      "authors": [
+        "Mengxiang Zhang",
+        "Lingyuan Liu"
+      ],
+      "abstract": "Knowledge distillation (KD) enables the compression of large language models (LLMs) by transferring knowledge from a high-capacity teacher model to a resource-efficient student model, maintaining competitive performance for tasks such as instruction following.However, conventional white-box KD methods often suffer from training-inference mismatches and suboptimal performance due to the asymmetric nature of Kullback-Leibler divergence (KLD) and reliance on computationally expensive student-generated outputs.To address these challenges, we propose Least-to-Most Prompting Knowledge Distillation (L2M-KD), a novel white-box KD method grounded in curriculum learning (CL) and adaptive loss design.L2M-KD employs a two-pronged approach: (1) a CL strategy that ranks training samples by difficulty using Rouge-L scores, partitioning them into easy-to-hard subsets across multiple stages, and (2) an adaptive KD loss that transitions from KLD to skew KLD, dynamically adjusting teacher guidance to mitigate mode-averaging and over-smoothing.Extensive experiments on instruction-following tasks demonstrate that L2M-KD outperforms existing white-box KD methods, achieving superior student model performance with reduced computational overhead by leveraging ground-truth outputs exclusively.Our findings underscore the efficacy of difficultyaware training and adaptive teacher guidance, offering a computationally efficient and robust approach to LLM compression.The code for our method is publicly available at https://github.com/liuliuyuan6/L2M-KD.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.451",
+      "pdfUrl": "https://aclanthology.org/2025.findings-emnlp.451.pdf",
+      "citations": 0,
+      "score": 0.0396,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4283794512",
+      "title": "Knowledge Distillation via Constrained Variational Inference",
+      "authors": [
+        "Ardavan Saeedi",
+        "Yuria Utsumi",
+        "Li Sun",
+        "Kayhan N. Batmanghelich",
+        "Li-wei H. Lehman"
+      ],
+      "abstract": "Knowledge distillation has been used to capture the knowledge of a teacher model and distill it into a student model with some desirable characteristics such as being smaller, more efficient, or more generalizable. In this paper, we propose a framework for distilling the knowledge of a powerful discriminative model such as a neural network into commonly used graphical models known to be more interpretable (e.g., topic models, autoregressive Hidden Markov Models). Posterior of latent variables in these graphical models (e.g., topic proportions in topic models) is often used as feature representation for predictive tasks. However, these posterior-derived features are known to have poor predictive performance compared to the features learned via purely discriminative approaches. Our framework constrains variational inference for posterior variables in graphical models with a similarity preserving constraint. This constraint distills the knowledge of the discriminative model into the graphical model by ensuring that input pairs with (dis)similar representation in the teacher model also have (dis)similar representation in the student model. By adding this constraint to the variational inference scheme, we guide the graphical model to be a reasonable density model for the data while having predictive features which are as close as possible to those of a discriminative model. To make our framework applicable to a wide range of graphical models, we build upon the Automatic Differentiation Variational Inference (ADVI), a black-box inference framework for graphical models. We demonstrate the effectiveness of our framework on two real-world tasks of disease subtyping and disease trajectory modeling.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2022-06-28",
+      "url": "https://doi.org/10.1609/aaai.v36i7.20786",
+      "pdfUrl": "",
+      "citations": 4,
+      "score": 0.0368,
+      "titleHits": [
+        "constrained",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391408853",
+      "title": "Knowledge Distillation with Ensemble Calibration",
+      "authors": [
+        "Ishan Mishra",
+        "Riyanshu Jain",
+        "Dhruv Viradiya",
+        "Divyam Patel",
+        "Deepak Mishra"
+      ],
+      "abstract": "Knowledge Distillation is a transfer learning and compression technique that aims to transfer hidden knowledge from a teacher model to a student model. However, this transfer often leads to poor calibration in the student model. This can be problematic for high-risk applications that require well-calibrated models to capture prediction uncertainty. To address this issue, we propose a simple and novel technique that enhances the calibration of the student network by using an ensemble of well-calibrated teacher models. We train multiple teacher models using various data-augmentation techniques such as cutout, mixup, CutMix, and AugMix and use their ensemble for knowledge distillation. We evaluate our approach on different teacher-student combinations using CIFAR-10 and CIFAR-100 datasets. Our results demonstrate that our technique improves calibration metrics (such as expected calibration and overconfidence errors) while also increasing the accuracy of the student network.",
+      "venue": "Calibration Distillation",
+      "publishedAt": "2023-12-15",
+      "url": "https://doi.org/10.1145/3627631.3627647",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3627631.3627647",
+      "citations": 0,
+      "score": 0.0368,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165815658",
+      "title": "TALAS: Teacher-Anchored Layer Alignment with Adaptive Sharpness-Aware Minimization for Embedding Distillation",
+      "authors": [
+        "Quoc Phong Dao",
+        "Hoang Son Nguyen",
+        "Pham Khanh Chi",
+        "Linh Ngo Van",
+        "Nguyen Thi Ngoc Diep",
+        "Thuy Nguyen",
+        "Trung Le"
+      ],
+      "abstract": "Knowledge Distillation (KD) has established itself as a pivotal technique for compressing large pre-trained language models. However, existing methods that force a student to strictly mimic the teacher's sentence embeddings or internal features often incur prohibitive computational costs and yield suboptimal performance due to the inherent capacity gap. To address these challenges, we propose TALAS (Teacher-Anchored Layer Alignment with Sharpness-aware minimization), a unified framework that synergizes hierarchical (multi-layer) alignment with robust optimization. First, we introduce a Teacher-Anchored mechanism that selectively distills final sentence embeddings only into the student's upper layers, thereby reducing overhead while respecting capacity constraints. Second, we bridge the semantic gap in lower layers via Layer-Aligned Self-Distillation, which propagates knowledge top-down using internal geometric relational constraints in the embedding space. Finally, to prevent the student from memorizing point-wise teacher noise, we integrate Adaptive Sharpness-Aware Minimization (ASAM) into the training objective, guiding the model towards flat minima for enhanced generalization. Empirical results on standard sentence embedding benchmarks demonstrate that TALAS consistently outperforms strong distillation baselines while achieving superior training efficiency in terms of computational cost and memory footprint.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-20",
+      "url": "https://arxiv.org/abs/2606.21851",
+      "pdfUrl": "https://arxiv.org/pdf/2606.21851",
+      "citations": 0,
+      "score": 0.027,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416547797",
+      "title": "Teaching the Teacher: The Role of Teacher-Student Smoothness Alignment in Genetic Programming-based Symbolic Distillation",
+      "authors": [
+        "Soumyadeep Dhar",
+        "Kei Sen Fong",
+        "Mehul Motani"
+      ],
+      "abstract": "Obtaining human-readable symbolic formulas via genetic programming-based symbolic distillation of a deep neural network trained on the target dataset presents a promising yet underexplored path towards explainable artificial intelligence (XAI); however, the standard pipeline frequently yields symbolic models with poor predictive accuracy. We identify a fundamental misalignment in functional complexity as the primary barrier to achieving better accuracy: standard Artificial Neural Networks (ANNs) often learn accurate but highly irregular functions, while Symbolic Regression typically prioritizes parsimony, often resulting in a much simpler class of models that are unable to sufficiently distill or learn from the ANN teacher. To bridge this gap, we propose a framework that actively regularizes the teacher's functional smoothness using Jacobian and Lipschitz penalties, aiming to distill better student models than the standard pipeline. We characterize the trade-off between predictive accuracy and functional complexity through a robust study involving 20 datasets and 50 independent trials. Our results demonstrate that students distilled from smoothness-regularized teachers achieve statistically significant improvements in R^2 scores, compared to the standard pipeline. We also perform ablation studies on the student model algorithm. Our findings suggest that smoothness alignment between teacher and student models is a critical factor for symbolic distillation.",
+      "venue": "Genetic and Evolutionary Computation Conference (GECCO)",
+      "publishedAt": "2026-07-10",
+      "url": "https://doi.org/10.1145/3795095.3805148",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0264,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3108358516",
+      "title": "Communication-Efficient Federated Distillation",
+      "authors": [
+        "Felix Sattler",
+        "Arturo Marbán",
+        "Roman Rischke",
+        "Wojciech Samek"
+      ],
+      "abstract": "Communication constraints are one of the major challenges preventing the wide-spread adoption of Federated Learning systems. Recently, Federated Distillation (FD), a new algorithmic paradigm for Federated Learning with fundamentally different communication properties, emerged. FD methods leverage ensemble distillation techniques and exchange model outputs, presented as soft labels on an unlabeled public data set, between the central server and the participating clients. While for conventional Federated Learning algorithms, like Federated Averaging (FA), communication scales with the size of the jointly trained model, in FD communication scales with the distillation data set size, resulting in advantageous communication properties, especially when large models are trained. In this work, we investigate FD from the perspective of communication efficiency by analyzing the effects of active distillation-data curation, soft-label quantization and delta-coding techniques. Based on the insights gathered from this analysis, we present Compressed Federated Distillation (CFD), an efficient Federated Distillation method. Extensive experiments on Federated image classification and language modeling problems demonstrate that our method can reduce the amount of communication necessary to achieve fixed performance targets by more than two orders of magnitude, when compared to FD and by more than four orders of magnitude when compared with FA.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2020-12-01",
+      "url": "https://doi.org/10.48550/arxiv.2012.00632",
+      "pdfUrl": "https://arxiv.org/pdf/2012.00632",
+      "citations": 43,
+      "score": 0.0223,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214760641",
+      "title": "Can We Trust the Teacher? Decoupled Credit Direction-Magnitude for Self-Distillation",
+      "authors": [
+        "Yugu Li",
+        "Zehong Cao",
+        "Peizhen Li",
+        "Yang Zhang",
+        "Siyi Hu",
+        "Jianglin Qiao"
+      ],
+      "abstract": "RLVR provides reliable trajectory-level credit, while OPSD offers dense supervision for token-level credit. This exposes a fundamental coupling when updating step-level credit direction and magnitude with teacher supervision, preventing steps from receiving reliable credit directions and contribution magnitudes, while making both vulnerable to teacher judgment errors and preference variance, as supported by our theoretical analysis. To separate credit direction from its contribution magnitude, we introduce \\textit{Decoupled Credit Self-Distillation (DCSD)}, which theoretically decouples credit direction and magnitude into two reliable signals and uses them to calibrate privileged teacher supervision. Specifically, we design belief-margin probing to determine credit direction and marginal information gain to quantify credit magnitude, enabling step-to-token credit assignment for policy optimization. Across 11 benchmarks, DCSD achieves the best overall scores against GRPO, OPSD, RLSD, and RLCSD. Compared with base models, DCSD improves the overall score by 8.45 points on mathematical reasoning and 7.01 points on multimodal reasoning, while correcting the credit direction for 6\\% of tokens and yielding a 1.5$\\times$ reduction in token credit magnitude.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-28",
+      "url": "https://doi.org/10.48550/arxiv.2609.34848",
+      "pdfUrl": "https://arxiv.org/pdf/2609.34848",
+      "citations": 0,
+      "score": 0.0205,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4394839129",
+      "title": "Federated Distillation: A Survey",
+      "authors": [
+        "Li Lin",
+        "Jianping Gou",
+        "Baosheng Yu",
+        "Lan Du",
+        "Tao Zhang",
+        "Dacheng Tao"
+      ],
+      "abstract": "Federated learning (FL) enables collaborative model training without centralizing clients’ raw data, but parameter exchange can impose substantial communication costs and usually requires compatible model architectures. Federated distillation (FD) instead transfers predictive or intermediate knowledge through knowledge distillation (KD), which can support heterogeneous models and reduce communication in suitable settings. These benefits are not automatic: their magnitude depends on the transmitted knowledge, reference data, communication schedule, and threat model. This survey provides a challenge-centered synthesis of FD. We first formalize a representative public-data, response-based FD protocol and then organize existing methods by the FL challenges they address, including data, system, and model heterogeneity, client drift, catastrophic forgetting, communication cost, and privacy risk. We further review applications in industrial engineering, computer vision, natural language processing, and healthcare, including recent federated adaptation of large language models. Finally, we identify five research priorities: richer transferred knowledge, joint treatment of interacting forms of heterogeneity, communication-aware distillation, threat-model-driven privacy protection, and standardized theory, benchmarks, and evaluation.",
+      "venue": "ACM Computing Surveys",
+      "publishedAt": "2026-10-14",
+      "url": "https://doi.org/10.1145/3857792",
+      "pdfUrl": "",
+      "citations": 7,
+      "score": 0.0193,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223391594",
+      "title": "OP-Print: Tracing Membership Imprints in On-Policy Self-Distillation",
+      "authors": [
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "abstract": "On-policy distillation has been widely adopted for alleviating the distribution mismatch of off-policy distillation. Self-distillation further removes the need for an external teacher by using the student's own outputs, enhanced with extra context or demonstrations, as supervision. This teacher-free design makes on-policy self-distillation practical, yet its privacy risks remain largely unexplored. In particular, using two coupled views of the same training example may strengthen its memorization. Motivated by this, we present the first study of membership inference attacks against on-policy self-distillation. We investigate both gray-box and black-box threat models and propose a unified attack framework, named OP-Print. OP-Print builds on our finding that the supervision imprint in on-policy self-distillation is sparse and structured, concentrating on uncertainty-sensitive correction sites rather than across the entire rollout. Exploiting this property, we construct attack signals tailored to the two access levels: in the gray-box setting, OP-Print directly aggregates the privileged teacher-student residual correction along the same rollout; in the black-box setting, it measures restart-based output-basin stability as an observable surrogate for the hidden correction process. Across diverse models and distillation schemes, all baseline attacks remain essentially at random guessing even under gray-box access, whereas OP-Print is broadly validated to be effective in both gray-box and black-box settings.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-22",
+      "url": "https://doi.org/10.48550/arxiv.2610.31616",
+      "pdfUrl": "https://arxiv.org/pdf/2610.31616",
+      "citations": 0,
+      "score": 0.0145,
+      "titleHits": [
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215076297",
+      "title": "Revisiting On-policy Adversarial Black-Box Distillation: Calibrating Groupwise Reward Geometry for Effective Advantage Construction",
+      "authors": [
+        "Xiao Cui",
+        "Mo Zhu",
+        "Yulei Qin",
+        "Yuze Wu",
+        "Wengang Zhou",
+        "Houqiang Li"
+      ],
+      "abstract": "Black-box distillation is a practical route for transferring capabilities from API-accessible large language models that expose only text outputs into smaller student models. Recent on-policy adversarial methods such as GAD improve over SeqKD by forming an adversarial loop between a critic and a student, where the critic provides rewards for GRPO-based student policy optimization over the student's sampled responses. However, GRPO computes advantages from the within-group relative rewards of student samples for the same prompt, whereas the critic is trained primarily to distinguish teacher responses from student responses. This objective mismatch can produce reward groups with collapsed scale or fragile margins, leading to brittle grouped optimization signals. We propose Groupwise Reward Geometry Conditioning (GRGC), a two-stage framework that improves advantage construction by shaping student-side reward groups during both critic training and policy optimization. To improve critic-side conditioning, Gaussian groupwise Optimal Transport calibration regularizes the critic during training to produce reward groups with non-collapsed spread and smooth rank-wise gaps by matching sorted prompt-wise rewards to group-centered Gaussian quantiles. Building on this conditioned reward geometry, policy-side group power modulation reshapes the prompt-wise reward groups before they are converted into advantages, preserving the critic-induced ordering while increasing optimization-relevant margin separability. Extensive experiments across diverse teachers, student model families and scales, and training datasets demonstrate the effectiveness of GRGC on both in-distribution and out-of-distribution evaluations, while introducing negligible overhead over GAD. The code is available at https://github.com/2018cx/GRGC.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-30",
+      "url": "https://doi.org/10.48550/arxiv.2609.39757",
+      "pdfUrl": "https://arxiv.org/pdf/2609.39757",
+      "citations": 0,
+      "score": 0.0119,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417291014",
+      "title": "Black-Box Behavioral Distillation Breaks Safety Alignment in Medical LLMs",
+      "authors": [
+        "Sohely Jahan",
+        "Ruimin Sun"
+      ],
+      "abstract": "As medical large language models (LLMs) become increasingly integrated into clinical workflows, concerns around alignment robustness, and safety are escalating. Prior work on model extraction has focused on classification models or memorization leakage, leaving the vulnerability of safety-aligned generative medical LLMs underexplored. We present a black-box distillation attack that replicates the domain-specific reasoning of safety-aligned medical LLMs using only output-level access. By issuing 48,000 instruction queries to Meditron-7B and collecting 25,000 benign instruction response pairs, we fine-tune a LLaMA3 8B surrogate via parameter efficient LoRA under a zero-alignment supervision setting, requiring no access to model weights, safety filters, or training data. With a cost of $12, the surrogate achieves strong fidelity on benign inputs while producing unsafe completions for 86% of adversarial prompts, far exceeding both Meditron-7B (66%) and the untuned base model (46%). This reveals a pronounced functional-ethical gap, task utility transfers, while alignment collapses. To analyze this collapse, we develop a dynamic adversarial evaluation framework combining Generative Query (GQ)-based harmful prompt generation, verifier filtering, category-wise failure analysis, and adaptive Random Search (RS) jailbreak attacks. We also propose a layered defense system, as a prototype detector for real-time alignment drift in black-box deployments. Our findings show that benign-only black-box distillation exposes a practical and under-recognized threat: adversaries can cheaply replicate medical LLM capabilities while stripping safety mechanisms, underscoring the need for extraction-aware safety monitoring.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-10",
+      "url": "https://doi.org/10.48550/arxiv.2512.09403",
+      "pdfUrl": "https://arxiv.org/pdf/2512.09403",
+      "citations": 1,
+      "score": 0.0114,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164525911",
+      "title": "Teacher-student knowledge distillation for efficient deployment of vision-language-action models in robotic manipulation",
+      "authors": [
+        "Kallioras Elias"
+      ],
+      "abstract": "ΠερίληψηΤα σύγχρονα μοντέλα ΄Ορασης-Γλώσσας-Δράσης (VLA) εκπαιδεύονται σε κοστοβόρα σύνολα δεδομένων ρομποτικών επιδείξεων μέσω κλωνοποίησης συμπεριφοράς, με αποτέλεσμα περιορισμένη ποικιλομορφία και γενίκευση σε σχέση με την πολυπλοκότητα του πραγματικού κόσμου.Επιπλέον, οι υπολογιστικές απαιτήσεις για ρομποτικό έλεγχο σε πραγματικό χρόνο περιορίζουν θεμελιωδώς την επεκτασιμότητα.Ενώ πρόσφατες προσεγγίσεις αξιοποιούν βίντεο ανθρωπίνων επιδείξεων μέσω προεκπαίδευσης σε λανθάνουσες δράσεις, αντιμετωπίζουν προκλήσεις επεκτασιμότητας λόγω ανισορροπίας δεδομένων και περιορισμών ταχύτητας εκτέλεσης.Καθώς το πεδίο προχωρά προς εκπαίδευση VLA σε δεδομένα διαδικτυακής κλίμακας, ανακύπτει η ανάγκη για μεθόδους που επιτρέπουν τη μεταφορά γνώσης από μεγάλα μοντέλα υψηλής χωρητικότητας σε συμπαγή μοντέλα κατάλληλα για έλεγχο σε πραγματικό χρόνο.Η παρούσα διπλωματική εργασία προτείνει ένα σχήμα απόσταξης Δασκάλου-Μαθητή που προβλέπει και αντιμετωπίζει αυτή την πρόκληση επεκτασιμότητας, όπου ένα μοντέλο-Δάσκαλος (LAPA) προεκπαιδευμένο με λανθάνουσες δράσεις σε πολυτροπικά δεδομένα, μεταφέρει γενική εννοιολογική γνώση σε μοντέλα-Μαθητές (OpenVLA και SmolVLA) που ταυτόχρονα μαθαίνουν συγκεκριμένες δεξιότητες χειρισμού από επιδείξεις ειδικών.Για να προσομοιώσουμε μελλοντικά σενάρια επεκτασιμότητας, αξιολογούμε την απόσταξη σε μοντέλα-Μαθητές διαφορετικών μεγεθών, αρχιτεκτονικών και κατανομών δεδομένων προεκπαίδευσης, χρησιμοποιώντας αντιθετική μάθηση (contrastive learning) μέσω συνάρτησης απώλειας InfoNCE για ευθυγράμμιση αναπαραστάσεων και αποτελεσματική μεταφορά γνώσης μεταξύ Δασκάλου και Μαθητή.Κρίσιμα, επιπλέον παράμετροι απαιτούνται μόνο κατά την εκπαίδευση, επιτρέποντας στα μοντέλα-Μαθητές να διατηρήσουν την αρχική αποδοτικότητά τους κατά την εκτέλεση.Επικυρώνουμε τη μεθοδολογία μας στο LIBERO-Spatial, καταδεικνύοντας βελτιωμένα ποσοστά επιτυχίας 4.7% για το OpenVLA και 10.4% για το SmolVLA σε σύγκριση με τα αντίστοιχα μοντέλα εκπαιδευμένα με απλή κλωνοποίηση συμπεριφοράς.Αναλυτικά πειράματα αποκαλύπτουν τον κρίσιμο ρόλο διαφόρων υπερπαραμέτρων στην αποτελεσματικότητα της απόσταξης γνώσης.Επιπλέον, πειράματα μάθησης με λίγα δεδομένα (few-shot) δείχνουν ότι τα αποσταγμένα μοντέλα εκδηλώνουν θεμελιωδώς διαφορετικά μοτίβα συμπεριφοράς, επιδεικνύοντας αντικειμενοστρεφή συμπεριφορά και κατανόηση των σταδίων χειρισμού που υποδηλώνει βαθύτερη κατανόηση της εργασίας (task) κληρονομημένη από αναπαραστάσεις του Δασκάλου, ενώ τα μοντέλα εκπαιδευμένα με απλή κλωνοποίηση συμπεριφοράς συχνά εμφανίζουν δυσλειτουργικά μοτίβα εκτέλεσης.Μέσω Ανάλυσης Κύριων Συνιστωσών επιβεβαιώνεται η επιτυχής ευθυγράμμιση μεταξύ αναπαραστάσεων Δασκάλου και Μαθητή.Αυτή η εργασία δείχνει ότι η απόσταξη γνώσης προσφέρει βιώσιμη λύση στις αναπόφευκτες μελλοντικές προκλήσεις της ανάπτυξης των VLA μοντέλων, επιτρέποντας συνεχή κλιμάκωση διατηρώντας υπολογιστική αποδοτικότητα για πρακτικές εφαρμογές.Η προτεινόμενη αρχιτεκτονική αντιμετωπίζει εκ των προτέρων μελλοντικά σενάρια όπου μεγάλα μοντέλα προεκπαιδευμένα σε δεδομένα διαδικτυακής κλίμακας πρέπει να μεταφέρουν γνώση σε συμπαγείς παραλλαγές τους, ανοίγοντας το δρόμο για ικανότερα και αποδοτικότερα ρομποτικά συστήματα για πραγματικές εφαρμογές.",
+      "venue": "DSpace - NTUA (National Technical University of Athens)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.26240/heal.ntua.32620",
+      "pdfUrl": "https://dspace.lib.ntua.gr/xmlui/bitstream/123456789/64926/1/Teacher-Student%20Knowledge%20Distillation%20for%20Efficient%20Deployment%20of%20Vision-Language-Action%20Models%20in%20Robotic%20Manipulation.pdf",
+      "citations": 0,
+      "score": 0.0103,
+      "titleHits": [
+        "distillation",
+        "teacher"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213254059",
+      "title": "Collaborative Continual Communicative Learning for Black-Box Visual Place Recognition via Place-Aware Distillation",
+      "authors": [
+        "Kenta Tsukahara",
+        "Tanaka Kanji",
+        "Daiki Iwata",
+        "Jonathan Tay Yu Liang",
+        "Wuhao Xie"
+      ],
+      "abstract": "Abstract Visual Place Recognition (VPR) is a cornerstone of long-term robotic autonomy; however, maintaining performance in non-stationary environments requires robust Continual Learning (CL) to mitigate catastrophic forgetting. While conventional CL paradigms often assume internal access to prior models, the emergence of decentralized multi-robot ecosystems demands a transition toward knowledge transfer between heterogeneous, black-box systems. This study proposes a sophisticated multi-robot CL framework that facilitates autonomous knowledge acquisition from black-box VPR models encountered during exploration. To ensure the framework’s relevance to state-of-the-art systems, we integrate a combinatorial partitioning strategy inspired by CPlaNet, which enables high-resolution spatial discretization while maintaining training data density, and leverage the \"place-aware\" Stage 1 encoder of Pair-VPR as a robust visual backbone. Central to our methodology is the strategic application of Membership Inference Attacks (MIA) to reconstruct high-fidelity pseudo-training sets, thereby enabling data-free knowledge distillation. To circumvent the sampling inefficiency inherent in high-dimensional latent spaces, we introduce specialized sampling strategies, including Reciprocal Rank and Entropy-based filtering. Extensive experimental validation using the NCLT dataset demonstrates that our approach not only effectively mitigates forgetting but also exhibits remarkable resilience to complex spatial partitions and advanced transformer-based feature representations. These findings confirm the framework’s capacity to facilitate decentralized collaborative learning under strict data-exclusive and black-box constraints in the next generation of autonomous robotic networks.",
+      "venue": "SN Computer Science",
+      "publishedAt": "2026-09-15",
+      "url": "https://doi.org/10.1007/s42979-026-05297-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s42979-026-05297-7.pdf",
+      "citations": 0,
+      "score": 0.0042,
+      "titleHits": [
+        "distillation",
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3206702512",
+      "title": "Considerations when learning additive explanations for black-box models",
+      "authors": [
+        "Sarah Tan",
+        "Giles Hooker",
+        "Paul Koch",
+        "Albert Gordo",
+        "Rich Caruana"
+      ],
+      "abstract": "",
+      "venue": "Machine Learning",
+      "publishedAt": "2023-06-19",
+      "url": "https://doi.org/10.1007/s10994-023-06335-8",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10994-023-06335-8.pdf",
+      "citations": 33,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "chunk_id": 33,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p11_t41",
+      "type": "paragraph",
+      "text": "will reduce its budget requirement. This works as expected when the appropriate MEV constraints, there exists an R that makes the observers are honest or weakly rational (i.e., report honestly under honest strategy ®0 a unique pure Nash equilibrium. R will give −𝑡+𝜖the assumption that they gain nothing from dishonest behavior). for arbitrarily small 𝜖> 0 to the winning proposal and 0 to others.",
+      "zh": "为简洁起见，我们在定理 5.1 中针对单个世界陈述结果，但它自然可推广到具有多个世界的 Γ。"
+    },
+    {
+      "id": "p11_t42",
+      "type": "paragraph",
+      "text": "Observers colluding with the leader. A problem with the previ- For lack of clutter, we state our result in Theorem 5.1 in terms of",
+      "zh": "与领导者合谋的观察者。如果领导者与观察者合谋，前述策略就会暴露一个问题——这里即使领导者拖延 Δ > 0，合谋的观察者也会"
+    },
+    {
+      "id": "p11_t43",
+      "type": "paragraph",
+      "text": "a single world but it naturally extends to Γ with multiple worlds.",
+      "zh": "（承上）按领导者没有拖延来报告。"
+    },
+    {
+      "id": "p11_t44",
+      "type": "paragraph",
+      "text": "ous strategy surfaces if the leader is colluding with observers—here even when the leader delays by Δ > 0, colluding observers would",
+      "zh": "像往常一样，现在的想法是使用中位观测。在领导者腐化少于 ℓ/2 个观察者、其余观察者诚实报告的假设下，"
+    },
+    {
+      "id": "p11_t45",
+      "type": "paragraph",
+      "text": "Theorem 5.1. Consider a setting with 𝐾≥2 leaders as described",
+      "zh": "定理 5.1。考虑一个如第 5.1 节所述的具有 𝐾 ≥ 2 位领导者的场景。定义如下与 MEV 增长相关的函数："
+    },
+    {
+      "id": "p11_t46",
+      "type": "paragraph",
+      "text": "report as if the leader did not delay. As standard, the idea now is to in Section 5.1. Define a function related to MEV-growth as follows, use the median observation. Under the assumption that the leader corrupts less than ℓ/2 observers with the rest reporting honestly, eM(Δ) −eM(0)",
+      "zh": "容易看出，中位观测有保证是（诚实的）：eM(Δ) − eM(0)"
+    },
+    {
+      "id": "p11_t47",
+      "type": "paragraph",
+      "text": "𝐺(Δ) =",
+      "zh": "𝐺(Δ) =（公式碎片，保留原文）"
+    },
+    {
+      "id": "p11_t48",
+      "type": "paragraph",
+      "text": "it is easy to see that the median observation is guaranteed to be eM(0) 𝐺(Δ) Nash equilibrium at ®0 becomes stricter for joint-proposals. An sup (1 −𝑒−𝑐ΨΔ) < 𝐾−1.",
+      "zh": "eM(0)·𝐺(Δ)。在 ⃗0 处的纳什均衡对联合提议（joint-proposals）变得更严格：sup_{Δ>0} (1 − 𝑒^{−𝑐ΨΔ}) < 𝐾 − 1。"
+    },
+    {
+      "id": "p12_t2",
+      "type": "paragraph",
+      "text": "equivalent framing is that we may need a larger 𝐾to incentivize the",
+      "zh": "一个等价的表述是：我们可能需要更大的 𝐾 来激励"
+    },
+    {
+      "id": "p12_t3",
+      "type": "note",
+      "text": "Δ>0",
+      "zh": "Δ>0（公式碎片，保留原文）"
+    },
+    {
+      "id": "p12_t4",
+      "type": "paragraph",
+      "text": "honest behavior of not delaying. This highlights a tradeoff between",
+      "zh": "不拖延的诚实行为。这凸显了合作与竞争之间的权衡。"
+    },
+    {
+      "id": "p12_t5",
+      "type": "paragraph",
+      "text": "where 𝑐Ψ ≥0 is a constant that depends on the network distribution",
+      "zh": "其中 𝑐Ψ ≥ 0 是依赖于网络分布的常数"
+    },
+    {
+      "id": "p12_t6",
+      "type": "paragraph",
+      "text": "cooperation and competition. We posit that choosing a larger 𝜅can",
+      "zh": "我们认为选择更大的 𝜅 可以"
+    },
+    {
+      "id": "p12_t7",
+      "type": "paragraph",
+      "text": "Ψ (in particular, it is a lower-bound on Ψ’s “hazard rate”).",
+      "zh": "Ψ（特别地，它是 Ψ「危险率」（hazard rate）的下界）。"
+    },
+    {
+      "id": "p12_t8",
+      "type": "paragraph",
+      "text": "Then, there exists a responsive R with zero budget such that ®Δ = ®0 lead to better performance (since more leaders cooperate to build",
+      "zh": "于是，存在一个预算为零的响应式 R，使得 ⃗Δ = ⃗0 带来更好的性能（因为更多领导者合作构建（区块）），但竞争更弱，即需要更大的 𝐾 来激励"
+    }
+  ]
+}

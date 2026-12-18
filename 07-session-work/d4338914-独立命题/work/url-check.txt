@@ -1,0 +1,67 @@
+OK  I-001 aws      https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-bucket-encryption.html  kw=SSE-S3
+OK  I-003 aliyun   https://help.aliyun.com/zh/oss/user-guide/oss-bucket-acl  通过Bucket ACL控制Bucket读写权限-对象存储(OSS)-阿里云帮助
+OK  I-005 tencent  https://cloud.tencent.com/document/product/436/13312  200
+OK  I-007 huawei   https://support.huaweicloud.com/perms-cfg-obs/obs_40_0005.html  
+OK  I-009 aliyun   https://help.aliyun.com/zh/oss/user-guide/overview-51  什么是图片处理服务（旧版本）-对象存储(OSS)-阿里云帮助中心
+OK  I-011 tencent  https://cloud.tencent.com/document/product/436/33417  200
+NG  I-013 huawei   https://support.huaweicloud.com/productdesc-obs/obs_03_0301.html  
+OK  I-015 aws      https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html  kw=Glacier Deep Archive
+OK  I-021 aws      https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html  kw=no permissions
+OK  I-023 aliyun   https://help.aliyun.com/zh/ram/user-guide/grant-permissions-to-the-ram-user  本文详细介绍了如何为阿里云RAM用户授权、查看与撤销权限，并提供基于最小权限原则
+OK  I-025 tencent  https://cloud.tencent.com/document/product/598/10600  200
+OK  I-027 huawei   https://support.huaweicloud.com/usermanual-iam/iam_02_0001.html  
+OK  I-029 aws      https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html  kw=permissions boundary
+OK  I-031 aws      https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html  kw=43200
+OK  I-033 huawei   https://support.huaweicloud.com/iam_faq/iam_01_0620.html  
+OK  I-035 huawei   https://support.huaweicloud.com/productdesc-iam/iam_01_0036.html  
+OK  I-041 aws      https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html  kw=inbound
+OK  I-043 aliyun   https://help.aliyun.com/zh/ecs/user-guide/security-groups-for-different-use-cases  通过设置安全组提升云服务器ECS的安全性-云服务器 ECS(ECS)-阿里云帮助
+OK  I-045 tencent  https://cloud.tencent.com/document/product/213/112626  200
+OK  I-047 aliyun   https://help.aliyun.com/zh/ecs/user-guide/security-group-rules  什么是安全组规则-云服务器 ECS(ECS)-阿里云帮助中心
+NG  I-049 aws      https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html  kw=allow all traffic
+OK  I-051 huawei   https://support.huaweicloud.com/usermanual-ecs/ecs_03_0603.html  
+OK  I-056 aws      https://docs.aws.amazon.com/vpc/latest/userguide/default-security-group.html  kw=default security group
+OK  I-057 tencent  https://cloud.tencent.com/document/product/215/20089  200
+OK  I-058 tencent  https://cloud.tencent.com/document/product/213/15377  200
+NG  I-059 aliyun   https://help.aliyun.com/zh/ecs/user-guide/add-security-group-rules  404错误页-阿里云帮助中心
+OK  I-060 tencent  https://cloud.tencent.com/document/product/215/43280  200
+OK  I-061 aws      https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html  kw=365
+OK  I-063 aliyun   https://help.aliyun.com/zh/kms/key-management-service/user-guide/key-management-faq  密钥管理有哪些常见问题-密钥管理服务(KMS)-阿里云帮助中心
+OK  I-065 tencent  https://cloud.tencent.com/document/product/573/38399  200
+OK  I-067 aws      https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html  kw=4 KB
+OK  I-069 tencent  https://cloud.tencent.com/document/product/573/8780  200
+OK  I-071 huawei   https://support.huaweicloud.com/api-dew/DeleteKey.html  
+OK  I-076 aws      https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html  kw=waiting period
+OK  I-077 huawei   https://support.huaweicloud.com/dew_faq/dew_01_0045.html  
+OK  I-078 aliyun   https://help.aliyun.com/zh/kms/key-management-service/user-guide/manage-keys-2  在KMS创建默认密钥、软件密钥或硬件密钥-密钥管理服务(KMS)-阿里云帮助中心
+OK  I-079 huawei   https://support.huaweicloud.com/usermanual-obs/obs_03_0088.html  
+OK  I-080 aws      https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html  kw=multi-Region
+OK  I-081 aws      https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html  kw=data events
+OK  I-083 aliyun   https://help.aliyun.com/zh/actiontrail/support/time-range-that-actiontrail-supports-to-query-historical-events  操作审计的历史事件默认存储时长与长期存储方案-操作审计-阿里云
+OK  I-085 tencent  https://cloud.tencent.com/document/product/614/41035  200
+OK  I-087 aws      https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html  kw=90
+OK  I-089 tencent  https://cloud.tencent.com/document/product/629/60625  200
+OK  I-091 huawei   https://support.huaweicloud.com/usermanual-cts/cts_03_5105.html  
+OK  I-096 aliyun   https://help.aliyun.com/zh/oss/user-guide/logging  日志转存-对象存储(OSS)-阿里云帮助中心
+OK  I-097 aliyun   https://help.aliyun.com/zh/vpc/vpc-flow-logs  VPC流日志-专有网络VPC(VPC)-阿里云帮助中心
+OK  I-098 huawei   https://support.huaweicloud.com/productdesc-cts/cts_01_0002.html  
+OK  I-099 huawei   https://support.huaweicloud.com/usermanual-vpc/FlowLog_0002.html  
+OK  I-100 huawei   https://support.huaweicloud.com/usermanual-lts/lts_04_0004.html  
+OK  I-101 aws      https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html  kw=stopped
+NG  I-103 aliyun   https://help.aliyun.com/zh/ecs/user-guide/stop-instances  404错误页-阿里云帮助中心
+OK  I-105 tencent  https://cloud.tencent.com/document/product/213/4945  200
+OK  I-107 aliyun   https://help.aliyun.com/zh/ecs/user-guide/overview-of-instance-families  ECS实例规格族的特点和指标数据-云服务器 ECS(ECS)-阿里云帮助中心
+OK  I-109 aws      https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html  kw=Patch Manager
+OK  I-111 tencent  https://cloud.tencent.com/document/product/296/10116  200
+OK  I-116 aws      https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-instance-addressing.html  kw=public IP
+NG  I-117 aliyun   https://help.aliyun.com/zh/ecs/user-guide/copy-a-custom-image  404错误页-阿里云帮助中心
+OK  I-118 tencent  https://cloud.tencent.com/document/product/362/5755  200
+OK  I-119 aws      https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html  kw=incremental
+OK  I-120 aws      https://docs.aws.amazon.com/ebs/latest/userguide/ebs-copy-snapshot.html  kw=copy
+
+合计 60 条可答证据，失败 5 条
+  NG ('I-013', 'https://support.huaweicloud.com/productdesc-obs/obs_03_0301.html', 'huawei', False, '')
+  NG ('I-049', 'https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html', 'aws', False, 'kw=allow all traffic')
+  NG ('I-059', 'https://help.aliyun.com/zh/ecs/user-guide/add-security-group-rules', 'aliyun', False, '404错误页-阿里云帮助中心')
+  NG ('I-103', 'https://help.aliyun.com/zh/ecs/user-guide/stop-instances', 'aliyun', False, '404错误页-阿里云帮助中心')
+  NG ('I-117', 'https://help.aliyun.com/zh/ecs/user-guide/copy-a-custom-image', 'aliyun', False, '404错误页-阿里云帮助中心')

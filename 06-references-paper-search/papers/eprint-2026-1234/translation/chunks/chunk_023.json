@@ -1,0 +1,137 @@
+{
+  "chunk_id": 23,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p13_t12",
+      "type": "term",
+      "text": "Lorenz Breidenbach, and Ari Juels. 2020. Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability. In IEEE S&P. 585–602.",
+      "zh": "Lorenz Breidenbach, and Ari Juels. 2020. Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability. In IEEE S&P. 585–602.",
+      "explain": "研究去中心化交易所抢跑、矿工可提取价值与共识不稳定性的论文。"
+    },
+    {
+      "id": "p13_t13",
+      "type": "note",
+      "text": "[13] Fatima Elsheimy, Ioannis Kaklamanis, Sarisht Wadhwa, Charalampos Papamanthou, and Fan Zhang. 2026. Censorship Resistance vs Throughput in Multi-Proposer BFT Protocols. Cryptology ePrint Archive, Paper 2026/126. https://eprint.iacr.org/2026/126",
+      "zh": "[13] Fatima Elsheimy, Ioannis Kaklamanis, Sarisht Wadhwa, Charalampos Papamanthou, and Fan Zhang. 2026. Censorship Resistance vs Throughput in Multi-Proposer BFT Protocols. Cryptology ePrint Archive, Paper 2026/126. https://eprint.iacr.org/2026/126"
+    },
+    {
+      "id": "p13_t14",
+      "type": "note",
+      "text": "[14] Ethereum Foundation. 2026. How The Merge impacted ETH supply. https:",
+      "zh": "[14] Ethereum Foundation. 2026. How The Merge impacted ETH supply. https:"
+    },
+    {
+      "id": "p13_t15",
+      "type": "term",
+      "text": "//ethereum.org/roadmap/merge/issuance/.",
+      "zh": "//ethereum.org/roadmap/merge/issuance/.",
+      "explain": "以太坊基金会关于 The Merge 对 ETH 供应影响的官方说明页面 URL，为文献 [14] 的链接尾部。"
+    },
+    {
+      "id": "p13_t16",
+      "type": "note",
+      "text": "[15] Ittay Eyal and Emin Gün Sirer. 2018. Majority is not enough: bitcoin mining is",
+      "zh": "[15] Ittay Eyal and Emin Gün Sirer. 2018. Majority is not enough: bitcoin mining is"
+    },
+    {
+      "id": "p13_t17",
+      "type": "term",
+      "text": "vulnerable. Commun. ACM 61, 7 (2018), 95–102.",
+      "zh": "vulnerable. Commun. ACM 61, 7 (2018), 95–102.",
+      "explain": "关于比特币自私挖矿攻击的论文，指出多数算力并非充分条件。"
+    },
+    {
+      "id": "p13_t18",
+      "type": "note",
+      "text": "[16] Flashbots and Robert Miller. 2022. MEV and the Limits of Scaling. https://writings.",
+      "zh": "[16] Flashbots and Robert Miller. 2022. MEV and the Limits of Scaling. https://writings."
+    },
+    {
+      "id": "p13_t19",
+      "type": "term",
+      "text": "flashbots.net/mev-and-the-limits-of-scaling",
+      "zh": "flashbots.net/mev-and-the-limits-of-scaling",
+      "explain": "Flashbots 关于 MEV 与扩容极限的文章链接。"
+    },
+    {
+      "id": "p13_t20",
+      "type": "note",
+      "text": "[17] Robin Fritsch, Maria Inês Silva, Akaki Mamageishvili, Benjamin Livshits, and",
+      "zh": "[17] Robin Fritsch, Maria Inês Silva, Akaki Mamageishvili, Benjamin Livshits, and"
+    },
+    {
+      "id": "p13_t21",
+      "type": "term",
+      "text": "Edward W. Felten. 2025. MEV Capture Through Time-Advantaged Arbitrage. In MARBLE (Lecture Notes in Operations Research). Springer, 1–22.",
+      "zh": "Edward W. Felten. 2025. MEV Capture Through Time-Advantaged Arbitrage. In MARBLE (Lecture Notes in Operations Research). Springer, 1–22.",
+      "explain": "研究利用时间优势套利来捕获 MEV 的论文。"
+    },
+    {
+      "id": "p13_t22",
+      "type": "note",
+      "text": "[18] Pranav Garimidi, Lioba Heimbach, and Tim Roughgarden. 2025. Transaction Fee",
+      "zh": "[18] Pranav Garimidi, Lioba Heimbach, and Tim Roughgarden. 2025. Transaction Fee"
+    },
+    {
+      "id": "p13_t23",
+      "type": "term",
+      "text": "Mechanism Design for Leaderless Blockchain Protocols. In FC. 20–35.",
+      "zh": "Mechanism Design for Leaderless Blockchain Protocols. In FC. 20–35.",
+      "explain": "研究无领导者区块链协议交易费机制设计的论文。"
+    },
+    {
+      "id": "p13_t24",
+      "type": "note",
+      "text": "[19] Bingyong Guo, Zhenliang Lu, Qiang Tang, Jing Xu, and Zhenfeng Zhang. 2020.",
+      "zh": "[19] Bingyong Guo, Zhenliang Lu, Qiang Tang, Jing Xu, and Zhenfeng Zhang. 2020."
+    },
+    {
+      "id": "p13_t25",
+      "type": "term",
+      "text": "Dumbo: Faster Asynchronous BFT Protocols. In CCS. 803–818.",
+      "zh": "Dumbo: Faster Asynchronous BFT Protocols. In CCS. 803–818.",
+      "explain": "提出 Dumbo 异步拜占庭容错协议的论文，追求更快的异步 BFT。"
+    },
+    {
+      "id": "p13_t26",
+      "type": "note",
+      "text": "[20] Hanna Halaburda, Zhiguo He, and Jiasun Li. 2021. An Economic Model of Consensus on Distributed Ledgers. Technical Report.",
+      "zh": "[20] Hanna Halaburda, Zhiguo He, and Jiasun Li. 2021. An Economic Model of Consensus on Distributed Ledgers. Technical Report."
+    },
+    {
+      "id": "p13_t27",
+      "type": "note",
+      "text": "[21] Mohammad Mussadiq Jalalzai, Kushal Babel, Jovan Komatovic, Tobias Klenze,",
+      "zh": "[21] Mohammad Mussadiq Jalalzai, Kushal Babel, Jovan Komatovic, Tobias Klenze,"
+    },
+    {
+      "id": "p13_t28",
+      "type": "term",
+      "text": "Sourav Das, Fatima Elsheimy, Mike Setrin, John Bergschneider, and Babak Gilkalaye. 2026. MonadBFT: Fast, Responsive, Fork-Resistant Streamlined Consensus. arXiv:2502.20692 [cs.DC] https://arxiv.org/abs/2502.20692",
+      "zh": "Sourav Das, Fatima Elsheimy, Mike Setrin, John Bergschneider, and Babak Gilkalaye. 2026. MonadBFT: Fast, Responsive, Fork-Resistant Streamlined Consensus. arXiv:2502.20692 [cs.DC] https://arxiv.org/abs/2502.20692",
+      "explain": "MonadBFT 共识协议论文，强调快速、响应式与抗分叉特性。"
+    },
+    {
+      "id": "p13_t29",
+      "type": "note",
+      "text": "[22] Dakai Kang, Suyash Gupta, Dahlia Malkhi, and Mohammad Sadoghi. 2025.",
+      "zh": "[22] Dakai Kang, Suyash Gupta, Dahlia Malkhi, and Mohammad Sadoghi. 2025."
+    },
+    {
+      "id": "p13_t30",
+      "type": "term",
+      "text": "HotStuff-1: Linear Consensus with One-Phase Speculation. Proc. ACM Manag. Data 3, 3 (2025), 171:1–171:29.",
+      "zh": "HotStuff-1: Linear Consensus with One-Phase Speculation. Proc. ACM Manag. Data 3, 3 (2025), 171:1–171:29.",
+      "explain": "HotStuff-1 论文，提出单阶段推测的线性共识协议。"
+    },
+    {
+      "id": "p13_t31",
+      "type": "note",
+      "text": "[23] Idit Keidar, Oded Naor, Ouri Poupko, and Ehud Shapiro. 2023. Cordial Miners:",
+      "zh": "[23] Idit Keidar, Oded Naor, Ouri Poupko, and Ehud Shapiro. 2023. Cordial Miners:"
+    }
+  ]
+}

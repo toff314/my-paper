@@ -1,0 +1,940 @@
+URL: https://support.huaweicloud.com/usermanual-rds-mysql/rds_05_0031.html
+
+开启透明数据加密功能_安全与加密_用户指南_云数据库 RDS_云数据库 RDS for MySQL-华为云
+检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站 https://www.huaweicloud.com/intl/zh-cn
+不再显示此消息
+中国站
+中国站
+简体中文
+International
+English
+Bahasa Indonesia
+Español
+Português
+Türkçe
+عربي
+ไทย
+简体中文
+日本語
+Europe
+English
+Deutsch
+Español
+Français
+Nederlands
+华为云App
+智果园
+活动
+产品
+解决方案
+定价
+云商店
+伙伴
+开发者
+服务
+了解华为云
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+使用云宝助手，探索更多专业内容
+售前咨询
+950808 转 1
+预约咨询
+售后服务
+工单提交
+建议反馈
+我有建议
+文档
+备案
+控制台
+账号中心
+费用与成本
+待支付订单
+待续费产品
+未读消息
+工单管理
+管理控制台
+注册 登录
+登录
+注册
+购物车
+admin
+账号中心
+未实名认证
+已实名认证
+费用与成本
+待支付订单 0
+待续费产品 0
+未读消息 0
+伙伴中心
+云商店买家中心
+云商店卖家中心
+实时客服
+工单管理
+开发者空间
+个性化推荐管理
+管理控制台
+admin 退出登录
+取消
+清空 最近搜索
+快速链接
+云耀云服务器L实例
+免费试用
+云服务器
+域名
+云速建站
+云数据库 RDS
+云数据库 RDS
+切换产品类型
+您可以点击下拉框切换本产品的不同产品类型，帮助您更高效地阅读文档。
+云数据库 RDS 云数据库 RDS for MySQL 云数据库 RDS for PostgreSQL 云数据库 RDS for SQL Server 云数据库 RDS for MariaDB
+本产品内“ ”的所有结果
+没有找到结果，请重新输入
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 专属云 专属计算集群 DCC 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 云化转型 云采用框架 CAF 云架构中心
+存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 解决方案 AI 混合云灾备 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅
+网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+人工智能 人工智能服务选型 华为云码道CodeArts代码智能体 果办OfficeAce 智果（AgentArts）智能体平台 MaaS模型即服务 魔坊（ModelArts）模型训推平台 盘古大模型 PanguLargeModels 具身智能开发平台 CloudRobo 天筹求解器服务 OptVerse 对话机器人服务 CBS 文字识别 OCR 语音交互服务 SIS 华为HiLens 图引擎服务 GES 人脸识别服务 FRS 人证核身服务 IVS 内容审核 Moderation 视频智能分析服务 VIAS 自动驾驶云服务 Octopus AI科学计算服务 图像识别 Image 图像搜索 ImageSearch 城市智能体 盘古Bot 存储 存储服务选型 对象存储服务 OBS 云硬盘 EVS 云备份 CBR 键值存储服务 KVS 数据工坊 DWR 弹性文件服务 SFS 高性能弹性文件服务 SFS Turbo 专属分布式存储服务 DSS 业务恢复服务 BRS 云服务器备份 CSBS 弹性内存存储 EMS 云硬盘备份 VBS 数据快递服务 DES 专属企业存储服务 安全 安全服务选型 Web应用防火墙 WAF 企业主机安全 HSS 云防火墙 CFW DDoS防护 AAD 安全云脑 SecMaster 密码安全中心 DEW 数据安全中心 DSC 云堡垒机 CBH 数据库安全服务 DBSS 云证书与管理服务 CCM 边缘安全 EdgeSec 交换数据空间 EDS 可信智能计算服务 TICS 区块链服务 BCS 安全技术与应用 数据库 数据库服务选型 云数据库 TaurusDB 云数据库 RDS 云数据库 GaussDB 云数据库 GeminiDB 文档数据库服务 DDS 分布式缓存服务 DCS 数据复制服务 DRS 数据管理服务 DAS 数据库和应用迁移 UGO 分布式数据库中间件 DDM CDN与边缘计算 内容分发网络 CDN 智能边缘云 IEC CloudPond云服务 开发工具 华为云码道 CodeArts 需求管理 CodeArts Req 代码托管 CodeArts Repo 流水线 CodeArts Pipeline 代码检查 CodeArts Check 编译构建 CodeArts Build 部署 CodeArts Deploy 测试计划 CodeArts TestPlan 制品仓库 CodeArts Artifact CodeArts IDE Online 开源镜像站 Mirrors CodeArts IDE 漏洞管理服务 CodeArts Inspector 开源治理服务 CodeArts Governance 应用管理与运维平台 ServiceStage 云应用引擎 CAE 性能测试 CodeArts PerfTest Astro工作流 AstroFlow 华为云Astro轻应用 Astro企业应用 AstroPro 华为云命令行工具服务 KooCLI SDK开发指南 API签名指南 开发者空间 华为云Astro大屏应用 效能洞察 CodeArts Board 软件建模 CodeArts Modeling 联接 CodeArtsLink 运维管理与迁移 运维管理与迁移服务选型 应用身份管理服务 OneAccess 统一身份认证服务 IAM 消息通知服务 SMN 云监控服务 CES 应用运维管理 AOM 应用性能管理 APM 云日志服务 LTS 云审计服务 CTS 资源访问管理 RAM 组织 Organizations IAM 身份中心 配置审计 Config 资源编排服务 RFS 优化顾问 OA 云运维中心 COC 资源治理中心 RGC 主机迁移服务 SMS 对象存储迁移服务 OMS 云数据迁移 CDM 迁移中心 MgC 标签管理服务 TMS 云宝助手 企业管理 解决方案 AI 混合云灾备 专属云 专属计算集群 DCC 云生态 云商店 合作伙伴中心 华为云开发者学堂 华为云慧通差旅 其他 管理控制台 消息中心 产品价格详情 系统权限 公共问题 客户关联华为云合作伙伴须知 宽限期保留期
+计算 计算服务选型 弹性云服务器 ECS Flexus云服务 裸金属服务器 BMS 云手机服务器 CPH 专属主机 DeH 弹性伸缩 AS 镜像服务 IMS 函数工作流 FunctionGraph Huawei Cloud EulerOS 云化数据中心 CloudDC 云耀云服务器（旧版） 高性能计算 HPC 灵衢智算集群 AICS 网络 网络服务选型 虚拟私有云 VPC 弹性公网IP EIP 弹性负载均衡 ELB 云专线 DC 虚拟专用网络 VPN 企业交换机 ESW 云连接 CC NAT网关 NAT VPC终端节点 VPCEP 企业路由器 ER 全球加速 GA 云解析服务 DNS 容器与中间件 容器与中间件服务选型 华为云UCS 云容器引擎 CCE 云容器实例 CCI 容器镜像服务 SWR 应用服务网格 ASM 云原生服务中心 OSC 智能边缘平台 IEF 微服务引擎 CSE 分布式消息服务Kafka版 分布式消息服务RabbitMQ版 分布式消息服务RocketMQ版 API网关 APIG 多活高可用服务 MAS 事件网格 EG 大数据 大数据服务选型 智能数据湖 AI DataLake MapReduce服务 MRS 数据湖探索 DLI 数据治理中心 DataArts Studio 数据仓库服务 DWS 云搜索服务 CSS 表格存储服务 CloudTable 智能数据洞察 DataArts Insight 湖仓构建 LakeFormation 数据接入服务 DIS 数据可视化 DLV 媒体服务 视频直播 Live 视频点播 VOD 媒体处理 MPC 行业视频管理服务 IVM 数字内容生产线 MetaStudio 实时音视频 SparkRTC 企业应用 企业应用服务选型 华为云会议 Meeting 华为云WeLink 云桌面 Workspace 解决方案工作台 政企自服务管理 ESM 应用与数据集成平台 ROMA Connect 工业数字模型驱动引擎 硬件开发工具链平台云服务 工业数据转换引擎云服务 ROMA资产中心 ROMA Exchange 应用平台 AppStage 开天企业工作台 MSSE 开天集成工作台 MSSI 云消息服务 KooMessage 云地图服务 KooMap 云手机服务 KooPhone 组织成员账号 OrgID 云空间服务 KooDrive 隐私保护通话 PrivateNumber 语音通话 VoiceCall 消息&短信 MSGSMS 域名注册服务 Domains 企业门户 EWP ICP备案 商标注册 华为乾坤 华为云DocZip智能文档服务 IoT物联网 设备接入 IoTDA IoT边缘 IoTEdge IoT行业生态工作台 全球SIM联接 GSL 区块链 数字资产链 DAC 华为云区块链引擎服务 HBS 云化转型 云采用框架 CAF 云架构中心 用户服务 账号中心 费用中心 成本中心 资源中心 工单管理 客户运营能力 国际站常见问题 支持计划 专业服务 我的凭证 华为云公共事业服务云平台
+云数据库 RDS 云数据库 RDS for MySQL 云数据库 RDS for PostgreSQL 云数据库 RDS for SQL Server 云数据库 RDS for MariaDB
+本产品内“ ”的所有结果
+最新动态
+服务公告
+漏洞修复策略
+产品生命周期
+产品介绍
+图解云数据库RDS
+什么是云数据库 RDS for MySQL
+产品优势
+典型应用
+产品功能
+产品系列
+RDS for MySQL单机版
+RDS for MySQL主备版
+RDS for MySQL集群版
+实例说明
+数据库实例类型
+数据库实例存储类型
+数据库引擎和版本
+数据库实例状态
+实例规格
+X86架构规格（云盘存储）
+X86架构规格（本地盘）
+ARM架构规格
+安全
+身份认证与访问控制
+数据保护技术
+审计与日志
+监控安全风险
+故障恢复
+认证证书
+权限管理
+约束与限制
+与其他服务的关系
+常用概念
+锁机制
+InnoDB存储引擎
+计费说明
+计费项
+计费模式
+计费模式对比
+包年/包月
+按需计费
+计费样例
+变更计费模式
+按需计费转包年/包月
+包年/包月转按需
+续费
+手动续费
+自动续费
+费用账单
+欠费说明
+停止计费
+成本管理
+快速入门
+购买并通过数据管理服务DAS连接RDS for MySQL实例（推荐）
+购买并通过MySQL客户端连接RDS for MySQL实例
+购买并通过MySQL-Front连接RDS for MySQL实例
+RDS for MySQL入门实践
+内核介绍
+RDS for MySQL内核版本说明
+主要内核功能介绍
+连接线程池
+MDL锁视图
+在线扩展varchar类型字段
+主动终止空闲事务
+DDL进度显示
+优化阶段拦截写事务
+异步删除大表
+固化执行计划
+向量存储检索
+用户指南
+选型建议
+通过IAM授予使用RDS的权限
+通过IAM角色或策略授予使用RDS的权限
+通过IAM身份策略授予使用RDS的权限
+购买RDS for MySQL实例
+连接RDS for MySQL实例
+连接RDS for MySQL实例的方式概述
+通过DAS连接RDS for MySQL实例（推荐）
+通过MySQL命令行客户端连接实例
+使用MySQL命令行内网连接实例
+使用MySQL命令行公网连接实例
+通过MySQL-Front连接RDS for MySQL实例
+通过JDBC连接RDS for MySQL实例
+通过Python、C或Golang连接RDS for MySQL实例
+连接管理
+修改内网地址
+申请和修改内网域名
+修改数据库端口
+绑定和解绑弹性公网IP
+证书配置
+设置安全组规则
+使用数据库
+使用规范
+实例使用规范
+数据库使用规范
+数据库管理
+创建数据库
+修改数据库备注
+数据库授权
+删除数据库
+账号管理（非管理员权限）
+创建数据库账号
+重置数据库账号密码
+修改数据库账号权限
+修改主机IP
+删除数据库账号
+MySQL Online DDL工具使用
+DDL工具简介
+MySQL原生的DDL工具
+gh-ost工具
+instant秒级加列
+DDL工具测试对比
+数据库迁移
+迁移方案总览
+使用mysqldump迁移RDS for MySQL数据
+使用DAS的导出和导入功能迁移RDS for MySQL数据
+版本升级
+升级RDS for MySQL内核小版本
+RDS for MySQL 5.7版本升级到8.0
+RDS for MySQL 5.6版本升级到5.7
+实例管理
+查看实例总览
+查看监控大盘
+实例生命周期
+购买与原实例相同配置的数据库实例
+停止实例
+开启实例
+重启实例
+设置自定义列表项
+导出实例
+删除按需实例
+退订包周期实例
+回收站
+重建实例
+变更实例
+实例概览简介
+修改实例名称
+修改实例备注
+修改数据同步方式
+切换主备实例的可用性策略
+设置实例读写状态
+开启或关闭事件定时器
+手动变更实例的CPU和内存规格
+变更存储类型
+设置CPU和内存规格自动变配
+手动扩容磁盘
+设置磁盘自动扩容
+设置可维护时间段
+单机转主备实例
+手动切换主备实例
+主备实例转为集群版实例
+新增集群版实例的备节点
+集群版实例的备节点升为主节点
+变更备机的可用区
+设置向量存储
+操作系统更新
+数据备份
+备份原理
+备份类型
+管理备份资源包
+执行备份
+设置同区域备份策略
+设置稀疏备份策略
+设置跨区域备份策略
+修改备份方式
+创建手动备份
+复制备份
+管理备份
+设置备份加密
+将备份文件转储到指定OBS桶
+下载全量备份文件
+下载Binlog备份文件
+查看并导出备份信息
+使用mysqlbinlog工具查看Binlog备份文件
+删除手动备份
+停止备份
+清理Binlog
+设置RDS for MySQL本地Binlog日志清理
+一键清理Binlog
+数据恢复
+数据恢复方案
+恢复到云上MySQL数据库
+全量数据恢复：按备份文件恢复
+全量数据恢复：恢复到指定时间点（PITR）
+库表数据恢复：恢复到指定时间点（PITR）
+跨区域数据恢复
+恢复到自建MySQL数据库
+只读实例管理
+只读实例简介
+创建高可用只读实例
+创建单机版只读实例
+单机版只读实例转为高可用
+只读实例变更为主实例
+批量创建只读实例
+删除只读实例
+数据库代理（读写分离）
+RDS for MySQL数据库代理简介
+数据库代理约束与限制
+开通RDS for MySQL数据库代理实现读写分离
+变更数据库代理配置
+设置事务拆分
+设置连接池
+设置Multi-Statements处理模式
+设置延时阈值和路由模式
+开启或关闭访问控制
+修改读写分离地址
+申请和修改读写分离内网域名
+修改读写分离端口号
+调整代理节点数量
+变更数据库代理的规格
+按需代理转包周期
+设置Binlog拉取
+数据库代理生命周期
+重启代理服务
+关闭读写分离
+查看数据库代理慢日志
+查看数据库代理监控指标
+数据库代理内核版本
+数据库代理内核版本发布记录
+升级数据库代理（Proxy）内核版本
+数据库代理最佳实践
+问题诊断和SQL分析
+实例问题诊断和SQL分析功能简介
+性能监控
+查看实例性能指标
+问题诊断
+管理实时会话
+管理磁盘容量
+管理锁&事务
+管理历史事务
+管理诊断日报
+管理异常快照
+SQL分析
+查看实例慢SQL
+查看实例TOP SQL
+新增SQL洞察任务
+新建SQL限流规则
+配置自治限流
+资源过载定位及处理建议
+RDS for MySQL CPU过载定位及处理建议
+RDS for MySQL内存过载定位及处理建议
+RDS for MySQL磁盘过载定位及处理建议
+RDS for MySQL连接数过载定位及处理建议
+常见性能问题
+RDS for MySQL内存使用率指标高的问题处理
+RDS for MySQL磁盘满导致实例只读的问题处理
+RDS for MySQL元数据锁MDL的问题处理
+RDS for MySQL慢SQL问题处理
+安全与加密
+数据库安全设置
+重置管理员密码和root账号权限
+修改实例安全组
+设置磁盘加密
+设置SSL数据加密
+开启透明数据加密功能
+设置密码过期策略
+解绑弹性公网IP外部连接
+使用最新版本数据库
+配置RDS for MySQL实例动态脱敏
+使用数据安全服务DBSS（建议）
+参数管理
+修改RDS for MySQL实例参数
+参数模板管理
+创建参数模板
+应用参数模板
+复制参数模板
+重置参数模板
+比较参数模板
+导出参数模板
+导入参数模板
+修改参数模板描述
+删除参数模板
+RDS for MySQL参数调优建议
+日志管理
+日志配置管理
+管理错误日志
+管理慢日志
+查看主备切换日志
+开启SQL审计日志
+强制轮转审计日志
+下载SQL审计日志
+监控指标与告警
+支持的监控指标
+查看监控指标
+设置告警规则
+设置自动告警
+设置秒级监控
+事件监控
+事件监控简介
+查看事件监控数据
+创建事件监控的告警通知
+事件监控支持的事件说明
+CTS审计
+支持审计的关键操作列表
+查看追踪事件
+事件管理
+任务中心
+RDS for MySQL标签管理
+RDS for MySQL配额调整
+通过GeminiDB Redis实现RDS内存加速
+内存加速概述
+开启和使用内存加速
+修改和删除内存加速规则
+查看和解除映射关系
+最佳实践
+最佳实践汇总
+自建MySQL迁移到RDS for MySQL
+方案概述
+资源规划
+上云操作
+创建RDS for MySQL实例
+创建迁移任务
+确认数据迁移结果
+RDS for MySQL通过DRS搭建异地单主灾备
+方案概述
+资源规划
+生产中心RDS for MySQL实例准备
+创建VPC和安全组
+创建EIP
+创建RDS for MySQL实例
+灾备中心RDS for MySQL实例准备
+创建VPC和安全组
+创建RDS for MySQL实例
+搭建容灾关系
+创建DRS灾备任务
+配置灾备任务
+RDS容灾切换
+其他云MySQL迁移到云数据库 RDS for MySQL
+方案概述
+资源规划
+创建VPC和安全组
+创建RDS for MySQL实例
+其他云MySQL实例准备
+上云操作
+创建DRS迁移任务
+确认迁移结果
+通过DRS实现数据库的垂直拆分
+使用RDS for MySQL搭建WordPress
+使用RDS for MySQL搭建Discuz!论坛
+innodb_flush_log_at_trx_commit和sync_binlog参数详解
+提高RDS for MySQL数据库查询速度的方法
+为应用选择和创建最佳索引，加速数据读取
+大数据量删除指导
+RDS for MySQL长事务排查和处理
+RDS for MySQL设置循环执行事件
+RDS for MySQL指标告警配置建议
+RDS for MySQL安全最佳实践
+性能白皮书
+测试方法
+RDS for MySQL 5.6测试数据
+通用型测试数据
+独享型测试数据
+RDS for MySQL 5.7测试数据
+通用型测试数据
+独享型测试数据
+鲲鹏通用增强型测试数据
+RDS for MySQL 8.0测试数据
+通用型测试数据
+独享型测试数据
+常见问题
+产品咨询
+使用RDS要注意些什么
+RDS实例是否会受其他用户实例的影响
+不同RDS实例的CPU和内存是否共享
+创建RDS for MySQL实例需要多长时间
+为何使用了RDS后网站登录较慢
+为什么新购买实例比规格变更实例价格便宜
+主备同步存在多长时间的延迟
+多台弹性云服务器是否可以使用同一个RDS数据库
+RDS for MySQL购买磁盘加密后，备份文件会加密吗
+什么是RDS实例可用性
+云数据库RDS支持跨AZ高可用吗
+RDS是否支持主备实例变更为单机实例
+RDS for MySQL与TaurusDB的区别
+为什么无法找到云数据库RDS实例
+云数据库RDS是否支持CloudPond
+RDS for MySQL实例支持哪些加密函数
+RDS for MySQL是否兼容MariaDB
+RDS for MySQL是否支持TokuDB
+RDS for MySQL开启GTID后有哪些限制
+RDS for MySQL是否有单表尺寸限制
+登录RDS实例时能使用加密密码认证吗
+RDS实例内网IP和私有IP的区别
+找不到我的RDS资源怎么办
+资源冻结/释放/停止/删除/退订
+资源及磁盘管理
+占用RDS磁盘空间的日志及文件有哪些
+RDS for MySQL是否支持磁盘缩容
+哪些内容会占用用户所购买的RDS for MySQL实例空间
+DDL操作对磁盘空间的要求
+数据库连接
+RDS实例连接失败怎么办
+RDS数据库连接数满的排查思路
+RDS数据库实例支持的最大数据连接数是多少
+内网方式下ECS无法连接RDS实例的原因
+客户端问题导致连接RDS实例失败
+服务端问题导致连接RDS实例失败
+应用程序是否需要支持自动重连RDS数据库
+RDS绑定公网IP后无法ping通的解决方案
+RDS跨地域内网能访问吗
+为什么RDS实例重置密码后新密码没有生效
+可以访问RDS备实例吗
+如何查看RDS for MySQL数据库的连接情况
+ECS和RDS部署在不同的VPC网络不通怎么办
+ECS内网访问RDS，是否受带宽限制
+Navicat如何配置SSL CA证书
+数据库迁移
+RDS支持导入哪些数据库引擎的数据
+为什么要采用mysqldump工具迁移
+RDS for MySQL实例迁移中，大量binlog文件导致数据盘空间不足
+使用mysqldump导出大表的注意事项
+mysqldump的6大使用场景的导出命令
+数据库权限
+RDS的root账号为什么没有super权限
+RDS ManageAccess权限和DAS权限有什么区别
+本地客户端连接RDS实例后如何查看已授权的数据库
+使用DAS登录RDS数据库是否有人数限制，密码多次输入错误有无锁死机制
+RDS for MySQL是否支持多账号
+数据库存储
+RDS使用的什么存储
+如何查看RDS的存储空间使用情况
+RDS for MySQL支持哪些存储引擎
+RDS for MySQL是否支持存储过程和函数
+数据超过了RDS for MySQL实例的最大存储容量怎么办
+数据库基本使用
+如何通过数据管理服务(DAS)查询SQL语句
+如何查看当前连接RDS数据库的session ID以及登录时间
+误删RDS for MySQL数据库root账号怎么办
+RDS实例导出SQL查询结果到Excel出现乱码
+RDS实例做OPTIMIZE TABLE操作是否会锁表
+RDS for MySQL 8.0是否支持全文检索
+mysqlbinlog工具使用方法
+对于千万或亿级的超大表如何高效写入数据或创建索引
+备份与恢复
+如何查看RDS备份空间使用情况
+RDS的备份是如何收费的
+为什么RDS自动备份会失败
+为什么RDS数据表会丢失或数据被删除
+RDS能够保存多长时间的备份
+如何清理云数据库RDS的备份空间
+RDS数据库在备份时间段中是否可用
+如何将RDS数据库备份到弹性云服务器上
+RDS for MySQL备份文件是否支持转储至用户的OBS桶
+RDS for MySQL是否支持表级备份到指定OBS
+RDS for MySQL的备份策略如何删除
+只读实例和读写分离
+RDS for MySQL主实例和只读实例之间可以设置数据同步方式吗
+RDS for MySQL支持读写分离吗
+RDS for MySQL支持分库分表及读写分离的业务功能吗
+RDS for MySQL支持申请多个读写分离地址吗
+数据库监控
+RDS for MySQL监控指标常见问题
+用户平时需要关注RDS实例的哪些监控指标
+RDS实例内存使用率指标的计算方法
+扩容及规格变更
+为什么端口变更后RDS实例状态异常
+RDS实例是否支持更换VPC和子网
+如何区分RDS for MySQL云盘的实例类型（通用型、独享型、惠选型）
+数据库参数修改
+RDS for MySQL是否支持使用SQL命令修改全局参数
+如何修改RDS for MySQL实例的时区
+如何设置RDS for MySQL 8.0字符集的编码格式
+如何设置RDS for MySQL的表名是否区分大小写
+如何设置RDS for MySQL实例的密码过期策略
+如何修改RDS for MySQL实例的事务隔离等级
+如何确保RDS for MySQL数据库字符集正确
+如何使用utf8mb4字符集存储emoji表情到RDS for MySQL实例
+日志管理
+RDS for MySQL慢日志延迟时间是多久
+如何查看RDS for MySQL执行过的所有SQL日志
+如何查看RDS for MySQL数据库的死锁日志
+网络安全
+如何保障RDS实例通过EIP数据传输的安全性
+如何防止任意源连接RDS数据库
+如何将RDS实例的SSL证书导入Windows/Linux操作系统
+如何确认RDS for MySQL实例SSL证书的有效期
+RDS数据库中数据被损坏的可能原因有哪些
+删除RDS实例后为什么不能立即删除关联的安全组
+版本升级
+如何查看云数据库RDS实例的版本号
+RDS for MySQL是否支持版本升级
+RDS for MySQL是否支持降版本
+RDS API和SDK等开发者相关
+故障排除
+备份恢复
+RDS for MySQL全备恢复到本地提示无super权限
+备份期间DDL操作导致备份失败
+如何将华为云上或本地的数据库备份文件恢复到RDS实例
+RDS for MySQL备份任务失败分析思路
+手动下发全量备份比自动下发全量备份时间长
+下载备份文件在本地恢复，登录密码错误
+磁盘空间满导致自动增量备份失败
+RDS实例恢复到指定时间点失败
+怎么解决执行mysqldump出现SET @@SESSION.SQL_LOG_BIN等SQL的问题
+mysqldump导出数据报错权限不足
+MySQL表级时间点恢复时提示密钥失效或已删除
+主备复制
+MySQL主备复制原理简介
+主备复制时延持续增长后自动恢复
+MySQL主备复制时延场景及解决方案
+RDS主备复制关系异常
+主备复制时延瞬间升高回落
+canal工具报错权限不足
+canal解析Binlog报错
+RDS for MySQL Binlog生成的机制
+参数类
+控制台上修改long_query_time参数后未生效
+GROUP_CONCAT结果不符合预期
+RDS for MySQL创建索引失败报错[ERROR] 1071的解决方案
+RDS for MySQL大小写参数敏感类问题
+RDS MySQL timeout相关参数简介
+命令行修改MySQL global参数失败
+性能资源类
+CPU使用率高问题排查与优化
+内存使用超限风险与优化
+磁盘性能带宽超上限
+联合索引设置不当导致慢SQL
+数据库磁盘满导致被设置read_only
+Binlog未清理导致磁盘占用高
+业务死锁导致响应变慢
+MySQL只读实例磁盘占用远超主实例
+RDS for MySQL CPU升高定位思路
+冷热数据问题导致SQL执行速度慢
+CPU/内存配置与TPS和QPS性能相关的问题
+表碎片率过高可能导致的问题
+复杂查询造成磁盘满
+怎么解决查询运行缓慢的问题
+长事务导致规格变更或小版本升级失败
+RDS for MySQL数据库报错Native error 1461的解决方案
+RDS for MySQL增加表字段后出现运行卡顿现象
+长事务导致UNDO增多引起磁盘空间满
+RDS for MySQL如何定位一直存在的长事务告警
+RDS for MySQL部分SQL的commit时间偶现从几毫秒陡增到几百毫秒
+本地SSD盘规格降配选不到资源
+ibdata1为什么会变大
+SQL类
+RDS for MySQL执行SQL报错无法识别双引号
+更新emoji表情数据报错Error 1366
+索引长度限制导致修改varchar长度失败
+建表时timestamp字段默认值无效
+自增属性AUTO_INCREMENT为什么未在表结构中显示
+存储过程和相关表字符集不一致导致执行缓慢
+RDS MySQL报错ERROR [1412]的解决方法
+创建二级索引报错Too many keys specified
+存在外键的表删除问题
+distinct与group by优化
+字符集和字符序的默认选择方式
+MySQL创建用户提示服务器错误
+delete大表数据后，再次查询同一张表时出现慢SQL
+创建事件定时器后未生效
+为什么有时候用浮点数做等值比较查不到数据
+开通数据库代理后有大量select请求分发到主节点
+执行RENAME USER失败的解决方法
+有外键的表无法删除报错ERROR[1451]的解决方案
+表字段类型转换失败的解决方法
+RDS for MySQL创建表失败报错Row size too large的解决方案
+RDS for MySQL数据库报错ERROR [1412]的解决方案
+外键使用不规范导致实例重启失败或执行表操作报错ERROR 1146: Table 'xxx' doesn't exist
+RDS for MySQL在分页查询时报错：Out of sort memory, consider increasing server sort buffer size
+RDS for MySQL创建用户报错：Operation CREATE USER failed
+RDS for MySQL使用grant授权all privileges报语法错误
+RDS for MySQL 5.6版本实例创建表报错
+无主键表添加自增主键后导致主备节点查询数据不一致
+RDS for MySQL插入数据提示Data too long for column
+RDS for MySQL添加索引时报错Specified key was too long; max key length is 767 bytes
+连接类
+连接数据库报错Access denied
+RDS for MySQL建立连接慢导致客户端超时报connection established slowly
+root账号的ssl_type修改为ANY后无法登录
+通过DAS登录实例报错Client does not support authentication protocol requested by server
+通过DAS执行SQL报错ALTER USER failed
+主实例上执行show slave status的结果为什么不为空
+通过DAS授权或取消授权时报错Your password does not satisfy the current policy requirements
+客户端TLS版本与RDS for MySQL不一致导致SSL连接失败
+使用root账号连接数据库失败
+RDS for MySQL客户端连接实例后会自动断开
+RDS for MySQL实例无法访问
+RDS for MySQL数据库修改authentication_string字段为显示密码后无法登录
+RDS for MySQL升级版本后，导致现有配置无法正常连接到MySQL-server
+客户端超时参数设置不当导致连接超时退出
+RDS for MySQL在启用了SSL验证连接功能后，导致代码（PHP/Java/Python）等连接数据库失败
+istio-citadel证书机制导致每隔45天出现断连
+数据库版本升级后Navicat客户端登录实例报错1251
+其他使用问题
+慢日志显示SQL语句扫描行数为0
+SQL诊断结果中记录的行数远小于慢日志中的扫描行数
+RDS for MySQL慢日志里面有毫秒级别的SQL
+查看RDS存储空间使用量
+错误日志报错The table is full
+审计日志上传策略说明
+自增字段取值
+表的自增AUTO_INCREMENT初值与步长
+表的自增AUTO_INCREMENT超过数据中该字段的最大值加1
+自增字段值跳变的原因
+修改表的自增AUTO_INCREMENT值
+自增主键达到上限，无法插入数据
+空用户的危害
+pt-osc工具连接RDS for MySQL主备实例卡住
+购买RDS实例支付报错：Policy doesn't allow bss:order:update to be performed
+RDS for MySQL是否可以修改数据库名称
+购买RDS实例报错：无IAM的agency相关权限
+视频帮助
+文档下载
+通用参考
+产品术语
+llms使用指导
+责任共担
+云服务等级协议（SLA）
+白皮书资源
+支持区域
+系统权限
+本文导读
+操作场景
+版本限制
+性能说明
+功能限制
+步骤1：开启TDE加密
+步骤2：执行表数据加密或解密
+后续操作
+常见问题
+展开导读
+0/0
+文档首页 / 云数据库 RDS_云数据库 RDS for MySQL / 用户指南 / 安全与加密 / 开启透明数据加密功能
+链接复制成功！
+开启透明数据加密功能
+更新时间： 2026-09-10 GMT+08:00
+复制页面
+复制页面 Markdown 内容
+打开 Markdown 链接
+打开 llms.txt
+查看PDF
+分享
+微博
+分享文档到微博
+微信
+复制链接
+复制链接到剪贴板
+操作场景
+透明数据加密（Transparent Data Encryption，简称TDE） ，对数据文件执行实时I/O加密和解密，数据在写入磁盘之前进行加密，从磁盘读入内存时进行解密，能有效保护数据库及数据文件的安全。
+TDE主要应对以下的场景：
+硬盘被盗导致数据泄露。
+黑客入侵系统进行文件复制导致数据泄露。在没有启用TDE的情况下，只要获得了数据库文件，即可直接浏览数据库中的所有内容，但如果在数据库上启用了TDE并对指定表进行加密，没有密钥就不能访问到数据。
+版本限制
+云数据库 RDS for MySQL 的TDE功能支持以下版本：
+8.0，对应的小版本为8.0.32.250300及以上版本。
+5.7，对应的小版本为5.7.38.221000及以上版本。
+实例版本的查询方法请参见 如何查看云数据库RDS实例的版本号 。
+性能说明
+加密表的数据触发I/O时，加解密算法额外的计算开销，会给CPU带来额外的负载。
+在通用场景下，实例的CPU未达到瓶颈时，加密表读写的性能影响在5%以内。
+CPU小于8核的实例在高并发、CPU负载高的场景下，加密表的I/O密集型业务会产生更高的劣化，劣化幅度与业务模型和加密算法有关，国密SM4算法加密的数据比AES劣化幅度更大。
+功能限制
+表1 约束限制
+阶段
+限制说明
+TDE开启前
+使用TDE功能需要创建委托RDSAccessProjectResource并添加IAM授权项，详见 权限管理 。
+开启TDE后不支持关闭TDE。
+云数据库 RDS for MySQL 实例已开通密钥管理服务（Key Management Service，KMS），加密使用的用户主密钥由KMS产生和管理，RDS不提供加密所需的密钥和证书。
+以下场景的实例不支持开启TDE：
+开启跨区域备份后不支持开启TDE。
+CBR快照备份不支持开启TDE。
+开启备份转储后不支持开启TDE。
+集群版实例不支持TDE加密。
+TDE加密为数据库数据加密，包括全量备份，不包括增量备份。
+TDE加密功能一旦开启，将不允许关闭，请您谨慎操作。
+TDE开启过程中
+TDE开启过程中，不会重启实例，但会显著增加CPU使用率，因此建议在业务低峰期操作。
+TDE开启后
+开启TDE后，实例的功能限制：
+不支持异地容灾备份。
+不支持备份转储到OBS。
+不支持快照备份。
+不支持关闭TDE以及修改默认主密钥。
+TDE加密的备份不支持恢复到已有其他已存在实例。
+按指定时间点恢复(PITR)时，不允许恢复到其他已存在实例。
+使用自定义密钥创建的手动备份，只能下载，不能恢复。
+使用默认密钥创建的手动备份和自动备份，不能下载。
+不支持大版本升级。
+开启TDE后执行 加密或解密表 操作，需注意以下几点：
+确保常用数据库工具仍能正常使用。
+由于查询表数据时会解密并读取到内存中，因此查询加密的数据时结果仍是明文数据。使用SQL加密后，新建的备份文件是加密后的密文数据，可以防止备份泄漏导致数据泄漏。
+步骤1：开启TDE加密
+登录RDS管理控制台 。
+单击管理控制台左上角的 ，选择区域。
+在 “实例管理” 页面，单击目标实例名称，进入实例的 “概览” 页面。
+单击 “TDE状态” 后的“开启”。
+图1 开启实例级别的TDE加密功能
+在弹出框中，单击“确定”，开启TDE加密功能。
+图2 TDE开启
+步骤2：执行表数据加密或解密
+TDE开启后，表数据不会自动加密，需要执行以下SQL加密。
+连接目标实例 。
+执行如下命令对表进行加密或解密， tablename 为需要加密或解密的表名。
+加密
+alter table tablename encryption = 'Y' ;
+解密
+alter table tablename encryption = 'N' ;
+alter table tablename encryption='Y'; 或 alter table tablename encryption='N'; 都属于algorithm=COPY的DDL语句。与其他algorithm=COPY的DDL语句一样，由于实现方式是创建一张新表，拷贝所有数据后重命名，会导致以下现象：
+在DDL执行完毕后，对该表的查询会有短暂时间的性能抖动。
+在缓冲池（buffer pool）没打满的情况下，内存负载会增高。
+后续操作
+TDE开通并对表数据进行SQL加密后，如果您需要恢复数据到本地，参考以下两种方式：
+方式1：通过解密数据
+通过RDS解密数据，请参考 解密表 。
+创建该数据库的手动备份。
+获取备份文件并通过备份文件恢复数据。
+方式2：使用过渡密钥 “--transition-key”
+通过管理控制台创建手动备份时，按提示输入自定义的密钥字符串，对数据进行重新加密，详情请参考 创建手动备份 。
+图3 自定义加密方式
+下载全量备份文件，使用第三方全量备份工具Percona XtraBackup进行本地恢复。
+prepare 阶段： --transition-key = {自定义密钥}
+copy-back阶段：--transition-key={自定义密钥} --generate-new-master-key
+常见问题
+磁盘加密、备份加密、TDE加密之间有哪些区别？
+表2 各类加密方式的区别
+加密方式
+作用范围
+密钥
+是否支持备份加密
+磁盘加密
+对磁盘上的数据进行加密。
+需要提前创建密钥。
+开启磁盘加密后，存放在对象存储服务上的备份数据不会被加密，如需开通备份数据加密，请 提交工单 申请。
+备份加密
+对OBS上的备份数据进行加密。
+需要提前创建密钥。
+支持
+TDE加密
+对数据文件执行实时I/O加密和解密（内核层面加解密）。
+由KMS自动生成密钥。
+支持
+父主题： 安全与加密
+上一篇：设置SSL数据加密
+下一篇：设置密码过期策略
+相关文档
+最新动态
+漏洞修复策略
+产品生命周期
+图解云数据库RDS
+什么是云数据库 RDS for MySQL
+您对此文档页面的整体评价？
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+非常不满意 非常满意
+提供反馈
+提交成功！非常感谢您的反馈，我们会继续努力做到更好！ 您可在 我的云声建议 查看反馈及问题处理状态。
+系统繁忙，请稍后重试
+您遇到了哪些问题？（最多选三项）
+内容不易理解
+内容不正确
+内容不完整
+阅读体验不佳
+产品问题
+其他
+您感到满意的原因是？（最多选三项）
+内容易理解
+内容正确
+内容丰富
+阅读体验友好
+产品功能完备
+其他
+意见反馈
+0 /500
+请至少选择一项反馈信息并填写问题反馈
+字符长度不能超过500
+直接提交 取消
+如您有其它疑问，您也可以通过华为云社区问答频道来与我们联系探讨
+云宝助手提问 云社区提问
+提示
+您即将访问非华为云网站，请注意账号财产安全
+取消
+继续访问
+2025-09-24
+7*24
+多渠道服务支持
+备案
+提供免费备案服务
+专业服务
+云业务全流程支持
+退订
+享无忧退订服务
+建议反馈
+优化改进建议
+热门产品
+弹性云服务器
+对象存储服务
+云数据库 GaussDB
+华为云App
+售前咨询热线
+950808转1
+技术服务咨询
+备案服务
+beian@huaweicloud.com
+云商店咨询
+partner@huaweicloud.com
+下载华为云App
+关注我们
+关注华为云
+4000 955 988
+950808
+华为云微信
+扫描二维码
+华为云微信小程序
+华为云微信小程序
+华为云微博
+扫描二维码
+华为云App
+扫描下载华为云App
+售前咨询： 950808转1
+法律条文
+隐私政策
+关于华为云 了解华为云 云计算概念 客户案例 信任中心 新闻报道 视频中心 热门产品 华为云码道代码智能体 华为云魔坊（ModelArts） MaaS模型即服务 智果AgentArts智能体平台 弹性云服务器 ECS 云数据库 RDS for MySQL 支持与服务 自助服务 服务公告 支持计划 联系我们 举报中心 实用工具 开发工具 云宝助手 云服务健康看板 友情链接 华为云伙伴作战营 华为官网 华为消费者业务 华为开发者联盟 华为企业业务 华为商城
+法律条文
+隐私政策
+©2026 Huaweicloud.com 版权所有 黔ICP备20004760号-14 苏B2-20130048号 A2.B1.B2-20070312
+增值电信业务经营许可证：B1.B2-20200593 | 代理域名注册服务机构：新网、西数
+电子营业执照 贵公网安备 52990002000093号
+文档反馈
+咨询云宝助手
+文档反馈
+意见反馈
+0 /500
+标记内容
+同时提交标记内容
+登录并提交 直接提交 取消

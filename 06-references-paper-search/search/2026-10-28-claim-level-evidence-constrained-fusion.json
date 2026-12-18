@@ -1,0 +1,521 @@
+{
+  "query": "claim level evidence constrained fusion black box experts",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 24,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7165170174",
+      "title": "Cross-Modal Evidence Conflict Fusion for Smart Grid Intrusion Detection",
+      "authors": [
+        "Zhuyan Yin",
+        "Gaoshun Song",
+        "Chengfeng Zhou",
+        "Hongjun Zhang"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-06-18",
+      "url": "https://doi.org/10.21203/rs.3.rs-9731700/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-9731700/latest.pdf",
+      "citations": 0,
+      "score": 0.1589,
+      "titleHits": [
+        "evidence",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2962772482",
+      "title": "A survey of methods for explaining black box models",
+      "authors": [
+        "Riccardo Guidotti",
+        "Anna Monreale",
+        "Salvatore Ruggieri",
+        "Franco Turini",
+        "Fosca Giannotti",
+        "Dino Pedreschi"
+      ],
+      "abstract": "In recent years, many accurate decision support systems have been constructed as black boxes, that is as systems that hide their internal logic to the user. This lack of explanation constitutes both a practical and an ethical issue. The literature reports many approaches aimed at overcoming this crucial weakness, sometimes at the cost of sacrificing accuracy for interpretability. The applications in which black box decision systems can be used are various, and each approach is typically developed to provide a solution for a specific problem and, as a consequence, it explicitly or implicitly delineates its own definition of interpretability and explanation. The aim of this article is to provide a classification of the main problems addressed in the literature with respect to the notion of explanation and the type of black box system. Given a problem definition, a black box type, and a desired explanation, this survey should help the researcher to find the proposals more useful for his own work. The proposed classification of approaches to open black box models should also be useful for putting the many research open questions in perspective.",
+      "venue": "ISTI Open Portal",
+      "publishedAt": "2019-01-01",
+      "url": "https://doi.org/10.1145/3236009",
+      "pdfUrl": "",
+      "citations": 5064,
+      "score": 0.1479,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391421416",
+      "title": "Explainable data-driven modeling via mixture of experts: towards effective blending of grey and black-box models",
+      "authors": [
+        "Jessica Leoni",
+        "Valentina Breschi",
+        "Simone Formentin",
+        "Mara Tanelli"
+      ],
+      "abstract": "Traditional models grounded in first principles often struggle with accuracy as the system's complexity increases. Conversely, machine learning approaches, while powerful, face challenges in interpretability and in handling physical constraints. Efforts to combine these models often often stumble upon difficulties in finding a balance between accuracy and complexity. To address these issues, we propose a comprehensive framework based on a \"mixture of experts\" rationale. This approach enables the data-based fusion of diverse local models, leveraging the full potential of first-principle-based priors. Our solution allows independent training of experts, drawing on techniques from both machine learning and system identification, and it supports both collaborative and competitive learning paradigms. To enhance interpretability, we penalize abrupt variations in the expert's combination. Experimental results validate the effectiveness of our approach in producing an interpretable combination of models closely resembling the target phenomena.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-01-30",
+      "url": "https://doi.org/10.48550/arxiv.2401.17118",
+      "pdfUrl": "https://arxiv.org/pdf/2401.17118",
+      "citations": 0,
+      "score": 0.1065,
+      "titleHits": [
+        "black",
+        "box",
+        "experts"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213205741",
+      "title": "An evidence-constrained method for LOD reachability assessment in the virtual reconstruction of historic architectural complexes",
+      "authors": [
+        "Ziyu Guo",
+        "Miaole Hou",
+        "Huiqiang Zhao",
+        "Botong Gu",
+        "Xinyang Liu"
+      ],
+      "abstract": "Abstract Historic architectural complexes contain important information about urban spatial structure, religious institutions, and socio-cultural evolution. They are therefore key subjects in cultural heritage research.However, due to war damage, urban redevelopment, and the loss of historical records, the original appearance of many architectural complexes can no longer be directly verified. Virtual reconstruction has therefore become important for heritage conservation and public education. Existing virtual reconstruction results often rely on researchers’ subjective judgments. This limits their transparency and traceability.To address these issues, this study proposes an evidence-constrained method for assessing the achievable Level of Detail (LoD) in the virtual reconstruction of historic architectural complexes, termed Evidence-Constrained LoD Assessment (ECLA).The method establishes a mapping between the Evidence Support Level (ESL) and geometric representation levels, allowing the upper bound of reconstruction precision to be constrained by available evidence. It includes three main components: multi-source evidence attribute modeling, ESL determination, and ESL–LoD mapping with intersection constraints. These steps are used to determine the maximum reachable geometric precision (LoDmax) for each architectural object.Using the Chongshan Temple architectural complex in Taiyuan as a case study, this research performs evidence modeling, ESL assessment, and LoDmax determination for representative buildings. The results are then integrated to produce a virtual reconstruction of the architectural complex at the site scale.The results show that different buildings exhibit different levels of geometric representation due to variations in evidence conditions. The reconstruction outcomes demonstrate good interpretability and consistency. This confirms the effectiveness of the ECLA method in achieving traceable and reproducible virtual reconstruction under conditions of incomplete evidence.",
+      "venue": "npj Heritage Science",
+      "publishedAt": "2026-09-14",
+      "url": "https://doi.org/10.1038/s40494-026-02953-2",
+      "pdfUrl": "https://www.nature.com/articles/s40494-026-02953-2_reference.pdf",
+      "citations": 0,
+      "score": 0.0853,
+      "titleHits": [
+        "evidence",
+        "constrained"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2994260405",
+      "title": "Whigs in Court: Historiographical Problems with Expert Evidence",
+      "authors": [
+        "Gary Edmond"
+      ],
+      "abstract": "At the beginning of the twentieth century, Learned Hand expressed concern at the assessment of expert disagreement by the lay jury. While the debate over jury competence has continued, Hand's disquiet would appear to apply equally to historians, lawyers, and judges commenting on litigation involving protracted disputes between experts. Hand's comment may actually raise the methodological question: how should historians and legal commentators approach and explain disagreements among experts and scientists during trials and appeals? This Article endeavors to sketch some tentative answers to that question, primarily through the review of several cases exemplifying the recent historiographical treatment of expert evidence. Recent approaches are conspicuous because, where they focus on the evidentiary contests, they invariably draw upon idealized images of scientific knowledge and practice and usually attribute putatively proper values to the evidence - values frequently based on popular or official rationalizations of the litigation - and use them to interpret the entire litigation presupposing the continued existence and availability of those purportedly stable values. This later tendency might be described as whiggish, for it involves the decontextualized comparison of evidence from earlier trials and appeals with an allegedly proper value subsequently attributed at the (apparent) conclusion of the litigation. These approaches might also be characterized as sociologies of error, for they exhibit a tendency to explain purportedly unreliable evidence in sociological terms and purportedly reliable evidence on the basis of its intrinsic epistemic worth. The tendency to accept the value accorded to the evidence at the close of proceedings, trivializing the contingent and strategic processes involved in its production, articulation, and assessment, tends to invest the entire proceedings with a particular moral configuration that often facilitates recrimination and proposals for procedural reform.",
+      "venue": "bepress Legal Repository",
+      "publishedAt": "2002-01-01",
+      "url": "https://digitalcommons.law.yale.edu/yjlh/vol14/iss1/3",
+      "pdfUrl": "https://digitalcommons.law.yale.edu/yjlh/vol14/iss1/3",
+      "citations": 9,
+      "score": 0.0794,
+      "titleHits": [
+        "evidence"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154937380",
+      "title": "Partial Responses: Unlocking Black Box AI Models",
+      "authors": [
+        "B Walters"
+      ],
+      "abstract": "This thesis extends the partial response methodology to a range of non-linear black box models, such as Random Forests and Multi-Layer Perceptron neural networks. The outcome is a model-agnostic interpretability framework capable of maintaining the predictive power of the original black box models whilst offering full transparency into their decision-making processes. The proposed framework demonstrates competitive performance when evaluated against established interpretability techniques, both in terms of accuracy and explainability. The framework enables the construction of intuitive univariate and bivariate visualisations derived from the partial response functions. These visual tools effectively communicate how individual variables, or pairs of variables, influence predictions across their entire respective domains. By providing a detailed, range-wide view of the variables, these plots support more comprehensive insights into model behaviour and facilitate informed decision-making. In addition, preliminary experimentation is shown in the area of bootstrapping, wherein repeated resampling of the data was employed to assess the stability and reliability of the derived partial responses. This approach enhances the robustness of the interpretability outputs by incorporating measures of uncertainty, such as confidence intervals, thereby increasing user trust in the resulting explanations. All experimental analyses are conducted using a combination of synthetic datasets, designed to evaluate the methodology under controlled and interpretable conditions, and real-world datasets, which served to examine the framework’s efficacy in capturing complex, non-linear interactions among variables in noisy and heterogeneous environments. The use of both types of data ensures a comprehensive assessment of the method’s generalisability and practical utility.",
+      "venue": "Liverpool John Moores University",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.24377/ljmu.t.00028360",
+      "pdfUrl": "https://researchonline.ljmu.ac.uk/id/eprint/28360/1/2026waltersphd.pdf",
+      "citations": 0,
+      "score": 0.0687,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7215032335",
+      "title": "Mechanism–AI fusion in refining simulation software: A module-level review",
+      "authors": [
+        "Jiahang Han",
+        "Xueliang Zhao",
+        "Lijun Han"
+      ],
+      "abstract": "Refining simulation software has remained functionally static for decades: property calculation, reaction kinetics, unit-operation modeling, and computational fluid dynamics (CFD) solving modules are hard-coded, unidirectional, and cannot be calibrated online against drifting plant conditions. Purely mechanistic approaches provide irreplaceable rigor but are constrained by computational cost; purely data-driven approaches offer speed and adaptivity but lack the interpretability, generalization, and physical guarantees required for safety-critical deployment. This review examines how mechanism–AI fusion—encompassing physics-informed neural networks (PINNs), reduced-order models (ROMs), operator learning, and closure-model augmentation—is reshaping these functional modules at the architectural level. We propose a module-level taxonomy that maps each fusion strategy to the specific simulation module it transforms, and we distinguish this paradigm from related concepts (hybrid modeling, physics-informed machine learning, grey-box modeling, and digital twins) by specifying the bidirectional information flows between mechanistic and AI components. A systematic literature survey following PRISMA-style methodology identified 133 references from Web of Science, Scopus, and IEEE Xplore (2000–2025). We provide enhanced comparative tables that include training cost, data requirements, extrapolation ability, uncertainty quantification (UQ), scalability, and industrial maturity for each method class. Industrial software benchmarking is presented as a qualitative comparison rather than a subjective ranking. Three industrial case studies (gasifier, FCC unit, distillation column) are analyzed with explicit baselines, deployment durations, and performance indicators, clearly identifying vendor-reported versus independently verified data. We discuss emerging topics—AI-native scientific software, foundation models for scientific computing, autonomous engineering agents, trustworthy and explainable AI, verification & validation (V&V), and MLOps for scientific applications—that will shape the next decade. The review concludes with graded findings (verified, supported, emerging, conceptual, and policy-level) to clearly distinguish established results from industrial observations and conceptual proposals. The central finding is that mechanism–AI fusion transforms refining simulation software from a fixed-algorithm tool into an adaptive multi-fidelity platform, but the transition from advisory and optimization applications to safety-critical closed-loop control requires standardized V&V protocols, UQ frameworks, and process-industry-specific safety governance that do not yet exist.",
+      "venue": "Results in Engineering",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.1016/j.rineng.2026.113315",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S2590123026043264/pdf",
+      "citations": 0,
+      "score": 0.0647,
+      "titleHits": [
+        "level",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2990283237",
+      "title": "Analysis of Explainers of Black Box Deep Neural Networks for Computer Vision: A Survey",
+      "authors": [
+        "Vanessa Buhrmester",
+        "David Münch",
+        "Michael Arens"
+      ],
+      "abstract": "Deep Learning is a state-of-the-art technique to make inference on extensive or complex data. As a black box model due to their multilayer nonlinear structure, Deep Neural Networks are often criticized as being non-transparent and their predictions not traceable by humans. Furthermore, the models learn from artificially generated datasets, which often do not reflect reality. By basing decision-making algorithms on Deep Neural Networks, prejudice and unfairness may be promoted unknowingly due to a lack of transparency. Hence, several so-called explanators, or explainers, have been developed. Explainers try to give insight into the inner structure of machine learning black boxes by analyzing the connection between the input and output. In this survey, we present the mechanisms and properties of explaining systems for Deep Neural Networks for Computer Vision tasks. We give a comprehensive overview about the taxonomy of related studies and compare several survey papers that deal with explainability in general. We work out the drawbacks and gaps and summarize further research ideas.",
+      "venue": "Machine Learning and Knowledge Extraction",
+      "publishedAt": "2021-12-08",
+      "url": "https://doi.org/10.3390/make3040048",
+      "pdfUrl": "https://www.mdpi.com/2504-4990/3/4/48/pdf?version=1640275931",
+      "citations": 402,
+      "score": 0.0631,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2528233209",
+      "title": "Inside the black box : creating excellence in stroke care through a community of practice.",
+      "authors": [
+        "Cherry Kilbride"
+      ],
+      "abstract": "This thesis looked inside the black box of stroke care, so called because its contents are not clearly defined. This case study of success illustrated how a new inpatient stroke unit (SU) was created in an inner London teaching hospital, transforming treatment for patients with stroke. Whilst it is known that good stroke care results in improved patient outcomes, it is not fully understood how or why. As stroke is the second major cause of death in adults worldwide, and a leading cause of adult disability in the UK, it is essential more is known about how evidence translates into practical knowledge for use in mainstream practice. This action research study, through the systematic documentation and evaluation of the processes and outcomes, has unpacked and illuminated factors that enabled development of success, and provides the first empirical account of its kind. This study adds to the knowledge of knowing how. A variety of qualitative and quantitative methods were used to generate data between January 2001 and November 2002. Findings were analysed using Immersion I Crystallization and descriptive statistics. When the black box of stroke unit care was opened, four key interrelated themes emerged from the process findings: building a multidisciplinary stroke team; developing practice based knowledge and skills in stroke; valuing the central role of the nurse in stroke care and creating an organisational climate for supporting improvement. Analyses of findings suggest the creation of excellence in stroke care was linked to the development of a Community of Practice (CoP), which combines three elements; domain, community and practice, into a conceptual framework of learning that fundamentally places the acquisition of knowledge into a social process of learning. Whilst improvement initiatives have recently been linked in the literature to CoPs, no guidance is available on how this should be done. This thesis makes an original contribution to the body of knowledge by providing the first empirical evidence of not only on how a CoP was created, but shows how it developed into a functional multidisciplinary CoP, a concept identified in the literature as difficult to accomplish. In concluding, issues related to practice, research, education and policy are raised for future considerations.",
+      "venue": "City Research Online (City University London)",
+      "publishedAt": "2007-01-01",
+      "url": "https://openaccess.city.ac.uk/id/eprint/17605/1/446322.pdf",
+      "pdfUrl": "https://openaccess.city.ac.uk/id/eprint/17605/1/446322.pdf",
+      "citations": 4,
+      "score": 0.0603,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414477074",
+      "title": "The Black Box Paradox: AI Models and the Epistemological Crisis in Motor Control Research",
+      "authors": [
+        "Nuno Dias",
+        "Liliana Pinho",
+        "Sandra Silva",
+        "Marta Freitas",
+        "Vânia Figueira",
+        "Francisco Pinho"
+      ],
+      "abstract": "The widespread adoption of deep learning (DL) models in neuroscience research has introduced a fundamental epistemological paradox: while these models demonstrate remarkable performance in pattern recognition and prediction tasks, their inherent opacity contradicts neuroscience’s foundational goal of understanding biological mechanisms. This review article examines the growing trend of using DL models to interpret neural dynamics and extract insights about brain function, arguing that the black box nature of these models fundamentally undermines their utility for mechanistic understanding. We explore the distinction between computational performance and scientific explanation, analyze the limitations of current interpretability techniques, and discuss the implications for neuroscience research methodology. We propose that the field must critically evaluate whether DL models can genuinely contribute to our understanding of neural processes or whether they merely provide sophisticated curve-fitting tools that obscure rather than illuminate the underlying biology.",
+      "venue": "Information",
+      "publishedAt": "2025-09-24",
+      "url": "https://doi.org/10.3390/info16100823",
+      "pdfUrl": "https://www.mdpi.com/2078-2489/16/10/823/pdf?version=1758703542",
+      "citations": 4,
+      "score": 0.0576,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155554779",
+      "title": "Bounding the Black Box: A Statistical Certification Framework for AI Risk Regulation",
+      "authors": [
+        "Natan Levy",
+        "Gadi Perl"
+      ],
+      "abstract": "Artificial intelligence now decides who receives a loan, who is flagged for criminal investigation, and whether an autonomous vehicle brakes in time. Governments have responded: the EU AI Act, the NIST Risk Management Framework, and the Council of Europe Convention all demand that high-risk systems demonstrate safety before deployment. Yet beneath this regulatory consensus lies a critical vacuum: none specifies what ``acceptable risk'' means in quantitative terms, and none provides a technical method for verifying that a deployed system actually meets such a threshold. The regulatory architecture is in place; the verification instrument is not. This gap is not theoretical. As the EU AI Act moves into full enforcement, developers face mandatory conformity assessments without established methodologies for producing quantitative safety evidence - and the systems most in need of oversight are opaque statistical inference engines that resist white-box scrutiny. This paper provides the missing instrument. Drawing on the aviation certification paradigm, we propose a two-stage framework that transforms AI risk regulation into engineering practice. In Stage One, a competent authority formally fixes an acceptable failure probability $δ$ and an operational input domain $\\varepsilon$ - a normative act with direct civil liability implications. In Stage Two, the RoMA and gRoMA statistical verification tools compute a definitive, auditable upper bound on the system's true failure rate, requiring no access to model internals and scaling to arbitrary architectures. We demonstrate how this certificate satisfies existing regulatory obligations, shifts accountability upstream to developers, and integrates with the legal frameworks that exist today.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-23",
+      "url": "https://doi.org/10.48550/arxiv.2604.21854",
+      "pdfUrl": "https://arxiv.org/pdf/2604.21854",
+      "citations": 0,
+      "score": 0.0318,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7126072525",
+      "title": "Explosives Analysis in 2025: From Sensitivity Claims to Decision-Grade Evidence",
+      "authors": [],
+      "abstract": "Explosives residue analysis in the 2025 literature is constrained less by instrumental capability than by scene governance, sampling/recovery, matrix interference, contamination control, and decision thresholds in court-facing contexts. Accordingly, methods are discussed as screening/triage tools versus confirmation strategies, emphasising when a result is presumptive and when it can be decision-grade. This review synthesises 2025 work spanning organic energetic compounds and inorganic oxidiser / fuel ions, with emphasis on trace recovery, uncertainty, and method-level validation. Three recurrent themes emerge. First, field realism is improving through background surveys and outdoor surface studies that quantify operational baselines, indicating that low-level organic detections can be uncommon in public environments while benign inorganic ions are widespread. Second, analytical defensibility increasingly depends on workflow governance: explicit LOD/LOQ definitions, fit-for-purpose performance framing, and disciplined blank and anti-contamination design, rather than single-number sensitivity claims. Third, growth in near-field and standoff screening (e.g., Raman / IR, SERS, IMS) and remote deployment concepts shifts the bottleneck from nominal detection limits to selectivity, library integrity, and interpretation discipline. Computational approaches-including DFT-informed spectra, similarity statistics, and machine-learning optimisation-are discussed as triage enablers, but become decision-grade only when anchored to validation in realistic matrices with transparent preprocessing and externally tested thresholds. Overall, the 2025 corpus supports a pragmatic conclusion: explosives residue analysis should be treated as a high-reliability, end-to-end system-governed from scene to report-to minimise false association and reduce injustice risk.",
+      "venue": "ChemRxiv",
+      "publishedAt": "2026-01-29",
+      "url": "https://doi.org/10.26434/chemrxiv.10001719/v1",
+      "pdfUrl": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.10001719/v1",
+      "citations": 0,
+      "score": 0.0297,
+      "titleHits": [
+        "evidence"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204186639",
+      "title": "OmicSync: Reliability-Aware Spatial Multi-Omics Clustering with Evidence-Constrained LLM Reasoning",
+      "authors": [
+        "Rabeya Tus Sadia",
+        "Qiang Ye",
+        "Qiang Shawn Cheng"
+      ],
+      "abstract": "Spatial multi-omics technologies jointly profile gene expression, surface proteins, and histology at each tissue spot, yet most spatial domain discovery methods provide only cluster assignments, without indicating assignment reliability, modality contributions, or why a domain decision should be trusted. We present OmicSync, a reliability-aware spatial multi-omics framework that couples unsupervised domain clustering with evidence-constrained LLM reasoning using model-derived per-spot signals, including assignment confidence, epistemic routing uncertainty, and modality-routing weights. These signals are converted into structured evidence dictionaries and used to generate standard, stepwise, counterfactual, contrastive, and uncertainty-focused explanations. OmicSync integrates a KAN-GCN backbone with spatial encoding, cross-modal fusion, uncertainty-aware routing, cell-type supervision, and missing-modality imputation. We further introduce OmicSync-R, which closes the reasoning-clustering loop by using automatically computed reasoning-quality scores as REINFORCE rewards, allowing reasoning coherence to shape the latent structure without backpropagating through the language model. Across four 10x CytAssist FFPE spatial proteomics benchmarks, OmicSync achieves the best average rank on Human Tonsil (1.44), Glioblastoma (1.78), and Tonsil Add-on (1.22), and second-best on Human Breast Cancer (2.33). OmicSync-R further improves ARI on Human Breast Cancer from 45.73 to 46.72 and outperforms existing methods on six of nine clustering metrics. Together, OmicSync and OmicSync-R enable reliability-aware, spot-level auditable spatial domain discovery guided by evidence-constrained reasoning.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-24",
+      "url": "https://doi.org/10.48550/arxiv.2608.22785",
+      "pdfUrl": "https://arxiv.org/pdf/2608.22785",
+      "citations": 0,
+      "score": 0.0245,
+      "titleHits": [
+        "evidence",
+        "constrained"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164987574",
+      "title": "Interpreting the Black Box: Interpretable Machine Learning and Systems Pharmacology in Small-Molecule Therapeutics",
+      "authors": [
+        "Huan Zhang",
+        "Yangyang Wang",
+        "Jihan Wang",
+        "Hui Li"
+      ],
+      "abstract": "Small-molecule drug development faces high attrition rates driven by complex pharmacokinetics and unforeseen toxicities. While deep learning offers high predictive accuracy, its opaque \"black-box\" nature hinders mechanistic transparency, clinical trust, and regulatory approval. This review synthesizes how Interpretable Machine Learning, synergized with systems pharmacology, advances this paradigm by enhancing mechanistic transparency in drug development. By providing insights into algorithmic decisions, Interpretable Machine Learning helps researchers identify molecular features that are statistically associated with absorption, distribution, metabolism, and excretion optimization and preemptively mitigate toxicophores, while noting that these associations require experimental validation to establish genuine causality. Furthermore, integrating multi-omics data via Interpretable Machine Learning guides rational polypharmacology, bridging in silico target identification with \"dry-wet loop\" validations. Crucially, Interpretable Machine Learning accelerates clinical translation by discovering causal biomarkers, refining patient stratification, and generating transparent \"Model Cards\" to satisfy U.S. Food and Drug Administration/European Medicines Agency regulations. We also discuss future challenges: data heterogeneity, out-of-distribution generalizability, and the evolution toward Causal Artificial Intelligence. Ultimately, the integration of Interpretable Machine Learning provides a framework for more transparent and evidence-based drug design, realizing the promise of precision medicine.",
+      "venue": "Pharmaceutics",
+      "publishedAt": "2026-06-16",
+      "url": "https://doi.org/10.3390/pharmaceutics18060743",
+      "pdfUrl": "https://www.mdpi.com/1999-4923/18/6/743/pdf?version=1781618818",
+      "citations": 0,
+      "score": 0.0225,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7147029096",
+      "title": "Design, framework and benchmark of safety monitors for black-box classifiers",
+      "authors": [
+        "Fahad Ahmed Khokhar",
+        "Tommaso Zoppi",
+        "Luigi Cennini",
+        "Andrea Ceccarelli",
+        "Andrea Bondavalli"
+      ],
+      "abstract": "The last decade has seen a surging opportunity for developing autonomous systems (e.g., fully autonomous driving, computer-guided robotic surgery, mobile robots for inspections and surveillance, and manufacturing robots) to relieve the human workforce from time-consuming, laborious, and often hazardous tasks. These cutting-edge innovations require trustworthy and autonomous classification processes to provide their intended functionality without harming the health of people, infrastructures, and the environment, or causing financial losses. Unfortunately, even human experts cannot always act as trustworthy classifiers, let alone computer-guided decision-makers based on machine learning (ML). We advocate that striving for correct software will just lead to a dead end: instead, we should focus on minimizing wrong outputs—misclassifications in case of classifiers—suspecting prediction errors and handling them via tailored software architectures. To such extent, this paper proposes a software architecture that allows for monitoring a black-box software component, triggering a rejection of its output whenever specific uncertainty conditions are detected trough an ensemble of uncertainty measures that are continuously computed. Such Safety wraPper thROugh ensembles of UncertainTy measures (SPROUT) is designed to adapt to any classification task, either binary or multiclass, processing tabular or image data. Experimental results using a wide range of datasets, classifiers, and parameter setups show how our approach can consistently reject a significant portion of misclassifications, even suspecting all incorrect predictions in specific cases. To maximize usage and ease of use, SPROUT is available as an open-source library with pre-trained models and files for effortless case study execution.",
+      "venue": "Scientific Reports",
+      "publishedAt": "2026-04-02",
+      "url": "https://doi.org/10.1038/s41598-026-45091-2",
+      "pdfUrl": "https://www.nature.com/articles/s41598-026-45091-2_reference.pdf",
+      "citations": 0,
+      "score": 0.019,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2998876072",
+      "title": "Black boxes and open secrets: trilogues as ‘politicised diplomacy’",
+      "authors": [
+        "Christilla Roederer‐Rynning",
+        "Justin Greenwood"
+      ],
+      "abstract": "Why do EU actors promote secluded fora of decision making even as they have committed themselves to open and public lawmaking? How do they perceive and reconcile the ensuing tensions in practice? These questions, arising amidst growing public controversy, point to a blind spot in the scholarly agenda on EU lawmaking, which has overwhelmingly focused on the games institutions play. From an interpretivist perspective, we argue that rules are ‘made’ not by detached officials, but by practitioners puzzling out the meaning of their actions in their everyday experiences. Based on extensive interview material, the article captures trilogues as ‘politicised diplomacy’ and shows how they have become a ‘permeable institution’, shaped by dense flows of exchange between ‘insiders’ and ‘outsiders’. The article helps pinpoint to what extent and how trilogues challenge democratic norms; and it punctures the myth of trilogues as quiet politics dominated by producer interests.",
+      "venue": "West European Politics",
+      "publishedAt": "2020-02-18",
+      "url": "https://doi.org/10.1080/01402382.2020.1716526",
+      "pdfUrl": "",
+      "citations": 48,
+      "score": 0.0131,
+      "titleHits": [
+        "black"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1844548710",
+      "title": "Constructing Probability Boxes and Dempster-Shafer Structures",
+      "authors": [
+        "Scott A. Ferson",
+        "VLADIK KREINOVICK",
+        "Lev R. Ginzburg",
+        "FARI SENTZ"
+      ],
+      "abstract": "This report summarizes a variety of the most useful and commonly applied methods for obtaining Dempster-Shafer structures, and their mathematical kin probability boxes, from empirical information or theoretical knowledge. The report includes a review of the aggregation methods for handling agreement and conflict when multiple such objects are obtained from different sources.",
+      "venue": "Dempster–Shafer theory Variety (cybernetics)",
+      "publishedAt": "2003-01-01",
+      "url": "https://doi.org/10.2172/809606",
+      "pdfUrl": "",
+      "citations": 745,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417291014",
+      "title": "Black-Box Behavioral Distillation Breaks Safety Alignment in Medical LLMs",
+      "authors": [
+        "Sohely Jahan",
+        "Ruimin Sun"
+      ],
+      "abstract": "As medical large language models (LLMs) become increasingly integrated into clinical workflows, concerns around alignment robustness, and safety are escalating. Prior work on model extraction has focused on classification models or memorization leakage, leaving the vulnerability of safety-aligned generative medical LLMs underexplored. We present a black-box distillation attack that replicates the domain-specific reasoning of safety-aligned medical LLMs using only output-level access. By issuing 48,000 instruction queries to Meditron-7B and collecting 25,000 benign instruction response pairs, we fine-tune a LLaMA3 8B surrogate via parameter efficient LoRA under a zero-alignment supervision setting, requiring no access to model weights, safety filters, or training data. With a cost of $12, the surrogate achieves strong fidelity on benign inputs while producing unsafe completions for 86% of adversarial prompts, far exceeding both Meditron-7B (66%) and the untuned base model (46%). This reveals a pronounced functional-ethical gap, task utility transfers, while alignment collapses. To analyze this collapse, we develop a dynamic adversarial evaluation framework combining Generative Query (GQ)-based harmful prompt generation, verifier filtering, category-wise failure analysis, and adaptive Random Search (RS) jailbreak attacks. We also propose a layered defense system, as a prototype detector for real-time alignment drift in black-box deployments. Our findings show that benign-only black-box distillation exposes a practical and under-recognized threat: adversaries can cheaply replicate medical LLM capabilities while stripping safety mechanisms, underscoring the need for extraction-aware safety monitoring.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-10",
+      "url": "https://doi.org/10.48550/arxiv.2512.09403",
+      "pdfUrl": "https://arxiv.org/pdf/2512.09403",
+      "citations": 1,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7127181455",
+      "title": "Purely Agent-Driven Black-Box Optimization for Biological Design",
+      "authors": [
+        "Natalie Maus",
+        "Yimeng Zeng",
+        "Haydn Jones",
+        "Yining Huang",
+        "Gaurav Ng Goel",
+        "Alden Rose",
+        "Kyurae Kim",
+        "Hyun-Su Lee",
+        "Marcelo D. T. Torres",
+        "Fang Wan",
+        "César de la Fuente‐Núñez",
+        "Mark Yatskar",
+        "Osbert Bastani",
+        "Jacob R. Gardner"
+      ],
+      "abstract": "Many key challenges in biological design -- such as small-molecule drug discovery, antimicrobial peptide development, and protein engineering -- can be framed as black-box optimization over vast, complex structured spaces. Existing methods rely mainly on raw structural data and struggle to exploit the rich scientific literature. While large language models (LLMs) have been added to these pipelines, they have been confined to narrow roles within structure-centered optimizers. We instead cast biological black-box optimization as an agent-driven, language-based reasoning process. We introduce Purely Agent-driven BLack-box Optimization (PABLO), a hierarchical agentic system that uses scientific LLMs pretrained on chemistry and biology literature to generate and iteratively refine biological candidates. On both the standard GuacaMol molecular design and antimicrobial peptide optimization tasks, PABLO achieves state-of-the-art performance, substantially improving sample efficiency and final objective values over established baselines. Compared to prior optimization methods that incorporate LLMs, PABLO achieves competitive token usage per run despite relying on LLMs throughout the optimization loop. Beyond raw performance, the agentic formulation offers key advantages for realistic design: it naturally incorporates semantic task descriptions, retrieval-augmented domain knowledge, and complex constraints. In follow-up in vitro validation, PABLO-optimized peptides showed strong activity against drug-resistant pathogens, underscoring the practical potential of PABLO for therapeutic discovery.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-29",
+      "url": "https://doi.org/10.48550/arxiv.2601.22382",
+      "pdfUrl": "https://arxiv.org/pdf/2601.22382",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213306194",
+      "title": "CrossVerify: low-payload external validation signals for heterogeneous black-box LLM cascades",
+      "authors": [
+        "Li Luo",
+        "Keng Yap Ng",
+        "Wei‐Chong Choo"
+      ],
+      "abstract": "INTRODUCTION: Heterogeneous black-box LLM cascades need routing signals that are reliable, calibratable, and computable without hidden-state access.OBJECTIVES: This study evaluates whether external verifier-support signals can complement proposer self-confidence in low-payload cascade routing.METHODS: CrossVerify is designed and tested on six datasets, three proposer-verifier pairs, and five random seeds under both signal-analysis and fixed-fallback escalation settings.RESULTS: Proposer confidence is the strongest average single-feature baseline, while verifier support is the strongest external signal; their combination yields the best overall routing performance, with clear task dependence and a 28-byte black-box-compatible interface.CONCLUSION: CrossVerify offers a deployment-compatible signal design whose main value is complementing self-confidence rather than replacing it.",
+      "venue": "ICST Transactions on Scalable Information Systems",
+      "publishedAt": "2026-09-16",
+      "url": "https://doi.org/10.4108/eetsis.14497",
+      "pdfUrl": "https://publications.eai.eu/index.php/sis/article/download/14497/4251",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161970319",
+      "title": "LASH: Adaptive Semantic Hybridization for Black-Box Jailbreaking of Large Language Models",
+      "authors": [
+        "Abdullah Al Nomaan Nafi",
+        "Fnu Suya",
+        "Swarup Bhunia",
+        "Prabuddha Chakraborty"
+      ],
+      "abstract": "Jailbreak attacks expose a persistent gap between the intended safety behavior of aligned large language models and their behavior under adversarial prompting. Existing automated methods are increasingly effective but each commits to a single attack family (e.g., one refinement loop, one tree search, one mutation space, or one strategy library) and no single family dominates: the best-performing method shifts across target models and harm categories, suggesting complementary strengths that per-prompt composition could exploit. We introduce LASH (LLM Adaptive Semantic Hybridization), a black-box framework that treats outputs from multiple base attacks as reusable seed prompts and adaptively composes them for each target request. Given a seed pool, LASH searches over seed subsets and softmax-normalized mixture weights; a composition module synthesizes a single candidate prompt, and a derivative-free genetic optimizer updates the weights using black-box target feedback and a two-stage fitness function combining keyword-based refusal detection with LLM-judge scoring. On JailbreakBench, which contains 100 harmful prompts across 10 categories, we evaluate LASH on six common target models. LASH achieves an average attack success rate of 84.5% under keyword-based evaluation and 74.5% under two-stage evaluation, where responses are first filtered for refusals and then scored by an LLM judge for whether they substantively fulfill the original harmful request. LASH outperforms five state-of-the-art baselines on both metrics with only 30 mean target queries. LASH also remains competitive under three defense mechanisms and induces more success-like internal representations. These results suggest that adaptive composition across heterogeneous jailbreak strategies is a promising direction for black-box red-teaming.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-20",
+      "url": "https://doi.org/10.48550/arxiv.2605.21362",
+      "pdfUrl": "https://arxiv.org/pdf/2605.21362",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155004563",
+      "title": "Adapting in the Dark: Efficient and Stable Test-Time Adaptation for Black-Box Models",
+      "authors": [
+        "Yunbei Zhang",
+        "Shuaicheng Niu",
+        "Chengyi Cai",
+        "Feng Liu",
+        "Jihun Hamm"
+      ],
+      "abstract": "Test-Time Adaptation (TTA) for black-box models accessible only via APIs remains a largely unexplored challenge. Existing approaches such as post-hoc output refinement offer limited adaptive capacity, while Zeroth-Order Optimization (ZOO) enables input-space adaptation but faces high query costs and optimization challenges in the unsupervised TTA setting. We introduce BETA (Black-box Efficient Test-time Adaptation), a framework that addresses these limitations by employing a lightweight, local white-box steering model to create a tractable gradient pathway. Through a prediction harmonization technique combined with consistency regularization and prompt learning-oriented filtering, BETA enables stable adaptation with no additional API calls and negligible latency beyond standard inference. On ImageNet-C, BETA achieves a +7.1% accuracy gain on ViT-B/16 and +3.4% on CLIP, surpassing strong white-box and gray-box methods including TENT and TPT. On a commercial API, BETA achieves comparable performance to ZOO at 250x lower cost while maintaining real-time inference speed, establishing it as a practical and efficient solution for real-world black-box TTA.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-17",
+      "url": "https://doi.org/10.48550/arxiv.2604.15609",
+      "pdfUrl": "https://arxiv.org/pdf/2604.15609",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3212532165",
+      "title": "Opening the black-box of artificial intelligence predictions on clinical decision support systems",
+      "authors": [
+        "Maria Inês Lourenço das Neves"
+      ],
+      "abstract": "Cardiovascular diseases are the leading global death cause. Their treatment and prevention rely on electrocardiogram interpretation, which is dependent on the physician’s variability. Subjectiveness is intrinsic to electrocardiogram interpretation and hence, prone to errors. To assist physicians in making precise and thoughtful decisions, artificial intelligence is being deployed to develop models that can interpret extent datasets and provide accurate decisions. However, the lack of interpretability of most machine learning models stands as one of the drawbacks of their deployment, particularly in the medical domain. Furthermore, most of the currently deployed explainable artificial intelligence methods assume independence between features, which means temporal independence when dealing with time series. The inherent characteristic of time series cannot be ignored as it carries importance for the human decision making process. This dissertation focuses on the explanation of heartbeat classification using several adaptations of state-of-the-art model-agnostic methods, to locally explain time series classification. To address the explanation of time series classifiers, a preliminary conceptual framework is proposed, and the use of the derivative is suggested as a complement to add temporal dependency between samples. The results were validated on an extent public dataset, through the 1-D Jaccard’s index, which consists of the comparison of the subsequences extracted from an interpretable model and the explanation methods used. Secondly, through the performance’s decrease, to evaluate whether the explanation fits the model’s behaviour. To assess models with distinct internal logic, the validation was conducted on a more transparent model and more opaque one in both binary and multiclass situation. The results show the promising use of including the signal’s derivative to introduce temporal dependency between samples in the explanations, for models with simpler internal logic.",
+      "venue": "New University of Lisbon's Repository (New University of Lisbon)",
+      "publishedAt": "2021-03-01",
+      "url": "http://hdl.handle.net/10362/126699",
+      "pdfUrl": "https://run.unl.pt/bitstreams/aa83ae42-f9dd-4604-bfb0-62ea88f728cf/download",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7125922311",
+      "title": "Natural counterfactual explanations with causal awareness and actionable recourse for black-box models",
+      "authors": [
+        "Pedram Salimi"
+      ],
+      "abstract": "The escalating complexity of artificial intelligence (AI) models, particularly black-box systems, poses substantial challenges to transparency, user trust, and actionable recourse, especially in high-stakes decision-making domains. Counterfactual (CF) explanations, which articulate the minimal input feature alterations necessary to achieve a desired model outcome, offer a promising avenue to mitigate these issues. However, prevailing CF methods often generate explanations that are linguistically unnatural, practically infeasible for end-users, or neglect underlying causal relationships within the data, thereby limiting their real-world utility and trustworthiness. This thesis systematically addresses these critical limitations by developing and validating a multi-faceted framework for generating natural language CF explanations that are simultaneously actionable, causally coherent, and user-centric. The research unfolds in three main thrusts: First, to enhance the comprehensibility and trustworthiness of CF explanations, user studies were conducted to identify effective linguistic constructs. These insights informed the development of the n-XAIT method, which uniquely combines a novel Feature Actionability Taxonomy (FAT), categorising features by their mutability and sensitivity, with templatebased natural language generation (NLG) to produce CFs that are both feasible and clearly articulated. Second, to ensure CFs are not only actionable but also reflect real-world causal mechanisms, the PICACHU approach was developed. This method integrates causal discovery (learning causal graphs and estimating Individual Treatment Effects - ITEs) with the FAT. This synergy ensures that suggested changes are causally plausible and considers the downstream consequences of interventions. This work was further extended by exploring multineighbour strategies and the Plausibility and Actionability ontology to improve solution coverage and domain compliance. Third, to foster user engagement and adaptability, an interactive agentic system was designed and implemented. This system orchestrates the NLG, FAT, and causal awareness components into a conversational workflow, enabling users to iteratively refine constraints and receive dynamically updated explanations, thereby personalizing the recourse process. The primary contributions of this thesis are: (1) an empirically-grounded methodology for generating natural language CF explanations tailored to user understanding and feature actionability; (2) a novel framework (PICACHU) for producing causally-aware and actionable CFs by robustly integrating causal knowledge with actionability constraints; and (3) a proof-of-concept interactive agentic system demonstrating enhanced user-centricity in the explanation process. Evaluations, including user studies across multiple domains (finance, healthcare, education), validate the efficacy of the proposed methods in improving the clarity, feasibility, acceptability, and trustworthiness of CF explanations. This research advances the field of explainable AI (XAI) by providing more human-aligned, actionable, and causally-aware CF explanations for interpreting and interacting with complex AI decision-making systems.",
+      "venue": "Open Access Institutional Repository at Robert Gordon University (Robert Gordon University)",
+      "publishedAt": "2026-01-28",
+      "url": "https://doi.org/10.48526/rgu-wt-3217640",
+      "pdfUrl": "https://rgu-repository.worktribe.com/preview/3217646/SALIMI%202025%20Natural%20counterfactual%20explanations.pdf",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": [
+        "black",
+        "box"
+      ]
+    }
+  ]
+}

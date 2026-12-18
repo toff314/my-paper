@@ -1,0 +1,129 @@
+{
+ "chunk_id": 7,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p5_t18",
+   "type": "paragraph",
+   "text": "may have more knowledge about the world than the mechanism.",
+   "zh": "可能比机制掌握更多关于世界的信息。"
+  },
+  {
+   "id": "p5_t19",
+   "type": "paragraph",
+   "text": "For example, such an R incentivizes early proposal even when the leader knows the exact exogenous realization (T, M) but the",
+   "zh": "例如，这样的 R 会激励提前提议，即使领导者知道确切的外生实现 (T, M)，而"
+  },
+  {
+   "id": "p5_t20",
+   "type": "paragraph",
+   "text": "mechanism does not.",
+   "zh": "机制却不知道。"
+  },
+  {
+   "id": "p5_t21",
+   "type": "paragraph",
+   "text": "Budget. Notice that adding a constant 𝑐to a reward R will not",
+   "zh": "预算。注意给奖励 R 加上一个常数 𝑐 不会"
+  },
+  {
+   "id": "p5_t22",
+   "type": "paragraph",
+   "text": "affect responsiveness. It is therefore useful to compare different responsive R’s in terms of their budget. Intuitively, the budget of R, denoted by budget(R), is the maximum amount the mechanism",
+   "zh": "影响响应性。因此，用预算来比较不同的响应式 R 是有用的。直观上，R 的预算记作 budget(R)，是机制"
+  },
+  {
+   "id": "p5_t23",
+   "type": "paragraph",
+   "text": "will need to pay out of pocket. An equivalent way to think about this when R is negative is as the “stake” held from the leader which could be slashed as needed2. An easy bound is budget(R) ≤ 𝑟neg + 𝑟pos where 𝑟neg is the most negative value and 𝑟pos is the largest positive value of R. Note",
+   "zh": "需要自掏腰包支付的最高金额。当 R 为负时，等价的看法是把它视为领导者持有、可按需罚没的“质押”2。一个简单的上界是 budget(R) ≤ 𝑟neg + 𝑟pos，其中 𝑟neg 是最负的取值，𝑟pos 是"
+  },
+  {
+   "id": "p5_t24",
+   "type": "paragraph",
+   "text": "however that the real budget required may be lower since a portion of any negative R could be taken from the other utility parts—as an example, if R(𝑡) = −𝑡, this arguably does not consume any",
+   "zh": "不过，实际所需预算可能更低，因为任何负 R 的一部分可以从其他效用部分中扣除——例如，若 R(𝑡) = −𝑡，这可以说并不消耗任何"
+  },
+  {
+   "id": "p5_t25",
+   "type": "paragraph",
+   "text": "“budget” since it only deducts e.g., the observable fees that are",
+   "zh": "“预算”，因为它只扣除例如已经收到的"
+  },
+  {
+   "id": "p5_t26",
+   "type": "paragraph",
+   "text": "already received. Observe that a tight bound on the budget will depend on the setting Γ. One way to formalize this is to “shift” R",
+   "zh": "可观测费用。注意，预算的紧致上界将取决于设置 Γ。将其形式化的一种方法是对 R 进行“平移”"
+  },
+  {
+   "id": "p5_t27",
+   "type": "paragraph",
+   "text": "by adding the smallest constant such that the resultant utility is always non-negative. Then, the budget of R will be the maximum",
+   "zh": "即加上最小的常数，使得所得效用始终非负。于是，R 的预算将是最大"
+  },
+  {
+   "id": "p5_t28",
+   "type": "paragraph",
+   "text": "reward given out. We formalize this intuition below:",
+   "zh": "发放的奖励。我们在下文形式化这一直觉："
+  },
+  {
+   "id": "p5_t29",
+   "type": "paragraph",
+   "text": "that R∗defined by R∗ a(𝑡) = Ra(𝑡) + 𝑐results in EUleader (a) ≥0 for",
+   "zh": "即由 R∗a(𝑡) = Ra(𝑡) + 𝑐 定义的 R∗ 使得 EUleader(a) ≥ 0 对"
+  },
+  {
+   "id": "p5_t30",
+   "type": "note",
+   "text": "𝑤",
+   "zh": "𝑤（公式碎片，保留原文）"
+  },
+  {
+   "id": "p5_t31",
+   "type": "paragraph",
+   "text": "all a,𝑤. Then, budget(R) = supa,𝑡R∗ a(𝑡).",
+   "zh": "a、𝑤 都产生 EUleader(a) ≥ 0。于是 budget(R) = sup_{a,𝑡} R∗a(𝑡)。"
+  },
+  {
+   "id": "p5_t32",
+   "type": "paragraph",
+   "text": "When considering always responsiveness, the above needs to hold for all realizations, i.e., Uleader (T,M) (a) ≥0 for all (T, M).",
+   "zh": "在考虑始终响应性时，上述条件需要对所有实现都成立，即 Uleader(T,M)(a) ≥ 0 对所有 (T, M) 成立。"
+  },
+  {
+   "id": "p5_t33",
+   "type": "paragraph",
+   "text": "When the setting Γ does not constrain T in any way (in particular, it allows transaction fees to be zero in some world), budget(R)",
+   "zh": "当设置 Γ 对 T 没有任何约束时（特别地，它允许在某些世界中交易费用为零），budget(R)"
+  },
+  {
+   "id": "p5_t34",
+   "type": "paragraph",
+   "text": "is exactly equal to the previous easy bound.",
+   "zh": "恰好等于先前的简单上界。"
+  },
+  {
+   "id": "p5_t35",
+   "type": "heading",
+   "level": 2,
+   "text": "3.3 Feasibility Results for a Single Leader",
+   "zh": "3.3 单领导者的可行性结果"
+  },
+  {
+   "id": "p5_t36",
+   "type": "paragraph",
+   "text": "Detectable settings. For our first result, we look at settings where",
+   "zh": "可检测设置。对于我们的第一个结果，我们考察这样的设置："
+  },
+  {
+   "id": "p5_t37",
+   "type": "paragraph",
+   "text": "the leader’s action can be detected. We show feasibility here but only when there is a known upper bound on M(late) −M(early).",
+   "zh": "领导者的行为可以被检测到。我们在此证明可行性，但仅当 M(late) − M(early) 存在已知上界时。"
+  }
+ ]
+}

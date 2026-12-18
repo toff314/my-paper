@@ -1,0 +1,98 @@
+{
+  "chunk_id": 13,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p5_t37",
+      "type": "paragraph",
+      "text": "𝑚+ Γ. As a corollary, if 𝑚+ Γ is infinite (i.e., MEV from proposing late is",
+      "zh": "𝑚+Γ。作为推论，如果 𝑚+Γ 是无限的（即晚提议带来的 MEV 无界），"
+    },
+    {
+      "id": "p5_t38",
+      "type": "paragraph",
+      "text": "Budget. Notice that adding a constant 𝑐to a reward R will not",
+      "zh": "预算。注意给奖励 R 加上一个常数 𝑐 不会"
+    },
+    {
+      "id": "p5_t39",
+      "type": "paragraph",
+      "text": "unbounded), no R can be always responsive.",
+      "zh": "则没有任何 R 可以是「总是响应式」的。"
+    },
+    {
+      "id": "p5_t40",
+      "type": "paragraph",
+      "text": "affect responsiveness. It is therefore useful to compare different",
+      "zh": "影响响应性。因此按预算来比较不同的"
+    },
+    {
+      "id": "p5_t41",
+      "type": "paragraph",
+      "text": "responsive R’s in terms of their budget. Intuitively, the budget of",
+      "zh": "响应式 R 是有用的。直观上，R 的预算"
+    },
+    {
+      "id": "p5_t42",
+      "type": "paragraph",
+      "text": "The full proof is deferred to Appendix A.1. An analogous result",
+      "zh": "（budget(R) 的）完整证明推迟到附录 A.1。一个类似的结果"
+    },
+    {
+      "id": "p5_t43",
+      "type": "paragraph",
+      "text": "R, denoted by budget(R), is the maximum amount the mechanism",
+      "zh": "记作 budget(R)，是机制需要自掏腰包支付的最大金额。"
+    },
+    {
+      "id": "p5_t44",
+      "type": "paragraph",
+      "text": "on the budget also holds for standard responsiveness (over expected",
+      "zh": "关于预算的结论对标准响应性（针对期望效用）也成立。"
+    },
+    {
+      "id": "p5_t45",
+      "type": "paragraph",
+      "text": "will need to pay out of pocket. An equivalent way to think about utility). In particular, the minimum budget required here is e 𝑚+ Γ, i.e., this when R is negative is as the “stake” held from the leader which",
+      "zh": "特别地，此处所需的最小预算为 e𝑚+Γ，即 Γ 上期望差 eM(late) − eM(early) 的上确界。当 R 为负时，另一种等价的理解是把它看作从领导者处扣押的「质押」（stake），"
+    },
+    {
+      "id": "p5_t46",
+      "type": "paragraph",
+      "text": "the supremum over Γ of the expected difference eM(late)−eM(early).",
+      "zh": "（接前）eM(late) − eM(early) 在 Γ 上的上确界。"
+    },
+    {
+      "id": "p5_t47",
+      "type": "paragraph",
+      "text": "could be slashed as needed2. An easy bound is budget(R) ≤ 𝑟neg + 𝑟pos where 𝑟neg is the Undetectable settings. Unsurprisingly, incentivizing early promost negative value and 𝑟pos is the largest positive value of R. Note posal is a lot more challenging in settings where the leader’s action",
+      "zh": "可以在需要时被罚没²。一个简单的上界是 budget(R) ≤ 𝑟neg + 𝑟pos，其中 𝑟neg 是 R 的最负值，𝑟pos 是 R 的最大正值。不可检测场景。不出所料，在领导者行动"
+    },
+    {
+      "id": "p5_t48",
+      "type": "paragraph",
+      "text": "however that the real budget required may be lower since a portion cannot be detected at all. Still, in a world without any unknown of any negative R could be taken from the other utility parts—as utility (i.e., M(a) = 0), we construct responsive R (Theorem A.1 an example, if R(𝑡) = −𝑡, this arguably does not consume any in Appendix A.1). The intuition here is that the known utility itself“budget” since it only deducts e.g., the observable fees that are can be used as a proxy for early/late detection—a larger 𝑡= T(a) already received. Observe that a tight bound on the budget will signals a higher likelihood that late was chosen. In turn, we will be depend on the setting Γ. One way to formalize this is to “shift” R able to incentivize early proposal by ensuring that R decreases in 𝑡. by adding the smallest constant such that the resultant utility is When there is no MEV, the budget requirement on R can be always non-negative. Then, the budget of R will be the maximum arbitrarily small—concretely, for any 𝜖> 0, there exists a feasible R reward given out. We formalize this intuition below: with budget(R) = 𝜖.",
+      "zh": "完全无法被检测的场景中，激励尽早提议要困难得多。不过，在一个没有任何未知效用（即 M(a) = 0）的世界中，我们构造了响应式 R（附录 A.1 中的定理 A.1）。这里的直觉是：已知效用本身可以用作早/晚检测的代理——更大的 𝑡 = T(a) 表明更可能选择了 late。进而，我们将能通过确保 R 随 𝑡 递减来激励尽早提议。当没有 MEV 时，R 的预算要求可以任意小——具体地，对任何 𝜖 > 0，都存在一个可行的 R 满足 budget(R) = 𝜖。注意，实际所需预算可能更低，因为负 R 的一部分可以从其他效用分量中扣除——例如，若 R(𝑡) = −𝑡，可以说它并不消耗任何「预算」，因为它只是扣减了本来已收到的可观察费用。注意到预算的紧上界将取决于场景 Γ。将其形式化的一种方式是给 R「平移」：加上使所得效用恒非负的最小常数。于是 R 的预算就是给出的最大奖励。我们在下面形式化这一直觉："
+    },
+    {
+      "id": "p5_t49",
+      "type": "paragraph",
+      "text": "On the other hand, in the presence of any MEV (i.e., M ≠0),",
+      "zh": "另一方面，只要存在任何 MEV（即 M ≠ 0），"
+    },
+    {
+      "id": "p5_t50",
+      "type": "paragraph",
+      "text": "we show in Theorem 3.5 below that it is impossible to incentivize",
+      "zh": "我们在下面的定理 3.5 中证明：激励尽早提议是不可能的。"
+    },
+    {
+      "id": "p5_t51",
+      "type": "paragraph",
+      "text": "proposing early. Notably, this holds even given upper-bounds on all distributions. We use the notation M < 𝜖to denote that 𝑚0,𝑚1 < 𝜖 A powerful insight is that in multi-leader protocols, we can for any (𝑚0,𝑚1) in its support. T < 𝜖is defined similarly. effectively make the leaders compete with each other for their Theorem 3.5. Given any𝜖> 0, there exists an undetectable setting reward. As an illustration, rewarding only the first received proposalΓ where every (T, M) consistent with it satisfies T < 𝜖and M < 𝜖 incentivizes the leaders to not delay their proposal—otherwise, they and there is no responsive reward (even in expectation) w.r.t. Γ. risk losing to other leaders.",
+      "zh": "值得注意的是，即使给定所有分布的上界，这一结论仍然成立。我们使用记号 M < 𝜖 表示对其支撑集中的任何 (𝑚0, 𝑚1) 都有 𝑚0, 𝑚1 < 𝜖。T < 𝜖 的定义类似。一个有力的洞见是：在多领导者协议中，我们可以让所有分布有效地为奖励而相互竞争。作为示意，只奖励第一个收到的提议会激励领导者不拖延其提议——否则，它们就有输给其他领导者的风险。定理 3.5：给定任何 𝜖 > 0，存在一个不可检测场景 Γ，其中每个与之一致的 (T, M) 都满足 T < 𝜖 且 M < 𝜖，并且不存在（即使是期望意义下的）相对于 Γ 的响应式奖励。"
+    }
+  ]
+}

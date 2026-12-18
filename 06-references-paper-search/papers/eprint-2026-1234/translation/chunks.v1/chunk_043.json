@@ -1,0 +1,98 @@
+{
+  "chunk_id": 43,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p14_t24",
+      "type": "paragraph",
+      "text": "infimum over all𝐶is 0. As a consequence, by using the lower bound",
+      "zh": "对所有 𝐶 的下确界为 0。于是，通过使用定理 4.3 的下界，"
+    },
+    {
+      "id": "p14_t25",
+      "type": "paragraph",
+      "text": "A.2.2 Fully detectable setting. from Theorem 4.3, we conclude that infinite budget is required for",
+      "zh": "A.2.2 完全可检测场景。我们得出结论：任何响应式 R 都需要无限预算。□"
+    },
+    {
+      "id": "p14_t26",
+      "type": "paragraph",
+      "text": "any responsive R. □",
+      "zh": "（承上）任何响应式 R。□"
+    },
+    {
+      "id": "p14_t27",
+      "type": "paragraph",
+      "text": "Proof of Theorem 4.2. Consider the following R:",
+      "zh": "定理 4.2 的证明。考虑如下的 R："
+    },
+    {
+      "id": "p14_t28",
+      "type": "paragraph",
+      "text": "A.2.5 Budget with known mean and bounded variance.",
+      "zh": "A.2.5 已知均值与有界方差下的预算。"
+    },
+    {
+      "id": "p14_t29",
+      "type": "paragraph",
+      "text": "( −𝑡+ 𝜖 if 𝑑≤𝛿",
+      "zh": "( −𝑡 + 𝜖，若 𝑑 ≤ 𝛿（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t30",
+      "type": "paragraph",
+      "text": "R(𝑡,𝑑) = Proof of Theorem 4.5. Recall that our setting is such that 𝜒Δ =",
+      "zh": "R(𝑡, 𝑑) = 定理 4.5 的证明。回顾我们的场景满足 𝜒Δ =（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t31",
+      "type": "paragraph",
+      "text": "−𝑡−𝑏𝛿 if 𝑑> 𝛿",
+      "zh": "−𝑡 − 𝑏𝛿，若 𝑑 > 𝛿（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t32",
+      "type": "paragraph",
+      "text": "Δ + 𝜀with E[𝜀] = 0 and Var(𝜀) ≤𝜎2. Let 𝛾be as defined in the",
+      "zh": "Δ + 𝜀，其中 E[𝜀] = 0 且 Var(𝜀) ≤ 𝜎²。令 𝛾 如定理陈述中所定义，并定义 𝑐(𝑑) 为 𝑑 + 4𝜎 截断（clip）到区间"
+    },
+    {
+      "id": "p14_t33",
+      "type": "paragraph",
+      "text": "where 𝜖> 0 is arbitrarily small. To see that this is 𝛿-responsive, theorem statement and define 𝑐(𝑑) as 𝑑+ 4𝜎“clipped” to the range",
+      "zh": "其中 𝜖 > 0 任意小。为看出这是 𝛿-响应式的，[0, 8𝜎]，即，"
+    },
+    {
+      "id": "p14_t34",
+      "type": "paragraph",
+      "text": "observe that by construction, for any Δ1 ≤𝛿and Δ2 > 𝛿, we have [0, 8𝜎], i.e.,",
+      "zh": "注意按构造，对任何 Δ1 ≤ 𝛿 与 Δ2 > 𝛿，我们有"
+    },
+    {
+      "id": "p14_t35",
+      "type": "paragraph",
+      "text": "𝑐(𝑑) = max(0, min(𝑑+ 4𝜎, 8𝜎)).",
+      "zh": "𝑐(𝑑) = max(0, min(𝑑 + 4𝜎, 8𝜎))。（公式保留原文）"
+    },
+    {
+      "id": "p14_t36",
+      "type": "paragraph",
+      "text": "EUleader(Δ2) < 0 < EUleader(Δ1)",
+      "zh": "EUleader(Δ2) < 0 < EUleader(Δ1)（公式保留原文）"
+    },
+    {
+      "id": "p14_t37",
+      "type": "paragraph",
+      "text": "Recall that 𝑀∗ Γ is the supremum of the function 𝑚∗ Γ(Δ). Consider",
+      "zh": "回顾 𝑀∗_Γ 是函数 𝑚∗_Γ(Δ) 的上确界。考虑"
+    },
+    {
+      "id": "p14_t38",
+      "type": "paragraph",
+      "text": "which directly gives 𝛿-responsiveness. Further, it is easy to see that arbitrarily small 𝜈> 0 (this is just for making the utility for Δ = 0",
+      "zh": "这直接给出 𝛿-响应性。此外容易看出，任意小的 𝜈 > 0（这只是为了让 Δ = 0 时的效用（为正））"
+    }
+  ]
+}

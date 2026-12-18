@@ -1,0 +1,99 @@
+{
+  "chunk_id": 22,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p8_t11",
+      "type": "paragraph",
+      "text": "for more general feasibility results. Later, in Section 4.4, we show",
+      "zh": "得到更具一般性的可行性结果。之后在第 4.4 节中，我们展示"
+    },
+    {
+      "id": "p8_t12",
+      "type": "heading",
+      "level": 2,
+      "text": "4 General Model with a Single Leader",
+      "zh": "4 单领导者的一般模型"
+    },
+    {
+      "id": "p8_t13",
+      "type": "paragraph",
+      "text": "practical examples of how this𝑑∼𝜒Δ can be provided to the reward",
+      "zh": "𝑑 ∼ 𝜒Δ 可以如何由共识协议本身提供给奖励机制的实例。"
+    },
+    {
+      "id": "p8_t14",
+      "type": "paragraph",
+      "text": "We formalize our general model in this section. Here, the leader can mechanism by the consensus protocol itself. Looking ahead, one now choose any arbitrary delay Δ ≥0 when proposing its block. example could be an observer (e.g., a consensus node) providing the We formalize the model with a single leader here, and will later time it received the leader’s proposal to the mechanism. In effect, incorporate multiple leaders in Section 5. we discuss guidelines on consensus protocol design so that the",
+      "zh": "我们在本节形式化一般模型。这里，领导者在提议其区块时可以选择任意延迟 Δ ≥ 0。我们在本文中以单领导者形式化该模型，稍后在第 5 节纳入多个领导者。展望未来，一个例子可以是观察者（例如某个共识节点）将其收到领导者提议的时间提供给机制。实际上，我们讨论共识协议设计的指导原则，使得"
+    },
+    {
+      "id": "p8_t15",
+      "type": "paragraph",
+      "text": "reward mechanism can be provided an observation from a suitable",
+      "zh": "奖励机制能获得来自合适 𝜒Δ 的观察，从而可以激励响应性。"
+    },
+    {
+      "id": "p8_t16",
+      "type": "paragraph",
+      "text": "Leader utility. As before, we model three components in the",
+      "zh": "领导者效用。与之前一样，我们对领导者效用的三个分量建模："
+    },
+    {
+      "id": "p8_t17",
+      "type": "paragraph",
+      "text": "𝜒Δ for which responsiveness can be incentivized.",
+      "zh": "（同上，公式碎片）"
+    },
+    {
+      "id": "p8_t18",
+      "type": "paragraph",
+      "text": "utility of the leader: the observable (T) and unknown (M) exogenous",
+      "zh": "可观察的（T）与未知的（M）外生"
+    },
+    {
+      "id": "p8_t19",
+      "type": "paragraph",
+      "text": "Reward function. We model the reward function R(·, ·) as taking",
+      "zh": "奖励函数。我们把奖励函数 R(·, ·) 建模为接受"
+    },
+    {
+      "id": "p8_t20",
+      "type": "paragraph",
+      "text": "utilities chosen by nature, and the endogenous reward (R) set by",
+      "zh": "由自然选择的外生效用，以及由机制设计者设定的内生奖励（R）。"
+    },
+    {
+      "id": "p8_t21",
+      "type": "paragraph",
+      "text": "inputs (i) the realization of the known exogenous utility, i.e., T(Δ),",
+      "zh": "输入：(i) 已知外生效用的实现值，即 T(Δ)，"
+    },
+    {
+      "id": "p8_t22",
+      "type": "paragraph",
+      "text": "the mechanism designer.",
+      "zh": "（承上）机制设计者。"
+    },
+    {
+      "id": "p8_t23",
+      "type": "paragraph",
+      "text": "and (ii) An observation 𝑑∼𝜒Δ dependent on the leader’s chosen Δ.",
+      "zh": "以及 (ii) 一个依赖于领导者所选 Δ 的观察 𝑑 ∼ 𝜒Δ。"
+    },
+    {
+      "id": "p8_t24",
+      "type": "paragraph",
+      "text": "We model the exogenous utility to be non-decreasing when a larger Δ is chosen—this captures the intuition that in isolation, the As before, without loss of generality, we allow R to be negative",
+      "zh": "我们对外生效用建模为随 Δ 增大而非递减——这刻画了如下直觉：单独来看，领导者总是有激励拖延其提议。与之前一样，不失一般性，我们允许 R 取负值"
+    },
+    {
+      "id": "p8_t25",
+      "type": "paragraph",
+      "text": "(subject to budget constraints). Its budget, denoted by budget(R)",
+      "zh": "（在预算约束下）。其预算记作 budget(R)，"
+    }
+  ]
+}

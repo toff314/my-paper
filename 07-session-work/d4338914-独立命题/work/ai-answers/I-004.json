@@ -1,0 +1,8 @@
+{
+ "answer": "OSS 存储空间的默认读写权限是私有（private），但您账号下现有 Bucket 的实际权限需要您在控制台确认，因为创建后可以随时修改。\n\n**查看与确认方法：**\n\n1. 登录 OSS 管理控制台，单击目标 Bucket 名称。\n2. 在左侧导航栏选择 **权限控制 > 读写权限**，即可查看当前 Bucket 的 ACL 设置。\n\nOSS 支持三种 Bucket ACL：私有（private）、公共读（public-read）、公共读写（public-read-write）。 若 Bucket 已开启\"阻止公共访问\"功能，则 ACL 只能为私有。 建议您逐一检查账号下各 Bucket 的实际权限配置，以确认是否均为私有读写。",
+ "references": [],
+ "_provider": "aliyun",
+ "_question": "我们的阿里云账号现有的 OSS 存储空间，现在是私有读写吗？",
+ "_seconds": 46.9,
+ "_biz": null
+}

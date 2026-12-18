@@ -1,0 +1,2 @@
+K-060b https://support.huaweicloud.com/perms-cfg-obs/obs_40_0001.html
+K-060c https://support.huaweicloud.com/perms-cfg-obs/obs_40_0006.html

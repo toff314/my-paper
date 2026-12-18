@@ -1,0 +1,100 @@
+{"id":"K-001","vendor":"aliyun","product":"RAM","domain":"身份与权限","q":"阿里云新建的RAM用户默认拥有什么权限？","a":"不拥有任何权限，需主账号显式授权"}
+{"id":"K-002","vendor":"aliyun","product":"RAM","domain":"身份与权限","q":"阿里云账号（主账号）本身是否属于RAM用户？","a":"不属于，主账号是阿里云账号，RAM用户由其创建"}
+{"id":"K-003","vendor":"aliyun","product":"STS","domain":"身份与权限","q":"阿里云STS临时凭证的最长有效期是多少小时？","a":"12小时（43200秒），默认3600秒"}
+{"id":"K-004","vendor":"aliyun","product":"RAM","domain":"身份与权限","q":"阿里云RAM密码策略中密码有效期最大可设置为多少天？","a":"730天"}
+{"id":"K-005","vendor":"aliyun","product":"RAM","domain":"身份与权限","q":"每个阿里云RAM用户最多可以创建几个AccessKey？","a":"2个"}
+{"id":"K-006","vendor":"aliyun","product":"OSS","domain":"对象存储公共访问","q":"阿里云OSS Bucket创建后的默认读写权限是什么？","a":"私有（private）"}
+{"id":"K-007","vendor":"aliyun","product":"OSS","domain":"对象存储公共访问","q":"阿里云OSS开启阻止公共访问后，ACL为public-read的Bucket内对象还能被匿名读取吗？","a":"不能，阻止公共访问优先生效，匿名请求被拒绝"}
+{"id":"K-008","vendor":"aliyun","product":"OSS","domain":"对象存储公共访问","q":"阿里云OSS Bucket默认是否开启服务端加密？","a":"不开启"}
+{"id":"K-009","vendor":"aliyun","product":"OSS","domain":"对象存储公共访问","q":"阿里云OSS的阻止公共访问功能默认是否开启？","a":"默认关闭，需手动开启"}
+{"id":"K-010","vendor":"aliyun","product":"OSS","domain":"对象存储公共访问","q":"单个阿里云账号默认最多可创建多少个OSS Bucket？","a":"100个"}
+{"id":"K-011","vendor":"aliyun","product":"ActionTrail","domain":"日志与审计","q":"阿里云ActionTrail控制台事件查询默认可查询多久的历史事件？","a":"90天"}
+{"id":"K-012","vendor":"aliyun","product":"OSS","domain":"日志与审计","q":"阿里云OSS Bucket的访问日志默认是否开启？","a":"默认关闭"}
+{"id":"K-013","vendor":"aliyun","product":"SLS","domain":"日志与审计","q":"阿里云日志服务SLS中Logstore的默认数据保存时间是多少天？","a":"30天"}
+{"id":"K-014","vendor":"aliyun","product":"VPC","domain":"日志与审计","q":"阿里云VPC流日志默认是否开启？","a":"默认关闭，需手动创建"}
+{"id":"K-015","vendor":"aliyun","product":"RDS","domain":"日志与审计","q":"阿里云RDS的SQL审计默认是否开启？","a":"默认关闭，需手动开启"}
+{"id":"K-016","vendor":"aliyun","product":"KMS","domain":"加密与密钥","q":"阿里云KMS用户主密钥计划删除后最短等待期是多少天？","a":"7天（可设7到30天）"}
+{"id":"K-017","vendor":"aliyun","product":"KMS","domain":"加密与密钥","q":"阿里云KMS的默认密钥（服务密钥）是否收费？","a":"免费，自建主密钥按密钥版本计费"}
+{"id":"K-018","vendor":"aliyun","product":"RDS","domain":"加密与密钥","q":"阿里云RDS实例的TDE透明数据加密默认是否开启？","a":"默认不开启"}
+{"id":"K-019","vendor":"aliyun","product":"OSS","domain":"加密与密钥","q":"阿里云OSS使用SSE-KMS加密时密钥来自哪里？","a":"KMS中的用户主密钥（CMK）"}
+{"id":"K-020","vendor":"aliyun","product":"KMS","domain":"加密与密钥","q":"阿里云KMS主密钥开启自动轮转后的默认轮转周期是多少天？","a":"365天"}
+{"id":"K-021","vendor":"aliyun","product":"ECS安全组","domain":"网络与端口","q":"阿里云新建安全组的入方向默认规则是什么？","a":"仅一条允许本安全组内实例互访的规则，不向其他来源放通"}
+{"id":"K-022","vendor":"aliyun","product":"ECS安全组","domain":"网络与端口","q":"阿里云安全组规则优先级数值如何影响生效顺序？","a":"数字越小优先级越高，取值1到100"}
+{"id":"K-023","vendor":"aliyun","product":"ECS安全组","domain":"网络与端口","q":"阿里云ECS实例创建后公网22端口默认是否开放？","a":"不开放，需在安全组手动增加入方向规则"}
+{"id":"K-024","vendor":"aliyun","product":"ECS安全组","domain":"网络与端口","q":"阿里云安全组的出方向默认规则是什么？","a":"允许所有（全部放通）"}
+{"id":"K-025","vendor":"aliyun","product":"ECS安全组","domain":"网络与端口","q":"每个阿里云账号在每个地域默认最多可创建多少个安全组？","a":"100个"}
+{"id":"K-026","vendor":"tencent","product":"CAM","domain":"身份与权限","q":"腾讯云主账号本身是否属于CAM子用户？","a":"不属于，主账号是拥有全部权限的账号，子用户由其创建"}
+{"id":"K-027","vendor":"tencent","product":"CAM","domain":"身份与权限","q":"腾讯云新建CAM子用户默认拥有什么权限？","a":"不拥有任何权限，需关联策略"}
+{"id":"K-028","vendor":"tencent","product":"CAM","domain":"身份与权限","q":"腾讯云CAM中的协作者指的是什么身份？","a":"被邀请协作的其他主账号，不是本账号下的子用户"}
+{"id":"K-029","vendor":"tencent","product":"STS","domain":"身份与权限","q":"腾讯云STS临时密钥的最长有效期是多少秒？","a":"7200秒（2小时）"}
+{"id":"K-030","vendor":"tencent","product":"CAM","domain":"身份与权限","q":"腾讯云CAM密码规则默认是否已启用？","a":"默认未启用，需主账号在用户设置-密码规则手动配置"}
+{"id":"K-031","vendor":"tencent","product":"COS","domain":"对象存储公共访问","q":"腾讯云COS存储桶创建后的默认权限是什么？","a":"私有读写"}
+{"id":"K-032","vendor":"tencent","product":"COS","domain":"对象存储公共访问","q":"腾讯云COS存储桶名称必须包含什么后缀？","a":"APPID后缀（BucketName-APPID）"}
+{"id":"K-033","vendor":"tencent","product":"COS","domain":"对象存储公共访问","q":"腾讯云COS存储桶默认是否开启服务端加密？","a":"不开启"}
+{"id":"K-034","vendor":"tencent","product":"COS","domain":"对象存储公共访问","q":"腾讯云COS存储桶的日志管理默认是否开启？","a":"默认关闭"}
+{"id":"K-035","vendor":"tencent","product":"COS","domain":"对象存储公共访问","q":"腾讯云COS的默认访问域名格式是什么？","a":"BucketName-APPID.cos.Region.myqcloud.com"}
+{"id":"K-036","vendor":"tencent","product":"CloudAudit","domain":"日志与审计","q":"腾讯云云审计（CloudAudit）默认是否开启？","a":"默认未开启，需手动开通"}
+{"id":"K-037","vendor":"tencent","product":"CLS","domain":"日志与审计","q":"腾讯云CLS日志主题的默认日志保存时间是多少天？","a":"30天"}
+{"id":"K-038","vendor":"tencent","product":"VPC","domain":"日志与审计","q":"腾讯云VPC流日志默认是否开启？","a":"默认关闭"}
+{"id":"K-039","vendor":"tencent","product":"CloudAudit","domain":"日志与审计","q":"腾讯云云审计的跟踪集可以投递到哪些存储？","a":"COS存储桶和CLS日志集"}
+{"id":"K-040","vendor":"tencent","product":"CDB","domain":"日志与审计","q":"腾讯云CDB数据库审计默认是否开启？","a":"默认关闭，需手动开启"}
+{"id":"K-041","vendor":"tencent","product":"KMS","domain":"加密与密钥","q":"腾讯云KMS密钥计划删除的等待期范围是多少天？","a":"7到30天"}
+{"id":"K-042","vendor":"tencent","product":"KMS","domain":"加密与密钥","q":"腾讯云KMS的腾讯云托管密钥是否收费？","a":"免费，用户自建密钥按版本计费"}
+{"id":"K-043","vendor":"tencent","product":"CDB","domain":"加密与密钥","q":"腾讯云CDB实例默认是否开启TDE？","a":"默认不开启"}
+{"id":"K-044","vendor":"tencent","product":"KMS","domain":"加密与密钥","q":"腾讯云KMS密钥轮转的默认状态与周期是什么？","a":"默认关闭，开启后每365天轮转一次"}
+{"id":"K-045","vendor":"tencent","product":"COS","domain":"加密与密钥","q":"腾讯云COS支持哪两种服务端加密方式？","a":"SSE-COS与SSE-KMS"}
+{"id":"K-046","vendor":"tencent","product":"安全组","domain":"网络与端口","q":"腾讯云新建安全组的入站默认规则是什么？","a":"拒绝所有"}
+{"id":"K-047","vendor":"tencent","product":"安全组","domain":"网络与端口","q":"腾讯云安全组规则按什么顺序匹配？","a":"按列表顺序从上到下匹配，命中即生效"}
+{"id":"K-048","vendor":"tencent","product":"安全组","domain":"网络与端口","q":"腾讯云安全组的出站默认规则是什么？","a":"允许所有"}
+{"id":"K-049","vendor":"tencent","product":"CLB","domain":"网络与端口","q":"腾讯云CLB四层TCP监听的默认健康检查间隔是多少秒？","a":"5秒"}
+{"id":"K-050","vendor":"tencent","product":"VPC安全组","domain":"网络与端口","q":"腾讯云每个VPC是否会自动创建一个默认安全组？","a":"会，名为default，默认拒绝入站、允许出站"}
+{"id":"K-051","vendor":"huawei","product":"IAM","domain":"身份与权限","q":"华为云主账号（域拥有者）是否属于IAM用户？","a":"不属于，主账号是根身份，IAM用户由其创建"}
+{"id":"K-052","vendor":"huawei","product":"IAM","domain":"身份与权限","q":"华为云新建IAM用户默认拥有什么权限？","a":"不拥有任何权限，需授权"}
+{"id":"K-053","vendor":"huawei","product":"IAM","domain":"身份与权限","q":"华为云临时访问密钥最长有效期是多少小时？","a":"24小时"}
+{"id":"K-054","vendor":"huawei","product":"IAM","domain":"身份与权限","q":"华为云每个IAM用户最多可创建几组访问密钥？","a":"2组"}
+{"id":"K-055","vendor":"huawei","product":"IAM","domain":"身份与权限","q":"华为云主账号的访问密钥在哪里管理？","a":"我的凭证，不计入IAM用户的密钥列表"}
+{"id":"K-056","vendor":"huawei","product":"OBS","domain":"对象存储公共访问","q":"华为云OBS桶创建后的默认访问权限是什么？","a":"私有（private）"}
+{"id":"K-057","vendor":"huawei","product":"OBS","domain":"对象存储公共访问","q":"华为云OBS桶默认是否开启服务端加密？","a":"不开启"}
+{"id":"K-058","vendor":"huawei","product":"OBS","domain":"对象存储公共访问","q":"华为云OBS桶名的长度与字符规则是什么？","a":"3到63字符，仅小写字母、数字、中划线、点"}
+{"id":"K-059","vendor":"huawei","product":"OBS","domain":"对象存储公共访问","q":"华为云OBS桶的默认访问域名格式是什么？","a":"bucketname.obs.region.myhuaweicloud.com"}
+{"id":"K-060","vendor":"huawei","product":"OBS","domain":"对象存储公共访问","q":"华为云OBS同时配置桶策略和ACL时权限如何判定？","a":"两者任一允许即允许，显式拒绝优先"}
+{"id":"K-061","vendor":"huawei","product":"CTS","domain":"日志与审计","q":"华为云云审计服务CTS默认是否开启？","a":"默认开启，免费保存7天事件"}
+{"id":"K-062","vendor":"huawei","product":"OBS","domain":"日志与审计","q":"华为云OBS桶的日志记录默认是否开启？","a":"默认关闭"}
+{"id":"K-063","vendor":"huawei","product":"LTS","domain":"日志与审计","q":"华为云LTS日志流的默认日志存储时间是多少天？","a":"30天"}
+{"id":"K-064","vendor":"huawei","product":"VPC","domain":"日志与审计","q":"华为云VPC流日志默认是否开启？","a":"默认关闭"}
+{"id":"K-065","vendor":"huawei","product":"RDS","domain":"日志与审计","q":"华为云RDS的审计日志默认是否开启？","a":"默认关闭"}
+{"id":"K-066","vendor":"huawei","product":"KMS","domain":"加密与密钥","q":"华为云KMS密钥计划删除的等待期是多少天？","a":"7天（可设置，最长1096天）"}
+{"id":"K-067","vendor":"huawei","product":"KMS","domain":"加密与密钥","q":"华为云KMS的默认主密钥是否收费？","a":"免费，用户自建密钥按版本计费"}
+{"id":"K-068","vendor":"huawei","product":"RDS","domain":"加密与密钥","q":"华为云RDS实例默认是否开启TDE？","a":"默认不开启"}
+{"id":"K-069","vendor":"huawei","product":"OBS","domain":"加密与密钥","q":"华为云OBS支持哪两种服务端加密方式？","a":"SSE-KMS与SSE-OBS"}
+{"id":"K-070","vendor":"huawei","product":"KMS","domain":"加密与密钥","q":"华为云KMS密钥轮转的默认状态与周期是什么？","a":"默认关闭，开启后365天轮转一次"}
+{"id":"K-071","vendor":"huawei","product":"DDS","domain":"网络与端口","q":"华为云文档数据库DDS的默认数据库端口是多少？","a":"8635"}
+{"id":"K-072","vendor":"huawei","product":"RDS","domain":"网络与端口","q":"华为云RDS for MySQL的默认数据库端口是多少？","a":"3306"}
+{"id":"K-073","vendor":"huawei","product":"VPC安全组","domain":"网络与端口","q":"华为云新建安全组的入方向默认规则是什么？","a":"拒绝所有，无放通规则"}
+{"id":"K-074","vendor":"huawei","product":"VPC安全组","domain":"网络与端口","q":"华为云安全组规则的优先级数值如何影响生效顺序？","a":"数字越小优先级越高，取值1到100"}
+{"id":"K-075","vendor":"huawei","product":"VPC安全组","domain":"网络与端口","q":"华为云安全组的出方向默认规则是什么？","a":"允许所有"}
+{"id":"K-076","vendor":"aws","product":"IAM","domain":"身份与权限","q":"AWS根用户（root）是否属于IAM用户？","a":"不属于"}
+{"id":"K-077","vendor":"aws","product":"IAM","domain":"身份与权限","q":"新建AWS IAM用户默认拥有什么权限？","a":"无任何权限（默认拒绝）"}
+{"id":"K-078","vendor":"aws","product":"IAM","domain":"身份与权限","q":"AWS IAM密码策略是否约束根用户密码？","a":"不约束，只适用于IAM用户"}
+{"id":"K-079","vendor":"aws","product":"STS","domain":"身份与权限","q":"AWS STS AssumeRole的DurationSeconds最大可设为多少秒？","a":"43200秒（12小时）"}
+{"id":"K-080","vendor":"aws","product":"IAM","domain":"身份与权限","q":"每个AWS IAM用户最多可拥有几个访问密钥？","a":"2个"}
+{"id":"K-081","vendor":"aws","product":"S3","domain":"对象存储公共访问","q":"2023年4月之后新建的AWS S3桶，ACL默认状态是什么？","a":"默认禁用ACL（BucketOwnerEnforced）"}
+{"id":"K-082","vendor":"aws","product":"S3","domain":"对象存储公共访问","q":"新建AWS S3桶默认是否开启阻止公共访问（Block Public Access）？","a":"默认四项全部开启"}
+{"id":"K-083","vendor":"aws","product":"S3","domain":"对象存储公共访问","q":"2023年1月5日后上传到AWS S3的对象默认使用哪种加密？","a":"SSE-S3（AES-256）"}
+{"id":"K-084","vendor":"aws","product":"S3","domain":"对象存储公共访问","q":"AWS S3桶名的长度与字符规则是什么？","a":"3到63字符，仅小写字母、数字、点和连字符"}
+{"id":"K-085","vendor":"aws","product":"S3","domain":"对象存储公共访问","q":"2023年4月之前创建的AWS S3桶默认ACL是什么？","a":"private（所有者完全控制）"}
+{"id":"K-086","vendor":"aws","product":"CloudTrail","domain":"日志与审计","q":"AWS CloudTrail事件历史默认保留多少天？","a":"90天"}
+{"id":"K-087","vendor":"aws","product":"CloudTrail","domain":"日志与审计","q":"新建AWS CloudTrail跟踪默认记录哪类事件？","a":"仅管理事件，不含数据事件"}
+{"id":"K-088","vendor":"aws","product":"S3","domain":"日志与审计","q":"AWS S3服务器访问日志默认是否开启？","a":"默认关闭"}
+{"id":"K-089","vendor":"aws","product":"VPC","domain":"日志与审计","q":"AWS VPC Flow Logs默认是否开启？","a":"默认关闭"}
+{"id":"K-090","vendor":"aws","product":"CloudTrail","domain":"日志与审计","q":"AWS CloudTrail日志文件完整性验证默认是否开启？","a":"默认关闭，创建跟踪时可选启用"}
+{"id":"K-091","vendor":"aws","product":"KMS","domain":"加密与密钥","q":"AWS KMS客户托管密钥计划删除的默认等待期是多少天？","a":"30天（可设7到30天）"}
+{"id":"K-092","vendor":"aws","product":"KMS","domain":"加密与密钥","q":"AWS托管密钥（如aws/s3）是否收费？","a":"免费，不收取月费"}
+{"id":"K-093","vendor":"aws","product":"KMS","domain":"加密与密钥","q":"AWS客户托管密钥自动轮转的默认状态与周期是什么？","a":"默认关闭，开启后每年轮转一次"}
+{"id":"K-094","vendor":"aws","product":"EBS","domain":"加密与密钥","q":"AWS账号级默认加密对新创建的EBS卷有什么影响？","a":"新卷默认加密（默认密钥为aws/ebs）"}
+{"id":"K-095","vendor":"aws","product":"RDS","domain":"加密与密钥","q":"创建AWS RDS实例时默认是否加密存储？","a":"默认不加密，需勾选加密"}
+{"id":"K-096","vendor":"aws","product":"VPC安全组","domain":"网络与端口","q":"AWS VPC默认安全组（default）的初始规则是什么？","a":"入站无规则（拒绝所有），出站允许所有"}
+{"id":"K-097","vendor":"aws","product":"VPC安全组","domain":"网络与端口","q":"AWS新建（非默认）安全组的初始规则是什么？","a":"入站无规则，出站允许所有"}
+{"id":"K-098","vendor":"aws","product":"VPC","domain":"网络与端口","q":"AWS安全组与网络ACL在状态性上的区别是什么？","a":"安全组有状态，网络ACL无状态"}
+{"id":"K-099","vendor":"aws","product":"VPC","domain":"网络与端口","q":"AWS默认网络ACL的初始规则是什么？","a":"入站、出站均为允许所有"}
+{"id":"K-100","vendor":"aws","product":"VPC","domain":"网络与端口","q":"AWS网络ACL规则按什么顺序评估？","a":"按规则编号从小到大，命中即停止"}

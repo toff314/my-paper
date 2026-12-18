@@ -1,0 +1,78 @@
+{
+  "chunk_id": 51,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p16_t44",
+      "type": "list",
+      "items": [
+        "Existence: to deviate to playing Δ1. To receive non-zero utility, its timestamp We are now ready to proceed with our game-theory analysis. Δ1 + 𝜓1 only needs to be lower than smaller than 𝐾−𝜅others For existence, consider the profile ®a = ®0 and WLG, suppose that"
+      ],
+      "zh_items": [
+        "存在性：偏离到选择 Δ1。为获得非零效用，其时间戳 Δ1 + 𝜓1 只需小于 𝐾 − 𝜅 个其他（时间戳）（而非单一获胜者情形下的全部 𝐾 个）。我们现在可以进行博弈论分析。为证明存在性，考虑组合 ⃗a = ⃗0，并不失一般性地假设"
+      ]
+    },
+    {
+      "id": "p16_t45",
+      "type": "paragraph",
+      "text": "(instead of all 𝐾in the case with just one winner). This means that",
+      "zh": "（承上：只需低于 𝐾 − 𝜅 个其他时间戳）"
+    },
+    {
+      "id": "p16_t46",
+      "type": "paragraph",
+      "text": "player 1 wishes to defect, i.e., a1 = Δ1 and others play 0. Then, it’s",
+      "zh": "玩家 1 想要背离，即 a1 = Δ1 而其他人都选择 0。那么它的"
+    },
+    {
+      "id": "p16_t47",
+      "type": "paragraph",
+      "text": "it is incentivized to deviate under a larger set of parameters, making",
+      "zh": "它在更大的参数集合下有激励偏离，这使得"
+    },
+    {
+      "id": "p16_t48",
+      "type": "paragraph",
+      "text": "expected utility is the Nash equilibrium condition stricter.",
+      "zh": "期望效用成为纳什均衡条件更严格的原因。"
+    },
+    {
+      "id": "p16_t49",
+      "type": "paragraph",
+      "text": "𝑈(Δ1; ®0) = 𝑃(Δ1) · [T(Δ1) + eM(Δ1) + R(T(Δ1))] + (1 −𝑃(Δ1)) · 0",
+      "zh": "𝑈(Δ1; ⃗0) = 𝑃(Δ1) · [T(Δ1) + eM(Δ1) + R(T(Δ1))] + (1 − 𝑃(Δ1)) · 0（公式保留原文）"
+    },
+    {
+      "id": "p16_t50",
+      "type": "paragraph",
+      "text": "= 𝑃(Δ1) · eM(Δ1)",
+      "zh": "= 𝑃(Δ1) · eM(Δ1)（公式保留原文）"
+    },
+    {
+      "id": "p16_t51",
+      "type": "paragraph",
+      "text": "Observe that ®0 will be a Nash equilibrium if 𝑈(Δ1; ®0) > 𝑈(®0) for all Δ1 > 0. That is, if",
+      "zh": "注意：若对所有 Δ1 > 0 都有 𝑈(Δ1; ⃗0) < 𝑈(⃗0)，即"
+    },
+    {
+      "id": "p16_t52",
+      "type": "paragraph",
+      "text": "eM(0)",
+      "zh": "eM(0)"
+    },
+    {
+      "id": "p16_t53",
+      "type": "paragraph",
+      "text": "𝑃(Δ1) · eM(Δ1) <",
+      "zh": "𝑃(Δ1) · eM(Δ1) <"
+    },
+    {
+      "id": "p16_t54",
+      "type": "paragraph",
+      "text": "𝐾",
+      "zh": "𝐾（公式碎片，保留原文）"
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "query": "measurement study deployed llm assistant failure modes",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7164377990",
+      "title": "The Periodic Table of LLM Reasoning: A Structured Survey of Reasoning Paradigms, Methods, and Failure Modes",
+      "authors": [
+        "Avinash Anand",
+        "Mahisha Ramesh",
+        "Avni Mittal",
+        "Ashutosh Kumar",
+        "Rishitej Reddy Vyalla",
+        "Erik Cambria",
+        "Zhengkui Wang",
+        "Timothy Liu",
+        "Aik Beng Ng",
+        "Simon See",
+        "Rajiv Ratn Shah"
+      ],
+      "abstract": "Reasoning has become central to how Large Language Models (LLMs) are evaluated and interpreted, spanning Chain-of-Thought (CoT), mathematical problem-solving, multi-hop question answering, code generation, retrieval-augmented reasoning, tool use, and multimodal decision-making. In this survey, we introduce the Periodic Table of LLM Reasoning, a framework organizing 300+ recent papers by reasoning paradigm, methodological mechanism, evaluation setting, and failure mode. We classify LLM reasoning into nine paradigms: Chain-of-Thought, Multi-Hop, Mathematical, Commonsense, Visual and Temporal, Code and Algorithmic, Retrieval-Augmented, Tool-Augmented or Agentic, and Reinforcement Learning-based reasoning. For each, we review approaches, including prompting, architectural interventions, supervised fine-tuning, verifier-guided inference, reward modeling, retrieval, tool interfaces, agentic workflows, and benchmark design. We argue that LLM reasoning is not a single emergent capability but a family of scaffolded behaviors shaped by model scale, task structure, external memory, supervision, and evaluation protocols. We synthesize recurring failure modes, including hallucinated reasoning, brittle multi-step inference, spurious rationales, weak causal grounding, poor out-of-distribution generalization, benchmark contamination, and unreliable self-verification. Progress is difficult to compare across paradigms because gains may arise from prompting, retrieval, verifier design, or benchmark structure rather than general reasoning ability. The survey connects methods to their assumptions, strengths, and failure modes, providing a reference map of the field and a diagnostic framework for future work. We conclude that robust LLM reasoning will require meta-reasoning, multimodal and temporal grounding, adaptive tool use, and principled evaluation under distribution shift.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-09",
+      "url": "https://doi.org/10.48550/arxiv.2606.11470",
+      "pdfUrl": "https://arxiv.org/pdf/2606.11470",
+      "citations": 0,
+      "score": 0.1216,
+      "titleHits": [
+        "llm",
+        "failure",
+        "modes"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160631089",
+      "title": "Correct Code, Vulnerable Dependencies: A Large Scale Measurement Study of LLM-Specified Library Versions",
+      "authors": [
+        "Chengjie Wang",
+        "Jingzheng Wu",
+        "Xiang Ling",
+        "Tianyue Luo",
+        "Chen Zhao"
+      ],
+      "abstract": "Large language models (LLMs) are now largely involved in software development workflows, and the code they generate routinely includes third-party library (TPL) imports annotated with specific version identifiers. These version choices can carry security and compatibility risks, yet they have not been systematically studied. We present the first large-scale measurement study of version-level risk in LLM-generated Python code, evaluating 10 LLMs on PinTrace, a curated benchmark of 1,000 Stack Overflow programming tasks. LLMs tend to specify version identifiers when directly prompted at 26.83%-95.18%, while down to 6.45%-59.19% in creating a manifest file directly. Among the specified versions, 36.70%-55.70% of tasks contain at least one known CVE, and 62.75%-74.51% of them carry Critical or High severity ratings. In 72.27%-91.37% of cases, the associated CVEs were publicly disclosed before the model's knowledge cutoff. The statistics show all models converge on the same small set of risky release versions, indicating a systemic bias rather than isolated model error. Static compatibility rates range from 19.70% to 63.20%, with installation failure as the dominant cause. The dynamic test cases confirm the pattern by 6.49%-48.62% pass rates. Further experiments confirm that these failures are attributable to version selection rather than code quality, and that externally anchored version constraints substantially reduce both vulnerability exposure and compatibility failures. Our findings reveal LLM version selection as a first-class, previously overlooked risk surface in LLM-based development. We disclosed these findings to the community of the evaluated models, and several confirmed the issue. All the code and dataset have been released for open science at https://github.com/dw763j/PinTrace.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-07",
+      "url": "https://doi.org/10.48550/arxiv.2605.06279",
+      "pdfUrl": "https://arxiv.org/pdf/2605.06279",
+      "citations": 0,
+      "score": 0.1031,
+      "titleHits": [
+        "measurement",
+        "study",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204160937",
+      "title": "Agentic Security: A Systematization of Tools, Failure Modes, and Design Laws for LLM-Driven Penetration Testing",
+      "authors": [
+        "Israt Moyeen Noumi",
+        "Tarannum Ahmed Nowshin",
+        "Md Mehedi Hasan Nipu",
+        "Mohammad Sakib Mahmood",
+        "Md. Jakir Hossain",
+        "M. F. Mridha"
+      ],
+      "abstract": "Agentic security uses large-language-model (LLM) agents to plan, dispatch, and interpret security tools. As these systems move from demonstrations to deployed products, practitioners repeatedly encounter the same operational failures. We systematize these failures through a hands-on evaluation of ten widely used static, dynamic, cloud, orchestration, and AI red-teaming tools for unattended pipelines. We introduce a four-dimensional Integration Friction Index that separates one-time engineering cost from recurring organisational, legal, and maintenance cost. We then derive quantitative regularities that explain recurring failure modes. Modelling an agentic security system as stochastic LLM policies wrapped by a deterministic mediator, we show that long-lived sessions lose resident evidence with phase count, while short-lived sub-agents extend the usable horizon according to the compression ratio between raw evidence and its summary. We show that a two-stage verdict cascade multiplies scorer likelihood ratios, but provides little benefit when scorer errors correlate. We show that treating unevaluable outcomes as attack failures biases downstream measurements toward evasive and severe responses. We formulate planner-versus-worker model routing as a knapsack problem and derive a closed-form execution cap for heavy-tailed tools, eta* = alpha v/c. Finally, we show why scope and budget enforcement cannot be delegated to system prompts: prompts do not constrain what actually executes. Inspectra, our implemented platform, serves as a worked instantiation, with mechanisms labelled shipped, partial, or planned, including those that did not work.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-16",
+      "url": "https://doi.org/10.48550/arxiv.2608.21423",
+      "pdfUrl": "https://arxiv.org/pdf/2608.21423",
+      "citations": 0,
+      "score": 0.0811,
+      "titleHits": [
+        "llm",
+        "failure",
+        "modes"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216216466",
+      "title": "Demystifying LLM-Based Software Engineering Agents: A Review of Capabilities, Benchmarks, and Failure Modes",
+      "authors": [
+        "Hasan fadhil qasim"
+      ],
+      "abstract": "The combination of LLMs and autonomous agent architectures has led to assertive but exaggerated claims about how they can revolutionise the automation of software engineering. This review critically reviews the journey of LLM-based software engineering agents from 2015 to 2025, combining insights from verified more than 20 primary studies to investigate true capabilities, benchmark outputs and documented failures. Our comparative studies are original, being done in a total of six architectural classes from a simple pipeline system to a complex multi-agent collaborative framework. We provide a quantitative comparison of resolution rate, cost, and failure taxonomy. An important conclusion is the Agentless Paradox: structurally simpler approaches match and outperform autonomous agents on the dominant SWE-bench benchmark, with resolution rates of leading systems reaching 75% on SWE-bench Verified (2025) versus <5% at the benchmark’s 2023 launch. We categorize six modes of failures: hallucination, context overflow, test overfitting, over-engineering, inter-agent communication errors, and security boundary violations. We then critically assess how well the state-of-the-art architectural solutions address each of them. Further research is required in benchmarking ecological validity, adversarial robustness, and safety auditing. These gaps are priority issues.",
+      "venue": "Dijlah Journal of Engineering Sciences",
+      "publishedAt": "2026-08-26",
+      "url": "https://doi.org/10.65204/djes.v3i3.828",
+      "pdfUrl": "https://journal.duc.edu.iq/index.php/djst/article/download/828/620",
+      "citations": 0,
+      "score": 0.0744,
+      "titleHits": [
+        "llm",
+        "failure",
+        "modes"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160926913",
+      "title": "Quantifying the Utility of User Simulators for Building Collaborative LLM Assistants",
+      "authors": [
+        "Joseph Suh",
+        "Ayush Raj",
+        "Minwoo Kang",
+        "Serina Y. Chang"
+      ],
+      "abstract": "User simulators are increasingly leveraged to build interactive AI assistants, yet how to measure the quality of these simulators remains an open question. In this work, we show how simulator quality can be quantified in terms of its downstream utility: how an LLM assistant trained with this user simulator performs in the wild when interacting with real humans. In a controlled experiment where only the user simulator varies, we train LLM assistants via reinforcement learning against a spectrum of simulators, from an LLM prompted to role-play a user to one fine-tuned on human utterances from WildChat. As evaluation, we measure pairwise win rates in a user study with 283 participants and on WildBench, a benchmark derived from real human--AI conversations. Training against the role-playing LLM yields an assistant statistically indistinguishable from the initial assistant in our user study (51% win rate), whereas training against the fine-tuned simulator yields significant gains (58% over the initial and 57% over the one trained against role-playing). Closer inspection reveals three further patterns: methods for making role-playing LLMs more realistic (e.g., persona conditioning) improve trained assistants but do not close the gap to the fine-tuned simulator; scaling the simulator's model size benefits the fine-tuned simulator but yields no gain for role-playing ones; and assistants trained against role-playing simulators fail to generalize when paired with other simulators at test time, while the one trained against fine-tuned simulator does. Together, these results argue for grounding user simulators in real human behavior and measuring their quality by their downstream effect on real users.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-10",
+      "url": "https://doi.org/10.48550/arxiv.2605.09808",
+      "pdfUrl": "https://arxiv.org/pdf/2605.09808",
+      "citations": 0,
+      "score": 0.0691,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222090589",
+      "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization",
+      "authors": [
+        "Leonardo Torti",
+        "Emanuele Rimoldi",
+        "Tomer Galanti",
+        "Tomaso Poggio",
+        "Pierfrancesco Beneventano"
+      ],
+      "abstract": "With the growing number of LLMs available, selecting which one to use for a prompt has become a key question. A large part of the routing literature relies on semantically embedding prompts into a vector space and then applying a lightweight classifier to the embedded representations. These methods perform robustly in-distribution but they struggle to generalize to unseen tasks. By studying the geometry of semantic embeddings, we trace a clear failure mode: features that determine the neighbors of unseen prompts are an unreliable proxy for LLM selection. We therefore replace the semantic embedding with the following map: we run a partial forward pass of Qwen2.5-7B-Instruct on the prompt and use the hidden state of its last token at a deep layer as the representation. When applying kNN and other simple classifiers to this new representation, we obtain a clear result in generalization: on average across cost penalties, their performance improves. Moreover, kNN and another simple classifier that we propose outperform every evaluated semantic-embedding baseline. Our two simple methods also beat a recent SoTA hidden-states based router on RouterBench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-13",
+      "url": "https://doi.org/10.48550/arxiv.2610.19198",
+      "pdfUrl": "https://arxiv.org/pdf/2610.19198",
+      "citations": 0,
+      "score": 0.0688,
+      "titleHits": [
+        "llm",
+        "failure",
+        "modes"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7104253508",
+      "title": "Intelligent Assistants for the Semiconductor Failure Analysis with LLM-Based Planning Agents",
+      "authors": [
+        "Aline Dobrovsky",
+        "Konstantin Schekotihin",
+        "Christian Burmer"
+      ],
+      "abstract": "Abstract Failure Analysis (FA) is a highly intricate and knowledge-intensive process. The integration of AI components within the computational infrastructure of FA labs has the potential to automate a variety of tasks, including the detection of non-conformities in images, the retrieval of analogous cases from diverse data sources, and the generation of reports from annotated images. However, as the number of deployed AI models increases, the challenge lies in orchestrating these components into cohesive and efficient workflows that seamlessly integrate with the FA process. This paper investigates the design and implementation of an agentic AI system for semiconductor FA using a Large Language Model (LLM)-based Planning Agent (LPA). The LPA integrates LLMs with advanced planning capabilities and external tool utilization, allowing autonomous processing of complex queries, retrieval of relevant data from external systems, and generation of human-readable responses. The evaluation results demonstrate the agent's operational effectiveness and reliability in supporting FA tasks.",
+      "venue": "Proceedings - International Symposium for Testing and Failure Analysis",
+      "publishedAt": "2025-11-07",
+      "url": "https://doi.org/10.31399/asm.cp.istfa2025p0041",
+      "pdfUrl": "",
+      "citations": 4,
+      "score": 0.0687,
+      "titleHits": [
+        "llm",
+        "failure"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138217420",
+      "title": "Can LLM Coding Assistants Support Emerging Programming Languages? An Empirical Study on Cangjie",
+      "authors": [
+        "Jiwei Cheng",
+        "Fang Liu",
+        "Jia Li",
+        "Wu, Chengru",
+        "Nanxiang Jiang",
+        "Li Zhang"
+      ],
+      "abstract": "Background. LLM coding assistants are widely used in development, but evidence about their reliability mostly comes from mainstream languages such as Python and Java. Their behaviour on emerging languages, where public code and documentation are scarce, is far less clear. Aims. We ask how capable current LLMs are on Cangjie, an emerging language in the HarmonyOS ecosystem, and which assistive technique is worth its token cost. Method. We build CangjieBench, 248 manually translated tasks derived from HumanEval and ClassEval, run under Text-to-Code and Code-to-Code modalities. We evaluate six LLMs under five methods: direct generation, syntax-constrained prompting, retrieval over documentation, retrieval over code, and agent-based workflows. We report Pass@1, compile rate, token cost, and a seven-category failure taxonomy validated by two LLM annotators (κ ≥ 0.98). Results. Direct generation is unusable on most models, and over four-fifths of failed samples carry foreign syntax that the Cangjie compiler rejects. A 2,146-token syntax reference gives the best accuracy-to-cost trade-off among prompt-based methods. The best agent configuration reaches the highest Pass@1 at 10-120x the token cost of a single prompt, while weaker agents cannot match a syntax-constrained call on the same backbone. A Python reference does not always help: on Code-to-Code it can pull models toward Python idioms and drop compile rates below Text-to-Code. Conclusions. No single method dominates both accuracy and token cost. A practical assistant for an emerging language should ship a concise syntax cheat sheet first, escalate to curated retrieval for API-heavy tasks, and reserve agent loops for tasks that need multi-turn repair. The replication package is at https://github.com/cjhCoder7/CangjieBench.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.4230/lipics.esem.2026.44",
+      "pdfUrl": "https://arxiv.org/pdf/2603.14501",
+      "citations": 0,
+      "score": 0.0536,
+      "titleHits": [
+        "study",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415016584",
+      "title": "From Assistants to Adversaries: Exploring the Security Risks of Mobile LLM Agents",
+      "authors": [
+        "Wu, Liangxuan",
+        "Chao Wang",
+        "Tianming Liu",
+        "Yanjie Zhao",
+        "Haoyu Wang"
+      ],
+      "abstract": "The growing adoption of large language models (LLMs) has led to a new paradigm in mobile computing--LLM-powered mobile AI agents--capable of decomposing and automating complex tasks directly on smartphones. However, the security implications of these agents remain largely unexplored. In this paper, we present the first comprehensive security analysis of mobile LLM agents, encompassing three representative categories: System-level AI Agents developed by original equipment manufacturers (e.g., YOYO Assistant), Third-party Universal Agents (e.g., Zhipu AI AutoGLM), and Emerging Agent Frameworks (e.g., Alibaba Mobile Agent). We begin by analyzing the general workflow of mobile agents and identifying security threats across three core capability dimensions: language-based reasoning, GUI-based interaction, and system-level execution. Our analysis reveals 11 distinct attack surfaces, all rooted in the unique capabilities and interaction patterns of mobile LLM agents, and spanning their entire operational lifecycle. To investigate these threats in practice, we introduce AgentScan, a semi-automated security analysis framework that systematically evaluates mobile LLM agents across all 11 attack scenarios. Applying AgentScan to nine widely deployed agents, we uncover a concerning trend: every agent is vulnerable to targeted attacks. In the most severe cases, agents exhibit vulnerabilities across eight distinct attack vectors. These attacks can cause behavioral deviations, privacy leakage, or even full execution hijacking. Based on these findings, we propose a set of defensive design principles and practical recommendations for building secure mobile LLM agents. Our disclosures have received positive feedback from two major device vendors. Overall, this work highlights the urgent need for standardized security practices in the fast-evolving landscape of LLM-driven mobile automation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-19",
+      "url": "https://doi.org/10.48550/arxiv.2505.12981",
+      "pdfUrl": "https://arxiv.org/pdf/2505.12981",
+      "citations": 2,
+      "score": 0.049,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223229202",
+      "title": "Multi-agent LLMs on the Cloud-Edge-IoT Continuum: A Systematic Mapping Study on Architectures, Deployment, and Evaluation",
+      "authors": [
+        "Mahyar Tourchi Moghaddam",
+        "Tiziano Santilli",
+        "Leo Wilhelm Lierse",
+        "Sebastian Werner",
+        "Francesco Daghero"
+      ],
+      "abstract": "LLM applications are increasingly built as systems of cooperating components rather than as single prompt-response pipelines. IoT applications add constraints of their own, because sensing, reasoning, control, and actuation are spread across devices, edge nodes, and cloud services to meet latency, privacy, and bandwidth requirements. How multi-agent LLM systems are organized and deployed across this cloud-edge-IoT continuum has not been mapped systematically. We therefore conducted a systematic mapping study. From 831 records retrieved up to March 2026, we selected 45 primary studies and classified each one by architecture family, deployment pattern, application domain, and evaluation practice. We also recorded how each system was evaluated and whether its code or data are public. Five architecture families recur in the corpus. Specialized agent teams run next to sensors, planners delegate subtasks to workers, and small local models cooperate with large cloud models. A fourth group federates model adaptation across devices, and a large fifth group builds the supporting infrastructure for offloading, communication, memory, and serving. Deployment relies on six recurring patterns, ranging from local-only execution to control loops gated by policy checks or human approval. Twenty-four of the 45 studies target IoT, industrial, smart-home, healthcare, vehicular, or robotics settings, and 29 evaluate on physical hardware, where open models below 8B parameters dominate. Based on the mapping, we list the reporting items needed to make future evaluations comparable, give deployment guidance for common IoT constraints, and identify open problems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-20",
+      "url": "https://doi.org/10.48550/arxiv.2610.28702",
+      "pdfUrl": "https://arxiv.org/pdf/2610.28702",
+      "citations": 0,
+      "score": 0.0464,
+      "titleHits": [
+        "study"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415140637",
+      "title": "Evolving Roles of LLMs in Scientific Innovation: Assistant, Collaborator, Scientist, and Evaluator",
+      "authors": [
+        "Zhang, Haoxuan",
+        "Ruochi Li",
+        "Yang Zhang",
+        "Xiao, Ting",
+        "Jiangping Chen",
+        "Junhua Ding",
+        "Chen, Haihua"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly used in scientific research and discovery, supporting tasks ranging from literature retrieval and synthesis to hypothesis generation, autonomous experimentation, and research evaluation. Existing surveys often conflate scientific research with scientific discovery and typically organize systems by domain, task, or autonomy level alone. In this survey, we propose a four-role framework for understanding LLMs in scientific innovation: Assistant, Collaborator, Scientist, and Evaluator. The framework integrates three complementary dimensions: autonomy level, cognitive function, and scientific innovation, to distinguish research-oriented support from frontier-oriented discovery. We review representative methods, benchmarks, and evaluation practices for each role, examining their capabilities, limitations, and human oversight requirements. Across the literature, Assistant systems are comparatively mature in retrieval and synthesis but remain unreliable in open-ended applications; Collaborator systems expand the space of candidate hypotheses yet struggle with novelty-grounding trade-offs; Scientist systems increasingly automate research workflows but face reliability and safety bottlenecks; and Evaluator systems support review and verification while remaining weak in novelty assessment. We argue that progress in AI for science depends not only on model capability, but also on evaluation, oversight, accountability, and institutional integration.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-07-16",
+      "url": "https://doi.org/10.48550/arxiv.2507.11810",
+      "pdfUrl": "https://arxiv.org/pdf/2507.11810",
+      "citations": 0,
+      "score": 0.0464,
+      "titleHits": [
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4394745423",
+      "title": "Using an LLM to Help With Code Understanding",
+      "authors": [
+        "Daye Nam",
+        "Andrew Macvean",
+        "Vincent Josua Hellendoorn",
+        "Bogdan Vasilescu",
+        "Brad A. Myers"
+      ],
+      "abstract": "Understanding code is challenging, especially when working in new and complex development environments. Code comments and documentation can help, but are typically scarce or hard to navigate. Large language models (LLMs) are revolutionizing the process of writing code. Can they do the same for helping understand it? In this study, we provide a first investigation of an LLM-based conversational UI built directly in the IDE that is geared towards code understanding. Our IDE plugin queries OpenAI's GPT-3.5-turbo model with four high-level requests without the user having to write explicit prompts: to explain a highlighted section of code, provide details of API calls used in the code, explain key domain-specific terms, and provide usage examples for an API. The plugin also allows for open-ended prompts, which are automatically contextualized to the LLM with the program being edited. We evaluate this system in a user study with 32 participants, which confirms that using our plugin can aid task completion more than web search. We additionally provide a thorough analysis of the ways developers use, and perceive the usefulness of, our system, among others finding that the usage and benefits differ between students and professionals. We conclude that in-IDE prompt-less interaction with LLMs is a promising future direction for tool builders.",
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "publishedAt": "2024-04-12",
+      "url": "https://doi.org/10.1145/3597503.3639187",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3597503.3639187",
+      "citations": 368,
+      "score": 0.0445,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4388275102",
+      "title": "ChipNeMo: Domain-Adapted LLMs for Chip Design",
+      "authors": [
+        "Mingjie Liu",
+        "Ene, Teodor-Dumitru",
+        "Robert Kirby",
+        "Chris Cheng",
+        "Nathaniel Pinckney",
+        "Rongjian Liang",
+        "Alben, Jonah",
+        "Himyanshu Anand",
+        "Sanmitra Banerjee",
+        "I. Bayraktaroglu",
+        "Bonita Bhaskaran",
+        "Bryan Catanzaro",
+        "Arjun Chaudhuri",
+        "Clay, Sharon",
+        "Bill Dally",
+        "Dang, Laura",
+        "Parikshit Deshpande",
+        "Siddhanth Dhodhi",
+        "Sameer Halepete",
+        "Hill, Eric",
+        "Jiashang Hu",
+        "Jain, Sumit",
+        "Jindal, Ankit",
+        "Brucek Khailany",
+        "Kokai, George",
+        "Kunal, Kishor",
+        "Xiaowei Li",
+        "Lind, Charley",
+        "Hao Liu",
+        "Stuart F. Oberman",
+        "Sujeet Omar",
+        "Pasandi, Ghasem",
+        "Sreedhar Pratty",
+        "Raiman, Jonathan",
+        "Ambar Sarkar",
+        "Shao, Zhengjiang",
+        "Hanfei Sun",
+        "Suthar, Pratik P",
+        "Tej, Varun",
+        "Turner, Walker",
+        "Kaizhe Xu",
+        "Haoxing Mark Ren"
+      ],
+      "abstract": "ChipNeMo aims to explore the applications of large language models (LLMs) for industrial chip design. Instead of directly deploying off-the-shelf commercial or open-source LLMs, we instead adopt the following domain adaptation techniques: domain-adaptive tokenization, domain-adaptive continued pretraining, model alignment with domain-specific instructions, and domain-adapted retrieval models. We evaluate these methods on three selected LLM applications for chip design: an engineering assistant chatbot, EDA script generation, and bug summarization and analysis. Our evaluations demonstrate that domain-adaptive pretraining of language models, can lead to superior performance in domain related downstream tasks compared to their base LLaMA2 counterparts, without degradations in generic capabilities. In particular, our largest model, ChipNeMo-70B, outperforms the highly capable GPT-4 on two of our use cases, namely engineering assistant chatbot and EDA scripts generation, while exhibiting competitive performance on bug summarization and analysis. These results underscore the potential of domain-specific customization for enhancing the effectiveness of large language models in specialized applications.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-10-31",
+      "url": "https://doi.org/10.48550/arxiv.2311.00176",
+      "pdfUrl": "https://arxiv.org/pdf/2311.00176",
+      "citations": 78,
+      "score": 0.0431,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7202260319",
+      "title": "Your LLM, Your Style: Behavioral Mode Axes for LLM Behavioral Control",
+      "authors": [
+        "Haoze Liu",
+        "Run Liu",
+        "Haiying Xu",
+        "Jiahui Han",
+        "Siyuan Fang",
+        "Siyu Yan",
+        "Huiqi Deng",
+        "Guanchu Wang",
+        "Na Zou"
+      ],
+      "abstract": "Large language models (LLMs) increasingly act in interactive settings where their behavioral styles affect user experience, safety, and downstream decision making. Existing LLM personality studies largely rely on self-report questionnaires administered in first-person settings, making the resulting profiles sensitive to surface elicitation choices and poorly grounded in concrete model behavior. In this work, we introduce a situated behavioral-data (B-data) framework for studying and controlling LLM behavioral personality. We construct 3,200 contrastive behavioral scenarios spanning 20 behavioral patterns and four prompt registers, grounded in validated psychometric facets such as BFI-2, DOSPERT, and HEXACO. Using this framework, we find that LLMs exhibit stable and model-specific behavioral profiles, while also revealing register-dependent shifts across first-person decisions, advice-giving, and task execution. We then show that these behavioral patterns can be controlled through Behavioral Mode Axes (BMAs), activation-space directions derived from contrastive behavioral traces. Compared with response-derived BMAs, which are more prone to trait drift, thought-derived BMAs more faithfully capture the intended behavioral mechanism and provide cleaner control over situated behavioral styles. Our results suggest that LLM personality-like tendencies are better understood not as abstract self-report traits, but as measurable and controllable behavioral modes grounded in concrete interaction contexts. Our code and data are available at https://github.com/lhz191/LLM-Behavioral-Personality.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-08-11",
+      "url": "https://doi.org/10.48550/arxiv.2608.10703",
+      "pdfUrl": "https://arxiv.org/pdf/2608.10703",
+      "citations": 0,
+      "score": 0.0381,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7171877979",
+      "title": "Designing Evaluation Frameworks For Enterprise LLM Deployments In Regulated Environments",
+      "authors": [
+        "Karan Nisar"
+      ],
+      "abstract": "Enterprise organizations are increasingly adopting large language models (LLMs) to support automation, decision-making, catering to customers, and managing knowledge. But using the technology in regulated areas like finance, health, insurance, and government raises significant concerns around compliance, privacy, equity, security, and accountability. Current evaluation approaches mostly emphasize technical aspects such as accuracy, fluency, and reasoning without mentioning enterprise readiness in the regulated environment. In this paper, we propose a framework to guide the evaluation of enterprise Large Language Models in regulated settings. The framework takes into account seven factors: accuracy, regulatory compliance, cybersecurity and privacy, bias, explainability and auditability, and enterprise readiness. The research suggests a weighted scorecard to inform the model of deployment, risk classification, and post-deployment monitoring. The study also investigates the contributions of governance methods such as human oversight, transparency, red-teaming, and post-deployment monitoring to enable safety and reliability. This approach bridges the gap between high-tech and enterprise risk management and offers enterprises a way to deploy scalable, safe Large Language Models that can be ready for enterprise. This study creates a governance approach to decision-making around safe, reliable, and scalable deployment of AI in critical domains.",
+      "venue": "International Journal of Artificial Intelligence and Machine Learning",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.51483/ijaiml.6.5s.2026.166-181",
+      "pdfUrl": "https://www.svedbergopen.com/index.php/ijaiml/article/download/573/434",
+      "citations": 0,
+      "score": 0.0337,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410701935",
+      "title": "Conversational Finance: LLM-Powered Payment Assistant Architecture",
+      "authors": [
+        "Kamal Singh Bisht"
+      ],
+      "abstract": "This article explores the application of Large Language Models (LLMs) for conversational payment initiation and management within financial services. It proposes an intelligent assistant capable of securely handling financial transactions through natural language interfaces. The article addresses architectural components, natural language understanding, integration with payment systems, security protocols, and user authentication methodologies. The article examines implementation considerations including fraud detection, regulatory compliance, multi-modal interfaces, contextual awareness, and error handling. Through article evaluation of operational metrics and user experience data, the article demonstrates significant advantages of conversational payment systems over traditional interfaces. Despite notable limitations in privacy, cross-lingual capabilities, and integration with legacy systems, the article concludes that LLM-powered payment assistants represent a fundamental advancement in financial interaction, with promising directions for future research to enhance their sophistication, trustworthiness, and integration within the broader financial ecosystem.",
+      "venue": "European Journal of Computer Science and Information Technology",
+      "publishedAt": "2025-04-15",
+      "url": "https://doi.org/10.37745/ejcsit.2013/vol13n27116130",
+      "pdfUrl": "https://eajournals.org/ejcsit/wp-content/uploads/sites/21/2025/05/Conversational-Finance.pdf",
+      "citations": 1,
+      "score": 0.0316,
+      "titleHits": [
+        "llm",
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131360406",
+      "title": "BPMN Assistant: An LLM-Based Approach to Business Process Modeling",
+      "authors": [
+        "Josip Tomo Licardo",
+        "Nikola Tanković",
+        "Darko Etinger"
+      ],
+      "abstract": "This paper presents BPMN Assistant, a tool that leverages Large Language Models for natural language-based creation and editing of BPMN diagrams. While direct XML generation is common, it is verbose, slow, and prone to syntax errors during complex modifications. We introduce a specialized JSON-based intermediate representation designed to facilitate atomic editing operations through function calling. We evaluate our approach against direct XML manipulation using a suite of state-of-the-art models, including GPT-5.1, Claude 4.5 Sonnet, and DeepSeek V3. Results demonstrate that the JSON-based approach significantly outperforms direct XML in editing tasks, achieving higher or equivalent success rates across all evaluated models. Conformance checking evaluation confirms that generated models preserve executable semantics, with JSON achieving an average F1 score of 0.72 compared to 0.69 for XML, though frontier models like GPT-5.1 and Claude 4.5 Sonnet demonstrated superior precision with direct XML generation. Furthermore, despite requiring more input context, our approach reduces generation latency by approximately 43% and output token count by over 75%, offering a more reliable and responsive solution for interactive process modeling.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2026-02-25",
+      "url": "https://doi.org/10.3390/app16052213",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/16/5/2213/pdf?version=1772455095",
+      "citations": 9,
+      "score": 0.0307,
+      "titleHits": [
+        "llm",
+        "assistant"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164383437",
+      "title": "External Experience Serving in Production LLM Systems: A Deployment-Oriented Study of Quality-Cost Trade-offs",
+      "authors": [
+        "Lin Sun",
+        "Heming Zhang",
+        "Xiangzheng Zhang"
+      ],
+      "abstract": "Production LLM systems accumulate reusable operational experience, but the practical deployment issue is not merely whether such experience can help. It is how different serving strategies trade off quality against online cost under realistic constraints. Injecting external experience can improve task quality, yet it also increases prompt burden, latency, and serving pressure. We study \\textit{external experience serving} as a deployment-oriented quality-cost trade-off problem. We evaluate this question in a real production moderation setting, with tool-use and GPQA as supporting contrast tasks that expose different output-cost regimes. We compare no-experience baselines, random experience controls, global prompt injection, and retrieval-based selective injection, and analyze both task quality and serving cost. The results show that, once experience becomes case-dependent, selective retrieval provides a stronger operating point than unconditional global injection. They further show that retrieval quality matters more than simply increasing Top-$K$, and that the same serving policy can exhibit substantially different cost-benefit profiles across short-output and decode-heavy regimes. These findings suggest that external experience is best treated as a selective, cost-aware serving decision rather than as a universal add-on. Overall, in the settings studied here, external experience pays off only when both the serving interface and the task-specific cost structure make its quality gains worth the online cost.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-10",
+      "url": "https://doi.org/10.48550/arxiv.2606.11806",
+      "pdfUrl": "https://arxiv.org/pdf/2606.11806",
+      "citations": 0,
+      "score": 0.0305,
+      "titleHits": [
+        "study",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405253355",
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "authors": [
+        "Haitao Li",
+        "Qian Dong",
+        "Junjie Chen",
+        "Huixue Su",
+        "Yujia Zhou",
+        "Qingyao Ai",
+        "Ziyi Ye",
+        "Yiqun Liu"
+      ],
+      "abstract": "The rapid advancement of Large Language Models (LLMs) has driven their expanding application across various fields. One of the most promising applications is their role as evaluators based on natural language responses, referred to as ''LLMs-as-judges''. This framework has attracted growing attention from both academia and industry due to their excellent effectiveness, ability to generalize across tasks, and interpretability in the form of natural language. This paper presents a comprehensive survey of the LLMs-as-judges paradigm from five key perspectives: Functionality, Methodology, Applications, Meta-evaluation, and Limitations. We begin by providing a systematic definition of LLMs-as-Judges and introduce their functionality (Why use LLM judges?). Then we address methodology to construct an evaluation system with LLMs (How to use LLM judges?). Additionally, we investigate the potential domains for their application (Where to use LLM judges?) and discuss methods for evaluating them in various contexts (How to evaluate LLM judges?). Finally, we provide a detailed analysis of the limitations of LLM judges and discuss potential future directions. Through a structured and comprehensive analysis, we aim aims to provide insights on the development and application of LLMs-as-judges in both research and practice. We will continue to maintain the relevant resource list at https://github.com/CSHaitao/Awesome-LLMs-as-Judges.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-07",
+      "url": "https://doi.org/10.48550/arxiv.2412.05579",
+      "pdfUrl": "https://arxiv.org/pdf/2412.05579",
+      "citations": 39,
+      "score": 0.0303,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167813932",
+      "title": "Predicting LLM Safety Before Release by Simulating Deployment",
+      "authors": [
+        "Marcus Williams",
+        "Hannah Sheahan",
+        "Cameron Raymond",
+        "Tomek Korbak",
+        "Deng Pan",
+        "Peilin Yang",
+        "Leon Maksin",
+        "Ningyi Xie",
+        "Phillip Guo",
+        "Ian Kivlichan",
+        "Micah Carroll"
+      ],
+      "abstract": "Pre-deployment safety evaluations aim to inform the downstream risks of releasing a new AI model. Yet most evaluations provide limited evidence about how often undesired model behavior will occur in deployment: they generally have insufficient coverage, are unrepresentative, and are generally recognizable as tests. To address these concerns, we study a simple way to simulate a model deployment: starting from de-identified conversations from a previous model deployment, we hold fixed the initial conversation prefix and regenerate the next response using a candidate model. The resulting responses can then both be audited for novel misalignments and used to estimate the prevalence of model misbehavior before deployment. We evaluate deployment simulation across four GPT-5-series deployments, using registered, outcome-blinded predictions for GPT-5.4 and retrospective analyses of three earlier releases. We find that deployment simulation produces informative estimates of post-deployment misbehavior rates and outperforms baselines based on adversarially selected production data; its evaluation-awareness point estimates were also much closer to production traffic than those from traditional evaluations. We also identify the realism of tool resampling as a central challenge for further improving predictions and share results suggesting that this challenge is surmountable even in complex tool-use settings. Finally, we show that deployment simulation can be seeded from public chat datasets and remain informative about production misbehavior rates, suggesting a path for external researchers to run deployment-grounded evaluations without access to private production logs. Overall, deployment simulation helps evaluators forecast how language models will behave in the real world and supports more quantitative assessment of deployment risk.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-08",
+      "url": "https://doi.org/10.48550/arxiv.2607.07184",
+      "pdfUrl": "https://arxiv.org/pdf/2607.07184",
+      "citations": 0,
+      "score": 0.0176,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154655273",
+      "title": "LLM-Based Automated Diagnosis Of Integration Test Failures At Google",
+      "authors": [
+        "Celal Ziftci",
+        "Ray Liu",
+        "Greene, Spencer",
+        "Livio Dalloro"
+      ],
+      "abstract": "Integration testing is critical for the quality and reliability of complex software systems. However, diagnosing their failures presents significant challenges due to the massive volume, unstructured nature, and heterogeneity of logs they generate. These result in a high cognitive load, low signal-to-noise ratio, and make diagnosis difficult and time-consuming. Developers complain about these difficulties consistently and report spending substantially more time diagnosing integration test failures compared to unit test failures. To address these shortcomings, we introduce Auto-Diagnose, a novel diagnosis tool that leverages LLMs to help developers efficiently determine the root cause of integration test failures. Auto-Diagnose analyzes failure logs, produces concise summaries with the most relevant log lines, and is integrated into Critique, Google's internal code review system, providing contextual and in-time assistance. Based on our case studies, Auto-Diagnose is highly effective. A manual evaluation conducted on 71 real-world failures demonstrated 90.14% accuracy in diagnosing the root cause. Following its Google-wide deployment, Auto-Diagnose was used across 52, 635 distinct failing tests. User feedback indicated that the tool was deemed \"Not helpful\" in only 5.8% of cases, and it was ranked #14 in helpfulness among 370 tools that post findings in Critique. Finally, user interviews confirmed the perceived usefulness of Auto-Diagnose and positive reception of integrating automatic diagnostic assistance into existing workflows. We conclude that LLMs are highly successful in diagnosing integration test failures due to their capacity to process and summarize complex textual data. Integrating such AI-powered tooling automatically into developers' daily workflows is perceived positively, with the tool's accuracy remaining a critical factor in shaping developer perception and adoption.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-13",
+      "url": "https://arxiv.org/abs/2604.12108",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12108",
+      "citations": 0,
+      "score": 0.0114,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406231153",
+      "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+      "authors": [
+        "Samuel Schmidgall",
+        "Yusheng Su",
+        "Ze Wang",
+        "Ximeng Sun",
+        "Jialian Wu",
+        "Xiaodong Yu",
+        "Jiang Liu",
+        "Michael Moor",
+        "Zicheng Liu",
+        "Emad Barsoum"
+      ],
+      "abstract": "Historically, scientific discovery has been a lengthy and costly process, demanding substantial time and resources from initial conception to final results. To accelerate scientific discovery, reduce research costs, and improve research quality, we introduce Agent Laboratory, an autonomous LLM-based framework capable of completing the entire research process. This framework accepts a human-provided research idea and progresses through three stages--literature review, experimentation, and report writing to produce comprehensive research outputs, including a code repository and a research report, while enabling users to provide feedback and guidance at each stage. We deploy Agent Laboratory with various state-of-the-art LLMs and invite multiple researchers to assess its quality by participating in a survey, providing human feedback to guide the research process, and then evaluate the final paper. We found that: (1) Agent Laboratory driven by o1-preview generates the best research outcomes; (2) The generated machine learning code is able to achieve state-of-the-art performance compared to existing methods; (3) Human involvement, providing feedback at each stage, significantly improves the overall quality of research; (4) Agent Laboratory significantly reduces research expenses, achieving an 84% decrease compared to previous autonomous research methods. We hope Agent Laboratory enables researchers to allocate more effort toward creative ideation rather than low-level coding and writing, ultimately accelerating scientific discovery.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-01-08",
+      "url": "https://doi.org/10.48550/arxiv.2501.04227",
+      "pdfUrl": "https://arxiv.org/pdf/2501.04227",
+      "citations": 29,
+      "score": 0.0051,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165502789",
+      "title": "Prototype deployment of local LLM in the Královo Pole city district",
+      "authors": [
+        "Andrii Bondarenko"
+      ],
+      "abstract": "Tato práce se zabývá problematikou integrace velkých jazykových modelů do administrativních procesů městské samosprávy při zajištění plného souladu s požadavky GDPR na suverenitu dat a nařízením EU AI Act. Komerční cloudová řešení nejsou vhodná pro zpracování osobních údajů občanů z důvodu omezení přeshraničního přenosu dat. Práce navrhuje a implementuje prototypový systém pro Městskou část Brno-Královo Pole, který nasazuje otevřené modely (Qwen3-VL pro multimodální extrakci z dokumentů a Llama 3.1 8B pro generování textu) na lokální infrastruktuře bez připojení k internetu s využitím Ollama. Prototyp automatizuje agendu pronájmu pozemků pomocí multimodálního pipeline s adaptivním učením, validací Human-in-the-Loop a automatickým generováním právních dokumentů. Vyhodnocení na 11 reálných procesech prokazuje pětinásobné snížení aktivního času úředníka, přesnost extrakce dosahující 78,6% s adaptivními pravidly a potvrzení přijatelnosti generovaných dokumentů úředníky městské části.",
+      "venue": "Brno University of Technology Digital Library (Brno University of Technology)",
+      "publishedAt": "2026-01-01",
+      "url": "https://hdl.handle.net/11012/258145",
+      "pdfUrl": "https://dspace.vut.cz/bitstreams/89a9b522-4e09-4a2b-820e-a054fdb174d6/download",
+      "citations": 0,
+      "score": 0.0035,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404986534",
+      "title": "A Survey on LLM-as-a-Judge",
+      "authors": [
+        "Jiawei Gu",
+        "Jiang, Xuhui",
+        "Zhichao Shi",
+        "Hexiang Tan",
+        "Zhai, Xuehao",
+        "Xu, Chengjin",
+        "Wei Li",
+        "Yinghan Shen",
+        "Shengjie Ma",
+        "H.-Y. Liu",
+        "Wang, Saizhuo",
+        "Zhang, Kun",
+        "Wang, Yuanzhuo",
+        "Gao, Wen",
+        "Lionel Ming-shuan Ni",
+        "Guo, Jian"
+      ],
+      "abstract": "Accurate and consistent evaluation is crucial for decision-making across numerous fields, yet it remains challenging due to inherent subjectivity, variability, and scale. Large language models (LLMs) have achieved remarkable success, leading to \"LLM-as-a-judge,\" where LLMs serve as evaluators for complex tasks. With their ability to process diverse data types and provide scalable assessments, LLMs present a compelling alternative to traditional expert-driven evaluations. However, ensuring the reliability of LLM-as-a-judge systems remains a significant challenge requiring careful design and standardization. This paper provides a comprehensive survey of LLM-as-a-judge, offering a formal definition and detailed classification while addressing the core question of how to build reliable LLM-as-a-judge systems. We explore strategies to enhance reliability, including improving consistency, mitigating biases, and adapting to diverse scenarios. We propose methodologies for evaluating reliability, supported by a novel benchmark. To advance development and deployment, we discuss practical applications, challenges, and future directions. Our contributions span multiple levels: we establish conceptual boundaries, reorganize fragmented literature into a unified framework, and propose a reliability-oriented benchmark. We articulate a forward-looking research agenda, offering theoretical foundations and practical guidance for constructing reliable and trustworthy LLM-as-a-judge systems.",
+      "venue": "PubMed",
+      "publishedAt": "2024-11-23",
+      "url": "https://doi.org/10.4230/lipics.esem.2026.12",
+      "pdfUrl": "",
+      "citations": 48,
+      "score": 0.0,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7157559849",
+      "title": "Assistants, Not Architects: The Role of LLMs in Networked Systems Design",
+      "authors": [
+        "Pratyush Sahu",
+        "Rahul Bothra",
+        "Venkat Arun",
+        "Brighten Godfrey",
+        "Akshay Narayan",
+        "Ahmed Saeed"
+      ],
+      "abstract": "Designing the architecture of modern networked systems requires navigating a large, combinatorial space of hardware, systems, and configuration choices with complex cross-layer interactions. Architects must balance competing objectives such as performance, cost, and deployability while satisfying compatibility and resource constraints, often relying on scattered rules-of-thumb drawn from benchmarks, papers, documentation, and expert experience. This raises a natural question: can large language models (LLMs) reliably perform this kind of architectural reasoning? We find that they cannot. While LLMs produce plausible configurations, they frequently miss critical constraints, encode incorrect assumptions, and exhibit ``stickiness'' to familiar patterns. A natural workaround--iterative validation via simulation or experimentation--is often prohibitively expensive at scale and, in many cases, infeasible, particularly when comparing hardware-dependent alternatives. Motivated by this gap, we present Kepler, a lightweight reasoning framework for architecture design that combines structured, expert-driven specifications with SMT-based optimization. Kepler encodes architecturally significant properties--requirements, incompatibilities, and qualitative trade-offs--about systems, hardware, and workloads as constraints, and synthesizes feasible designs that optimize user-defined objectives. It operates at an abstract level, capturing ``rules-of-thumb'' rather than detailed system behavior, enabling tractable reasoning while preserving key interactions, and provides explanations for its decisions. Through experiments and case studies, we show that Kepler uncovers interactions missed by LLMs and supports systematic, explainable design exploration.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-28",
+      "url": "https://doi.org/10.48550/arxiv.2604.25506",
+      "pdfUrl": "https://arxiv.org/pdf/2604.25506",
+      "citations": 0,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

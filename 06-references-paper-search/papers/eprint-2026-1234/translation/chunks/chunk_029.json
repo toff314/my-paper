@@ -1,0 +1,136 @@
+{
+ "chunk_id": 29,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p14_t32",
+   "type": "paragraph",
+   "text": "< 𝑚∗ 𝑤(Δ) −[𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(𝛿)]= 𝑚∗ 𝑤(𝛿)",
+   "zh": "即 < 𝑚∗ 𝑤(Δ) −[𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(𝛿)]= 𝑚∗ 𝑤(𝛿)。"
+  },
+  {
+   "id": "p14_t33",
+   "type": "paragraph",
+   "text": "Then, the leader prefers to play 𝛿over any Δ > 𝛿. In other words, R is 𝛿-responsive. □",
+   "zh": "因此，领导者宁愿选择 𝛿 而不是任何 Δ > 𝛿。换言之，R 是 𝛿-响应式的。□"
+  },
+  {
+   "id": "p14_t34",
+   "type": "paragraph",
+   "text": "A.2.4 No finite budget with only network mean known.",
+   "zh": "A.2.4 仅知道网络均值时没有有限预算。"
+  },
+  {
+   "id": "p14_t35",
+   "type": "paragraph",
+   "text": "Proof of Theorem 4.4. Consider a particular world 𝑤. Now, fix any Δ◦> 𝛿with 𝑚∗ 𝑤(Δ◦) −𝑚∗ 𝑤(0) > 0 and any fixed 𝑧.",
+   "zh": "定理 4.4 的证明。考虑某个特定的世界 𝑤。现在固定任意 Δ◦> 𝛿，使得 𝑚∗ 𝑤(Δ◦) −𝑚∗ 𝑤(0) > 0，并固定任意 𝑧。"
+  },
+  {
+   "id": "p14_t36",
+   "type": "paragraph",
+   "text": "The idea now is to design 𝜒Δ◦and 𝜒0 to have almost all probability",
+   "zh": "现在的想法是设计 𝜒Δ◦ 与 𝜒0，使其几乎全部概率质量"
+  },
+  {
+   "id": "p14_t37",
+   "type": "paragraph",
+   "text": "mass at 𝑧while still keeping the mean tied to the given 𝜏.",
+   "zh": "集中在 𝑧 处，同时仍保持均值等于给定的 𝜏。"
+  },
+  {
+   "id": "p14_t38",
+   "type": "paragraph",
+   "text": "In particular, for any 𝐶> |𝜏(Δ◦) −𝜏(0)|, define 𝜒𝐶 0 and 𝜒𝐶 Δ◦as",
+   "zh": "具体而言，对任意 𝐶> |𝜏(Δ◦) −𝜏(0)|，定义 𝜒𝐶 0 与 𝜒𝐶 Δ◦ 如下："
+  },
+  {
+   "id": "p14_t39",
+   "type": "paragraph",
+   "text": "follows:",
+   "zh": "如下："
+  },
+  {
+   "id": "p14_t40",
+   "type": "list",
+   "items": [
+    "𝜒𝐶 0 outputs 𝑧with probability 1−1/𝐶and𝑦0 with probability 1/𝐶where 𝑦0 is set to make the mean 𝜏(0), i.e.,"
+   ],
+   "zh_items": [
+    "𝜒𝐶 0 以概率 1−1/𝐶 输出 𝑧，以概率 1/𝐶 输出 𝑦0，其中 𝑦0 取为使均值为 𝜏(0) 的值，即"
+   ]
+  },
+  {
+   "id": "p14_t41",
+   "type": "paragraph",
+   "text": "𝑦0 = 𝐶𝜏(0) −𝐶𝑧+ 𝑧.",
+   "zh": "𝑦0 = 𝐶𝜏(0) −𝐶𝑧+ 𝑧。"
+  },
+  {
+   "id": "p14_t42",
+   "type": "list",
+   "items": [
+    "𝜒𝐶 Δ◦similarly outputs 𝑧with probability 1 −1/𝐶and 𝑦1 otherwise where 𝑦1 is set to make the mean 𝜏(Δ◦)."
+   ],
+   "zh_items": [
+    "𝜒𝐶 Δ◦ 同样以概率 1 −1/𝐶 输出 𝑧，否则输出 𝑦1，其中 𝑦1 取为使均值为 𝜏(Δ◦) 的值。"
+   ]
+  },
+  {
+   "id": "p14_t43",
+   "type": "paragraph",
+   "text": "Note that since there are no restrictions other than on the mean, for all 𝐶, Γ contains a world identical to 𝑤but with the family {𝜒𝐶}.",
+   "zh": "注意，由于除均值之外没有任何限制，对所有 𝐶，Γ 都包含一个与 𝑤 相同、但分布族为 {𝜒𝐶} 的世界。"
+  },
+  {
+   "id": "p14_t44",
+   "type": "paragraph",
+   "text": "Now, it is easy to see that TVD(𝜒𝐶 0 , 𝜒𝐶 Δ◦) ≤1/𝐶and therefore the",
+   "zh": "现在容易看出 TVD(𝜒𝐶 0 , 𝜒𝐶 Δ◦) ≤1/𝐶，因此"
+  },
+  {
+   "id": "p14_t45",
+   "type": "paragraph",
+   "text": "infimum over all𝐶is 0. As a consequence, by using the lower bound",
+   "zh": "对所有 𝐶 的下确界为 0。于是，通过使用定理 4.3 的下界，"
+  },
+  {
+   "id": "p14_t46",
+   "type": "paragraph",
+   "text": "from Theorem 4.3, we conclude that infinite budget is required for",
+   "zh": "根据定理 4.3 的下界，我们得出结论：需要无限预算的，正是"
+  },
+  {
+   "id": "p14_t47",
+   "type": "paragraph",
+   "text": "any responsive R. □",
+   "zh": "（承上）任何响应式 R。□"
+  },
+  {
+   "id": "p14_t48",
+   "type": "paragraph",
+   "text": "A.2.5 Budget with known mean and bounded variance.",
+   "zh": "A.2.5 已知均值与有界方差下的预算。"
+  },
+  {
+   "id": "p14_t49",
+   "type": "paragraph",
+   "text": "Proof of Theorem 4.5. Recall that our setting is such that 𝜒Δ =Δ + 𝜀with E[𝜀] = 0 and Var(𝜀) ≤𝜎2. Let 𝛾be as defined in the theorem statement and define 𝑐(𝑑) as 𝑑+ 4𝜎“clipped” to the range[0, 8𝜎], i.e.,",
+   "zh": "定理 4.5 的证明。回忆我们的设定满足 𝜒Δ =Δ + 𝜀，其中 E[𝜀] = 0 且 Var(𝜀) ≤𝜎2。令 𝛾 如定理陈述中所定义，并定义 𝑐(𝑑) 为将 𝑑+ 4𝜎“裁剪”到区间 [0, 8𝜎]，即"
+  },
+  {
+   "id": "p14_t50",
+   "type": "paragraph",
+   "text": "𝑐(𝑑) = max(0, min(𝑑+ 4𝜎, 8𝜎)).",
+   "zh": "𝑐(𝑑) = max(0, min(𝑑 + 4𝜎, 8𝜎))。（公式保留原文）"
+  },
+  {
+   "id": "p14_t51",
+   "type": "paragraph",
+   "text": "Recall that 𝑀∗ Γ is the supremum of the function 𝑚∗ Γ(Δ). Consider arbitrarily small 𝜈> 0 (this is just for making the utility for Δ = 0",
+   "zh": "回忆 𝑀∗ Γ 是函数 𝑚∗ Γ(Δ) 的上确界。考虑任意小的 𝜈> 0（这只是为了使 Δ = 0 的效用"
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+  "query": "attribution provenance evaluation generated claims",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W1488076353",
+      "title": "Provenance Algebra and Materialized View-Based Provenance Management",
+      "authors": [
+        "Satya Sanket Sahoo",
+        "Roger Barga",
+        "David L. Goldstein",
+        "Amit Sheth"
+      ],
+      "abstract": "Provenance, from the French word provenir meaning \"to come from\", describes the lineage of an entity. Provenance is critical information in eScience to accurately interpret scientific results. Though information provenance has been recognized as a hard problem in computing science (British Computing Society, 2004), many fundamental research issues in provenance have yet to be addressed. A common provenance model with well-defined formal semantics to facilitate interoperability of provenance metadata from different sources has not been defined. Another important issue is the lack of a systematic study of provenance query characteristics across multiple applications. A classification or taxonomy of the provenance queries will not only help to better understand provenance metadata, but will also enable the definition of provenance query operators. Finally, while provenance for a user or an application is a specific view over all available provenance metadata, a provenance management system that supports provenance storage as views has not been implemented. In this paper we propose a novel provenance algebra consisting of a common provenance model called provenir, defined in description logic based W3C Web Ontology Language (OWL-DL), along with a set of provenance query operators derived from the classification of provenance queries. We also introduce a practical provenance storage solution using materialized views over a generic relational database system. Our approach takes advantage of provenance query operators and well-defined indices to efficiently process complex provenance queries over very large datasets. To support our claims we present an evaluation of both performance and scalability aspects of our initial implementation. To the best of our knowledge this is the first provenance management system that supports the complete process from a formal provenance model and query operators to storage and efficient queries over provenance data.",
+      "venue": "Scholar Commons (University of South Carolina)",
+      "publishedAt": "2008-11-01",
+      "url": "https://corescholar.libraries.wright.edu/knoesis/637",
+      "pdfUrl": "https://scholarcommons.sc.edu/aii_fac_pub/429",
+      "citations": 18,
+      "score": 0.191,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165800219",
+      "title": "Attributable by Construction: Claim-Anchored Provenance for Multi-Document Summarization",
+      "authors": [
+        "Guan"
+      ],
+      "abstract": "Large language models produce fluent multi-document summaries, but their attributions are typically coarse---whole documents or passages---and generated post hoc, leaving each statement hard to verify. We argue that attribution should be a structural property of generation rather than a downstream prediction. We present CAMS, a Claim-Anchored Multi-document Summarization framework that decomposes every source document into atomic claims whose provenance is resolved deterministically from verbatim quotes to token spans, clusters equivalent claims across documents while flagging inter-source conflicts, selects a support-aware and salient subset, and rewrites it so that every summary sentence terminates in claim identifiers resolving back to source spans. This yields a separation we make explicit: provenance is an invariant holding for every emitted sentence independently of model accuracy, whereas faithfulness is an objective that selection, constrained rewriting, and verification only encourage---a distinction end-to-end and post-hoc systems conflate. We evaluate on MultiNews, DiverseSumm, and zero-shot on WCEP under a two-regime protocol separating reference-free citation quality from gold-aligned localization, audited by a support model never used for selection or verification. CAMSmatches strong end-to-end and span-attribution baselines on summary quality while improving faithfulness and citation precision, raising multi-source attribution accuracy from 38% to 64% without inflating the number of cited sources, and cutting human verification time per claim by $3.4\\times$. We release code and ${\\sim}320$K claim--quote--span annotations over MultiNews as a reusable fine-grained attribution resource.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-22",
+      "url": "https://doi.org/10.48550/arxiv.2606.23989",
+      "pdfUrl": "https://arxiv.org/pdf/2606.23989",
+      "citations": 0,
+      "score": 0.1237,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203835800",
+      "title": "Generating knowledge graphs from news articles via multi-agent claim extraction and attribution",
+      "authors": [
+        "Massimiliano Fadda",
+        "Enrico Motta",
+        "Francesco Osborne",
+        "Diego Reforgiato Recupero",
+        "Angelo A. Salatino"
+      ],
+      "abstract": "News sources play a fundamental role in democratic societies by shaping how citizens access information about facts, events, and competing viewpoints. It is therefore essential to study how different outlets in different countries fulfil this role. A central aspect of such analyses is the examination of claims expressed by specific voices in the media. However, the large-scale identification, attribution, and extraction of claims from news content remain open challenges, due to the diverse ways in which claims and agents can be expressed, and the distinctive characteristics of journalistic writing. In this paper, we address this challenge by introducing SEER, a comprehensive framework for constructing large-scale knowledge graphs from news articles. To ensure high-fidelity extraction, SEER incorporates a novel Multi-Agent Ensemble module specifically designed to handle the complexity of claim extraction and attribution better than single-model approaches. The resulting knowledge graph is based on an extension of the News Classification Ontology (NCO), which captures the key characteristics of claims in news media. We also present a prototype implementation of the proposed architecture and evaluate it on a corpus of articles drawn from four domains: climate change, UK immigration, the war in Ukraine, and US politics. We perform an evaluation on manually annotated data, showing that SEER’s multi-agent extraction module achieves strong performance (78.22% Macro F1), outperforming ten alternative single-model LLM-based agents on the claim extraction task. We conducted an ablation study and identified recurring error types that highlight remaining challenges in journalistic claim extraction.",
+      "venue": "Knowledge-Based Systems",
+      "publishedAt": "2026-08-20",
+      "url": "https://doi.org/10.1016/j.knosys.2026.116890",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0950705126016163/pdf",
+      "citations": 0,
+      "score": 0.121,
+      "titleHits": [
+        "attribution"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7216502370",
+      "title": "Generation Provenance Before Behavior Attribution: Auditing Synthetic Speech Research Objects",
+      "authors": [
+        "Sidi Chang",
+        "Peiying Zhu"
+      ],
+      "abstract": "Attributing model behavior to synthetic training data requires knowing what produced each training item before estimating what that item caused. A waveform-label pair does not preserve this knowledge. We propose a generation-provenance substrate in which a synthetic research object binds source specification, generated content, waveform, target, fact requirements, quality signals, review lineage, and immutable manifest identity. Producer and selection mechanism determine evidentiary meaning; storage location and variable name do not. We audit this substrate in a private Japanese care-handoff pipeline. A 113-asset review population contains 1.552 hours of synthetic speech across six scenario families; all items have linked audio, transcripts, candidate notes, and fact checklists, but human evidence is selective and source-specific. Two faithful-only manifests are scenario-seed-disjoint and immutably versioned, while exact upstream attribution remains blocked by floating generator aliases, missing per-clip TTS and code stamps, and an unversioned checking prompt. We argue that generation provenance is necessary but not sufficient for behavior attribution: it defines the candidate causal graph and audit units, whereas contributive attribution still requires frozen training runs and intervention or influence evidence. The paper contributes a compact provenance contract, an audit protocol, and a bounded case study for synthetic-data attribution; controlled research access may be offered, but we do not claim causal training-data attribution, clinical validity, or unrestricted public release.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-01",
+      "url": "https://doi.org/10.48550/arxiv.2610.01378",
+      "pdfUrl": "https://arxiv.org/pdf/2610.01378",
+      "citations": 0,
+      "score": 0.1061,
+      "titleHits": [
+        "attribution",
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203663718",
+      "title": "AST-Level Semantic Watermarking Framework for AI-Generated Code: Robust Provenance Attribution via Structural Invariants",
+      "authors": [
+        "Alamin Abubakar Nataala"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-08-18",
+      "url": "https://doi.org/10.21203/rs.3.rs-10418588/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-10418588/latest.pdf",
+      "citations": 0,
+      "score": 0.0997,
+      "titleHits": [
+        "attribution",
+        "provenance",
+        "generated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7131423702",
+      "title": "PaperTrail: A Claim-Evidence Interface for Grounding Provenance in LLM-based Scholarly Q&A",
+      "authors": [
+        "Anna Martin",
+        "Cara A.C. Leckey",
+        "Martha C. Brown",
+        "Harmanpreet Kaur"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly used in scholarly question-answering (QA) systems to help researchers synthesize vast amounts of literature. However, these systems often produce subtle errors (e.g., unsupported claims, errors of omission), and current provenance mechanisms like source citations are not granular enough for the rigorous verification that scholarly domain requires. To address this, we introduce PaperTrail, a novel interface that decomposes both LLM answers and source documents into discrete claims and evidence, mapping them to reveal supported assertions, unsupported claims, and information omitted from the source texts. We evaluated PaperTrail in a within-subjects study with 26 researchers who performed two scholarly editing tasks using PaperTrail and a baseline interface. Our results show that PaperTrail significantly lowered participants’ trust compared to the baseline. However, this increased caution did not translate to behavioral changes, as people continued to rely on LLM-generated scholarly edits to avoid a cognitively burdensome task. We discuss the value of claim-evidence matching for understanding LLM trustworthiness in scholarly settings, and present design implications for cognition-friendly communication of provenance information.",
+      "venue": "CHI Conference on Human Factors in Computing Systems",
+      "publishedAt": "2026-04-13",
+      "url": "https://doi.org/10.1145/3772318.3791101",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0945,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203795955",
+      "title": "From Model Provenance to Human Attribution: The Compositional Privacy Risk of AI Text Watermarking",
+      "authors": [
+        "V.I. Mikhaylova"
+      ],
+      "abstract": "AI text watermarking is generally discussed as a mechanism for identifying whether a generative AI model participated in producing a piece of text. This technical research note examines a broader privacy question: whether model-level provenance can become human attribution through correlation with other records. Using Anthropic's Claude text watermarking as a current case study, the paper introduces provenance-mediated identity linkage: the possibility that a watermark containing no user-identifying information could nevertheless contribute to identifying a generation event, session, account, organization, or person when combined with retained outputs, timestamps, request metadata, semantic fingerprints, account records, or external platform information. The paper distinguishes Detection ≠ Provenance ≠ Linkability ≠ Attribution ≠ Identity ≠ Authority ≠ Ownership and proposes a Compositional Privacy Invariant for AI provenance systems. The paper does not claim that Anthropic currently performs user attribution through Claude's watermark. It separates documented capabilities, derived architectural implications, hypotheses, and explicitly unclaimed behavior. Repository and versioned public record:https://github.com/altrudev/ai-watermarking-compositional-privacy Author: Valentyn Rukhaylo, Altru.devVersion: 1.0First published: August 18, 2026",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-18",
+      "url": "https://doi.org/10.5281/zenodo.22004862",
+      "pdfUrl": "https://altru.dev/progress/download/2",
+      "citations": 0,
+      "score": 0.0834,
+      "titleHits": [
+        "attribution",
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212017265",
+      "title": "Clean Accuracy Does Not Guarantee Provenance Robustness: A Prospective Codec-Stress Evaluation of Audio Attribution",
+      "authors": [
+        "Gang Shi"
+      ],
+      "abstract": "Audio provenance attribution - which system produced a synthetic utterance - is reported at near-ceiling accuracy on clean benchmarks, yet audio reaching an analyst has usually been transcoded. We report a prospectively registered measurement of closed-set attribution after single-stage codec transport, with the analysis region fixed from fidelity metadata before any attribution model was trained. On two corpora, in-support losses reach 53.5 [43.5, 63.6] and 70.3 [63.0, 77.5] Macro-F1 points for WavLM-Base+, and 61.0 [56.8, 65.1] and 49.8 [41.6, 57.9] for W2V2-BERT 2.0, under simultaneous component-level bands. Degradation is strongly condition- and representation-dependent: within one in-support grid WavLM losses run from -0.4 to +53.5 points, and the two encoders differ beyond a prespecified +/-5-point margin at six of twelve conditions. A clean-qualified ECAPA-TDNN and a Proxy-Anchor head degrade comparably, so the effect is not confined to one representation family or a weak linear head. The registered matched-fidelity comparison was not estimable on this grid, and waveform and perceptual measures order the conditions differently: MP3 at 8 kbit/s ranks mid-grid on SI-SDR but last on PESQ-WB while causing the largest loss. For the tested tasks, corpora, representations and codec grid, a clean accuracy figure does not by itself characterise deployment robustness.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-07",
+      "url": "https://doi.org/10.48550/arxiv.2609.07981",
+      "pdfUrl": "https://arxiv.org/pdf/2609.07981",
+      "citations": 0,
+      "score": 0.079,
+      "titleHits": [
+        "attribution",
+        "provenance",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167466118",
+      "title": "Evidence-Chain Reliable RAG: Word-Level Hallucination Detection, Source Attribution, and Provenance Explanation for LLM Applications",
+      "authors": [
+        "Chenyu Li",
+        "Jingwen Bai",
+        "Samuel Wang"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) reduces unsupported generation by conditioning a language model on external evidence, yet generated answers can still contain factual claims that are absent from or contradicted by the retrieved source. This paper presents an evidence-chain detector for reliable RAG applications. The detector aligns a generated answer with retrieved passages or structured records, computes lexical, sparse retrieval, and rule-based entailment features, and predicts hallucination at word and sentence level while returning the evidence chunk used for attribution. To avoid illustrative reporting, all numerical results in this manuscript were produced by the packaged experiment script with random seed 17. The execution artifact contains a RAGTruth-compatible audit corpus with 140 source items, six generated-style responses per source, 840 responses, 2,250 sentences, and 23,284 evaluated word tokens. The test split contains 252 responses and 286 hallucinated tokens. EvidenceChain-RF achieved the strongest measured word-level score, with precision 0.468, recall 0.654, F1 0.545, ROC-AUC 0.919, and PR-AUC 0.357. At sentence level, the same detector reached precision 0.952, recall 1.000, and F1 0.975. The results show that explicit evidence matching, mismatch features, and supervised calibration provide more reliable span detection than lexical overlap alone. The package also includes an official-schema loader for response.jsonl and source_info.jsonl, allowing the same code to rerun on the complete public RAGTruth release when those files are available in the execution environment.",
+      "venue": "Journal of Advanced Computing Systems",
+      "publishedAt": "2024-02-20",
+      "url": "https://doi.org/10.69987/jacs.2024.40207",
+      "pdfUrl": "https://scipublication.com/index.php/JACS/article/download/387/355",
+      "citations": 0,
+      "score": 0.0782,
+      "titleHits": [
+        "attribution",
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166066264",
+      "title": "ProvenAI: Provenance-Native Traces of Evidence in Generated Answers",
+      "authors": [
+        "Mohammad Faizan",
+        "Dalal N. Alharthi"
+      ],
+      "abstract": "Retrieval-augmented systems routinely present citations alongside generated answers, yet a citation does not confirm that the corresponding source meaningfully shaped the output. This paper introduces ProvenAI, a framework that decomposes transparency in multi-hop question answering into three independently measurable layers: answer correctness, citation fidelity against benchmark supporting evidence, and per-document influence under leave-one-resource-out intervention. Targeting the HotpotQA distractor benchmark through a seven-stage pipeline covering data normalisation, retrieval indexing, citation-aware answer generation, attribution auditing, ablation-based influence estimation, batch evaluation, and interactive inspection, ProvenAI evaluates 7,405 validation examples drawn from a canonical corpus of 509,300 passages. The system achieves 53.53% answer accuracy alongside a mean citation-fidelity score of 71.55%, and a worked example surfaces what we call the citation-influence gap: a clean citation audit co-occurring with a profile in which one cited source registers only weak influence while seven uncited sources demonstrably shift the output. We formalise the relationship between the implemented surface proxy and a token-level KL-divergence target through a stated faithfulness condition, ground the framework in causal-mediation analysis and database-provenance theory, and discuss how the three measurement layers compose with cryptographic provenance architectures emerging in autonomous scientific discovery. ProvenAI establishes that meaningful transparency in retrieval-grounded QA requires traceable links across retrieved, cited, and behaviourally influential evidence as three distinct, independently measured layers.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-24",
+      "url": "https://doi.org/10.48550/arxiv.2606.26449",
+      "pdfUrl": "https://arxiv.org/pdf/2606.26449",
+      "citations": 0,
+      "score": 0.0762,
+      "titleHits": [
+        "provenance",
+        "generated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165782332",
+      "title": "Do LLM Attribution Metrics Transfer? Auditing Retrieval-Augmented Generation Evaluation Across Datasets and Constructs",
+      "authors": [
+        "Tianyu Ding",
+        "Aditya Nannapaneni",
+        "Juan Pablo De la Cruz Weinstein"
+      ],
+      "abstract": "Practice often treats automatic metrics for attribution in LLM retrieval-augmented generation as interchangeable. We audit eight automatic scorers -- lexical, embedding, and BERTScore baselines alongside entailment/grounding-trained models (clean and FEVER NLI, the checker MiniCheck) -- across three evaluation constructs (provenance/topicality, generated-answer attribution, and fact-check entailment), asking whether any scorer transfers: stays within the 95% confidence interval of the best audited scorer on every dataset of a multi-dataset construct. In the construct with the most multi-dataset human-labeled coverage -- generated-answer attribution (AttributionBench's four source datasets, n = 1,610, with independent HAGRID, n = 2,150) -- none of the audited automatic scorers does: the per-dataset metric rankings invert (Kendall tau = -0.64, p = 0.031 on AttributedQA vs. LFQA), and an off-the-shelf NLI scorer that is best on short-claim AttributedQA (AUROC 0.90) collapses to AUROC 0.53 (chance) on long-form LFQA, where BERTScore wins (0.91); the reversal persists under the tested truncation settings. This instability has a concrete decision cost: a naive \"best-on-average\" rule for choosing an evaluator fails leave-one-dataset-out (mean held-out regret 0.172 AUROC, worse than fixing one scorer), so metric choice should be validated on the target dataset rather than assumed from performance elsewhere. A prompt-based LLM judge avoids the chance-level collapses the automatic scorers suffer (no LFQA collapse) but is not uniformly best, ~100x costlier, and non-deterministic -- relocating, not removing, the validation burden.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-22",
+      "url": "https://doi.org/10.48550/arxiv.2606.23915",
+      "pdfUrl": "https://arxiv.org/pdf/2606.23915",
+      "citations": 0,
+      "score": 0.076,
+      "titleHits": [
+        "attribution",
+        "evaluation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7120272772",
+      "title": "GenProve: Learning to Generate Text with Fine-Grained Provenance",
+      "authors": [
+        "Jingxuan Wei",
+        "Xingyue Wang",
+        "Yanghaoyu Liao",
+        "Jie Dong",
+        "Yuchen Liu",
+        "Caijun Jia",
+        "Bihui Yu",
+        "Junnan Zhu"
+      ],
+      "abstract": "Large language models (LLM) often hallucinate, and while adding citations is a common solution, it is frequently insufficient for accountability as users struggle to verify how a cited source supports a generated claim. Existing methods are typically coarse-grained and fail to distinguish between direct quotes and complex reasoning. In this paper, we introduce Generation-time Fine-grained Provenance, a task where models must generate fluent answers while simultaneously producing structured, sentence-level provenance triples. To enable this, we present ReFInE (Relation-aware Fine-grained Interpretability & Evidence), a dataset featuring expert verified annotations that distinguish between Quotation, Compression, and Inference. Building on ReFInE, we propose GenProve, a framework that combines Supervised Fine-Tuning (SFT) with Group Relative Policy Optimization (GRPO). By optimizing a composite reward for answer fidelity and provenance correctness, GenProve significantly outperforms 14 strong LLMs in joint evaluation. Crucially, our analysis uncovers a reasoning gap where models excel at surface-level quotation but struggle significantly with inference-based provenance, suggesting that verifiable reasoning remains a frontier challenge distinct from surface-level citation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-01-08",
+      "url": "https://arxiv.org/abs/2601.04932",
+      "pdfUrl": "https://arxiv.org/pdf/2601.04932",
+      "citations": 0,
+      "score": 0.07,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165554372",
+      "title": "Evidence-Chain Reliable RAG: Hallucination Detection, Source Attribution, and Deterministic Provenance Explanations",
+      "authors": [
+        "Jiaying Jin"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) reduces unsupported generation by grounding answers in source content, but retrieval alone does not guarantee that every output claim is attributable to evidence. This paper presents Evidence-Chain Reliable RAG, an empirical hallucination-detection and provenance framework that scores whether generated response sentences are supported by the corresponding RAG source record. The evaluation uses the complete RAGTruth JSONL data available for this study: 2,965 source records, 17,790 assistant responses, and 14,289 exact-offset hallucination spans across Data2Text, QA, and summarization. The experiment converts word-level spans into response-level, sentence-level, and character-span targets; extracts lexical, BM25, TF-IDF, unsupported-number, unsupported-entity, refusal, and Evidence-Chain Score features; and compares seven methods. On the official held-out test split of 2,700 responses, RandomForest achieved the best case-level F1 of 0.626 and PR-AUC of 0.553. The proposed ECS-Span model achieved case-level F1 of 0.614, ROC-AUC of 0.742, and PR-AUC of 0.536 while also producing deterministic provenance explanations. At sentence level, RandomForest again achieved the highest F1 of 0.321; the proposed method obtained F1 of 0.312, ROC-AUC of 0.777, and PR-AUC of 0.245. Exact character-span localization remained difficult, with character-level F1 of 0.197 because sentence-level predictions often include supported text around shorter hallucinated spans. The findings indicate that evidence-chain features are useful for interpretable RAG auditing, but precise span extraction requires token-level sequence labeling or a comparable fine-grained model.",
+      "venue": "Journal of Technology Informatics and Engineering",
+      "publishedAt": "2025-08-25",
+      "url": "https://doi.org/10.51903/jtie.v4i2.535",
+      "pdfUrl": "https://jtie.stekom.ac.id/index.php/jtie/article/download/535/349",
+      "citations": 0,
+      "score": 0.067,
+      "titleHits": [
+        "attribution",
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2170012470",
+      "title": "PROV-N: The Provenance Notation",
+      "authors": [
+        "Luc Moreau",
+        "Paolo Missier B",
+        "James Cheney",
+        "Stian Soiland‐Reyes"
+      ],
+      "abstract": "Provenance is information about entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness. PROV-DM is the conceptual data model that forms a basis for the W3C provenance (PROV) family of specifications. PROV-DM distinguishes core structures, forming the essence of provenance information, from extended structures catering for more specific uses of provenance. PROV-DM is organized in six components, respectively dealing with: (1) entities and activities, and the time at which they were created, used, or ended; (2) derivations of entities from entities; (3) agents bearing responsibility for entities that were generated and activities that happened; (4) a notion of bundle, a mechanism to support provenance of provenance; and, (5) properties to link entities that refer to the same thing; (6) collections forming a logical structure for its members.To provide examples of the PROV data model, the PROV notation (PROV-N) is introduced: aimed at human consumption, PROV-N allows serializations of PROV instances to be created in a compact manner. PROV-N facilitates the mapping of the PROV data model to concrete syntax, and is used as the basis for a formal semantics of PROV. The purpose of this document is to define the PROV-N notation.",
+      "venue": "Research Explorer (The University of Manchester)",
+      "publishedAt": "2013-04-30",
+      "url": "https://research.manchester.ac.uk/en/publications/dd8e80e0-b7ca-46e4-b39e-980b411fd712",
+      "pdfUrl": "https://pure.manchester.ac.uk/ws/files/31784830/FULL_TEXT.PDF",
+      "citations": 47,
+      "score": 0.0613,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7204864744",
+      "title": "Data of Beyond “AI-Generated”: How Disclosure Granularity Shapes Human–AI Attribution and Quality-Sensitive Evaluation",
+      "authors": [
+        "YU ZOU"
+      ],
+      "abstract": "This dataset supports the study “Beyond ‘AI-Generated’: How Disclosure Granularity Shapes Human–AI Attribution and Quality-Sensitive Evaluation.” The project examines how different forms of disclosure about generative AI use shape viewers’ attribution of human and AI production roles and their evaluation of AI-generated visual works. The repository contains de-identified data and supporting materials from two complementary studies. Study 1 examines Human–AI Attribution. Study 1a provides developmental and supporting evidence used to refine the disclosure materials and experimental design. Study 1b provides the primary inferential evidence for H1 and H2, testing whether basic AI disclosure increases awareness of AI involvement and whether process-level contribution disclosure improves recognition of the documented allocation of human and AI production roles. The deposited materials include participant- and trial-level analytic data, stimulus documentation, scoring keys, balanced stimulus-list records, and supporting validation materials. Study 2 examines Quality-Sensitive Evaluation. Phase A contains independent blind ratings used to establish a consensus-based quality benchmark for 24 AI-generated visual stimuli. Phase B contains pilot data used to evaluate the disclosure materials. The main experiment compares coarse source disclosure, an information-matched disclosure condition, and granular human–AI contribution disclosure. The deposited data include participant- and trial-level evaluation records, condition-specific evidential-probe responses and scoring keys, stimulus-level quality benchmarks, disclosure-material information, stimulus metadata, and supporting robustness and sensitivity-analysis variables. The repository also includes reviewer-oriented documentation, variable guides, data indexes, quality-assurance summaries, claim-to-data crosswalks, and supporting materials intended to facilitate inspection and reproducibility of the reported analyses. Where applicable, the accompanying documentation distinguishes primary confirmatory analyses from developmental, secondary, robustness, and post hoc analyses. The Phase A quality scores should be interpreted as an independently prevalidated consensus-based benchmark rather than as an objective measure of artistic quality. Similarly, objective attribution and evidential-probe accuracy are scored against the documented study-specific production-role or condition-specific evidential keys and should not be interpreted as forensic reconstruction of unobserved production provenance. All participant-level analytic datasets have been de-identified before deposit and contain no direct personal identifiers. The shared materials are provided for scholarly inspection, verification of the reported analyses, and reuse subject to the terms of the repository licence and applicable ethical requirements.",
+      "venue": "Mendeley Data",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.17632/pk93xtrk99",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.059,
+      "titleHits": [
+        "attribution",
+        "evaluation",
+        "generated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161041812",
+      "title": "Robotic Pigs at the Human Trough: Provenance, Attribution, and the Moral Architecture of AI A case for rebuilding lineage, honor, and responsibility in a generative age",
+      "authors": [
+        "Silence Dogood Le Seconde"
+      ],
+      "abstract": "Abstract Generative artificial intelligence has introduced a new and specific moral disorder into cultural life: the systemic erasure of origin. Human beings have long maintained a chain of acknowledgment — scholars cite, artists reference, craftsmen apprentice and name their influences — because these gestures are not formalities but the architecture by which a culture disciplines itself against the temptation to claim what is not its own. Generative AI disrupts this architecture at industrial scale, producing fluent artifacts that appear authorless, drawing on the accumulated intellectual and creative inheritance of civilization without disclosing the debt. This essay argues that the appropriate response is neither nostalgia nor capitulation, but the principled construction of a fractional provenance regime: a structured, honest, and technically feasible account of origin and influence that falls short of itemized attribution — which is presently unattainable — but is considerably more than nothing. The essay develops this argument through several interlocking frameworks. Philosophically, it draws on Socrates’ insistence that knowledge which cannot trace its own genesis is mere opinion; on Descartes’ method of radical doubt, which AI inverts by presenting as self-generated precisely what is most thoroughly inherited; on Camus’s honest engagement with irresolvable limits as a corrective to the “philosophical suicide” of false attribution schemes; on Marcus Aurelius and the Stoic tradition, which grounds the obligation of acknowledgment not in sentiment but in the rational structure of a world in which all creation is cumulative; and on Nietzsche, whose genealogical method, properly read, supports rather than undermines provenance as an exercise in honest strength rather than resentful constraint. Legally, the essay surveys the relevant provisions of United States intellectual property law — copyright, fair use, the moral rights gap encoded in the Visual Artists Rights Act, trademark’s consumer-confusion doctrine, and trade secret boundaries — and concludes that the existing framework neither compels nor forbids a comprehensive provenance regime, but leaves an explicit normative and technical gap that voluntary and regulatory mechanisms must fill. A substantial portion of the argument concerns the political economy of provenance’s absence. Drawing on George Orwell’s analysis of language as an instrument of power, the essay examines how the vocabulary of AI development — “training data,” “unsupervised learning,” “democratizing intelligence” — functions as managed rhetoric that renders mass extraction invisible by renaming it. Drawing on Friedrich Hayek’s framework of dispersed tacit knowledge and the fatal conceit of central planning, it argues that large-scale AI training is, in Hayekian terms, an act of unauthorized central planning applied to the cultural knowledge commons: a concentration of informational capital in a small number of firms that bypasses the consent and compensation mechanisms dispersed creative economies require to function. Read together, Orwell and Hayek illuminate two complementary mechanisms — linguistic and structural — by which the erasure of provenance becomes not a technical inconvenience but a tool of power. Provenance, in this analysis, is a structural safeguard against both. The essay further argues that AI has placed the historically conjoined criteria of merit and originality at cross-sabers. When a generative system produces work of genuine quality — not adequate prose but prose that competes, in blind tests, with the output of educated human writers — the market’s tendency is to treat merit as sufficient and origin as irrelevant. This is the logic of industrial substitution applied to cultural production, and it is not without precedent; it is also not without cost. The essay proposes the distinction between a work — an artifact evaluable on intrinsic properties — and an achievement — a work understood in relation to the conditions, the risk, the biographical stake under which it was produced. AI can produce works. It cannot produce achievements. Provenance is the mechanism by which this distinction is kept visible, and by which a culture serious about creativity is prevented from collapsing one into the other. The addenda extend these themes in four directions. A note on stylistic lineage applies the essay’s own thesis to itself, identifying the prose tradition — Orwell, Didion, Epstein, Hitchens, Sowell, Scruton — within which the argument is situated and whose shared commitment to the examined sentence as moral practice the essay attempts to honor. An acknowledgment of AI assistance demonstrates, in miniature, what fractional provenance looks like in practice: the essay was conceived, directed, and intellectually shaped by its named author; it was drafted in iterative collaboration with a large language model; and the disclosure of this fact is itself an enactment of the central argument, since it would be internally contradictory to advance a case for AI attribution in a text that concealed its own generative history. A coda reflects on the weight of the synthesis required, on the tombstone-or-ancestor question — whether the human contribution to AI-mediated culture will be erased or preserved as legible lineage — and on the Dalí frame: generative AI as a portal into a different dimension of intellectual access, whose characteristic distortions, like the melting clocks of The Persistence of Memory, reveal something true about the register of experience they render even as they depart from fidelity to the original. A postscript addresses two further and less visible consequences of the generative age: the corporate censorship of the human body in AI interfaces — which privileges the rendering of violence over the rendering of the unclothed form and thereby encodes, at industrial scale, a distorted relationship to embodiment — and the severance of the high-friction human transmission through which wisdom has historically been made available: the salon, the apprenticeship, the conversation that costs something. When the machine is always available, always patient, and never wrong in any way that stings, the human other loses its utility as a source of productive resistance, and the conditions under which certain kinds of thinking become possible are progressively dismantled. The animating conviction throughout — in the essay proper and in all its extensions — is that the choice before us is not between perfect attribution and none, but between erasure and honest partiality: between a frictionless surface that invites overclaiming and a textured one that reminds us of debt. Non-zero provenance is achievable now. What it requires is not better technology but better institutional will, and the refusal to mistake the language of progress for a description of what is actually happening.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-05-13",
+      "url": "https://doi.org/10.5281/zenodo.20162737",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0539,
+      "titleHits": [
+        "attribution",
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7203731818",
+      "title": "The Architect of Intelligence: Orchestration, Attribution, and the Creator in the Age of Artificial Intelligence",
+      "authors": [
+        "David (Daoud) Matta"
+      ],
+      "abstract": "Generative artificial intelligence is widely discussed as a threat to authorship, creativity, and intellectual labour. Such discussions usually presuppose an implicit model of the creator: an individual who generates ideas internally and manually converts them into a finished artifact. On that model, every increment of machine contribution is a decrement of human contribution, and the evaluation of intellectual work becomes an audit of labour provenance. This paper argues that the model itself is the problem. Drawing on distributed cognition, the systems view of creativity, and the historical record of collaborative production, it argues that artificial intelligence is accelerating a shift in the archetype of intellectual work: from the solitary producer to the orchestrator of distributed intelligence. Four occupational figures—the chef, the architect, the engineer, and the artist—are used to reconstruct what such a creator does, and are then tested against three respects in which artificial contributors differ from human ones: opacity, non-accountability, and the collapse of the asymmetry between producing and checking. The paper develops the concept of the architect of intelligence and specifies eight higher-order capacities that constitute it, together with a corresponding competence, instrumental epistemic competence: the capacity to identify, select, coordinate, and critically deploy cognitive tools in the creation of intellectual value. It defends a reordering of evaluative priority, from how much the human did to what value was created and what human contribution made it possible; authorship debates then appear as a special case of a broader transformation, and equal access to powerful models does not imply equal scholarship, since differentiation migrates from the possession of capability to its orchestration. Attribution follows rather than requiring separate treatment: production is hybrid, ownership is not, and a work belongs to whoever conceived it, directed it, and can defend it. Objections concerning deskilling, the constitutive role of construction in understanding, homogenisation, verification burden, and credit inflation are examined; the paper's empirical claims are stated in testable form and set against existing experimental evidence.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-08-19",
+      "url": "https://doi.org/10.5281/zenodo.22004943",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.051,
+      "titleHits": [
+        "attribution"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2912246196",
+      "title": "Rethinking Provenance Research",
+      "authors": [
+        "Christian Fuhrmeister",
+        "Meike Hopp"
+      ],
+      "abstract": "Previous article FreeRethinking Provenance ResearchChristian Fuhrmeister and Meike HoppChristian Fuhrmeister and Meike HoppPDFPDF PLUSFull Text Add to favoritesDownload CitationTrack CitationsPermissionsReprints Share onFacebookTwitterLinked InRedditEmailQR Code SectionsMoreWhat, in Germany in 2018, is the state of research into the provenance of expropriated cultural property within the context of National Socialist (Nazi) persecution? How have we arrived at this situation? What remains to be done? These three questions determine the structure of this essay, which looks exclusively at public institutions; that is, to the greatest possible extent it steers clear of the realm of private collectors and the art trade, including auction houses and art dealers. The focus here is primarily on the German Bund (the national government), Länder (states), and Kommunen (local authorities), and our thesis concludes that we need to reflect more intensively on the premises, structures, and procedures in these areas. Do we—as art historians and provenance researchers—have at our disposal the research infrastructure that is necessary for us to meet the current and forthcoming challenges? Are we capable of dealing effectively with the contexts of injustice relating to acquisition and translocation processes? Let us begin the discussion with a review of the developments that have—and have not—taken place up to now.1945 to 2018The first phase of managing dispossessed property leading up to the founding of the two German states in 1949 can be understood as a process of collecting, recording, and distributing/returning—both at the instigation of the Allies and under Allied supervision and control. It is important to emphasize the element of supervision and control in view of the continuity of former Nazi functionaries in all areas of society, not least in museums, universities, historical monument preservation, and the art trade. When individual attitudes and institutional practices were formally questioned in an assessment, the consequent revision—indeed, a re-vision, or review, of the past—was the result of external pressure and compulsion, and not an effect of internal questioning or self-criticism. What had been codified back in early January 1943 in the interallied declaration issued in London1—which declared “invalid” not only looting and confiscation but also acquisitions, purchases, and transactions of any kind conducted in the occupied territories (because the foreign exchange policy in the European states occupied by Germany had facilitated a highly artificial, one-sided favoring of German interests)—was implemented a few weeks after the German surrender. In terms of institutions, this attempt to “undo history” manifested itself in the Central Collecting Points (CCPs) in Wiesbaden, Marburg, and Munich and in the Zonal Fine Arts Repository at Celle Castle. The declared rescission of National Socialist looting was accompanied by a three-stage process of war criminal trials, denazification hearings, and reeducation. It should be noted that the re-translocation of cultural assets—often emphasized in current historical examinations of the immediate postwar period—played more of a subordinate role at the time compared with the response to the destruction, annihilation, widespread material shortages, and the thousands upon thousands of displaced people. It should also be noted that the Allied guidelines led to restitution rather than to the uncovering or admission of wrongdoing on the German side.The second phase regarding the former National Socialist state assets was characterized by the establishment of a fiduciary body in Munich, the Treuhandverwaltung von Kulturgut (TVK; Trustee Administration for Cultural Property, 1952–62), which was responsible for cultural property. The TVK was tasked with consigning a portion of the former Nazi assets to public institutions and transferring responsibility for the remaining inventories of such items to the Bund and Länder and to the Bundesamt für äussere Restitutionen (BAR), the federal authority established in 1955 in Bad Homburg that was responsible for the return of cultural property to foreign countries. Although the purpose of the TVK and the BAR was, to a certain extent, to continue the work of the CCPs, the opportunities for private individuals to lodge claims for the loss of their property were substantially curtailed as a result of various laws and registration deadlines, as well as sales made from these remaining inventories.2 Thus, the 1950s were characterized by administrative and bureaucratic procedures. The German authorities’ approach was almost entirely lacking in any proactive or even self-critical elements. Rather, it was seen as part of the German policy of “making good” and therefore was a process and policy of coming to terms with the past (Vergangenheitsbewältigung). As part of this, the National Socialist persecution measures, that is to say discrimination, degradation, dispossession, and death, were subjected to administrative processing—nothing more and nothing less—with the clear aim to reduce the events of the past into a single conclusion and move on (Schlussstrich).By and large, this attempt to break with the past was, in a certain way, achieved, and the third and longest phase was to extend for almost forty years, from the early 1960s to the late 1990s. While as early as the 1950s the art market had embarked on an upward trend that persists to this day, silence or even ignorance prevailed on the subject of the expropriation of cultural property within the context of National Socialist persecution.3 The issue was treated as if it had been dealt with and all problems had been properly addressed and solved. Because the financial authorities of the Bund and Länder who were in charge of managing assets needed to consolidate their resources, they had already, in the 1950s, initiated transfers of state property to museums—by which is meant mainly former assets of the Reich authorities and their officials,4 whereby at best moderate efforts were made to investigate provenance, using the communication channels of the day. They had also begun to dispose of items through sales, to the benefit of the art trade but also the state. The enormous processes of translocation and destruction of people and property throughout conquered and occupied Europe were of little concern anymore. Throughout the postwar period and until the end of the twentieth century, there was, within the field of art history, little to no sensitivity to, or awareness of, the aforementioned processes as a problem.5 Neither in the universities nor in the museums or research institutes during the second half of the twentieth century was there seen to be much need to inquire into, identify, or restitute cultural property expropriated within the context of National Socialist persecution—let alone to train people in the necessary skills for this.As a result, the groundbreaking “Washington Conference Principles on Nazi-Confiscated Art”6 of December 1998 that codified a moral—not a legal—obligation to open relevant records and archival sources and make them accessible to researchers and to readdress unresolved cases and ask for restitution was initially followed by … nothing. And then began the fourth phase in Germany, in December 1999, with the joint “Declaration by the Federal Government, Länder, and Communal Representative Bodies on the Discovery and Restitution of Cultural Property Expropriated, in Particular from Jewish Ownership, within the Context of National Socialist Persecution” (Erklärung der Bundesregierung, der Länder und der kommunalen Spitzenverbände zur Auffindung und zur Rückgabe NS-verfolgungsbedingt entzogenen Kulturgutes, insbesondere aus jüdischem Besitz),7 which was approved by parliament. This was followed in 2001 by the Handreichung, or guide to the implementation of the declaration.8 This guide (revised for the first time in 2007 and currently under revision again) refers in large part to source material of the art protection officers of the Western Allies. Although widely used and employed, it must itself be treated today as historical evidence—another indicator of the dynamics in the field. Provenance research, however (imposed, once again, from outside of Germany), got under way very slowly, if at all—so slowly, in fact, that the progress assessment made in 2008 by Bernd Neumann, the federal commissioner for culture and media, was damning. At this point, because ten years had elapsed without any substantial efforts or firm consequences and conclusions, Neumann launched a support program for institutions conserving cultural property, whereby they could apply for research funding from an organization he set up, the Arbeitsstelle für Provenienzforschung in Berlin. This turning point, through which the German federal government for the first time acknowledged its shared responsibility for the conduct of the state under National Socialism and during the postwar period, brought the fourth phase to a close.Only over the last ten years—and lent substantial impetus by the discovery of artworks in Schwabing, Munich, in 2012/13—has provenance research on cultural heritage seized by the Nazis become a real factor, achieving an importance that can no longer be ignored. No art museum in any sizable city (other than those focusing exclusively on contemporary art) can today afford to continue to turn a blind eye to provenance research. We live and work in a highly dynamic environment distinguished not least by an exponentially increasing number of publications; a rapidly expanding membership of the provenance research working group Arbeitskreis Provenienzforschung e. V. (which until 2008 had no more than a niche existence but has a total of 263 members today, including 59 foreign members from France, Great Britain, the Netherlands, Austria, Switzerland, and the United States);9 repeated increases in federal funding, allocated since 2015 by the Deutsches Zentrum Kulturgutverluste (German Lost Art Foundation); a growing demand among students for the teaching of provenance research skills; the creation of junior professorships in provenance research, the evaluation of cultural assets, and digital provenance at a number of universities (Bonn, Hamburg, Munich, Berlin); a dedicated interdisciplinary master’s program at Universität Würzburg called Sammlungen—Provenienz—Kulturelles Erbe (Collections—provenance—cultural heritage); regular workshops, conferences, conventions, and symposia attracting international participants; no fewer than three research associations within the German federal states (Hesse, Bavaria, Lower Saxony); various “initial check” or “initial research” models (for example, in Brandenburg and Mecklenburg-Vorpommern);10 and substantial social and politico-cultural interest in the subject.The Status Quo in 2018Provenance research is now—and significantly, only now—booming. Visible at present for the very first time are tentative signs of what could turn out to be a proactive (rather than, as during the first four phases, reactive) form of provenance research. In contrast with the seven decades that have elapsed since the end of the war—a period that could, without a shadow of doubt, be characterized as much by passivity, suppression, turning a blind eye, denial, and tabooing as by the pursuit of profit, redefinition, appropriation, and integration—it is now possible to discern the outline of the opportunities for provenance research and restitution that theoretically exist for the humanities in general and provenance research in particular, but also of the size of the task that needs to be accomplished.Taking stock of the major structural changes of the last decade—including the rapid growth of funding and the founding of organizations—reveals a picture that is, to say the very least, mixed. If we ask not cultural politicians but our specialist colleagues, we find not a spirit of optimism but one of stagnation, wherein there is a loss of motivation and a feeling of being misunderstood or not taken seriously. There are a number of reasons why the higher funding levels and manifest increase in effort have not succeeded in bringing about any real improvement in the field. A fundamental question that needs to be asked is whether it makes sense in such a complex and demanding field of research to work within the framework of projects restricted to durations of just one, two, or three years. Moreover, there is still a lack of overall coordination or management of provenance research and dissemination of its results. There are no uniform standards for the processing of information for publication or, in the case of databases, its long-term storage and accessibility.The reconstruction and comprehension of historical changes of ownership or even, simply, translocation processes of cultural property require a vast range of information to be taken into account, thereby crossing over the lines between all the established humanities disciplines: art history; corporate, military, or commercial and economic history; legal history; institutional and organizational history; and contemporary, political, and social history. This list includes many more disciplines, including ethnology, archaeology, and cultural anthropology, as soon as we leave the comparatively narrow confines of the context of Nazi persecution and engage, for example, with the global debate over colonial-era displacements and appropriations.Because each individual artifact has taken its own path through time and space—whether short, long, direct, interrupted, or circuitous—object-related research, which undoubtedly lies at the heart of the work undertaken by museums in particular, presents a great challenge. While such research is certainly possible, it demands excellent infrastructural resources, extensive experience, plentiful staff, good access to resources, and staying power. If, however, one of Germany’s largest museums considers a period of 274 years to be realistic just for the art-historical processing, in the form of a collection catalog, of seven thousand paintings dating from before 1800,11 how is the incomparably larger challenge of checking the provenance of works to be met within a two-year project? It is worth noting that what is meant here by “art-historical processing” is really no more and no less than the documentation, recording, classification, and, where appropriate, attribution of the works in keeping with the latest research—not provenance research, and not the search for previous owners. If we then take into account how much more difficult it is to research graphic works—and, in particular, prints—than unique oil paintings, what kind of time frame would be needed for a collection—to quote another example from Munich—of four hundred thousand sheets?12 And what implications does this have for the many smaller historico-cultural collections, some of whose holdings have not yet even been inventoried?It is clear that without robust basic (art historical) data and a secure object identification, provenance research into cultural property dispossessed within the context of Nazi persecution cannot even begin, let alone be brought to a successful conclusion. Difficult enough when we are dealing with conspicuous individual items and one-off pieces, this effort becomes highly complex in the case of artists who deliberately produced identical copies of successful, sought-after works. An example of this is Rudolf von Alt (1812–1905), who often generated meticulously detailed copies of his watercolors that can hardly be distinguished from one another.13 And the problems are significantly greater outside the realm of fine art, in the broader field of cultural property, which also includes categories of objects such as photographs, books, manuscripts, documents, furniture, weaponry, carpets, automobiles, crockery, cutlery, and so on, each facing its own set of problems. This means that, in addition to museums of all kinds with different funding structures, other institutions that conserve cultural property (such as archives, libraries, universities, and also into the is therefore the to out that the funding made up to now is not for the task at which was set out in the “Washington and among other the of the of art by the Nazis that had not been the of such art, and the establishment of a of the of the funding is not the only There is a need for to for the short, a This for the in Germany, in and At the humanities are well of there is still no or to the path for a of the of This is also a task as it at least an The research in Germany alone cannot even be If it a of researchers in the a total of four years to work through the items in a single private what of are we at for all the relevant cultural assets in the of the German and are other reasons why funding alone is not a The current from the that throughout the and of the the objects present are taken as the The work is when the objects are and still when at least the latest previous is even to out the and a single path as or even to be to it without any from the the the a highly demanding this, sources are that, as a are outside the museum or institutional and bureaucratic procedures can be in or state archives, records or other of the art trade, the trade in the trade, or the of and are in very many The this is so is that it is within these often often only the information about way of the and an of other relevant information is it is this information that is for an of the provenance, and of an translocation or of what cultural it a a or an from this the conclusion that it should investigate the in its or and make them to researchers in an form and on a institutions have at their disposal the and the to be to research does the basic research, and where does the funding The few long-term research such as the to external this case the cultural property claims of the of the of are not primarily the of a proactive In has been up to now not by or the for an open and but by to An is that projects relating to individual are often not with one information would be between and research would be this is not the even at the and it does not as a that are even less to each This not even but rather the of the existence of research The and art European paintings to museums, but when it to these acquisitions, almost of the museum are of the vast holdings on at the or the that is also in There is no or information to these with to the international of provenance research there is an lack of information and research data the number of such projects is as is from the funding of the Deutsches Zentrum the to and the produced or other to the for example, in terms of the expropriation of assets by the state or the to even say that the real work only after but for an evaluation of this there are no and no long-term in present is characterized by in to be to meet the research on an or a It is that the of these within the private framework of a the Arbeitskreis Provenienzforschung e. but or at at the of the or the responsible for research. a today, can one up which German museums works for example, or other art and who in different with National Socialist or paintings to art a or search is a and yet it would research by that and to be work and more needs to be to these framework and the of provenance research in Germany because they are part and of the current set of problems. The institutions that after cultural property are to meet needs and on the one also being on the provenance research in as a kind of rather than as a or this more than the that the number of in provenance research at the German museums only about some of them if this were to those institutions whose items dating from before and even if the a not even then would be the As of 2018, European museums provenance researchers by at least one hundred to one, as many European have no provenance researchers at is another why the questions research are from the of view of or provenance whether museums in Germany have begun to their own is if the of this research are or not to the outside and no to be made by foreign funding of research projects is institutional or private collections, but the of one on a collection in museum in city in cases not results. This is not to the large of the this is because on with at other If, for example, a museum in or itself to own an object with or provenance that to an German art or the provenance be only if museums have their and sources in such a way that all information about this is accessible from often than this information but remains and very of and in the form of and or even auction which checking is therefore of importance to cases and whether in the Netherlands, or the because the of assets is a global one and the search for assets is a least as as the of this major we need by that research If in a for two years to a the result is a research in a or not at if a of to let researchers a and then or thousands of museums with the to ask questions and find of this very as are long-term that have to be during and after the of a least because the dynamic of the digital after just a few years, for data and the of standards and also for processes of and between projects and data which the of and addition to the on other the itself (which is by funding is also a What is meant here is a kind of all the German museums should be their own collections, an that the on the of Germany need to be by projects in those This can be seen as a to the federal of the German but from the of view of research, the approach is at the present This approach the that research cannot it is up with structural If the skills nor the sources are at the where is the research to What is it to on or to the aforementioned current trend in the of research funding, the of years has that it is or fundamental that is being undertaken for its own without a aim other than the to the or of that in provenance research in the first are the projects on a Nazi art in Munich and that in turn were in at least other research projects throughout the best of a would very soon its if it had to research the provenance of its collection This can be only by funding and the creation of databases, through the establishment of robust research addition to the art trade and of auction (art trade and databases, of and art trade As early as the of and to it another way, an end to the currently result in research of a subject such as and being in the necessary that is to say of and and by And yet there is no of such an approach being at current is in another as its and and after art history” and art art has a little who has rapidly a of As a result, the of provenance research in Germany is a of loss and The and extend from the",
+      "venue": "Getty Research Journal",
+      "publishedAt": "2019-01-01",
+      "url": "https://doi.org/10.1086/702755",
+      "pdfUrl": "",
+      "citations": 18,
+      "score": 0.0489,
+      "titleHits": [
+        "provenance"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160456964",
+      "title": "MelShield: Robust Mel-Domain Audio Watermarking for Provenance Attribution of AI Generated Synthesized Speech",
+      "authors": [
+        "Yutong Jin",
+        "Qi Li",
+        "Lingshuang Liu",
+        "Jianbing Ni"
+      ],
+      "abstract": "In this paper, we propose MelShield, a robust, in-generation, keyed audio watermarking framework that embeds identifiable signals into AI-generated audio for copyright protection and reliable attribution. Specifically, MelShield operates in the Mel-spectrogram domain during the generation process, targeting intermediate acoustic representations in Mel-conditioned pipelines for text-to-speech (TTS) generation. The core idea is to treat the intermediate Mel-spectrogram as the host signal and embed a short binary payload via low-energy, keyed spread-spectrum perturbations distributed across carefully selected time-frequency regions prior to waveform synthesis. By performing watermarking before vocoder inference, MelShield remains plug-and-play for Mel-conditioned TTS architectures and does not require modification or retraining of the underlying TTS generation vocoder, such as DiffWave and HiFi-GAN. Moreover, the multi-user keyed construction enables scalable user-specific attribution, while the keyed verification mechanism limits unauthorized decoding, thereby reducing the risk of large-scale extractor probing and adversarial analysis. Extensive experiments on DiffWave and HiFi-GAN demonstrate that MelShield achieves reliable watermark extraction, approaching 100\\% bit accuracy, even under signal distortions, e.g., compression and additive noise, while preserving high perceptual audio quality.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-02",
+      "url": "https://arxiv.org/abs/2605.01515",
+      "pdfUrl": "https://arxiv.org/pdf/2605.01515",
+      "citations": 0,
+      "score": 0.0489,
+      "titleHits": [
+        "attribution",
+        "provenance",
+        "generated"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155573934",
+      "title": "Evaluating Assurance Cases as Text-Attributed Graphs for Structure and Provenance Analysis",
+      "authors": [
+        "Fariz Ikhwantri",
+        "Dusica Marijan"
+      ],
+      "abstract": "An assurance case is a structured argument document that justifies claims about a system's requirements or properties, which are supported by evidence. In regulated domains, these are crucial for meeting compliance and safety requirements to industry standards. We propose a graph diagnostic framework for analysing the structure and provenance of assurance cases. We focus on two main tasks: (1) link prediction, to learn and identify connections between argument elements, and (2) graph classification, to differentiate between assurance cases created by a state-of-the-art large language model and those created by humans, aiming to detect bias. We compiled a publicly available dataset of assurance cases, represented as graphs with nodes and edges, supporting both link prediction and provenance analysis. Experiments show that graph neural networks (GNNs) achieve strong link prediction performance (ROC-AUC 0.760) on real assurance cases and generalise well across domains and semi-supervised settings. For provenance detection, GNNs effectively distinguish human-authored from LLM-generated cases (F1 0.94). We observed that LLM-generated assurance cases have different hierarchical linking patterns compared to human-authored cases. Furthermore, existing GNN explanation methods show only moderate faithfulness, revealing a gap between predicted reasoning and the true argument structure.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-22",
+      "url": "https://arxiv.org/abs/2604.20577",
+      "pdfUrl": "https://arxiv.org/pdf/2604.20577",
+      "citations": 0,
+      "score": 0.0479,
+      "titleHits": [
+        "provenance"
+      ]
+    }
+  ]
+}

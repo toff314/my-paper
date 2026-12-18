@@ -1,0 +1,99 @@
+{
+  "chunk_id": 2,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p2_t16",
+      "type": "paragraph",
+      "text": "or penalizing leaders, and makes no assumptions on being able to",
+      "zh": "也不假设能够检测到领导者的行为。"
+    },
+    {
+      "id": "p2_t17",
+      "type": "heading",
+      "level": 2,
+      "text": "1.1 Our Results",
+      "zh": "1.1 我们的结果"
+    },
+    {
+      "id": "p2_t18",
+      "type": "paragraph",
+      "text": "detect leader actions.",
+      "zh": "检测领导者的行为。"
+    },
+    {
+      "id": "p2_t19",
+      "type": "paragraph",
+      "text": "In this work, we develop a framework for analyzing the incentives We take advantage of a prisoner’s dilemma structure in our underlying responsiveness in consensus protocols. Broadly, we favor—while leaders would prefer to coordinate to the “all late” state design responsive mechanisms, whose goal is to incentivize leaders",
+      "zh": "在本文中，我们建立了一个分析共识协议中响应性背后激励的框架。总体上，我们利用了一个有利于我们的囚徒困境结构——领导者们更愿意协调到「全晚」状态，我们设计的目标是激励领导者（原文此处截断）"
+    },
+    {
+      "id": "p2_t20",
+      "type": "paragraph",
+      "text": "where they would receive higher MEV, the incentives encourage",
+      "zh": "在该状态下它们会获得更高的 MEV，但激励机制鼓励"
+    },
+    {
+      "id": "p2_t21",
+      "type": "paragraph",
+      "text": "to take the honest action of not delaying their proposals. While each leader to deviate and propose early. we focus on responsive consensus for exposition, we note that our Concretely, we show that our mechanism works as long as the results apply more broadly to deter delays, allowing us to capture ratio M(late)/M(early) is bounded by the number of leaders 𝐾. even traditionally non-responsive protocols such as Ethereum. This also means that it is always possible to make early the strictly 1.1.1 Two-Choice Model (Section 3). We begin with a simplified dominant strategy simply by increasing the number of leaders. model that still captures the qualitative nature of our general results. 1.1.2 General Model (Sections 4 and 5). We extend our results to a As a starting point, consider a single leader for a given protocol",
+      "zh": "每位领导者偏离并尽早提议。具体地，我们证明了：只要比值 M(late)/M(early) 有界于领导者数量 𝐾，我们的机制就有效。这也意味着，只要增加领导者数量，就总可以使「尽早」成为严格占优策略。1.1.1 二选一模型（第 3 节）。我们从仍能捕捉一般结果定性性质的简化模型开始。作为起点，考虑协议轮次中的单个领导者，并假设其行动只有两个选择——要么「早」提议（即无延迟），要么「晚」提议（即延迟以捕获更多 MEV）。我们作为机制设计者的目标，是采取诚实行动、即不拖延其提议。虽然我们为叙述方便聚焦于响应式共识，但我们的结果更广泛地适用于遏制延迟，从而也能覆盖以太坊这类传统上非响应式的协议。作为机制设计者，我们的目标是（原文此处截断）"
+    },
+    {
+      "id": "p2_t22",
+      "type": "paragraph",
+      "text": "more general model where the leader can choose to delay its block",
+      "zh": "我们还将结果推广到一个更一般的模型，其中领导者可以选择将其区块延迟任意 Δ ≥ 0。"
+    },
+    {
+      "id": "p2_t23",
+      "type": "paragraph",
+      "text": "round and suppose that it only has two choices for its action—it by any Δ ≥0. Our goal is to design mechanisms to incentivize can either propose “early” (i.e., with no delay) or “late” (i.e., delay honest behavior, i.e., Δ = 0, or at least Δ ≤𝛿for some small 𝛿. to capture more MEV). Our goal as the mechanism designer is to",
+      "zh": "轮次，并假设它对自己的行动只有两个选择——要么「早」提议（即无延迟），要么「晚」提议（即延迟以捕获更多 MEV）。我们的目标是设计机制来激励诚实行为，即 Δ = 0，或至少 Δ ≤ 𝛿（𝛿 为某个小量）。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p2_t24",
+      "type": "paragraph",
+      "text": "A budget lower bound for single-leader mechanisms (Secincentivize early proposal despite exogenous incentives (like MEV)",
+      "zh": "单领导者机制的预算下界（第 4.3 节）。我们证明了一个一般下界（定理 4.3），针对通过外在激励（如 MEV）来激励尽早提议（原文此处截断）"
+    },
+    {
+      "id": "p2_t25",
+      "type": "paragraph",
+      "text": "tion 4.3). We prove a general lower bound (Theorem 4.3) on",
+      "zh": "．该下界针对的是单领导者机制实现响应性所需的预算。"
+    },
+    {
+      "id": "p2_t26",
+      "type": "paragraph",
+      "text": "to delay. Later, we also motivate our two-choice model by showing",
+      "zh": "来拖延的情形。之后，我们还通过展示二选一模型"
+    },
+    {
+      "id": "p2_t27",
+      "type": "paragraph",
+      "text": "the budget required for incentivizing responsiveness with a single",
+      "zh": "该下界随 MEV 增大而增大，并随协议检测领导者所选的"
+    },
+    {
+      "id": "p2_t28",
+      "type": "paragraph",
+      "text": "that it captures common practical scenarios (Section 4.2).",
+      "zh": "能刻画常见的实际场景（第 4.2 节），来为二选一模型提供动机。"
+    },
+    {
+      "id": "p2_t29",
+      "type": "paragraph",
+      "text": "leader. This lower bound increases with larger MEV and decreases",
+      "zh": "领导者（情形）的能力而变化，（其下降程度）是"
+    },
+    {
+      "id": "p2_t30",
+      "type": "paragraph",
+      "text": "Formally, a leader’s utility U is the sum of three components—observable transaction fees (T), unobservable MEV (M), and re- as a function of how well the protocol can detect the leader’s chosen",
+      "zh": "形式化地，领导者的效用 U 由三部分构成——可观察的交易费（T）、不可观察的 MEV（M），以及 re-（原文此处截断）"
+    }
+  ]
+}

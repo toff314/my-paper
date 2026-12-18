@@ -1,0 +1,458 @@
+{
+  "query": "multi-source knowledge conflict resolution LLM",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-30",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7165385118",
+      "title": "Navigating Unreliable Parametric and Contextual Knowledge: Explicit Knowledge Conflict Resolution for LLM Inference",
+      "authors": [
+        "Huang Peng",
+        "Jiuyang Tang",
+        "Weixin Zeng",
+        "Hao Xu",
+        "Xiang Zhao"
+      ],
+      "abstract": "Large language models (LLMs) have achieved strong performance across a wide range of language-based tasks by leveraging both extensive parametric knowledge and in-context learning ability, enabling them to incorporate external information provided in the input prompt. However, the integration of external knowledge can introduce conflicts, not only between the model's internal parametric knowledge and the external information, but also among multiple pieces of external contexts. Existing approaches typically assume that either the model or the provided context is reliable, overlooking the possibility that both sources may contain errors, and avoid conflicts by privileging one source over the other, rather than actively resolving inconsistencies. To address these limitations, we propose a novel framework MACR for LLM knowledge conflict resolution that moves beyond the conventional binary choice paradigm and incorporates an explicit conflict-resolution mechanism based on a multi-agent reasoning approach. Specifically, we first propose an adaptive knowledge assessment and retrieval approach that employs a modified semantic entropy measure to quantify an LLM's confidence in its answer to a given query. Based on this confidence estimation, MACR either externalizes the model's internal knowledge as textual representations or retrieves relevant external knowledge when internal knowledge is insufficient, generating basic contexts for subsequent reasoning. Then we introduce an inductive multi-agent reasoning framework with three specialized agents that, respectively, induce explicit rules, analyze potential conflicts, and resolve inconsistencies across all available contexts. Empirical results demonstrate that MACR significantly outperforms state-of-the-art baselines across benchmarks, while also providing interpretable resolutions of explicit conflicts.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-18",
+      "url": "https://doi.org/10.48550/arxiv.2606.20245",
+      "pdfUrl": "https://arxiv.org/pdf/2606.20245",
+      "citations": 0,
+      "score": 0.1715,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "resolution",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166889754",
+      "title": "LOKA: Conflict-Aware LLM Knowledge Update with Adaptive Knowledge Memory",
+      "authors": [
+        "Binchi Zhang",
+        "Zhengzhang Chen",
+        "Zaiyi Zheng",
+        "Jundong Li",
+        "Haifeng Chen"
+      ],
+      "abstract": "Large Language Models (LLMs) have achieved remarkable success in natural language processing by encoding extensive knowledge, but their utility relies on timely updates as human knowledge keeps evolving.In this paper, we investigate the problem of LLM knowledge updates, which requires simultaneously unlearning unwanted information and learning new knowledge.Existing approaches that tackle unlearning and learning separately encounter task conflicts and knowledge management issues when applied to comprehensive knowledge updates.In this paper, we validate our findings with theoretical analysis and empirical evidence, and propose LOKA, a conflict-aware framework for Large language mOdel Knowledge updAtes.During training, LOKA introduces an adaptive knowledge memory approach in which updated knowledge is allocated across multiple memory units.During inference, LOKA retrieves the most relevant memory unit from the knowledge memory and integrates it with the original LLM to apply updated knowledge, while a learning-based router controls the activation of the knowledge memory to improve knowledge utilization.Extensive experiments demonstrate the efficacy of LOKA in achieving accurate, flexible, and conflict-aware knowledge updates.",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.760",
+      "pdfUrl": "https://aclanthology.org/2026.acl-long.760.pdf",
+      "citations": 0,
+      "score": 0.1708,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410530926",
+      "title": "A Method for Detecting Knowledge Conflicts in Chinese Intelligent Agent Interactions",
+      "authors": [
+        "Huanyu Cheng",
+        "Yincheng Gu",
+        "Mingxuan Xi",
+        "Qiuyuan Zhong",
+        "Wei Liu"
+      ],
+      "abstract": "Aim/Purpose: This study aims to address the knowledge conflict issues encountered in multi-agent collaboration, particularly when agents based on large language models (LLMs) provide inconsistent answers or recommendations due to varied knowledge sources or errors caused by hallucinations. Background: The paper tackles the limitations of intelligent agents that cannot dynamically detect or resolve knowledge conflicts. The accuracy of agent responses is enhanced by introducing an automated conflict detection and resolution method. Methodology: We propose a Knowledge Conflict Resolution (KCR) method that leverages prompt engineering and fine-tuned LLM agents for conflict detection and resolution. The method is evaluated in task-oriented dialogue scenarios, comparing it against baseline models in terms of consistency, task success rate, and user satisfaction. Contribution: This study proposes a novel approach to detecting knowledge conflict in intelligent agents. Our innovative approach offers three key advantages over existing solutions: Higher Accuracy: Achieves 97.3% conflict detection rate compared to 85-91% in current methods. User-Friendly Design: Simplifies complex coordination between agents without technical expertise. Practical Implementation: Works effectively across different LLM platforms without requiring system overhauls. Findings: Experimental results show that our KCR method significantly outperforms existing approaches in resolving conflicts and maintaining coherent multi-agent conversations, notably improving user-perceived reliability. Recommendations for Practitioners: Incorporating conflict detection mechanisms in intelligent agents can improve knowledge management and enhance user satisfaction, particularly in knowledge-intensive industries. Recommendation for Researchers: Ensuring the consistency and accuracy of knowledge from different sources is crucial. This paper proposes an effective knowledge conflict detection method to enhance the consistency of knowledge. Impact on Society: Enhances the reliability and accuracy of intelligent agents in professional fields, facilitates organizational knowledge consistency, and promotes the practical adoption of large language models in complex scenarios. Future Research: Future research should broaden the scope of this method to include English, investigate its applicability in multimodal large models, and further develop strategies to ensure organizational knowledge consistency in intelligent agents.",
+      "venue": "Interdisciplinary Journal of Information Knowledge and Management",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.28945/5497",
+      "pdfUrl": "http://www.ijikm.org/Volume20/IJIKMv20Art012Huanyu11452.pdf",
+      "citations": 0,
+      "score": 0.1701,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7208756648",
+      "title": "KC-Bench: A Dynamic Interactive Benchmark for Evaluating Knowledge Conflicts in LLM Agents",
+      "authors": [
+        "Yaxing Lyu",
+        "Shengjie Zhou",
+        "Binbin Toh",
+        "Pengyu Zhu",
+        "Lijun Li"
+      ],
+      "abstract": "As LLMs increasingly act through tools, they must reconcile user instructions, parametric knowledge, and dynamic environmental observations before taking actions. We introduce KC-Bench, a controlled multi-turn benchmark for measuring this capability across world-knowledge conflicts, input inconsistencies, and multi-source temporal conflicts. Its 238 tasks are manually screened from more than 1,000 generated candidates and combine a user simulator, stateful tools, deterministic environment assertions, an open-source natural-language evaluator, and human trajectory verification. Evaluation of nine models, including DeepSeek-V4-Flash, GLM-5.2, and MiniMax-M3, shows substantial cross-domain variation: no model handles factual correction, identity consistency checking, and temporal conflict resolution reliably across all settings. In the simulated environments, missed conflicts can propagate to tool calls or synthetic protected-data flows. KC-Bench isolates this model-level behavior rather than ranking complete agent frameworks, and provides a reproducible diagnostic for developing conflict-aware reasoning and execution safeguards.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-03",
+      "url": "https://doi.org/10.48550/arxiv.2609.03588",
+      "pdfUrl": "https://arxiv.org/pdf/2609.03588",
+      "citations": 0,
+      "score": 0.1276,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161236233",
+      "title": "Multi-source knowledge graph construction through LLM-assisted incremental fusion",
+      "authors": [
+        "Ziqiu Huang",
+        "Wenli Yang",
+        "Xiang Li",
+        "Quan Bai"
+      ],
+      "abstract": "Real-world data often originates from multiple heterogeneous sources describing the same entities. When multiple sources target the same domain, they produce overlapping and conflicting information requiring reconciliation. Traditional approaches rely on rule-based entity matching that struggles with semantic variations, or employ late fusion at query time leading to redundancy and unresolved conflicts. This paper presents a general framework for constructing unified knowledge graphs through entity-level early fusion. We propose a multiagent incremental fusion pipeline designed to handle diverse data formats. We implement the framework for three data types: structured databases (MySQL), semi-structured data (JSON), and unstructured text. The core innovation is a dual-support conflict detection mechanism combining rule-based text similarity with structure-based graph topology, followed by large language model (LLM)assisted resolution. We evaluate the framework using a music domain case study integrating four sources (Chinook, Spotify, MusicBrainz, Wikipedia), creating overlaps and property conflicts. Our benchmark comprises 50 questions across five reasoning categories, evaluated against two baselines: multi-agent late fusion retrieval-augmented generation (RAG) and independent GraphRAG. Results demonstrate clear advantages: 72.1% win rate in qualitative evaluation, near-perfect faithfulness (0.955) and context precision (0.932), improved context recall, and superior performance on multi-hop reasoning and entity integration. These findings validate that entity-level fusion during graph construction provides stronger foundations for retrieval-augmented generation compared to query-time fusion, and the framework is generalizable to any domain requiring multi-source integration.",
+      "venue": "Intelligent Systems with Applications",
+      "publishedAt": "2026-05-15",
+      "url": "https://doi.org/10.1016/j.iswa.2026.200674",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.112,
+      "titleHits": [
+        "multi-source",
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415798976",
+      "title": "IRCAN: Mitigating Knowledge Conflicts in LLM Generation via Identifying and Reweighting Context-Aware Neurons",
+      "authors": [
+        "Dan Shi",
+        "Renren Jin",
+        "Tianhao Shen",
+        "Weilong Dong",
+        "Xinwei Wu",
+        "Deyi Xiong"
+      ],
+      "abstract": "It is widely acknowledged that large language models (LLMs) encode a vast reservoir of knowledge after being trained on mass data. Recent studies disclose knowledge conflicts in LLM generation, wherein outdated or incorrect parametric knowledge (i.e., encoded knowledge) contradicts new knowledge provided in the context. To mitigate such knowledge conflicts, we propose a novel framework, IRCAN (Identifying and Reweighting Context-Aware Neurons) to capitalize on neurons that are crucial in processing contextual cues. Specifically, IRCAN first identifies neurons that significantly contribute to context processing, utilizing a context-aware attribution score derived from integrated gradients. Subsequently, the identified context-aware neurons are strengthened via reweighting. In doing so, we steer LLMs to generate context-sensitive outputs with respect to the new knowledge provided in the context. Extensive experiments conducted across a variety of models and tasks demonstrate that IRCAN not only achieves remarkable improvements in handling knowledge conflicts but also offers a scalable, plug-and-play solution that can be integrated seamlessly with existing models. Our codes are released at https://github.com/danshi777/IRCAN.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-0162",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1053,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167098564",
+      "title": "The Limits of LLM Forecasting: Parametric Knowledge Gaps Across Conflict Zones",
+      "authors": [
+        "Poli Nemkova"
+      ],
+      "abstract": "Media coverage of armed conflict is deeply asymmetric: we document a 224$\\times$ gap between the most and least covered conflict zones in English-language media across 22 countries (2020--2026). We evaluate zero-shot conflict escalation forecasting across all 22 countries on a 660-case held-out test set, comparing Llama-3.3-70B and GPT-4o against three structured baselines. The central finding is not a performance gradient but a qualitative failure: LLMs do not forecast conflict -- they categorize it. Llama predicts escalation on every under-covered case, matching the trivial Always-YES baseline to three decimals; GPT-4o predicts NO on every over-covered case, missing all five actual escalation events. A logistic regression using only eleven observation-window features with \\emph{no country information} achieves F1~=~0.402, outperforming both LLMs in every measurable tier. This failure cannot be resolved at inference time: adding structured ACLED evidence degrades performance on under-covered zones (GPT-4o F1: 0.323~$\\to$~0.168) and falls below LR by a factor of 2.4. The bottleneck is not data availability but the LLM's interpretation of temporal signal under a country-categorical prior. Under-covered populations receive not just less accurate AI, but qualitatively different AI that cannot distinguish stable from escalating periods. We call for coverage-stratified benchmarking, conflict NLP datasets for under-covered zones, and training data documentation standards for geographic conflict representation.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-29",
+      "url": "https://doi.org/10.48550/arxiv.2607.00018",
+      "pdfUrl": "https://arxiv.org/pdf/2607.00018",
+      "citations": 0,
+      "score": 0.0966,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407359160",
+      "title": "KARMA: Leveraging Multi-Agent LLMs for Automated Knowledge Graph Enrichment",
+      "authors": [
+        "Yuxing Lu",
+        "Wei Wu",
+        "Xukai Zhao",
+        "Rui Peng",
+        "Jinzhuo Wang"
+      ],
+      "abstract": "Maintaining comprehensive and up-to-date knowledge graphs (KGs) is critical for modern AI systems, but manual curation struggles to scale with the rapid growth of scientific literature. This paper presents KARMA, a novel framework employing multi-agent large language models (LLMs) to automate KG enrichment through structured analysis of unstructured text. Our approach employs nine collaborative agents, spanning entity discovery, relation extraction, schema alignment, and conflict resolution that iteratively parse documents, verify extracted knowledge, and integrate it into existing graph structures while adhering to domain-specific schema. Experiments on 1,200 PubMed articles from three different domains demonstrate the effectiveness of KARMA in knowledge graph enrichment, with the identification of up to 38,230 new entities while achieving 83.1\\% LLM-verified correctness and reducing conflict edges by 18.6\\% through multi-layer assessments.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.52202/085713-1887",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0937,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140107535",
+      "title": "Tracking the Limits of Knowledge Propagation: How LLMs Fail at Multi-Step Reasoning with Conflicting Knowledge",
+      "authors": [
+        "Yiyang Feng",
+        "Zeming Chen",
+        "Haotian Wu",
+        "Jiawei Zhou",
+        "Antoine Bosselut"
+      ],
+      "abstract": "A common solution for mitigating outdated or incorrect information in Large Language Models (LLMs) is to provide updated facts incontext or through knowledge editing.However, these methods introduce knowledge conflicts when the knowledge update fails to overwrite the model's parametric knowledge, which propagate to faulty reasoning.Current benchmarks for this problem, however, largely focus only on single knowledge updates and fact recall without evaluating how these updates affect downstream reasoning.In this work, we introduce TRACK (Testing Reasoning Amid Conflicting Knowledge), a new benchmark for studying how LLMs propagate new knowledge through multi-step reasoning when it conflicts with the model's initial parametric knowledge.Spanning three reasoning-intensive scenarios (WIKI, CODE, and MATH), TRACK introduces multiple, realistic conflicts to mirror real-world complexity.Our results on TRACK reveal that providing updated facts to models for reasoning can worsen performance compared to providing no updated facts to a model, and that this performance degradation exacerbates as more updated facts are provided.We show this failure stems from both inability to faithfully integrate updated facts, but also flawed reasoning even when knowledge is integrated.TRACK provides a rigorous new benchmark to measure and guide future progress on propagating conflicting knowledge in multi-step reasoning.1",
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.eacl-long.273",
+      "pdfUrl": "https://aclanthology.org/2026.eacl-long.273.pdf",
+      "citations": 0,
+      "score": 0.0885,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7155068324",
+      "title": "Semantic Consensus: Process-Aware Conflict Detection and Resolution for Enterprise Multi-Agent LLM Systems",
+      "authors": [
+        "Vivek Acharya"
+      ],
+      "abstract": "Multi-agent large language model (LLM) systems are rapidly emerging as the dominant architecture for enterprise AI automation, yet production deployments exhibit failure rates between 41% and 86.7%, with nearly 79% of failures originating from specification and coordination issues rather than model capability limitations. This paper identifies Semantic Intent Divergence--the phenomenon whereby cooperating LLM agents develop inconsistent interpretations of shared objectives due to siloed context and absent process models--as a primary yet formally unaddressed root cause of multi-agent failure in enterprise settings. We propose the Semantic Consensus Framework (SCF), a process-aware middleware comprising six components: a Process Context Layer for shared operational semantics, a Semantic Intent Graph for formal intent representation, a Conflict Detection Engine for real-time identification of contradictory, contention-based, and causally invalid intent combinations, a Consensus Resolution Protocol using a policy--authority--temporal hierarchy, a Drift Monitor for detecting gradual semantic divergence, and a Process-Aware Governance Integration layer for organizational policy enforcement. Evaluation across 600 runs spanning three multi-agent frameworks (AutoGen, CrewAI, LangGraph) and four enterprise scenarios demonstrates that SCF is the only approach to achieve 100% workflow completion--compared to 25.1% for the next-best baseline--while detecting 65.2% of semantic conflicts with 27.9% precision and providing complete governance audit trails. The framework is protocol-agnostic and compatible with MCP and A2A communication standards.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-13",
+      "url": "https://doi.org/10.48550/arxiv.2604.16339",
+      "pdfUrl": "https://arxiv.org/pdf/2604.16339",
+      "citations": 0,
+      "score": 0.0854,
+      "titleHits": [
+        "conflict",
+        "resolution",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166814590",
+      "title": "Debate-of-Thoughts: Resolving Knowledge Conflicts in LLMs Through Internal Deliberation",
+      "authors": [
+        "Guocong Li",
+        "Qirui Hu",
+        "Ping Wang",
+        "Guofeng Zhang",
+        "Jian Wu",
+        "Hongxia Xu"
+      ],
+      "abstract": "Large Language Models enhanced with Retrieval Augmented Generation show strong potential in knowledge intensive tasks.However, they often encounter knowledge conflicts, where retrieved information contradicts the model's internal knowledge or exhibits internal inconsistencies.Existing methods force models into a binary choice between context and memory, leading to unreliable predictions.We argue that a more principled approach is to embrace contradictions as opportunities for deeper reasoning.To this end, we introduce Debate-of-Thoughts (DoT), a framework that transforms conflict resolution into an active deliberation process.DoT guides a single model through three phases: 1) hypothesis generation, which forms competing perspectives; 2) internal debate, where the model acts as both a proponent and a critic to stress test each view; and 3) adjudication, where the model acts as a judge to evaluate arguments based on evidence and logical consistency.We implement DoT via two complementary strategies: inference time prompt chaining and supervised fine tuning.Experiments across multiple conflict benchmarks show that DoT consistently outperforms state-of-the-art methods, while generating transparent debate transcripts that explain its decisions.By improving both accuracy and interpretability under knowledge conflicts, DoT establishes a more reliable paradigm for retrieval augmented generation systems. 1",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1651",
+      "pdfUrl": "https://aclanthology.org/2026.acl-long.1651.pdf",
+      "citations": 0,
+      "score": 0.085,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414959920",
+      "title": "Micro-Act: Mitigating Knowledge Conflict in LLM-based RAG via Actionable Self-Reasoning",
+      "authors": [
+        "Nan Huo",
+        "Li, Jinyang",
+        "Qin, Bowen",
+        "Ge Qu",
+        "Xiaolong Li",
+        "Xiaodong  Marcus Li",
+        "Chenhao Ma",
+        "Reynold C. K. Cheng"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems commonly suffer from Knowledge Conflicts, where retrieved external knowledge contradicts the inherent, parametric knowledge of large language models (LLMs). It adversely affects performance on downstream tasks such as question answering (QA). Existing approaches often attempt to mitigate conflicts by directly comparing two knowledge sources in a side-by-side manner, but this can overwhelm LLMs with extraneous or lengthy contexts, ultimately hindering their ability to identify and mitigate inconsistencies. To address this issue, we propose Micro-Act a framework with a hierarchical action space that automatically perceives context complexity and adaptively decomposes each knowledge source into a sequence of fine-grained comparisons. These comparisons are represented as actionable steps, enabling reasoning beyond the superficial context. Through extensive experiments on five benchmark datasets, Micro-Act consistently achieves significant increase in QA accuracy over state-of-the-art baselines across all 5 datasets and 3 conflict types, especially in temporal and semantic types where all baselines fail significantly. More importantly, Micro-Act exhibits robust performance on non-conflict questions simultaneously, highlighting its practical value in real-world RAG applications.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-06-05",
+      "url": "https://doi.org/10.48550/arxiv.2506.05278",
+      "pdfUrl": "https://arxiv.org/pdf/2506.05278",
+      "citations": 0,
+      "score": 0.0831,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7221124344",
+      "title": "Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict",
+      "authors": [
+        "Kaiser Sun",
+        "Bernal Jiménez Gutiérrez",
+        "Hongjun Liu",
+        "Jingyu Zhang",
+        "Jie Gao",
+        "Mark Dredze",
+        "Daniel Khashabi"
+      ],
+      "abstract": "When retrieved evidence contradicts an agent's prior beliefs, does it revise its answer, acknowledge uncertainty, or persist with an incorrect conclusion? Existing evaluations of agentic systems focus primarily on task success, offering limited insight into how agents handle such conflicts. We propose to evaluate agents on epistemic humility (EH): the agent's willingness to recognize, act on, and communicate uncertainty during task execution. We operationalize EH through three trajectory-level behavioral dimensions: Identify, Solve, and Escalate (ISE). Through knowledge conflict, situations where the backbone language model's parametric knowledge contradicts the evidence it encounters, or where two contextual sources disagree, we evaluate two conflict settings: (1) controlled conflict and (2) naturally occurring conflict during multi-step agentic execution, each paired with matched no-conflict controls. Evaluating four agents, we find that higher task accuracy does not necessarily correspond to greater epistemic humility: some high-accuracy configurations recognize conflicts during execution but do not communicate unresolved uncertainty in their incorrect final answers. Trajectory-level analysis further reveals that agents frequently detect conflicts in early steps of execution but fail to maintain or resolve them in later steps. Finally, we show that model-level interventions can improve EH, but often at the cost of task accuracy, suggesting that epistemic humility emerges from the interaction among the backbone model, agent harness, and evaluation environment.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-08",
+      "url": "https://doi.org/10.48550/arxiv.2610.12360",
+      "pdfUrl": "https://arxiv.org/pdf/2610.12360",
+      "citations": 0,
+      "score": 0.0822,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166813944",
+      "title": "Whose Facts Win? LLM Source Preferences under Knowledge Conflicts",
+      "authors": [
+        "Jakob Schuster",
+        "Vagrant Gautam",
+        "Katja Markert"
+      ],
+      "abstract": "As large language models (LLMs) are more frequently used in retrieval-augmented generation pipelines, it is increasingly relevant to study their behavior under knowledge conflicts.Thus far, the role of the source of the retrieved information has gone unexamined.We address this gap with a novel framework to investigate how source preferences affect LLM resolution of inter-context knowledge conflicts in English, motivated by interdisciplinary research on credibility.By using synthetic sources, we study preferences for different types of sources without inheriting the biases of specific real-world sources.With a comprehensive, tightly-controlled evaluation of 13 open-weight LLMs, we find that LLMs prefer institutionallycorroborated information (e.g., government or newspaper sources) over information from people and social media.However, these source preferences can be reversed by simply repeating information from less credible sources.To mitigate repetition effects and maintain consistent preferences, we propose a novel method that reduces repetition bias by up to 79.2%, while also maintaining at least 72.5% of original preferences.We release all data and code to encourage future work on credibility and source preferences in knowledge-intensive NLP.",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1357",
+      "pdfUrl": "https://aclanthology.org/2026.acl-long.1357.pdf",
+      "citations": 0,
+      "score": 0.0745,
+      "titleHits": [
+        "knowledge",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166850274",
+      "title": "When Facts Change: Temporal Knowledge Conflict Resolution in LLMs",
+      "authors": [
+        "Jonas Wallat",
+        "Wolfgang Nejdl",
+        "Sandipan Sikdar"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) systems require large language models (LLMs) to reconcile discrepancies between their parametric memory-knowledge encoded during training-and contextual inputs provided at inference.When these sources conflict, models often exhibit unstable reasoning and inconsistent factual behavior.We investigate how LLMs resolve such conflicts when the discrepancy arises from temporal misalignment-facts that have changed since the model's knowledge cutoff-and whether mutability, the changeability of facts, can serve as a mediating signal in this process.To do so, we provide WIKIRE-CENTCHANGES, a temporally grounded benchmark with stable and recently updated facts derived from Wikidata.Our results show that while models spontaneously produce temporal reasoning for facts that actually changed -but almost never for stable ones -this differentiation rarely propagates to their final predictions.Explicitly prompting them to consider mutability increases references to temporal change but does not improve factual accuracy, revealing a disconnect between verbalized reasoning and prediction behavior.We further show that the failure point is scale-dependent: smaller models rarely detect the underlying conflict, while larger models detect it but fail to act on their mutability judgments.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.103",
+      "pdfUrl": "https://aclanthology.org/2026.findings-acl.103.pdf",
+      "citations": 0,
+      "score": 0.0713,
+      "titleHits": [
+        "knowledge",
+        "conflict",
+        "resolution"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222297244",
+      "title": "Which Knowledge Should LLMs Trust? Uncovering a Generalizable Steering Direction Across Knowledge Conflicts",
+      "authors": [
+        "Yibin Lou",
+        "Yi Hu",
+        "Jianhui Chen",
+        "Chenpeng Wang",
+        "Muhan Zhang",
+        "Liangming Pan"
+      ],
+      "abstract": "Large Language Models (LLMs) frequently encounter conflicts between internal parametric knowledge and external contextual knowledge, yet the mechanisms governing this selection remain unclear. We show that the choice between context and parametric knowledge is linearly represented and can be controlled along a single direction in the model's residual stream. We first demonstrate that this direction generalizes across factual-conflict settings, including context formats, knowledge categories, and datasets, while consistently shifting behavior between parametric and contextual answers. We then transfer a direction learned from simple factual conflicts to three more complex task families: RAG, memory, and rule following, where models must acquire information from retrieved documents, interaction histories, or explicit rules. Across four model families and multiple transfer settings, steering consistently improves the use of prompt-provided information over the unsteered model. These results suggest that the direction captures a transferable preference for external knowledge rather than a mechanism specific to factual conflicts.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-14",
+      "url": "https://doi.org/10.48550/arxiv.2610.20067",
+      "pdfUrl": "https://arxiv.org/pdf/2610.20067",
+      "citations": 0,
+      "score": 0.0682,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222366468",
+      "title": "Multi-Agent LLM Systems: Memory Management, Coordination Failures and Semantic Conflict Resolution",
+      "authors": [
+        "Satyam Sharma"
+      ],
+      "abstract": "As large language model (LLM) systems move from using one agent at a time to working with multiple agents together, keeping the system stable and ensuring memory stays accurate is still a major challenge. Making linear tasks work with multiple agents hurts performance by up to 70% because of extra communication and problems that spread out, but tasks that can be done at the same time can improve performance by up to 81% (Kim et al., 2025). Right now, the memory management tools we use like flat conversation logs, RAG retrieval and single-agent versioning systems (Wu et al., 2025; Su et al., 2026) do not work well when there are conflicts in open-domain semantic merges. They either need strict locks or special compilers for specific domains to handle these issues. To tackle these bottlenecks, this review paper brings together real-world failure categories, system-level checks and memory designs. It introduces a Git-managed multi-agent framework that includes dynamic task assignment, secure branch execution in isolated environments and external oversight using an LLM as a judge, along with council-based meaning-based decision making. In the end, we identify and outline the main research questions that still need to be addressed in areas like sharing experiences between different agents, figuring out the causes of faults and resolving conflicts in meaning.",
+      "venue": "Dandao Xuebao/Journal of Ballistics",
+      "publishedAt": "2026-10-14",
+      "url": "https://ballisticsjournal.com/index.php/journal/article/view/743",
+      "pdfUrl": "https://ballisticsjournal.com/index.php/journal/article/download/743/513",
+      "citations": 0,
+      "score": 0.0674,
+      "titleHits": [
+        "conflict",
+        "resolution",
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7164172388",
+      "title": "From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs",
+      "authors": [
+        "Runze Jiang",
+        "Taiqiang Wu",
+        "Yan Wang (15435)",
+        "Bingyu Zhu",
+        "Longtao Huang"
+      ],
+      "abstract": "When large language models generate from retrieved or augmented contexts, conflicts between external context and parametric priors remain a central reliability bottleneck. Existing contrastive decoding methods follow a \\emph{context-aware} paradigm that unilaterally amplifies context over parametric priors, overwriting correct priors when the context is erroneous. We generalize this to the \\textbf{conflict-aware} paradigm that dynamically allocates authority between prior and context based on conflict signals, rather than presupposing context trustworthiness. We show that the affine combination of prior and context logits yields a \\textbf{power family} with an inherent \\textbf{regime asymmetry}: extrapolation amplifies errors unboundedly when the prior is correct, interpolation under-corrects when the context is correct, and no static regime covers both. Existing contrastive decoding methods are instances of this family, mostly extrapolative. To evaluate both conflict directions, we propose TriState-Bench, a model-aware evaluation protocol that calibrates per-model prior knowledge to measure three conflict states: correction, resistance, and agreement. To resolve the asymmetry, we propose Adaptive Regime Routing (ARR), which routes between regimes at each step, lifting resistance EM from below 6 to 16--33 without sacrificing correction or agreement. Our code is available at https://github.com/keith-Jiang/conflict-aware-decoding.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-06-09",
+      "url": "https://doi.org/10.48550/arxiv.2606.10298",
+      "pdfUrl": "https://arxiv.org/pdf/2606.10298",
+      "citations": 0,
+      "score": 0.0546,
+      "titleHits": [
+        "knowledge",
+        "conflict"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154177581",
+      "title": "When LLMs Lag Behind: Knowledge Conflicts from Evolving APIs in Code Generation",
+      "authors": [
+        "Ahmed Nusayer Ashik",
+        "Shaowei Wang",
+        "Tse-Hsun Chen",
+        "Muhammad Asaduzzaman",
+        "Yuan Tian"
+      ],
+      "abstract": "The rapid evolution of software libraries creates a significant challenge for Large Language Models (LLMs), whose static parametric knowledge often becomes stale post-training. While retrieval-augmented generation (RAG) is commonly used to provide up-to-date API specifications, \"context-memory conflict\" arises when external instructions contradict a model's internal parametric knowledge. This paper presents a systematic empirical study of LLM code generation under API evolution (e.g., API deprecation, API modification, and API addition), by constructing a benchmark of 270 real-world updates from eight Python libraries. We evaluate four LLM families of 11 models. Our results show that without comprehensive documentation, LLMs struggle to prioritize external context, averaging only 42.55% of generated code examples are executable in the target environment. While structured documentation and larger model scales improve LLMs' ability to update adoption, they do not fully resolve executability issues with a low 66.36% executable rate. In addition, reasoning-based strategies (e.g., Self-Reflection) significantly boost LLMs' performance with 11% improvement on executable rate. Our findings highlight the persistence of outdated patterns from LLMs, even when API update specifications are provided, and emphasize the need for evolution-aware benchmarks and techniques.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-10",
+      "url": "https://doi.org/10.48550/arxiv.2604.09515",
+      "pdfUrl": "https://arxiv.org/pdf/2604.09515",
+      "citations": 0,
+      "score": 0.0546,
+      "titleHits": [
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160408279",
+      "title": "Multi-Agent Strategic Games with LLMs",
+      "authors": [
+        "Maxim Chupilkin"
+      ],
+      "abstract": "This paper asks whether large language models (LLMs) can be used to study the strategic foundations of conflict and cooperation. I introduce LLMs as experimental subjects in a repeated security dilemma and evaluate whether they reproduce canonical mechanisms from international relations theory. The baseline game is extended along three theoretically central dimensions: multipolarity, finite time horizons, and the availability of communication. Across multiple models, the results exhibit systematic and consistent patterns: multipolarity increases the likelihood of conflict, finite horizons induce universal unraveling consistent with backward-induction logic, and communication reduces conflict by enabling signaling and reciprocity. Beyond observed behavior, the design provides access to agents' private reasoning and public messages, allowing choices to be linked to underlying strategic logics such as preemption, cooperation under uncertainty, and trust-building. The contribution is primarily methodological. LLM-based experiments offer a scalable, transparent, and replicable approach to probing theoretical mechanisms.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-05",
+      "url": "https://doi.org/10.48550/arxiv.2605.03604",
+      "pdfUrl": "https://arxiv.org/pdf/2605.03604",
+      "citations": 1,
+      "score": 0.0413,
+      "titleHits": []
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "query": "large language model ensemble pairwise ranking generative fusion",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4415795652",
+      "title": "Prediction-Powered Ranking of Large Language Models",
+      "authors": [
+        "Ivi Chatzi",
+        "Eleni Straitouri",
+        "Suhas Thejaswi",
+        "Manuel Gomez-Rodriguez"
+      ],
+      "abstract": "Large language models are often ranked according to their level of alignment with human preferences -- a model is better than other models if its outputs are more frequently preferred by humans. One of the popular ways to elicit human preferences utilizes pairwise comparisons between the outputs provided by different models to the same inputs. However, since gathering pairwise comparisons by humans is costly and time-consuming, it has become a common practice to gather pairwise comparisons by a strong large language model -- a model strongly aligned with human preferences. Surprisingly, practitioners cannot currently measure the uncertainty that any mismatch between human and model preferences may introduce in the constructed rankings. In this work, we develop a statistical framework to bridge this gap. Given a (small) set of pairwise comparisons by humans and a large set of pairwise comparisons by a model, our framework provides a rank-set -- a set of possible ranking positions -- for each of the models under comparison. Moreover, it guarantees that, with a probability greater than or equal to a user-specified value, the rank-sets cover the true ranking consistent with the distribution of human pairwise preferences asymptotically. Using pairwise comparisons made by humans in the LMSYS Chatbot Arena platform and pairwise comparisons made by three strong large language models, we empirically demonstrate the effectivity of our framework and show that the rank-sets constructed using only pairwise comparisons by the strong large language models are often inconsistent with (the distribution of) human pairwise preferences.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-3594",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.3376,
+      "titleHits": [
+        "large",
+        "language",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402684219",
+      "title": "URG: A Unified Ranking and Generation Method for Ensembling Language Models",
+      "authors": [
+        "Bo Lv",
+        "Chen Tang",
+        "Yanan Zhang",
+        "Xin Liu",
+        "Ping Luo",
+        "Yue Yu"
+      ],
+      "abstract": "Prior research endeavors of the ensemble Large Language Models (LLMs) achieved great success by employing an individual language model (LM) rank before the text generation.However, the use of an individual LM ranker faces two primary challenges: (1) The timeintensive nature of the ranking process, stemming from the comparisons between models;(2) The issue of error propagation arising from the separate ranking and generation models within the framework.In order to overcome these challenges, we propose a novel ensemble framework, namely Unified Ranking and Generation (URG).URG represents an end-toend framework that jointly ranks the outputs of LLMs and generates fine-grained fusion results, via utilizing a dedicated cross-attention-based module and noise mitigation training against irrelevant information stemming from bad ranking results.Through extensive experimentation and evaluation, we demonstrate the efficiency and effectiveness of our framework in both the ranking and generation tasks.With the close coordination of the ranking and generation modules, our end-to-end framework achieves the state-of-the-art (SOTA) performance on these tasks, and exhibits substantial enhancements to any of the ensembled models.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.261",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.261.pdf",
+      "citations": 1,
+      "score": 0.254,
+      "titleHits": [
+        "language",
+        "ranking"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4385571189",
+      "title": "LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion",
+      "authors": [
+        "Dongfu Jiang",
+        "Xiang Ren",
+        "Bill Yuchen Lin"
+      ],
+      "abstract": "We present LLM-BL E N D E R, an ensembling framework designed to attain consistently superior performance by leveraging the diverse strengths of multiple open-source large language models (LLMs).Our framework consists of two modules: PAIRRANKER and GEN-FUSER, addressing the observation that optimal LLMs for different examples can significantly vary.PAIRRANKER employs a specialized pairwise comparison method to distinguish subtle differences between candidate outputs.It jointly encodes the input text and a pair of candidates, using cross-attention encoders to determine the superior one.Our results demonstrate that PAIRRANKER exhibits the highest correlation with ChatGPT-based ranking.Then, GENFUSER aims to merge the top-ranked candidates, generating an improved output by capitalizing on their strengths and mitigating their weaknesses.To facilitate largescale evaluation, we introduce a benchmark dataset, MixInstruct, which is a mixture of multiple instruction datasets featuring oracle pairwise comparisons.Our LLM-BL E N D E R significantly outperform individual LLMs and baseline methods across various metrics, establishing a substantial performance gap. 1 2 Open Assistant 12.61% Koala 6.71% Alpaca 11.61% Baize 11.61% StableLM 1.90% FLAN-T5 0.80% Vicuna 21.22% Dolly V2 4.50% MOSS 12.91% ChatGLM 8.51% MPT 7.61% Percentage of Examples Where Each Model Ranks First Which LLM should I use for my input?All!I can ensemble!",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.792",
+      "pdfUrl": "https://aclanthology.org/2023.acl-long.792.pdf",
+      "citations": 141,
+      "score": 0.1815,
+      "titleHits": [
+        "large",
+        "language",
+        "pairwise",
+        "ranking",
+        "generative",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7165764205",
+      "title": "Generative Artificial Intelligence and Large Language Models in Clinical Oncology",
+      "authors": [
+        "Yunfang Yu",
+        "Zhenhui Zhao",
+        "Zi Wang",
+        "Ruichong Lin",
+        "Yuqin Tan",
+        "Yuehua Chen",
+        "Ting Li",
+        "Daniel Tomas Baptista‐Hon",
+        "Xiaoxi Zhang",
+        "Chuan Wu",
+        "Man Tong",
+        "Lijun Zheng",
+        "Junyan Wu",
+        "Olivia Monteiro",
+        "Kang Zhang"
+      ],
+      "abstract": "Cancer remains a major global health challenge, and the increasing availability of multimodal biomedical data has created unprecedented opportunities for precision oncology. Recent advances in generative artificial intelligence (AI), particularly large language models (LLMs), have enabled new approaches for integrating heterogeneous data sources, including electronic health records, medical imaging, pathology, genomics, and clinical text. However, current studies remain fragmented across specific tasks, cancer types, and model architectures, and a comprehensive synthesis of how generative AI can support the entire oncology continuum is still lacking. This review provides an overview of generative AI in clinical oncology, covering LLMs, generative adversarial networks, diffusion models, and multimodal foundation models. We summarize their methodological foundations and discuss applications in cancer diagnosis, prognosis prediction, treatment planning, patient management, and clinical trial optimization. Particular attention is given to multimodal data integration, synthetic data generation, clinical reasoning, and decision support, together with current challenges related to interpretability, reliability, data privacy, regulatory governance, and real-world implementation. By consolidating recent technological advances and clinical evidence, this review highlights future priorities toward safe, trustworthy, and clinically deployable intelligent oncology systems. Emerging agent-based architectures and human-AI collaborative workflows may further expand the clinical utility of generative AI in oncology.",
+      "venue": "MedComm",
+      "publishedAt": "2026-06-23",
+      "url": "https://doi.org/10.1002/mco2.70833",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.1422,
+      "titleHits": [
+        "large",
+        "language",
+        "generative"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391156874",
+      "title": "Knowledge Fusion of Large Language Models",
+      "authors": [
+        "Fanqi Wan",
+        "Xinting Huang",
+        "Deng Cai",
+        "Xiaojun Quan",
+        "Wei Bi",
+        "Shuming Shi"
+      ],
+      "abstract": "While training large language models (LLMs) from scratch can generate models with distinct functionalities and strengths, it comes at significant costs and may result in redundant capabilities. Alternatively, a cost-effective and compelling approach is to merge existing pre-trained LLMs into a more potent model. However, due to the varying architectures of these LLMs, directly blending their weights is impractical. In this paper, we introduce the notion of knowledge fusion for LLMs, aimed at combining the capabilities of existing LLMs and transferring them into a single LLM. By leveraging the generative distributions of source LLMs, we externalize their collective knowledge and unique strengths, thereby potentially elevating the capabilities of the target model beyond those of any individual source LLM. We validate our approach using three popular LLMs with different architectures--Llama-2, MPT, and OpenLLaMA--across various benchmarks and tasks. Our findings confirm that the fusion of LLMs can improve the performance of the target model across a range of capabilities such as reasoning, commonsense, and code generation. Our code, model weights, and data are public at \\url{https://github.com/fanqiwan/FuseLLM}.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-01-19",
+      "url": "https://doi.org/10.48550/arxiv.2401.10491",
+      "pdfUrl": "https://arxiv.org/pdf/2401.10491",
+      "citations": 10,
+      "score": 0.1316,
+      "titleHits": [
+        "large",
+        "language",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401043452",
+      "title": "On-the-Fly Fusion of Large Language Models and Machine Translation",
+      "authors": [
+        "Hieu Hoang",
+        "Huda Khayrallah",
+        "Marcin Junczys-Dowmunt"
+      ],
+      "abstract": "We propose on-the-fly ensembling of a neural machine translation (NMT) model with a large language model (LLM), prompted on the same task and input.Through experiments on 4 language directions with varying data amounts, we find that a slightly weaker-at-translation LLM can improve translations of a NMT model, and such an ensemble can produce better translations than ensembling two stronger NMT models.We demonstrate that our ensemble method can be combined with various techniques from LLM prompting, such as in context learning and translation context.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-naacl.35",
+      "pdfUrl": "https://aclanthology.org/2024.findings-naacl.35.pdf",
+      "citations": 7,
+      "score": 0.1164,
+      "titleHits": [
+        "large",
+        "language",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405263655",
+      "title": "SpecFuse: Ensembling Large Language Models via Next-Segment Prediction",
+      "authors": [
+        "Bo Lv",
+        "Liu, Nayu",
+        "Chen Tang",
+        "Xin Liu",
+        "Yue Yu",
+        "Ping Luo"
+      ],
+      "abstract": "Ensembles of generative large language models (LLMs) are a promising way to compensate for individual model limitations, integrating the strengths of different LLMs. Existing LLM ensemble methods, however, face limitations such as first-token delay and challenges in long-range semantic collaboration between models, Moreover, they typically assume equal voting weights for all models during ensemble, ignoring task-specific performance differences among models. In this work, we propose SpecEM, a training-free, plug-and-play LLM ensemble framework that dynamically adjusts each model's model contribution in real time based on task performance. Inspired by speculative decoding, SpecEM iteratively performs drafting and verification, allowing models to collaborate semantically at the segment level for integrated output. Furthermore, we introduce an online feedback mechanism with multiplicative weight updates, where each model's voting weight is adjusted on-the-fly according to how often it outperforms others during verification stage, ensuring that stronger models exert greater influence during ensembling. Experimental results on five LLM families (ranging from 7B to 72B parameters) and six benchmark datasets, spanning open-domain instruction following, reasoning, commonsense, demonstrate consistent performance improvements compared to state-of-the-art LLM ensemble methods. Our code is available at https://github.com/lvbotenbest/SpecEM.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-10",
+      "url": "https://doi.org/10.48550/arxiv.2412.07380",
+      "pdfUrl": "https://arxiv.org/pdf/2412.07380",
+      "citations": 0,
+      "score": 0.1137,
+      "titleHits": [
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138113670",
+      "title": "ProFuser: Progressive Fusion of Large Language Models",
+      "authors": [
+        "Tianyuan Shi",
+        "Fanqi Wan",
+        "Canbin Huang",
+        "Xiaojun Quan",
+        "Chenliang Li",
+        "Ming Yan",
+        "Ji Zhang",
+        "Minhua Huang",
+        "Wu Kai"
+      ],
+      "abstract": "While fusing the capacities and advantages of various large language models offers a pathway to construct more powerful and versatile models, a fundamental challenge is to properly select advantageous model during training. Existing fusion methods primarily focus on the training mode that uses cross entropy on ground truth in a teacher-forcing setup to measure a model's advantage, which may provide limited insight towards model advantage. In this paper, we introduce a novel approach that enhances the fusion process by incorporating both the training and inference modes. Our method evaluates model advantage not only through cross entropy during training but also by considering inference outputs, providing a more comprehensive assessment. To combine the two modes effectively, we introduce ProFuser to progressively transition from inference mode to training mode. To validate ProFuser's effectiveness, we fused three models, including Vicuna-7B-v1.5, Llama-2-7B-Chat, and MPT-7B-8K-Chat, and demonstrated the improved performance in knowledge, reasoning, and safety compared to baseline methods.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2026-03-14",
+      "url": "https://doi.org/10.1609/aaai.v40i39.40577",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/40577/44538",
+      "citations": 0,
+      "score": 0.1057,
+      "titleHits": [
+        "large",
+        "language",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412673552",
+      "title": "QPP-RA: Aggregating Large Language Model Rankings",
+      "authors": [
+        "Filippo Betello",
+        "Matteo Russo",
+        "Paul Dütting",
+        "Stefano Leonardi",
+        "Fabrizio Silvestri"
+      ],
+      "abstract": "Recent advances in Large Language Models (LLMs) have significantly improved search and recommendation systems. In the field of information retrieval, LLMs are increasingly used as re-rankers to refine the relevance of documents initially retrieved by search algorithms. It is also a common strategy to apply ranking aggregation techniques to improve the performance of the search algorithm. Existing aggregation methods, such as Borda Count and Reciprocal Rank Fusion (RRF), rely exclusively on the positional information of the retrieved documents and do not take into account the different performance levels of the different models, potentially degrading the overall effectiveness.",
+      "venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+      "publishedAt": "2025-07-18",
+      "url": "https://doi.org/10.1145/3731120.3744575",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0987,
+      "titleHits": [
+        "large",
+        "language",
+        "model"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415795422",
+      "title": "Ensemble Learning for Heterogeneous Large Language Models with Deep Parallel Collaboration",
+      "authors": [
+        "Yichong Huang",
+        "Xiaocheng Feng",
+        "Baohang Li",
+        "Yang Xiang",
+        "Hui Wang",
+        "Ting Liu",
+        "Bing Qin"
+      ],
+      "abstract": "Large language models (LLMs) exhibit complementary strengths in various tasks, motivating the research of LLM ensembling. However, existing work focuses on training an extra reward model or fusion model to select or combine all candidate answers, posing a great challenge to the generalization on unseen data distributions. Besides, prior methods use textual responses as communication media, ignoring the valuable information in the internal representations. In this work, we propose a training-free ensemble framework DeePEn, fusing the informative probability distributions yielded by different LLMs at each decoding step. Unfortunately, the vocabulary discrepancy between heterogeneous LLMs directly makes averaging the distributions unfeasible due to the token misalignment. To address this challenge, DeePEn maps the probability distribution of each model from its own probability space to a universal relative space based on the relative representation theory, and performs aggregation. Next, we devise a search-based inverse transformation to transform the aggregated result back to the probability space of one of the ensembling LLMs (main model), in order to determine the next token. We conduct extensive experiments on ensembles of different number of LLMs, ensembles of LLMs with different architectures, and ensembles between the LLM and the specialist model. Experimental results show that (i) DeePEn achieves consistent improvements across six benchmarks covering subject examination, reasoning, and knowledge, (ii) a well-performing specialist model can benefit from a less effective LLM through distribution fusion, and (iii) DeePEn has complementary strengths with other ensemble methods such as voting.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.52202/079017-3808",
+      "pdfUrl": "",
+      "citations": 8,
+      "score": 0.0979,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413169625",
+      "title": "Ensemble Large Language Models: A Survey",
+      "authors": [
+        "Ibomoiye Domor Mienye",
+        "Theo G. Swart"
+      ],
+      "abstract": "Large language models (LLMs) have transformed the field of natural language processing (NLP), achieving state-of-the-art performance in tasks such as translation, summarization, and reasoning. Despite their impressive capabilities, challenges persist, including biases, limited interpretability, and resource-intensive training. Ensemble learning, a technique that combines multiple models to improve performance, presents a promising avenue for addressing these limitations in LLMs. This review explores the emerging field of ensemble LLMs, providing a comprehensive analysis of current methodologies, applications across diverse domains, and existing challenges. By reviewing ensemble strategies and evaluating their effectiveness, this paper highlights the potential of ensemble LLMs to enhance robustness and generalizability while proposing future research directions to advance the field.",
+      "venue": "Information",
+      "publishedAt": "2025-08-13",
+      "url": "https://doi.org/10.3390/info16080688",
+      "pdfUrl": "https://www.mdpi.com/2078-2489/16/8/688/pdf?version=1755076283",
+      "citations": 77,
+      "score": 0.0961,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401834466",
+      "title": "A survey on large language models for recommendation",
+      "authors": [
+        "Likang Wu",
+        "Zhi Zheng",
+        "Zhaopeng Qiu",
+        "Hao Wang",
+        "Hongchao Gu",
+        "Tingjia Shen",
+        "Chuan Qin",
+        "Chen Zhu",
+        "Hengshu Zhu",
+        "Qi Liu",
+        "Hui Xiong",
+        "Enhong Chen"
+      ],
+      "abstract": "",
+      "venue": "World Wide Web",
+      "publishedAt": "2024-08-22",
+      "url": "https://doi.org/10.1007/s11280-024-01291-2",
+      "pdfUrl": "",
+      "citations": 508,
+      "score": 0.0824,
+      "titleHits": [
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410638155",
+      "title": "Uncertainty-Aware Fusion: An Ensemble Framework for Mitigating Hallucinations in Large Language Models",
+      "authors": [
+        "Prasenjit Dey",
+        "Srujana Merugu",
+        "Sivaramakrishnan R Kaveri"
+      ],
+      "abstract": "Large Language Models (LLMs) are known to hallucinate and generate non-factual outputs which can undermine user trust. Traditional methods to directly mitigate hallucinations, such as representation editing and contrastive decoding, often require additional training data and involve high implementation complexity. While ensemble-based approaches harness multiple LLMs to tap into the ''wisdom of crowds'', these methods overlook uncertainties in individual model responses. Recent studies reveal that uncertainty estimation can enable LLMs to self-assess the likelihood of generating hallucinations. In this work, we focus on factoid question answering (QA) and observe that LLMs accuracy and self-assessment capabilities vary widely with different models excelling in different scenarios. Leveraging this insight, we propose Uncertainty-Aware Fusion (UAF), an ensemble framework to reduces hallucinations by strategically combining multiple LLM based on their accuracy and self-assessment abilities. Empirical results on several public benchmark datasets show that UAF outperforms state-of-the-art hallucination mitigation methods by 8% in factual accuracy, while either narrowing or surpassing the performance gap with GPT-4.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2025-05-08",
+      "url": "https://doi.org/10.1145/3701716.3715523",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3701716.3715523",
+      "citations": 8,
+      "score": 0.0798,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410278917",
+      "title": "Dynamic Fusion of Large Language Models for Crisis Communication",
+      "authors": [
+        "Lingzi Hong",
+        "Xiaoying Song",
+        "Anirban Saha Anik",
+        "Vanessa Frías-Martínez"
+      ],
+      "abstract": "People affected by crises increasingly rely on social media platforms for real-time information and assistance. This underscores the need for a robust and reliable approach to provide accurate and timely information to affected individuals. Large Language Models (LLMs), which can understand user queries and generate responses, have the potential to act as assistants in crisis response. We explore various approaches, including instruction prompts, retrieval-augmented generation, and dynamic fusion of LLMs, to generate responses that address the information needs of affected individuals on social media platforms. Experiments demonstrate that the dynamic fusion approach produces better crisis responses across key evaluation dimensions, including professionalism, actionability, empathy, and relevance.",
+      "venue": "Proceedings of the ... International ISCRAM Conference",
+      "publishedAt": "2025-05-11",
+      "url": "https://doi.org/10.59297/nqysjq45",
+      "pdfUrl": "https://ojs.iscram.org/index.php/Proceedings/article/download/152/127",
+      "citations": 5,
+      "score": 0.0753,
+      "titleHits": [
+        "large",
+        "language",
+        "fusion"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412945429",
+      "title": "Cool-Fusion: Fuse Large Language Models without Training",
+      "authors": [
+        "Cong Liu",
+        "Xiaojun Quan",
+        "Yan Pan",
+        "Weigang Wu",
+        "Xu Chen",
+        "Liang Lin"
+      ],
+      "abstract": "We focus on the problem of fusing two or more heterogeneous large language models (LLMs) to leverage their complementary strengths.One of the challenges of model fusion is high computational load, specifically in fine-tuning or aligning vocabularies.To address this, we propose Cool-Fusion, a simple yet effective approach that fuses the knowledge of source LLMs, which does not require training.Unlike ensemble methods, Cool-Fusion is applicable to any set of source LLMs that have different vocabularies.To overcome the vocabulary discrepancies among LLMs, we ensemble LLMs on text level, allowing them to rerank the generated texts by each other with different granularities.Extensive experiments have been conducted across a variety of benchmark datasets.On GSM8K, Cool-Fusion increases accuracy from three strong source LLMs by a significant margin of 17.4%.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.521",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.521.pdf",
+      "citations": 1,
+      "score": 0.0735,
+      "titleHits": [
+        "large",
+        "language",
+        "fusion"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2503.10881",
+      "title": "SCE: Scalable Consistency Ensembles Make Blackbox Large Language Model Generation More Reliable",
+      "authors": [
+        "Jiaxin Zhang",
+        "Zhuohang Li",
+        "Wendi Cui",
+        "Kamalika Das",
+        "Bradley malin",
+        "Sricharan Kumar"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable performance, yet their diverse strengths and weaknesses prevent any single LLM from achieving dominance across all tasks. Ensembling multiple LLMs is a promising approach to generate reliable responses but conventional ensembling frameworks suffer from high computational overheads. This work introduces Scalable Consistency Ensemble (SCE), an efficient framework for ensembling LLMs by prompting consistent outputs. The SCE framework systematically evaluates and integrates outputs to produce a cohesive result through two core components: SCE-CHECK, a mechanism that gauges the consistency between response pairs via semantic equivalence; and SCE-FUSION, which adeptly merges the highest-ranked consistent responses from SCE-CHECK, to optimize collective strengths and mitigating potential weaknesses. To improve the scalability with multiple inference queries, we further propose ``{You Only Prompt Once}'' (YOPO), a novel technique that reduces the inference complexity of pairwise comparison from quadratic to constant time. We perform extensive empirical evaluations on diverse benchmark datasets to demonstrate \\methodName's effectiveness. Notably, the \\saccheckcomponent outperforms conventional baselines with enhanced performance and a significant reduction in computational overhead.",
+      "venue": "cs.CL",
+      "publishedAt": "2025-03-13",
+      "url": "http://arxiv.org/abs/2503.10881v1",
+      "pdfUrl": "https://arxiv.org/pdf/2503.10881",
+      "citations": 0,
+      "score": 0.0688,
+      "titleHits": [
+        "large",
+        "language",
+        "model"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403928909",
+      "title": "Determine-Then-Ensemble: Necessity of Top-k Union for Large Language Model Ensembling",
+      "authors": [
+        "Yuxuan Yao",
+        "Han Wu",
+        "Mingyang Liu",
+        "Sichun Luo",
+        "Xiongwei Han",
+        "Jie Liu",
+        "Zhijiang Guo",
+        "Linqi Song"
+      ],
+      "abstract": "Large language models (LLMs) exhibit varying strengths and weaknesses across different tasks, prompting recent studies to explore the benefits of ensembling models to leverage their complementary advantages. However, existing LLM ensembling methods often overlook model compatibility and struggle with inefficient alignment of probabilities across the entire vocabulary. In this study, we empirically investigate the factors influencing ensemble performance, identifying model performance, vocabulary size, and response style as key determinants, revealing that compatibility among models is essential for effective ensembling. This analysis leads to the development of a simple yet effective model selection strategy that identifies compatible models. Additionally, we introduce the \\textsc{Uni}on \\textsc{T}op-$k$ \\textsc{E}nsembling (\\textsc{UniTE}), a novel approach that efficiently combines models by focusing on the union of the top-k tokens from each model, thereby avoiding the need for full vocabulary alignment and reducing computational overhead. Extensive evaluations across multiple benchmarks demonstrate that \\textsc{UniTE} significantly enhances performance compared to existing methods, offering a more efficient framework for LLM ensembling.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-10-03",
+      "url": "https://doi.org/10.48550/arxiv.2410.03777",
+      "pdfUrl": "https://arxiv.org/pdf/2410.03777",
+      "citations": 0,
+      "score": 0.0681,
+      "titleHits": [
+        "large",
+        "language",
+        "model",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410311153",
+      "title": "Large Language Model Synergy for Ensemble Learning in Medical Question Answering: Design and Evaluation Study",
+      "authors": [
+        "Han Yang",
+        "Mingchen Li",
+        "Huixue Zhou",
+        "Yongkang Xiao",
+        "Qian Fang",
+        "Shuang Zhou",
+        "Rui Zhang"
+      ],
+      "abstract": "Background: Large language models (LLMs) have demonstrated remarkable capabilities in natural language processing tasks, including medical question-answering (QA). However, individual LLMs often exhibit varying performance across different medical QA datasets. We benchmarked individual zero-shot LLMs (GPT-4, Llama2-13B, Vicuna-13B, MedLlama-13B, and MedAlpaca-13B) to assess their baseline performance. Within the benchmark, GPT-4 achieves the best 71% on MedMCQA (medical multiple-choice question answering dataset), Vicuna-13B achieves 89.5% on PubMedQA (a dataset for biomedical question answering), and MedAlpaca-13B achieves the best 70% among all, showing the potential for better performance across different tasks and highlighting the need for strategies that can harness their collective strengths. Ensemble learning methods, combining multiple models to improve overall accuracy and reliability, offer a promising approach to address this challenge. Objective: To develop and evaluate efficient ensemble learning approaches, we focus on improving performance across 3 medical QA datasets through our proposed two ensemble strategies. Methods: Our study uses 3 medical QA datasets: PubMedQA (1000 manually labeled and 11,269 test, with yes, no, or maybe answered for each question), MedQA-USMLE (Medical Question Answering dataset based on the United States Medical Licensing Examination; 12,724 English board-style questions; 1272 test, 5 options), and MedMCQA (182,822 training/4183 test questions, 4-option multiple choice). We introduced the LLM-Synergy framework, consisting of two ensemble methods: (1) a Boosting-based Weighted Majority Vote ensemble, refining decision-making by adaptively weighting each LLM and (2) a Cluster-based Dynamic Model Selection ensemble, dynamically selecting optimal LLMs for each query based on question-context embeddings and clustering. Results: Both ensemble methods outperformed individual LLMs across all 3 datasets. Specifically comparing the best individual LLM, the Boosting-based Majority Weighted Vote achieved accuracies of 35.84% on MedMCQA (+3.81%), 96.21% on PubMedQA (+0.64%), and 37.26% (tie) on MedQA-USMLE. The Cluster-based Dynamic Model Selection yields even higher accuracies of 38.01% (+5.98%) for MedMCQA, 96.36% (+1.09%) for PubMedQA, and 38.13% (+0.87%) for MedQA-USMLE. Conclusions: The LLM-Synergy framework, using 2 ensemble methods, represents a significant advancement in leveraging LLMs for medical QA tasks. Through effectively combining the strengths of diverse LLMs, this framework provides a flexible and efficient strategy adaptable to current and future challenges in biomedical informatics.",
+      "venue": "Journal of Medical Internet Research",
+      "publishedAt": "2025-05-12",
+      "url": "https://doi.org/10.2196/70080",
+      "pdfUrl": "",
+      "citations": 62,
+      "score": 0.0668,
+      "titleHits": [
+        "large",
+        "language",
+        "model",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400529373",
+      "title": "LLM-Ensemble: Optimal Large Language Model Ensemble Method for E-commerce Product Attribute Value Extraction",
+      "authors": [
+        "Chenhao Fang",
+        "Xiaohan Li",
+        "Zezhong Fan",
+        "Jianpeng Xu",
+        "Kaushiki Nag",
+        "Evren Körpeoğlu",
+        "Sushant Kumar",
+        "Kannan Achan"
+      ],
+      "abstract": "Product attribute value extraction is a pivotal component in Natural Language Processing (NLP) and the contemporary e-commerce industry. The provision of precise product attribute values is fundamental in ensuring high-quality recommendations and enhancing customer satisfaction. The recently emerging Large Language Models (LLMs) have demonstrated state of-the-art performance in numerous attribute extraction tasks, without the need for domain-specific training data. Nevertheless, varying strengths and weaknesses are exhibited by different LLMs due to the diversity in data, architectures, and hyperparameters. This variation makes them complementary to each other, with no single LLM dominating all others. Considering the diverse strengths and weaknesses of LLMs, it becomes necessary to develop an ensemble method that leverages their complementary potentials.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2024-07-10",
+      "url": "https://doi.org/10.1145/3626772.3661357",
+      "pdfUrl": "",
+      "citations": 53,
+      "score": 0.055,
+      "titleHits": [
+        "large",
+        "language",
+        "model",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400488119",
+      "title": "Merge, Ensemble, and Cooperate! A Survey on Collaborative Strategies in the Era of Large Language Models",
+      "authors": [
+        "Jinliang Lu",
+        "Pang, Ziliang",
+        "Xiao, Min",
+        "Yaochen Zhu",
+        "Rui Xia",
+        "Jiajun Zhang"
+      ],
+      "abstract": "The remarkable success of Large Language Models (LLMs) has ushered natural language processing (NLP) research into a new era. Despite their diverse capabilities, LLMs trained on different corpora exhibit varying strengths and weaknesses, leading to challenges in maximizing their overall efficiency and versatility. To address these challenges, recent studies have explored collaborative strategies for LLMs. This paper provides a comprehensive overview of this emerging research area, highlighting the motivation behind such collaborations. Specifically, we categorize collaborative strategies into three primary approaches: Merging, Ensemble, and Cooperation. Merging involves integrating multiple LLMs in the parameter space. Ensemble combines the outputs of various LLMs. Cooperation} leverages different LLMs to allow full play to their diverse capabilities for specific tasks. We provide in-depth introductions to these methods from different perspectives and discuss their potential applications. Additionally, we outline future research directions, hoping this work will catalyze further studies on LLM collaborations and paving the way for advanced NLP applications.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-07-08",
+      "url": "https://doi.org/10.48550/arxiv.2407.06089",
+      "pdfUrl": "https://arxiv.org/pdf/2407.06089",
+      "citations": 7,
+      "score": 0.052,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415201218",
+      "title": "Harnessing Multiple Large Language Models: A Survey on LLM Ensemble",
+      "authors": [
+        "Zhijun Chen",
+        "J. Jenny Li",
+        "J. Jenny Li",
+        "Pengpeng Chen",
+        "Zhuoran Li",
+        "Kai Sun",
+        "Yuankai Luo",
+        "Qianren Mao",
+        "Ming Li",
+        "Likang Xiao",
+        "Dingqi Yang",
+        "Yikun Ban",
+        "Hailong Sun"
+      ],
+      "abstract": "LLM Ensemble---which involves the comprehensive use of multiple large language models (LLMs), each aimed at handling user queries during downstream inference, to benefit from their individual strengths---has gained substantial attention recently. The widespread availability of LLMs, coupled with their varying strengths and out-of-the-box usability, has profoundly advanced the field of LLM Ensemble. This paper presents the first systematic review of recent developments in LLM Ensemble. First, we introduce our taxonomy of LLM Ensemble and discuss several related research problems. Then, we provide a more in-depth classification of the methods under the broad categories of ``ensemble-before-inference, ensemble-during-inference, ensemble-after-inference'', and review relevant methods. Finally, we introduce related benchmarks and applications, summarize existing studies, and suggest future research directions. GitHub project link is: https://github.com/junchenzhi/Awesome-LLM-Ensemble.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2026-09-01",
+      "url": "https://doi.org/10.24963/ijcai.2026/867",
+      "pdfUrl": "https://www.ijcai.org/proceedings/2026/0867.pdf",
+      "citations": 6,
+      "score": 0.044,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392181734",
+      "title": "Purifying Large Language Models by Ensembling a Small Language Model",
+      "authors": [
+        "Tianlin Li",
+        "Qian Liu",
+        "Tianyu Pang",
+        "Chao‐Hai Du",
+        "Qing Ju Guo",
+        "Yang Liu",
+        "Min Lin"
+      ],
+      "abstract": "The emerging success of large language models (LLMs) heavily relies on collecting abundant training data from external (untrusted) sources. Despite substantial efforts devoted to data cleaning and curation, well-constructed LLMs have been reported to suffer from copyright infringement, data poisoning, and/or privacy violations, which would impede practical deployment of LLMs. In this study, we propose a simple and easily implementable method for purifying LLMs from the negative effects caused by uncurated data, namely, through ensembling LLMs with benign and small language models (SLMs). Aside from theoretical guarantees, we perform comprehensive experiments to empirically confirm the efficacy of ensembling LLMs with SLMs, which can effectively preserve the performance of LLMs while mitigating issues such as copyright infringement, data poisoning, and privacy violations.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-19",
+      "url": "https://doi.org/10.48550/arxiv.2402.14845",
+      "pdfUrl": "https://arxiv.org/pdf/2402.14845",
+      "citations": 2,
+      "score": 0.0424,
+      "titleHits": [
+        "large",
+        "language",
+        "model"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401043635",
+      "title": "Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models",
+      "authors": [
+        "Keming Lu",
+        "Hongyi Yuan",
+        "Runji Lin",
+        "Junyang Lin",
+        "Zheng Yuan",
+        "Chang Zhou",
+        "Jingren Zhou"
+      ],
+      "abstract": "Keming Lu, Hongyi Yuan, Runji Lin, Junyang Lin, Zheng Yuan, Chang Zhou, Jingren Zhou. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2024.",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.109",
+      "pdfUrl": "https://aclanthology.org/2024.naacl-long.109.pdf",
+      "citations": 28,
+      "score": 0.042,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166891971",
+      "title": "AdaFuse: Adaptive Ensemble Decoding for Large Language Models",
+      "authors": [
+        "Chengming Cui",
+        "Tianxin Wei",
+        "Ziyi Chen",
+        "Ruizhong Qiu",
+        "Zhichen Zeng",
+        "Zhining Liu",
+        "Xuying Ning",
+        "Duo Zhou",
+        "Jingrui He"
+      ],
+      "abstract": "Chengming Cui, Tianxin Wei, Ziyi Chen, Ruizhong Qiu, Zhichen Zeng, Zhining Liu, Xuying Ning, Duo Zhou, Jingrui He. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1974",
+      "pdfUrl": "https://aclanthology.org/2026.acl-long.1974.pdf",
+      "citations": 0,
+      "score": 0.036,
+      "titleHits": [
+        "large",
+        "language",
+        "ensemble"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411233039",
+      "title": "COSMosFL: Ensemble of Small Language Models for Fault Localisation",
+      "authors": [
+        "Hyunjoon Cho",
+        "Sungmin Kang",
+        "Gabin An",
+        "Shin Yoo"
+      ],
+      "abstract": "LLMs are rapidly being adopted to build powerful tools and agents for software engineering, but most of them rely heavily on extremely large closed-source models. This, in turn, can hinder wider adoption due to security issues as well as financial cost and environmental impact. Recently, a number of open source Small Language Models (SLMs) are being released and gaining traction. While SLMs are smaller, more energy-efficient, and therefore easier to locally deploy, they tend to show worse performance when compared to larger closed LLMs. We present COSMos, a task-level LLM ensemble technique that uses voting mechanism, to provide a broader range of choice between SLMs and LLMs. We instantiate COSMos with an LLM-based Fault Localisation technique, AutoFL, and report the cost-benefit trade-off between LLM accuracy and various costs such as energy consumption, inference time, and the number of tokens used. An empirical evaluation using Defects4J shows that COSMos can build effective ensembles that can achieve Pareto-optimality in terms of FL accuracy and inference cost, when compared to individual models.",
+      "venue": "Computer science Natural language processing",
+      "publishedAt": "2025-05-03",
+      "url": "https://doi.org/10.1109/llm4code66737.2025.00007",
+      "pdfUrl": "",
+      "citations": 2,
+      "score": 0.0297,
+      "titleHits": [
+        "language",
+        "ensemble"
+      ]
+    }
+  ]
+}

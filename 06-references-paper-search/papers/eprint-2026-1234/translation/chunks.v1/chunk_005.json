@@ -1,0 +1,99 @@
+{
+  "chunk_id": 5,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p3_t14",
+      "type": "paragraph",
+      "text": "the incentives behind responsiveness. a generic lower-bound on the budget required to incentivize respon-",
+      "zh": "响应性背后激励的工作。激励响应性所需预算的一个一般性下界；"
+    },
+    {
+      "id": "p3_t15",
+      "type": "paragraph",
+      "text": "Incentives and blockchain. Since blockchain applications of- siveness; (iv) we do not require complete knowledge of the network ten involves significant monetary aspects, aligning incentives with latency distribution, and instead construct responsive mechanisms",
+      "zh": "激励与区块链。由于区块链应用通常涉及显著的金钱因素，(iv) 我们不要求完全掌握网络延迟分布，而是构造响应式机制，使激励与诚实行为对齐就成为实际协议设计的重要组成部分。"
+    },
+    {
+      "id": "p3_t16",
+      "type": "paragraph",
+      "text": "honest behavior is a major part of practical protocol design. This as a function of the available distributional information (e.g., only",
+      "zh": "作为可用的分布信息（例如仅知道均值与方差的上界）的函数。"
+    },
+    {
+      "id": "p3_t17",
+      "type": "paragraph",
+      "text": "has been an active area of research for several years, with analysis bounds on the mean and variance).",
+      "zh": "这是其（均值与方差的）界限。"
+    },
+    {
+      "id": "p3_t18",
+      "type": "paragraph",
+      "text": "on e.g., selfish-mining in Bitcoin [15, 33], manipulation of random-",
+      "zh": "这一直是数年来活跃的研究领域，已有对如下主题的分析：例如比特币中的自私挖矿 [15, 33]、对随机性"
+    },
+    {
+      "id": "p3_t19",
+      "type": "heading",
+      "level": 2,
+      "text": "2 Preliminaries",
+      "zh": "2 预备知识"
+    },
+    {
+      "id": "p3_t20",
+      "type": "paragraph",
+      "text": "ness beacons and block timestamps [3, 40], centralization [27], and",
+      "zh": "信标（randomness beacons）与区块时间戳的操纵 [3, 40]、中心化 [27]，以及"
+    },
+    {
+      "id": "p3_t21",
+      "type": "paragraph",
+      "text": "rational BFT [4, 9, 20] to name a few. In the past few years, the Notation. For 𝐾∈N, let [𝐾] := {1, . . . , 𝐾}. For a random variemergence of MEV as a major source of revenue has introduced able 𝑋, e𝑋denotes its expectation whenever it is well-defined, and new tensions in aligning validator incentives to the honest action supp(𝑋) its support. Vectors are denoted as ®𝑥= (𝑥1, . . . ,𝑥𝐾), and required for protocol security and performance [16, 29]. Timing for 𝑖∈[𝐾], ®𝑥−𝑖denotes the vector obtained by removing the 𝑖-th games are a prime example of this, and we design mechanisms to coordinate, whereas ®0 denotes the all-zero vector of the appropriate deter them in this work.",
+      "zh": "理性 BFT（rational BFT）[4, 9, 20] 等等。过去几年中，MEV 作为收入来源的兴起，在将验证者激励与协议安全与性能所需的诚实行为对齐方面引入了新的张力 [16, 29]。时机博弈就是这方面的一个典型例子，而本文即设计机制来遏制它们。记号。对 𝐾∈N，令 [𝐾] := {1, . . . , 𝐾}。对随机变量 𝑋，e𝑋 表示其期望（只要它有定义），supp(𝑋) 表示其支撑。向量记作 ⃗𝑥 = (𝑥1, . . . , 𝑥𝐾)；对 𝑖∈[𝐾]，⃗𝑥−𝑖 表示去掉第 𝑖 个分量所得的向量，⃗0 表示适当维度的全零向量。"
+    },
+    {
+      "id": "p3_t22",
+      "type": "paragraph",
+      "text": "dimension. Unless stated otherwise, expectations are taken over all",
+      "zh": "除非另有说明，期望对所有"
+    },
+    {
+      "id": "p3_t23",
+      "type": "paragraph",
+      "text": "Mitigations for timing games. A common theme among pro- exogenous randomness and any randomization in the protocol or",
+      "zh": "外生随机性以及协议或玩家策略中的任何随机化取期望。时机博弈的缓解措施。已有缓解技术的一个共同主题是"
+    },
+    {
+      "id": "p3_t24",
+      "type": "paragraph",
+      "text": "posed mitigation techniques is to detect a block proposal’s “timeli- in players’ strategies.",
+      "zh": "检测区块提议的「时效性」（timeliness），即领导者将其拖延了多久。"
+    },
+    {
+      "id": "p3_t25",
+      "type": "paragraph",
+      "text": "For probability distributions D1 and D2 with pdfs 𝑓1 and 𝑓2, we",
+      "zh": "对具有概率密度函数 𝑓1 与 𝑓2 的概率分布 D1 与 D2，我们"
+    },
+    {
+      "id": "p3_t26",
+      "type": "paragraph",
+      "text": "ness,” that is, by how long it was delayed by the leader. Typically,",
+      "zh": "通常，"
+    },
+    {
+      "id": "p3_t27",
+      "type": "paragraph",
+      "text": "this is done through a quorum of committee members reporting the use the following definition of total variation distance:",
+      "zh": "这是通过委员会成员组成的法定人数（quorum）报告其收到领导者区块的时间来完成的，我们使用如下全变差距离定义："
+    },
+    {
+      "id": "p3_t28",
+      "type": "paragraph",
+      "text": "time they received the leader’s block [2, 34, 38]. Reports are then",
+      "zh": "报告随后由协议聚合成一个单一的时效性度量 [2, 34, 38]。"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "chunk_id": 9,
+  "chunk_total": 52,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p4_t17",
+      "type": "paragraph",
+      "text": "this is transaction fees. In general, T(a) models any utility arising distributions, given Γ, its task will be to set a reward function R from factors outside the system (i.e., exogenous) that are still ob- that incentivizes early proposal for all worlds consistent with Γ. servable within the system (e.g., as part of the block description).",
+      "zh": "交易费。一般地，T(a) 对任何源自系统外部（即外生）、但在系统内仍可观察（例如作为区块描述的一部分）的因素所产生的效用建模。给定 Γ，设计者的任务就是设定一个奖励函数 R，使其对 Γ 一致的激励领导者尽早提议。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p4_t18",
+      "type": "paragraph",
+      "text": "The function T will be chosen by nature. Reward function parameters. In general, we allow R to depend",
+      "zh": "函数 T 由自然选择。奖励函数参数。一般地，我们允许 R 只依赖于系统内可观察的参数——即 R 可以"
+    },
+    {
+      "id": "p4_t19",
+      "type": "list",
+      "items": [
+        "Unknown exogenous utility M(a). M captures utility from ex- only on parameters observable in the system—i.e., R can take as ogenous sources that are unknown within the system. Typical ex- input the realized value of the observable exogenous utility 𝑡=amples of this are miner/maximal extractable value (MEV) [7, 12], T(a). To simplify the formalism, we allow the designer to provide side payments, or other external factors that may not appear within two functions Rearly(𝑡) and Rlate(𝑡). These can be distinct only in the block itself. M is also chosen by nature. In this paper, we often detectable settings; for undetectable settings, they must be the same use MEV as a proxy when discussing the utility M. since R cannot observe the action a.",
+        "Endogenous reward mechanism R. The function R(·) models We permit R to be negative subject to budget constraints. This"
+      ],
+      "zh_items": [
+        "未知的外生效用 M(a)。M 捕捉来自系统内未知的外生来源的效用。其典型例子是矿工/最大可提取价值（MEV）[7, 12]、侧支付（side payments），或其他可能不出现在区块本身之内的外部因素。M 也由自然选择。在本文中，讨论效用 M 时我们经常以 MEV 作为其代理。以可观察外生效用的实现值 𝑡 = T(a) 作为输入。为简化形式化，我们允许设计者提供两个函数 Rearly(𝑡) 与 Rlate(𝑡)。只有在可检测场景中二者才可以不同；在不可检测场景中二者必须相同，因为 R 观察不到行动 a。",
+        "内生奖励机制 R。函数 R(·) 对……建模我们允许 R 在预算约束下取负值。这"
+      ]
+    },
+    {
+      "id": "p4_t20",
+      "type": "paragraph",
+      "text": "the reward given by the system for producing a block and is the only can model the mechanism holding a deposit from the leader, which",
+      "zh": "系统为产出区块而给予的奖励，它是唯一可以建模为机制扣押领导者押金（保证金）的机制，"
+    },
+    {
+      "id": "p4_t21",
+      "type": "paragraph",
+      "text": "component of the leader’s utility that can be set by the mechanism could be slashed. We provide more details in Section 3.2. designer. More details on how R can be chosen and what it can depend on are given later in this subsection. Remark 3.1 (Two-choice model as a proxy for practice). In addition Distributions for T and M. We denote the distributions from",
+      "zh": "（其押金）可能被罚没（slash）。更多细节见第 3.2 节。领导者效用中可由机制设计者设定的分量。关于 R 可以如何选择、可以依赖什么的更多细节在本小节稍后给出。注记 3.1（二选一模型作为实践的代理）。此外，我们分别用 T 和 M 表示函数 T 与 M 所抽样的分布。（原文两栏交错，按版面顺序照译）"
+    },
+    {
+      "id": "p4_t22",
+      "type": "paragraph",
+      "text": "to the two-choice model capturing the qualitative nature of our",
+      "zh": "除了二选一模型捕捉了我们一般模型结果的定性性质之外，"
+    },
+    {
+      "id": "p4_t23",
+      "type": "paragraph",
+      "text": "which the functions T and M are sampled, by T and M respectively.",
+      "zh": "即 T 和 M 分别为函数 T、M 的抽样分布。"
+    },
+    {
+      "id": "p4_t24",
+      "type": "paragraph",
+      "text": "general model results, it may itself be sufficient to capture some",
+      "zh": "一般模型结果之外，它本身也许足以刻画某些"
+    },
+    {
+      "id": "p4_t25",
+      "type": "paragraph",
+      "text": "We further use the notation T := (𝑡0,𝑡1) ∼T where 𝑡0 = T(early)",
+      "zh": "我们还使用记号 T := (𝑡0, 𝑡1) ∼T，其中 𝑡0 = T(early)"
+    },
+    {
+      "id": "p4_t26",
+      "type": "paragraph",
+      "text": "practical settings. For example, we might only care about preventing",
+      "zh": "实际场景。例如，我们可能只关心防止"
+    },
+    {
+      "id": "p4_t27",
+      "type": "paragraph",
+      "text": "and 𝑡1 = T(late); we use (𝑚0,𝑚1) similarly as the notation for",
+      "zh": "以及 𝑡1 = T(late)；类似地用 (𝑚0, 𝑚1) 作为"
+    },
+    {
+      "id": "p4_t28",
+      "type": "paragraph",
+      "text": "the leader from delaying by too much in a way that affects e.g.,",
+      "zh": "领导者以影响例如"
+    },
+    {
+      "id": "p4_t29",
+      "type": "paragraph",
+      "text": "M := (M(early), M(late)). eT and eM denote their respective exprotocol stability or liveness. Further, in practice, it is often easy to",
+      "zh": "M := (M(early), M(late)) 的记号。eT 与 eM 表示它们各自的期望值。为了单独刻画「晚提议会带来更多交易费和 MEV」这一直觉，我们建模为 𝑡1 ≥ 𝑡0 且 𝑚1 ≥ 𝑚0。形式化地，"
+    },
+    {
+      "id": "p4_t30",
+      "type": "paragraph",
+      "text": "pected values. distinguish “small” delays (i.e., playing early) from “large” ones (i.e., To capture the intuition that proposing late will result in more playing late). Our two-choice model captures this application well. fees and MEV in isolation, we model 𝑡1 ≥𝑡0 and 𝑚1 ≥𝑚0. Formally,",
+      "zh": "协议稳定性或活性（liveness）的方式过度拖延。此外，在实践中，通常很容易"
+    },
+    {
+      "id": "p4_t31",
+      "type": "paragraph",
+      "text": "We expand on this “threshold detection” setting in Section 4.2.",
+      "zh": "区分「小」延迟（即早行动）与「大」延迟（即晚行动）。我们的二选一模型很好地刻画了这一应用。我们在第 4.2 节展开这一「阈值检测」场景。"
+    }
+  ]
+}

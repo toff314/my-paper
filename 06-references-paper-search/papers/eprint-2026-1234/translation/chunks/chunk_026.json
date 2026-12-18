@@ -1,0 +1,128 @@
+{
+ "chunk_id": 26,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p13_t72",
+   "type": "paragraph",
+   "text": "In this appendix, we detail proofs deferred from the main body.",
+   "zh": "在本附录中，我们给出正文中被推迟证明的详细内容。"
+  },
+  {
+   "id": "p13_t73",
+   "type": "paragraph",
+   "text": "A.1 Two-Choice Model (Section 3)",
+   "zh": "A.1 二选一模型（第 3 节）"
+  },
+  {
+   "id": "p13_t74",
+   "type": "paragraph",
+   "text": "A.1.1 Detectable settings.",
+   "zh": "A.1.1 可检测场景。"
+  },
+  {
+   "id": "p13_t75",
+   "type": "paragraph",
+   "text": "Proof of Theorem 3.4. For always responsiveness, recall that the first condition is Rearly(𝑡0) > −𝑡0−𝑚0 for all 𝑡0,𝑚0. Since𝑚0 ≥0,",
+   "zh": "定理 3.4 的证明。对于始终响应性，回顾第一个条件是：对所有 𝑡0, 𝑚0，有 Rearly(𝑡0) > −𝑡0 − 𝑚0。由于 𝑚0 ≥ 0，"
+  },
+  {
+   "id": "p13_t76",
+   "type": "paragraph",
+   "text": "this can be rewritten as",
+   "zh": "这可以改写为"
+  },
+  {
+   "id": "p13_t77",
+   "type": "paragraph",
+   "text": "Rearly(𝑡0) > −𝑡0",
+   "zh": "Rearly(𝑡0) > −𝑡0（公式保留原文）"
+  },
+  {
+   "id": "p13_t78",
+   "type": "paragraph",
+   "text": "Now, given Rearly, the second responsiveness condition is equivalent to Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 −𝑡1) −(𝑚1 −𝑚0) for all (𝑡0,𝑡1) and(𝑚0,𝑚1). Since 𝑚1 −𝑚0 ≤𝑚+",
+   "zh": "现在，给定 Rearly，第二个响应性条件等价于：对所有 (𝑡0, 𝑡1) 与 (𝑚0, 𝑚1)，有 Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 − 𝑡1) − (𝑚1 − 𝑚0)。由于 𝑚1 − 𝑚0 ≤ 𝑚+"
+  },
+  {
+   "id": "p13_t79",
+   "type": "paragraph",
+   "text": "Γ is given, we can rewrite this as",
+   "zh": "给定 Γ，我们可以将其改写为"
+  },
+  {
+   "id": "p13_t80",
+   "type": "paragraph",
+   "text": "Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 −𝑡1) −𝑚+",
+   "zh": "Rlate(𝑡1) < Rearly(𝑡0) + (𝑡0 − 𝑡1) − 𝑚+（公式保留原文）"
+  },
+  {
+   "id": "p13_t81",
+   "type": "note",
+   "text": "Γ",
+   "zh": "Γ（公式碎片，保留原文）"
+  },
+  {
+   "id": "p13_t82",
+   "type": "paragraph",
+   "text": "for all (𝑡0,𝑡1). Now, this is guaranteed exactly when Rlate(𝑡1) is strictly less than the infimum of the RHS over all 𝑡0. This gives,",
+   "zh": "对所有 (𝑡0, 𝑡1)。现在，这恰好当 Rlate(𝑡1) 严格小于右端在所有 𝑡0 上的下确界时成立。于是得到，"
+  },
+  {
+   "id": "p13_t83",
+   "type": "paragraph",
+   "text": "\u0001 −𝑡1 −𝑚+",
+   "zh": "−𝑡1 − 𝑚+（公式碎片，保留原文）"
+  },
+  {
+   "id": "p13_t84",
+   "type": "paragraph",
+   "text": "Rlate(𝑡1) < inf \u0000Rearly(𝑡0) + 𝑡0",
+   "zh": "Rlate(𝑡1) < inf Rearly(𝑡0) + 𝑡0（公式保留原文）"
+  },
+  {
+   "id": "p13_t85",
+   "type": "note",
+   "text": "Γ",
+   "zh": "Γ（公式碎片，保留原文）"
+  },
+  {
+   "id": "p13_t86",
+   "type": "note",
+   "text": "𝑡0≤𝑡1",
+   "zh": "𝑡0 ≤ 𝑡1（公式碎片，保留原文）"
+  },
+  {
+   "id": "p13_t87",
+   "type": "paragraph",
+   "text": "for all 𝑡1, which are exactly the conditions in the theorem statement for R to be responsive. Now, consider the previously mentioned reward Rearly(𝑡) = −𝑡+𝜀and Rlate(𝑡) = −𝑡−𝑚+",
+   "zh": "对所有 𝑡1，这正是定理陈述中 R 具有响应性所需的条件。现在，考虑前面提到的奖励 Rearly(𝑡) = −𝑡 + 𝜀 与 Rlate(𝑡) = −𝑡 − 𝑚+"
+  },
+  {
+   "id": "p13_t88",
+   "type": "paragraph",
+   "text": "Γ for any 𝜀> 0. Observe that this has budget",
+   "zh": "Γ，对任意 𝜀 > 0。注意该机制的预算为"
+  },
+  {
+   "id": "p13_t89",
+   "type": "paragraph",
+   "text": "𝑚+ Γ + 𝜀, i.e., the infimum of any R of this form is 𝑚+",
+   "zh": "𝑚+Γ + 𝜀，即任何形式如上的 R 的下确界为 𝑚+"
+  },
+  {
+   "id": "p13_t90",
+   "type": "paragraph",
+   "text": "Γ.",
+   "zh": "Γ。"
+  },
+  {
+   "id": "p13_t91",
+   "type": "paragraph",
+   "text": "We now show that any reward with smaller budget than 𝑚+",
+   "zh": "我们现在证明：任何预算小于 𝑚+"
+  }
+ ]
+}

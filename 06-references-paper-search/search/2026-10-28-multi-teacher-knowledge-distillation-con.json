@@ -1,0 +1,759 @@
+{
+  "query": "multi teacher knowledge distillation conflict large language models",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 27,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7128061673",
+      "title": "DistillER: Knowledge Distillation in Entity Resolution with Large Language Models",
+      "authors": [
+        "Alexandros Zeakis",
+        "George Papadakis",
+        "Dimitrios Skoutas"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2026-10-23",
+      "url": "https://doi.org/10.1007/978-3-032-42015-2_5",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1705,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128796328",
+      "title": "Pedagogically-Inspired Data Synthesis for Language Model Knowledge Distillation",
+      "authors": [
+        "Bowei He",
+        "Yankai Chen",
+        "Xiaokun Zhang",
+        "Linghe Kong",
+        "Philip S. Yu",
+        "Xue Liu",
+        "Chen Ma"
+      ],
+      "abstract": "Knowledge distillation from Large Language Models (LLMs) to smaller models has emerged as a critical technique for deploying efficient AI systems. However, current methods for distillation via synthetic data lack pedagogical awareness, treating knowledge transfer as a one-off data synthesis and training task rather than a systematic learning process. In this paper, we propose a novel pedagogically-inspired framework for LLM knowledge distillation that draws from fundamental educational principles. Our approach introduces a three-stage pipeline -- Knowledge Identifier, Organizer, and Adapter (IOA) -- that systematically identifies knowledge deficiencies in student models, organizes knowledge delivery through progressive curricula, and adapts representations to match the cognitive capacity of student models. We integrate Bloom's Mastery Learning Principles and Vygotsky's Zone of Proximal Development to create a dynamic distillation process where student models approach teacher model's performance on prerequisite knowledge before advancing, and new knowledge is introduced with controlled, gradual difficulty increments. Extensive experiments using LLaMA-3.1/3.2 and Qwen2.5 as student models demonstrate that IOA achieves significant improvements over baseline distillation methods, with student models retaining 94.7% of teacher performance on DollyEval while using less than 1/10th of the parameters. Our framework particularly excels in complex reasoning tasks, showing 19.2% improvement on MATH and 22.3% on HumanEval compared with state-of-the-art baselines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-12",
+      "url": "https://doi.org/10.48550/arxiv.2602.12172",
+      "pdfUrl": "https://arxiv.org/pdf/2602.12172",
+      "citations": 0,
+      "score": 0.1507,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391673092",
+      "title": "Beyond Answers: Transferring Reasoning Capabilities to Smaller LLMs Using Multi-Teacher Knowledge Distillation",
+      "authors": [
+        "Yijun Tian",
+        "Yikun Han",
+        "Xiusi Chen",
+        "Wei Wang",
+        "Nitesh V. Chawla"
+      ],
+      "abstract": "Transferring the reasoning capability from stronger large language models (LLMs) to smaller ones has been quite appealing, as smaller LLMs are more flexible to deploy with less expense. Among the existing solutions, knowledge distillation stands out due to its outstanding efficiency and generalization. However, existing methods suffer from several drawbacks, including limited knowledge diversity and the lack of rich contextual information. To solve the problems and facilitate the learning of compact language models, we propose TinyLLM, a new knowledge distillation paradigm to learn a small student LLM from multiple large teacher LLMs. In particular, we encourage the student LLM to not only generate the correct answers but also understand the rationales behind these answers. Given that different LLMs possess diverse reasoning skills, we guide the student model to assimilate knowledge from various teacher LLMs. We further introduce an in-context example generator and a teacher-forcing Chain-of-Thought strategy to ensure that the rationales are accurate and grounded in contextually appropriate scenarios. Extensive experiments on six datasets across two reasoning tasks demonstrate the superiority of our method. Results show that TinyLLM can outperform large teacher LLMs significantly, despite a considerably smaller model size. The source code is available at: https://github.com/YikunHan42/TinyLLM.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-07",
+      "url": "https://doi.org/10.48550/arxiv.2402.04616",
+      "pdfUrl": "https://arxiv.org/pdf/2402.04616",
+      "citations": 4,
+      "score": 0.1201,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2602.01064",
+      "title": "Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs",
+      "authors": [
+        "Ruihan Jin",
+        "Pengpeng Shao",
+        "Zhengqi Wen",
+        "Jinyang Wu",
+        "Mingkuan Feng",
+        "Shuo Yang",
+        "Chu Yuan Zhang",
+        "Jianhua Tao"
+      ],
+      "abstract": "Knowledge distillation has emerged as a pivotal technique for transferring knowledge from stronger large language models (LLMs) to smaller, more efficient models. However, traditional distillation approaches face challenges related to knowledge conflicts and high resource demands, particularly when leveraging multiple teacher models. In this paper, we introduce the concept of \\textbf{Knowledge Purification}, which consolidates the rationales from multiple teacher LLMs into a single rationale, thereby mitigating conflicts and enhancing efficiency. To investigate the effectiveness of knowledge purification, we further propose five purification methods from various perspectives. Our experiments demonstrate that these methods not only improve the performance of the distilled model but also effectively alleviate knowledge conflicts. Moreover, router-based methods exhibit robust generalization capabilities, underscoring the potential of innovative purification techniques in optimizing multi-teacher distillation and facilitating the practical deployment of powerful yet lightweight models.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-02-01",
+      "url": "http://arxiv.org/abs/2602.01064v2",
+      "pdfUrl": "https://arxiv.org/pdf/2602.01064",
+      "citations": 0,
+      "score": 0.1181,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3128096387",
+      "title": "Knowledge Distillation for Multi-task Learning",
+      "authors": [
+        "Weihong Li",
+        "Hakan Bilen"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2020-01-01",
+      "url": "https://doi.org/10.1007/978-3-030-65414-6_13",
+      "pdfUrl": "",
+      "citations": 65,
+      "score": 0.106,
+      "titleHits": [
+        "multi",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415020556",
+      "title": "Structured Agent Distillation for Large Language Model",
+      "authors": [
+        "Jun Liu",
+        "Zhenglun Kong",
+        "Dong, Peiyan",
+        "Changdi Yang",
+        "Tianqi Li",
+        "Hao Tang",
+        "Geng Yuan",
+        "Wei Niu",
+        "Wenbin Zhang",
+        "Pu Zhao",
+        "Xue Lin",
+        "Dong Huang",
+        "Yanzhi Wang"
+      ],
+      "abstract": "Large language models (LLMs) exhibit strong capabilities as decision-making agents by interleaving reasoning and actions, as seen in ReAct-style frameworks. Yet, their practical deployment is constrained by high inference costs and large model sizes. We propose Structured Agent Distillation, a framework that compresses large LLM-based agents into smaller student models while preserving both reasoning fidelity and action consistency. Unlike standard token-level distillation, our method segments trajectories into [REASON] and [ACT] spans, applying segment-specific losses to align each component with the teacher's behavior. This structure-aware supervision enables compact agents to better replicate the teacher's decision process. Experiments on ALFWorld, HotPotQA-ReAct, and WebShop show that our approach consistently outperforms token-level and imitation learning baselines, achieving significant compression with minimal performance drop. Scaling and ablation results further highlight the importance of span-level alignment for efficient and deployable agents.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-20",
+      "url": "https://doi.org/10.48550/arxiv.2505.13820",
+      "pdfUrl": "https://arxiv.org/pdf/2505.13820",
+      "citations": 0,
+      "score": 0.1012,
+      "titleHits": [
+        "distillation",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413340224",
+      "title": "Method of adaptive knowledge distillation from multi-teacher to student deep learning models",
+      "authors": [
+        "Oleksandr Chaban",
+        "Eduard Manziuk",
+        "Pavlo Radiuk"
+      ],
+      "abstract": "Transferring knowledge from multiple teacher models to a compact student model is often hindered by domain shifts between datasets and a scarcity of labeled target data, degrading performance. While existing methods address parts of this problem, a unified framework is lacking. In this work, we improve multi-teacher knowledge distillation by developing a holistic framework, enhanced multi-teacher knowledge distillation (EMTKD), that synergistically integrates three components: domain adaptation within teacher training, an instance-specific adaptive weighting mechanism for knowledge fusion, and semi-supervised learning to leverage unlabeled data. On a challenging cross-domain cardiac MRI benchmark, EMTKD achieves a target domain accuracy of 88.5% and an area under the curve of 92.5%, outperforming state-of-the-art techniques by up to 5.0%. Our results demonstrate that this integrated, adaptive approach yields significantly more robust and accurate student models, enabling effective deep learning deployment in data-scarce environments.",
+      "venue": "Journal of Edge Computing",
+      "publishedAt": "2025-08-17",
+      "url": "https://doi.org/10.55056/jec.978",
+      "pdfUrl": "https://acnsci.org/journal/index.php/jec/article/download/978/922",
+      "citations": 2,
+      "score": 0.0972,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "knowledge",
+        "distillation",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2509.00039",
+      "title": "AMMKD: Adaptive Multimodal Multi-teacher Distillation for Lightweight Vision-Language Models",
+      "authors": [
+        "Yuqi Li",
+        "Chuanguang Yang",
+        "Junhao Dong",
+        "Zhengtao Yao",
+        "Haoyan Xu",
+        "Zeyu Dong",
+        "Hansheng Zeng",
+        "Zhulin An",
+        "Yingli Tian"
+      ],
+      "abstract": "The success of large-scale visual language pretraining (VLP) models has driven widespread adoption of image-text retrieval tasks. However, their deployment on mobile devices remains limited due to large model sizes and computational complexity. We propose Adaptive Multi-Modal Multi-Teacher Knowledge Distillation (AMMKD), a novel framework that integrates multi-modal feature fusion, multi-teacher distillation, and adaptive optimization to deliver lightweight yet effective retrieval models. Specifically, our method begins with a feature fusion network that extracts and merges discriminative features from both the image and text modalities. To reduce model parameters and further improve performance, we design a multi-teacher knowledge distillation framework to pre-train two CLIP teacher models. We decouple modalities by pre-computing and storing text features as class vectors via the teacher text encoder to enhance efficiency. To better align teacher and student outputs, we apply KL scatter for probability distribution matching. Finally, we design an adaptive dynamic weighting scheme that treats multi-teacher distillation as a multi-objective optimization problem. By leveraging gradient space diversity, we dynamically adjust the influence of each teacher, reducing conflicts and guiding the student toward more optimal learning directions. Extensive experiments on three benchmark datasets demonstrate that AMMKD achieves superior performance while significantly reducing model complexity, validating its effectiveness and flexibility.",
+      "venue": "cs.CV",
+      "publishedAt": "2025-08-23",
+      "url": "http://arxiv.org/abs/2509.00039v1",
+      "pdfUrl": "https://arxiv.org/pdf/2509.00039",
+      "citations": 0,
+      "score": 0.0947,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.33791",
+      "title": "Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?",
+      "authors": [
+        "Wenze Lin",
+        "Jiyuan Long",
+        "Jiale Zhao",
+        "Shenzhi Wang",
+        "Xitai Jiang",
+        "Ce Luo",
+        "Rui Lan",
+        "Qianli Ma",
+        "Fukang Wen",
+        "Hui Wu",
+        "Liyuan Chen",
+        "Shuoling Liu",
+        "Jiangpeng Yan",
+        "Gao Huang"
+      ],
+      "abstract": "Since the advent of knowledge distillation, KL divergence has been the standard loss in distillation. Recently, on-policy distillation (OPD) has emerged as an efficient post-training paradigm for LLMs. As a distillation method, OPD naturally inherits KL divergence as its standard loss. However, in this work, we find that KL divergence may not be necessary for OPD. We show that simply preserving the update direction is sufficient for effective OPD. As long as the update direction is toward the teacher, OPD works. More precisely, it is not the direction of every token, but the direction of a small subset of tokens where the teacher and student disagree strongly. We first show that simply assigning a reward of (+1) to tokens where the teacher probability is higher than the student probability and (-1) where it is lower, which merely encourages updates toward the teacher, reproduces almost the same training mode as OPD with reverse KL. We further show that only the direction of a small subset of tokens with large teacher-student disagreement is critical, and training works as long as their update direction is toward the teacher, even if other tokens are pulled away from the teacher. And as an application of these findings, we introduce Consensus Multi-Teacher On-Policy Distillation (C-MOPD) to improve Multi-Teacher On-Policy Distillation (MOPD). Unlike MOPD, which routes each sample to a single teacher and may cause capability conflicts across domains, C-MOPD lets every sample be supervised by all teachers. Experiments show that C-MOPD consistently outperforms MOPD on both math and code benchmarks. Our code is available at https://github.com/LeapLabTHU/KL-Free-OPD.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2026-09-27",
+      "url": "http://arxiv.org/abs/2609.33791v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.33791",
+      "citations": 0,
+      "score": 0.0823,
+      "titleHits": [
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416383678",
+      "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+      "authors": [
+        "Luyang Fang",
+        "Xiaowei Yu",
+        "Jiazhang Cai",
+        "Yongkai Chen",
+        "Shushan Wu",
+        "Zhengliang Liu",
+        "Zhenyuan Yang",
+        "Haoran Lu",
+        "Xilin Gong",
+        "Yufang Liu",
+        "Terry Ma",
+        "Wei Ruan",
+        "Ali Abbasi",
+        "Jing Zhang",
+        "Tao Wang",
+        "Ehsan Latif",
+        "Wei Liu",
+        "Wei Zhang",
+        "Soheil Kolouri",
+        "Xiaoming Zhaı",
+        "Dajiang Zhu",
+        "Wenxuan Zhong",
+        "Tianming Liu",
+        "Ping Ma"
+      ],
+      "abstract": "The exponential growth of Large Language Models (LLMs) continues to highlight the need for efficient strategies to meet ever-expanding computational and data demands. This survey provides a comprehensive analysis of two complementary paradigms: Knowledge Distillation (KD) and Dataset Distillation (DD), both aimed at compressing LLMs while preserving their advanced reasoning capabilities and linguistic diversity. We first examine key methodologies in KD, such as task-specific alignment, rationale-based training, and multi-teacher frameworks, alongside DD techniques that synthesize compact, high-impact datasets through optimization-based gradient matching, latent space regularization, and generative synthesis. Building on these foundations, we explore how integrating KD and DD can produce more effective and scalable compression strategies. Together, these approaches address persistent challenges in model scalability, architectural heterogeneity, and the preservation of emergent LLM abilities. We further highlight applications across domains such as healthcare and education, where distillation enables efficient deployment without sacrificing performance. Despite substantial progress, open challenges remain in preserving emergent reasoning and linguistic diversity, enabling efficient adaptation to continually evolving teacher models and datasets, and establishing comprehensive evaluation protocols. By synthesizing methodological innovations, theoretical foundations, and practical insights, our survey charts a path toward sustainable, resource-efficient LLMs through the tighter integration of KD and DD principles.",
+      "venue": "Artificial Intelligence Review",
+      "publishedAt": "2025-11-20",
+      "url": "https://doi.org/10.1007/s10462-025-11423-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10462-025-11423-3.pdf",
+      "citations": 50,
+      "score": 0.0795,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415306976",
+      "title": "Does Knowledge Distillation Matter for Large Language Model-Based Bundle Generation?",
+      "authors": [
+        "Kaidong Feng",
+        "Zhu Sun",
+        "Jie Yang",
+        "Hui Fang",
+        "Xinghua Qu",
+        "Wenyuan Liu"
+      ],
+      "abstract": "Large Language Models (LLMs) have been extensively applied in various recommendation scenarios, including bundle generation, thanks to their exceptional reasoning capabilities and comprehensive knowledge. However, exploiting large-scale LLMs for bundle generation introduces significant efficiency challenges—primarily high computational costs during fine-tuning and inference due to their massive parameterization. Knowledge Distillation (KD) offers a promising solution by transferring expertise from large teacher models to more compact student models. This study systematically investigates KD approaches for bundle generation with the goal of minimizing computational demands while preserving performance. Specifically, we explore three critical research questions: (1) how does the format of distilled knowledge impact bundle generation performance? (2) to what extent does the quantity of distilled knowledge influence the performance? and (3) how do different ways of utilizing the distilled knowledge affect the performance? To support this investigation, we propose a comprehensive KD framework that (i) progressively extracts knowledge from raw data in increasingly complex forms, i.e., frequent patterns \\(\\rightarrow\\) formalized rules \\(\\rightarrow\\) deep thoughts; (ii) captures varying quantities of distilled knowledge through different sampling strategies, multi-domain accumulation, and multi-format aggregation; and (iii) exploits complementary LLM adaptation techniques—in-context learning, supervised fine-tuning, and their combination—to leverage the distilled knowledge for domain-specific adaptation and enhanced efficiency in small student models. Through extensive experiments on multiple real-world datasets, we provide valuable insights into how knowledge format, quantity, and utilization methods collectively shape the performance of LLM-based bundle generation, which exhibits the significant potential of KD for more efficient yet effective LLM-based bundle generation.",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2026-04-21",
+      "url": "https://doi.org/10.1145/3808223",
+      "pdfUrl": "",
+      "citations": 1,
+      "score": 0.0794,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417095209",
+      "title": "Quantum Knowledge Distillation for Large Language Models",
+      "authors": [
+        "Lingxiao Li",
+        "Wang, Yihao",
+        "Jiacheng Fan",
+        "Li, Jing",
+        "Su‐Juan Qin",
+        "Qiaoyan Wen",
+        "Fei Gao"
+      ],
+      "abstract": "As foundational tools in natural language processing, Large Language Models (LLMs) have immense parameter scales, which makes deployment and inference increasingly prohibitive, especially in resource-constrained devices. Therefore, knowledge distillation for LLMs, i.e., compressing the LLM to a smaller model, is meaningful. With strong parameter representation capacity, quantum computing is regarded as a promising solution. Here, we propose a Quantum knowledge Distillation model for LLMs (QD-LLM) that leverages variational quantum circuits to learn from LLMs. In classical simulation, QD-LLM outperforms several mainstream distillation methods on multiple text classification tasks in terms of both accuracy and efficiency using only 11 qubits. The results reveal an interesting phenomenon that the simulation of quantum student models may be regarded as a new class of quantum-inspired classical algorithms. Remarkably, we deploy the obtained circuits on the Baihua superconducting quantum processor via the Quafu platform to assess practical feasibility. The model maintains stable inference performance despite hardware constraints such as decoherence and finite sampling. In summary, QD-LLM marks a foundational step in connecting quantum computing with LLMs, demonstrating the feasibility of quantum-native approaches that aim to compress and deploy models of increasingly larger scales. The code of this article has been open-sourced at https://github.com/Lilingxiao-bupt/QD-LLM.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-19",
+      "url": "https://doi.org/10.48550/arxiv.2505.13205",
+      "pdfUrl": "https://arxiv.org/pdf/2505.13205",
+      "citations": 0,
+      "score": 0.0759,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414156986",
+      "title": "Scalable knowledge distillation for large language models on multi-GPU systems",
+      "authors": [
+        "Wary Hossain Rabby",
+        "A. S. S. M. Q-E-Elahy",
+        "Gias Uddin",
+        "Emran Sikder",
+        "Md. Rafiqul Islam",
+        "Hasibul Islam"
+      ],
+      "abstract": "One well-liked method for condensing massive language models (LLMs) into smaller, faster, more effective versions without sacrificing performance is knowledge distillation (KD). However, it is no longer feasible to run distillation on a single device as LLMs grow to hundreds of billions of parameters; it is simply too computationally demanding. In this paper, we investigate how to leverage multi-GPU configurations to make KD scale. To overcome communication bottlenecks and accelerate training, our method com- bines adaptive gradient compression with tensor, pipeline, and data parallelism. Tested on transformer-based LLMs, our framework maintains strong accuracy for both understanding and generation tasks, reduces communication overhead by 27%, and provides up to 3.4× faster training than single-GPU baselines.",
+      "venue": "International Journal of Science and Research Archive",
+      "publishedAt": "2025-09-10",
+      "url": "https://doi.org/10.30574/ijsra.2025.16.3.2569",
+      "pdfUrl": "https://journalijsra.com/sites/default/files/fulltext_pdf/IJSRA-2025-2569.pdf",
+      "citations": 0,
+      "score": 0.073,
+      "titleHits": [
+        "multi",
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7220409748",
+      "title": "Adaptive Mutual Distillation for Balanced Multi-Task Post-Training of Large Language Models",
+      "authors": [
+        "Baohang Li",
+        "Xiaocheng Feng",
+        "Yichong Huang",
+        "Chengpeng Fu",
+        "Wenshuai Huo",
+        "Zekun Zhou",
+        "Zekun Yuan",
+        "Zhang, Tingjia",
+        "Bing Qin"
+      ],
+      "abstract": "Multi-task post-training of large language models (LLMs) aims to improve performance across tasks with unequal amounts of training data. Existing methods focus primarily on balancing task contributions during single-model training. Different task-balancing strategies can produce models with complementary strengths, creating opportunities for mutual distillation. However, the usefulness of cross-model supervision can vary across tasks, transfer directions, and stages of training. We propose Adaptive Mutual Distillation (AMD), a collaborative post-training framework that jointly trains two models with different task-balancing strategies. AMD evaluates candidate adjustments to distillation weights through short training probes shared across tasks, then uses task-wise validation scores to select an adjustment for each task and transfer direction. Across six benchmarks and three LLM backbones, both AMD models achieve higher average benchmark scores than supervised fine-tuning (SFT) baselines trained with the same sampling strategies. They also outperform the task-balancing methods evaluated in our experiments. Merging the two trained models can further improve their average benchmark score while yielding a single model for inference. The merged models outperform multi-task SFT by an average of 2.91 points across the three backbones.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-02",
+      "url": "https://doi.org/10.48550/arxiv.2610.02856",
+      "pdfUrl": "https://arxiv.org/pdf/2610.02856",
+      "citations": 0,
+      "score": 0.0712,
+      "titleHits": [
+        "multi",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411119089",
+      "title": "Knowledge Distillation for Language Models",
+      "authors": [
+        "Yuqiao Wen",
+        "Freda Shi",
+        "Lili Mou"
+      ],
+      "abstract": "Yuqiao Wen, Freda Shi, Lili Mou. Proceedings of the 2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 5: Tutorial Abstracts). 2025.",
+      "venue": "Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.naacl-tutorial.4",
+      "pdfUrl": "https://aclanthology.org/2025.naacl-tutorial.4.pdf",
+      "citations": 2,
+      "score": 0.0687,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401024335",
+      "title": "Large Language Model Guided Knowledge Distillation for Time Series Anomaly Detection",
+      "authors": [
+        "Chen Liu",
+        "Shibo He",
+        "Qihang Zhou",
+        "Shizhong Li",
+        "Wenchao Meng"
+      ],
+      "abstract": "Self-supervised methods have gained prominence in time series anomaly detection due to the scarcity of available annotations. Nevertheless, they typically demand extensive training data to acquire a generalizable representation map, which conflicts with scenarios of a few available samples, thereby limiting their performance. To overcome the limitation, we propose AnomalyLLM, a knowledge distillation-based time series anomaly detection approach where the student network is trained to mimic the features of the large language model (LLM)-based teacher network that is pretrained on large-scale datasets. During the testing phase, anomalies are detected when the discrepancy between the features of the teacher and student networks is large. To circumvent the student network from learning the teacher network’s feature of anomalous samples, we devise two key strategies. 1) Prototypical signals are incorporated into the student network to consolidate the normal feature extraction. 2) We use synthetic anomalies to enlarge the representation gap between the two networks. AnomalyLLM demonstrates state-of-the-art performance on 15 datasets, improving accuracy by at least 14.5% in the UCR dataset.",
+      "venue": "International Joint Conference on Artificial Intelligence",
+      "publishedAt": "2024-07-26",
+      "url": "https://doi.org/10.24963/ijcai.2024/239",
+      "pdfUrl": "",
+      "citations": 23,
+      "score": 0.0679,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392019445",
+      "title": "A Survey on Knowledge Distillation of Large Language Models",
+      "authors": [
+        "Xiaohan Xu",
+        "Li, Ming",
+        "Chongyang Tao",
+        "Shen, Tao",
+        "Reynold Cheng",
+        "Li, Jinyang",
+        "Can Xu",
+        "Dacheng Tao",
+        "Tianyi Zhou"
+      ],
+      "abstract": "In the era of Large Language Models (LLMs), Knowledge Distillation (KD) emerges as a pivotal methodology for transferring advanced capabilities from leading proprietary LLMs, such as GPT-4, to their open-source counterparts like LLaMA and Mistral. Additionally, as open-source LLMs flourish, KD plays a crucial role in both compressing these models, and facilitating their self-improvement by employing themselves as teachers. This paper presents a comprehensive survey of KD's role within the realm of LLM, highlighting its critical function in imparting advanced knowledge to smaller models and its utility in model compression and self-improvement. Our survey is meticulously structured around three foundational pillars: \\textit{algorithm}, \\textit{skill}, and \\textit{verticalization} -- providing a comprehensive examination of KD mechanisms, the enhancement of specific cognitive abilities, and their practical implications across diverse fields. Crucially, the survey navigates the intricate interplay between data augmentation (DA) and KD, illustrating how DA emerges as a powerful paradigm within the KD framework to bolster LLMs' performance. By leveraging DA to generate context-rich, skill-specific training data, KD transcends traditional boundaries, enabling open-source models to approximate the contextual adeptness, ethical alignment, and deep semantic insights characteristic of their proprietary counterparts. This work aims to provide an insightful guide for researchers and practitioners, offering a detailed overview of current methodologies in KD and proposing future research directions. Importantly, we firmly advocate for compliance with the legal terms that regulate the use of LLMs, ensuring ethical and lawful application of KD of LLMs. An associated Github repository is available at https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-02-20",
+      "url": "https://doi.org/10.48550/arxiv.2402.13116",
+      "pdfUrl": "https://arxiv.org/pdf/2402.13116",
+      "citations": 66,
+      "score": 0.0624,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7128068377",
+      "title": "Multi-Teacher Knowledge Distillation for LightweightFood Price Forecasting",
+      "authors": [
+        "Shifat Zaman",
+        "Md. Golam Rabiul Alam"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-02-05",
+      "url": "https://doi.org/10.21203/rs.3.rs-8699707/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-8699707/latest.pdf",
+      "citations": 0,
+      "score": 0.0595,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2505.22517",
+      "title": "Multi-MLLM Knowledge Distillation for Out-of-Context News Detection",
+      "authors": [
+        "Yimeng Gu",
+        "Zhao Tong",
+        "Ignacio Castro",
+        "Shu Wu",
+        "Gareth Tyson"
+      ],
+      "abstract": "Multimodal out-of-context news is a type of misinformation in which the image is used outside of its original context. Many existing works have leveraged multimodal large language models (MLLMs) for detecting out-of-context news. However, observing the limited zero-shot performance of smaller MLLMs, they generally require label-rich fine-tuning and/or expensive API calls to GPT models to improve the performance, which is impractical in low-resource scenarios. In contrast, we aim to improve the performance of small MLLMs in a more label-efficient and cost-effective manner. To this end, we first prompt multiple teacher MLLMs to generate both label predictions and corresponding rationales, which collectively serve as the teachers' knowledge. We then introduce a two-stage knowledge distillation framework to transfer this knowledge to a student MLLM. In Stage 1, we apply LoRA fine-tuning to the student model using all training data. In Stage 2, we further fine-tune the student model using both LoRA fine-tuning and DPO on the data points where teachers' predictions conflict. This two-stage strategy reduces annotation costs and helps the student model uncover subtle patterns in more challenging cases. Experimental results demonstrate that our approach achieves state-of-the-art performance using less than 10% labeled data.",
+      "venue": "cs.CL cs.MM",
+      "publishedAt": "2025-05-28",
+      "url": "http://arxiv.org/abs/2505.22517v1",
+      "pdfUrl": "https://arxiv.org/pdf/2505.22517",
+      "citations": 0,
+      "score": 0.0576,
+      "titleHits": [
+        "multi",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402669967",
+      "title": "DistillMIKE: Editing Distillation of Massive In-Context Knowledge Editing in Large Language Models",
+      "authors": [
+        "Shanbao Qiao",
+        "Xuebing Liu",
+        "Seung‐Hoon Na"
+      ],
+      "abstract": "Among the recently emerging knowledgeediting methods, in-context knowledge editing (IKE) (Zheng et al., 2023) has shown respectable abilities in knowledge editing in terms of generalization and specificity.Noting the promising advantages but unexplored issues of IKE, we propose DistillMIKE as a novel extension of IKE, i.e., editing distillation of \"Massive\" In-context Knowledge Editing in large language models (LLMs), primarily consisting of two expansions: 1) Massive incontext knowledge editing (MIKE), which extends IKE to a massive editing task, aims to inject not a single edit but a set of massive edits into LLMs.To preserve specificity, our key novel extension is a \"selective\" retrieval augmentation, where the retrieval-augmented IKE is only applied to \"in-scope\" examples, whereas the unedited model without IKE is employed for \"out-of-scope\" ones.2) Editing distillation of MIKE using low-rank adaptation (LoRA), which distills the editing abilities of MIKE to the parameters of LLMs in a manner that eliminates the need for lengthy in-context demonstrations, thereby removing the computational overhead encountered at the inference time.The experimental results on the zsRE and CounterFact datasets demonstrate that MIKE shows state-of-the-art performance, whereas DistilMIKE shows comparable performance to MIKE.Our code is available at https://github.com/JoveReCode/ DistillMIKE.git.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.455",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.455.pdf",
+      "citations": 1,
+      "score": 0.053,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4362515116",
+      "title": "A Survey of Large Language Models",
+      "authors": [
+        "Wayne Xin Zhao",
+        "Kun Zhou",
+        "Junyi Li",
+        "Tianyi Tang",
+        "Zican Dong",
+        "Yupeng Hou",
+        "Beichen Zhang",
+        "Yingqian Min",
+        "Junjie Zhang",
+        "Peiyu Liu",
+        "Xiaolei Wang",
+        "Yifan Du",
+        "Yushuo Chen",
+        "Yushuo Chen",
+        "Zhipeng Chen",
+        "Jinhao Jiang",
+        "Ruiyang Ren",
+        "Yifan Li",
+        "Xinyu Tang",
+        "Peiyu Liu",
+        "Yiwen Hu",
+        "Jian‐Yun Nie",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Abstract The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies, which establish core model capabilities through large-scale self-supervised training, architectural innovations, and data curation strategies; (2) post-training techniques, including supervised fine-tuning and reinforcement learning, which adapt foundational models to downstream tasks and enhance their alignment and safety; (3) utilization strategies, such as in-context learning, prompt engineering, and agentic reasoning, that optimize real-world deployment and enable effective interaction with external environments; and (4) evaluation methods, encompassing benchmarks for key ability dimensions such as core language capabilities, reasoning, and safety, which support comprehensive and reliable assessment of model performance. Additionally, we identify critical research issues, including those concerning theoretical foundations, efficient scaling, alignment, and agentic capability, and highlight the open challenges they present. By synthesizing state-of-the-art insights and emerging trends, this survey aims to provide a systematic and comprehensive framework for understanding the trajectory, current limitations, and future directions of LLM progress.",
+      "venue": "Frontiers of Computer Science",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.1007/s11704-026-60308-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+      "citations": 2077,
+      "score": 0.0474,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393118389",
+      "title": "MMIDR: Teaching Large Language Model to Interpret Multimodal Misinformation via Knowledge Distillation",
+      "authors": [
+        "Longzheng Wang",
+        "Xiaohan Xu",
+        "Lei Zhang",
+        "Jiarui Lu",
+        "Yongxiu Xu",
+        "Xu, Hongbo",
+        "Tang, Minghao",
+        "Zhang, Chuang"
+      ],
+      "abstract": "Automatic detection of multimodal misinformation has gained a widespread attention recently. However, the potential of powerful Large Language Models (LLMs) for multimodal misinformation detection remains underexplored. Besides, how to teach LLMs to interpret multimodal misinformation in cost-effective and accessible way is still an open question. To address that, we propose MMIDR, a framework designed to teach LLMs in providing fluent and high-quality textual explanations for their decision-making process of multimodal misinformation. To convert multimodal misinformation into an appropriate instruction-following format, we present a data augmentation perspective and pipeline. This pipeline consists of a visual information processing module and an evidence retrieval module. Subsequently, we prompt the proprietary LLMs with processed contents to extract rationales for interpreting the authenticity of multimodal misinformation. Furthermore, we design an efficient knowledge distillation approach to distill the capability of proprietary LLMs in explaining multimodal misinformation into open-source LLMs. To explore several research questions regarding the performance of LLMs in multimodal misinformation detection tasks, we construct an instruction-following multimodal misinformation dataset and conduct comprehensive experiments. The experimental findings reveal that our MMIDR exhibits sufficient detection performance and possesses the capacity to provide compelling rationales to support its assessments.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-03-21",
+      "url": "https://doi.org/10.48550/arxiv.2403.14171",
+      "pdfUrl": "https://arxiv.org/pdf/2403.14171",
+      "citations": 7,
+      "score": 0.037,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404213246",
+      "title": "DiDOTS: Knowledge Distillation from Large-Language-Models for Dementia Obfuscation in Transcribed Speech",
+      "authors": [
+        "Dominika C Woszczyk",
+        "Soteris Demetriou"
+      ],
+      "abstract": "Dementia is a sensitive neurocognitive disorder affecting tens of millions of people worldwide and its cases are expected to triple by 2050. Alarmingly, recent advancements in dementia classification make it possible for adversaries to violate affected individuals’ privacy and infer their sensitive condition from speech transcriptions. Existing obfuscation methods in text have never been applied for dementia and depend on the availability of large labeled datasets which are challenging to collect for sensitive medical attributes. In this work, we bridge this research gap and tackle the above issues by leveraging Large-Language-Models (LLMs) with diverse prompt designs (zero-shot, few-shot, and knowledge-based) to obfuscate dementia in speech transcripts. Our evaluation shows that LLMs are more effective dementia obfuscators compared to competing methods. However, they have billions of parameters which renders them hard to train, store and share, and they are also fragile suffering from hallucination, refusal and contradiction effects among others. To further mitigate these, we propose a novel method, DiDOTS. DiDOTS distills knowledge from LLMs using a teacher–student paradigm and parameter-efficient fine-tuning. DiDOTS has one order of magnitude fewer parameters compared to its teacher LLM and can be fine-tuned using three orders of magnitude less parameters compared to full fine-tuning. Our evaluation shows that compared to prior work DiDOTS retains the performance of LLMs achieving 1.3x and 2.2x improvement in privacy performance on two datasets, while humans rate it as better in preserving utility even when compared to state-of-the-art paraphrasing models.",
+      "venue": "Proceedings on Privacy Enhancing Technologies",
+      "publishedAt": "2024-11-10",
+      "url": "https://doi.org/10.56553/popets-2025-0012",
+      "pdfUrl": "https://petsymposium.org/popets/2025/popets-2025-0012.pdf",
+      "citations": 0,
+      "score": 0.0324,
+      "titleHits": [
+        "knowledge",
+        "distillation",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412886669",
+      "title": "Quantification of Large Language Model Distillation",
+      "authors": [
+        "Sunbowen Lee",
+        "Junting Zhou",
+        "Chang Ao",
+        "Kaige Li",
+        "Xeron Du",
+        "Sirui He",
+        "Haihong Wu",
+        "Tianci Liu",
+        "Jiaheng Liu",
+        "Hamid Alinejad‐Rokny",
+        "Min Yang",
+        "Yitao Liang",
+        "Zhoufutu Wen",
+        "Shiwen Ni"
+      ],
+      "abstract": "Sunbowen Lee, Junting Zhou, Chang Ao, Kaige Li, Xeron Du, Sirui He, Haihong Wu, Tianci Liu, Jiaheng Liu, Hamid Alinejad-Rokny, Min Yang, Yitao Liang, Zhoufutu Wen, Shiwen Ni. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.248",
+      "pdfUrl": "https://aclanthology.org/2025.acl-long.248.pdf",
+      "citations": 4,
+      "score": 0.0289,
+      "titleHits": [
+        "distillation",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402670856",
+      "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+      "authors": [
+        "Jianlyu Chen",
+        "Shitao Xiao",
+        "Peitian Zhang",
+        "Kun Luo",
+        "Defu Lian",
+        "Zheng Liu"
+      ],
+      "abstract": "In this paper, we introduce a new embedding model called M3-Embedding, which is distinguished for its versatility in Multi-Linguality, Multi-Functionality, and Multi-Granularity.It provides a uniform support for the semantic retrieval of more than 100 working languages.It can simultaneously accomplish the three common retrieval functionalities: dense retrieval, multi-vector retrieval, and sparse retrieval.Besides, it is also capable of processing inputs of different granularities, spanning from short sentences to long documents of up to 8,192 tokens.The effective training of M3-Embedding presents a series of technical contributions.Notably, we propose a novel self-knowledge distillation approach, where the relevance scores from different retrieval functionalities can be integrated as the teacher signal to enhance the training quality.We also optimize the batching strategy, which enables a large batch size and high training throughput to improve the discriminativeness of embeddings.M3-Embedding exhibits a superior performance in our experiment, leading to new state-of-the-art results on multilingual, cross-lingual, and longdocument retrieval benchmarks. 1",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.137.pdf",
+      "citations": 749,
+      "score": 0.0263,
+      "titleHits": [
+        "multi",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7117306415",
+      "title": "Model Merging via Multi-Teacher Knowledge Distillation",
+      "authors": [
+        "Seyed Arshan Dalili",
+        "Mehrdad Mahdavi"
+      ],
+      "abstract": "Model merging has emerged as a lightweight alternative to joint multi-task learning (MTL), yet the generalization properties of merged models remain largely unexplored. Establishing such theoretical guarantees is non-trivial, as the merging process typically forbids access to the original training data and involves combining fine-tuned models trained on fundamentally heterogeneous data distributions. Without a principled understanding of these dynamics, current methods often rely on heuristics to approximate the optimal combination of parameters. This dependence is most critical in coefficient scaling, the weighting factors that modulate the magnitude of each fine-tuned model's contribution to the shared parameter. However, without a principled objective to guide their selection, these methods lead to brittle performance and are highly sensitive to scaling initialization. We address this gap by (i) establishing a novel flatness-aware PAC-Bayes generalization bound specifically for the model merging setting. This analysis introduces a \"cross-task heterogeneity\" term that formally captures the mismatch between diverse fine-tuned model priors and the target multi-task distributions. Guided by this theoretical insight, (ii) we frame model merging as multi-teacher knowledge distillation on scarce, unlabeled data. We formally demonstrate that minimizing the student-teacher Kullback-Leibler divergence directly tightens the upper bound on the merged model's excess risk. Guided by the flatness-aware bound derived, (iii) we operationalize this objective via SAMerging, a method that employs Sharpness-Aware Minimization (SAM) to find flat minima. Empirically, SAMerging establishes a new state of the art across vision and NLP benchmarks, achieving remarkable performance. The code is available at https://github.com/arshandalili/SAMerging.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-12-24",
+      "url": "https://doi.org/10.48550/arxiv.2512.21288",
+      "pdfUrl": "https://arxiv.org/pdf/2512.21288",
+      "citations": 0,
+      "score": 0.0262,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "knowledge",
+        "distillation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2608.03610",
+      "title": "Language-Specialized Multi-Teacher On-Policy Distillation for Multilingual LLM-Based ASR",
+      "authors": [
+        "Yuan Xie",
+        "Jiaqi Song",
+        "Xianliang Wang",
+        "Ming Lei",
+        "Jie Gao",
+        "Jie Wu"
+      ],
+      "abstract": "Modern LLM-based ASR systems have established multilingual capability as a standard feature, leveraging large-scale multilingual corpora and LLMs' cross-lingual knowledge to achieve competitive performance across multilingual benchmarks. However, jointly modeling languages with heterogeneous acoustic, phonological, and lexical characteristics inevitably introduces optimization conflicts, undermining language-wise specialization. To address this challenge, we propose Language-Specialized Multi-Teacher On-Policy Distillation (LS-MOPD), which decouples language-specific knowledge acquisition from multilingual capability integration: language-specialized teachers are independently optimized via reinforcement learning (RL), with their expertise then integrated into a generalist multilingual student through language routing and token-level multi-teacher distillation, thereby reducing direct cross-lingual optimization conflicts. We further explore static and dynamic acoustic-prefix configurations to examine how teacher-student prefix consistency influences the efficacy of on-policy distillation. Experiments on benchmarks covering Mandarin, Mandarin subdialects, Cantonese, and English demonstrate that LS-MOPD substantially outperforms RL baselines and surpasses the empirical performance envelope defined by the best-performing RL teachers on nearly all benchmarks, revealing its potential to generalize beyond all teachers in multilingual ASR.",
+      "venue": "cs.CL cs.SD",
+      "publishedAt": "2026-08-04",
+      "url": "http://arxiv.org/abs/2608.03610v2",
+      "pdfUrl": "https://arxiv.org/pdf/2608.03610",
+      "citations": 0,
+      "score": 0.0258,
+      "titleHits": [
+        "multi",
+        "teacher",
+        "distillation",
+        "language"
+      ]
+    }
+  ]
+}

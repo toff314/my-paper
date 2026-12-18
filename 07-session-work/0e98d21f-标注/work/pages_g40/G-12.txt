@@ -1,0 +1,182 @@
+URL: https://help.aliyun.com/zh/oss/developer-reference/manage-object-acls-2
+
+管理文件访问权限-对象存储(OSS)-阿里云帮助中心
+大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云
+查看 "" 全部搜索结果
+AI 助理
+文档 备案 控制台
+官方文档
+用户指南
+开发参考
+产品计费
+常见问题
+动态与公告
+首页
+对象存储
+开发参考
+SDK参考
+OSS Java SDK V1
+权限控制（Java SDK V1）
+管理文件访问权限（Java SDK V1）
+管理文件访问权限（Java SDK V1）
+更新时间：
+复制 MD 格式
+产品详情
+我的收藏
+除 Bucket 级别 ACL 以外，OSS 还提供了 Object 级别的 ACL。您可以在上传 Object 时设置相应的 ACL，也可以在 Object 上传后的任意时间内根据自己的业务需求随时修改 ACL。
+注意事项
+本文以华东 1（杭州）外网 Endpoint 为例。如果您希望通过与 OSS 同地域的其他阿里云产品访问 OSS，请使用内网 Endpoint。关于 OSS 支持的 Region 与 Endpoint 的对应关系，请参见 地域和 Endpoint 。
+本文以从环境变量读取访问凭证为例。如何配置访问凭证，请参见 Java 配置访问凭证 。
+本文以 OSS 域名新建 OSSClient 为例。如果您希望通过自定义域名、STS 等方式新建 OSSClient，请参见 常见场景配置示例 。
+要设置 Object 访问权限，您必须具有 oss:PutObjectAcl 权限；要获取 Object 访问权限，您必须具有 oss:GetObjectAcl 权限。具体操作，请参见 为 RAM 用户授予自定义的权限策略 。
+读写权限类型
+Object 包含以下 4 种读写权限：
+说明
+Object 的访问权限优先级高于 Bucket 的访问权限。例如，Bucket 的访问权限为私有，而 Object 的访问权限是公共读，则任何人（包括匿名用户）都可以对该 Object 进行读操作。
+权限类型
+描述
+权限值
+继承 Bucket（默认权限）
+当 Object 未设置访问权限时，该 Object 遵循 Bucket 的读写权限，即 Bucket 是什么权限，Object 就是什么权限。
+CannedAccessControlList.Default
+私有
+只有 Object 的拥有者可以对该 Object 进行读写操作，其他人无法访问该 Object。
+CannedAccessControlList.Private
+公共读
+只有该 Object 的拥有者可以对该 Object 进行写操作，任何人（包括匿名访问者）都可以对该 Object 进行读操作。
+警告
+互联网上任何用户都可以对该 Object 进行访问，这有可能造成您数据的外泄以及费用激增，请谨慎操作。
+CannedAccessControlList.PublicRead
+公共读写
+任何人（包括匿名访问者）都可以对该 Object 进行读写操作。
+警告
+互联网上任何用户都可以对该 Object 进行访问，并且向该 Object 写入数据。这有可能造成您数据的外泄以及费用激增，如果被人恶意写入违法信息还可能会侵害您的合法权益。除特殊场景外，不建议您配置公共读写权限。
+CannedAccessControlList.PublicReadWrite
+设置 Object 访问权限
+以下代码用于设置指定 Object 的访问权限：
+import com.aliyun.oss.*;
+import com.aliyun.oss.common.auth.*;
+import com.aliyun.oss.common.comm.SignVersion;
+import com.aliyun.oss.model.CannedAccessControlList;
+public class Demo {
+public static void main(String[] args) throws Exception {
+// Endpoint以华东1（杭州）为例，其它Region请按实际情况填写。
+String endpoint = "https://oss-cn-hangzhou.aliyuncs.com";
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+EnvironmentVariableCredentialsProvider credentialsProvider = CredentialsProviderFactory.newEnvironmentVariableCredentialsProvider();
+// 填写Bucket名称，例如examplebucket。
+String bucketName = "examplebucket";
+// 填写不包含Bucket名称在内的Object完整路径，例如testfolder/exampleobject.txt。
+String objectName = "testfolder/exampleobject.txt";
+// 填写Bucket所在地域。以华东1（杭州）为例，Region填写为cn-hangzhou。
+String region = "cn-hangzhou";
+// 创建OSSClient实例。
+// 当OSSClient实例不再使用时，调用shutdown方法以释放资源。
+ClientBuilderConfiguration clientBuilderConfiguration = new ClientBuilderConfiguration();
+clientBuilderConfiguration.setSignatureVersion(SignVersion.V4);
+OSS ossClient = OSSClientBuilder.create()
+.endpoint(endpoint)
+.credentialsProvider(credentialsProvider)
+.clientConfiguration(clientBuilderConfiguration)
+.region(region)
+.build();
+try {
+// 设置Object的访问权限为公共读。
+ossClient.setObjectAcl(bucketName, objectName, CannedAccessControlList.PublicRead);
+} catch (OSSException oe) {
+System.out.println("Caught an OSSException, which means your request made it to OSS, "
++ "but was rejected with an error response for some reason.");
+System.out.println("Error Message:" + oe.getErrorMessage());
+System.out.println("Error Code:" + oe.getErrorCode());
+System.out.println("Request ID:" + oe.getRequestId());
+System.out.println("Host ID:" + oe.getHostId());
+} catch (ClientException ce) {
+System.out.println("Caught an ClientException, which means the client encountered "
++ "a serious internal problem while trying to communicate with OSS, "
++ "such as not being able to access the network.");
+System.out.println("Error Message:" + ce.getMessage());
+} finally {
+if (ossClient != null) {
+ossClient.shutdown();
+}
+}
+}
+}
+获取 Object 访问权限
+以下代码用于获取指定 Object 的访问权限：
+import com.aliyun.oss.*;
+import com.aliyun.oss.common.auth.*;
+import com.aliyun.oss.common.comm.SignVersion;
+import com.aliyun.oss.model.ObjectAcl;
+public class Demo {
+public static void main(String[] args) throws Exception {
+// Endpoint以华东1（杭州）为例，其它Region请按实际情况填写。
+String endpoint = "https://oss-cn-hangzhou.aliyuncs.com";
+// 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
+EnvironmentVariableCredentialsProvider credentialsProvider = CredentialsProviderFactory.newEnvironmentVariableCredentialsProvider();
+// 填写Bucket名称，例如examplebucket。
+String bucketName = "examplebucket";
+// 填写不包含Bucket名称在内的Object完整路径，例如testfolder/exampleobject.txt。
+String objectName = "testfolder/exampleobject.txt";
+// 填写Bucket所在地域。以华东1（杭州）为例，Region填写为cn-hangzhou。
+String region = "cn-hangzhou";
+// 创建OSSClient实例。
+// 当OSSClient实例不再使用时，调用shutdown方法以释放资源。
+ClientBuilderConfiguration clientBuilderConfiguration = new ClientBuilderConfiguration();
+clientBuilderConfiguration.setSignatureVersion(SignVersion.V4);
+OSS ossClient = OSSClientBuilder.create()
+.endpoint(endpoint)
+.credentialsProvider(credentialsProvider)
+.clientConfiguration(clientBuilderConfiguration)
+.region(region)
+.build();
+try {
+// 获取Object的访问权限。
+ObjectAcl objectAcl = ossClient.getObjectAcl(bucketName, objectName);
+System.out.println(objectAcl.getPermission().toString());
+} catch (OSSException oe) {
+System.out.println("Caught an OSSException, which means your request made it to OSS, "
++ "but was rejected with an error response for some reason.");
+System.out.println("Error Message:" + oe.getErrorMessage());
+System.out.println("Error Code:" + oe.getErrorCode());
+System.out.println("Request ID:" + oe.getRequestId());
+System.out.println("Host ID:" + oe.getHostId());
+} catch (ClientException ce) {
+System.out.println("Caught an ClientException, which means the client encountered "
++ "a serious internal problem while trying to communicate with OSS, "
++ "such as not being able to access the network.");
+System.out.println("Error Message:" + ce.getMessage());
+} finally {
+if (ossClient != null) {
+ossClient.shutdown();
+}
+}
+}
+}
+相关文档
+关于 Object 访问权限的完整示例代码，请参见 GitHub 示例 。
+关于设置 Object 访问权限的 API 接口说明，请参见 PutObjectACL 。
+关于获取 Object 访问权限的 API 接口说明，请参见 GetObjectACL 。
+上一篇：管理存储空间读写权限（Java SDK V1） 下一篇：Bucket Policy（Java SDK V1）
+该文章对您有帮助吗？
+反馈
+为什么选择阿里云
+什么是云计算 全球基础设施 技术领先 稳定可靠 安全合规 分析师报告
+大模型
+大模型服务平台 千问大模型 模型市场
+产品和定价
+全部产品 免费试用 产品动态 产品定价 配置报价器 云上成本管理
+技术内容
+技术解决方案 帮助文档 开发者社区 天池大赛 阿里云认证
+权益
+免费试用 解决方案免费试用 高校计划 推荐返现计划
+服务
+基础服务 企业增值服务 迁云服务 官网公告 健康看板 信任中心
+关注阿里云
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+联系我们：4008013260
+法律声明 Cookies 政策 廉正举报 安全举报 联系我们 加入我们
+友情链接
+阿里巴巴集团 淘宝网 千问AI平台 千问办公 天猫 全球速卖通 阿里巴巴国际交易市场 1688 阿里妈妈 飞猪 阿里云计算 万网 高德 UC 友盟 优酷 钉钉 支付宝 达摩院 淘宝海外 阿里云盘
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： 浙B2-20080101 域名注册服务机构许可： 浙D3-20210002
+浙公网安备 33010602009975号

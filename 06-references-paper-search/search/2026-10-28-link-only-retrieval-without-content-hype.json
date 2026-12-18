@@ -1,0 +1,438 @@
+{
+  "query": "link only retrieval without content hyperlink graph",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4411184221",
+      "title": "Graph Embeddings to Empower Entity Retrieval",
+      "authors": [
+        "Emma J. Gerritse",
+        "Faegheh Hasibi",
+        "Arjen P. de Vries"
+      ],
+      "abstract": "In this research, we investigate methods for entity retrieval using graph embeddings. While various methods have been proposed over the years, most utilize a single graph embedding and entity linking approach. This hinders our understanding of how different graph embedding and entity linking methods impact entity retrieval. To address this gap, we investigate the effects of three different categories of graph embedding techniques and five different entity linking methods. We perform a reranking of entities using the distance between the embeddings of annotated entities and the entities we wish to rerank. We conclude that the selection of both graph embeddings and entity linkers significantly impacts the effectiveness of entity retrieval. For graph embeddings, methods that incorporate both graph structure and textual descriptions of entities are the most effective. For entity linking, both precision and recall concerning concepts are important for optimal retrieval performance. Additionally, it is essential for the graph to encompass as many entities as possible.",
+      "venue": "Information Retrieval Research",
+      "publishedAt": "2025-06-10",
+      "url": "https://doi.org/10.54195/irrj.19877",
+      "pdfUrl": "https://irrj.org/article/download/19877/24995",
+      "citations": 1,
+      "score": 0.1423,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1960169192",
+      "title": "Information Retrieval and Graph Analysis Approaches for Book Recommendation",
+      "authors": [
+        "Chahinez Benkoussas",
+        "Patrice Bellot"
+      ],
+      "abstract": "A combination of multiple information retrieval approaches is proposed for the purpose of book recommendation. In this paper, book recommendation is based on complex user's query. We used different theoretical retrieval models: probabilistic as InL2 (Divergence from Randomness model) and language model and tested their interpolated combination. Graph analysis algorithms such as PageRank have been successful in Web environments. We consider the application of this algorithm in a new retrieval approach to related document network comprised of social links. We called Directed Graph of Documents (DGD) a network constructed with documents and social information provided from each one of them. Specifically, this work tackles the problem of book recommendation in the context of INEX (Initiative for the Evaluation of XML retrieval) Social Book Search track. A series of reranking experiments demonstrate that combining retrieval models yields significant improvements in terms of standard ranked retrieval metrics. These results extend the applicability of link analysis algorithms to different environments.",
+      "venue": "The Scientific World JOURNAL",
+      "publishedAt": "2015-01-01",
+      "url": "https://doi.org/10.1155/2015/926418",
+      "pdfUrl": "https://downloads.hindawi.com/journals/tswj/2015/926418.pdf",
+      "citations": 11,
+      "score": 0.1342,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2087035354",
+      "title": "PageRank without hyperlinks: Reranking with PubMed related article networks for biomedical text retrieval",
+      "authors": [
+        "Jimmy Lin"
+      ],
+      "abstract": "BACKGROUND: Graph analysis algorithms such as PageRank and HITS have been successful in Web environments because they are able to extract important inter-document relationships from manually-created hyperlinks. We consider the application of these techniques to biomedical text retrieval. In the current PubMed(R) search interface, a MEDLINE(R) citation is connected to a number of related citations, which are in turn connected to other citations. Thus, a MEDLINE record represents a node in a vast content-similarity network. This article explores the hypothesis that these networks can be exploited for text retrieval, in the same manner as hyperlink graphs on the Web. RESULTS: We conducted a number of reranking experiments using the TREC 2005 genomics track test collection in which scores extracted from PageRank and HITS analysis were combined with scores returned by an off-the-shelf retrieval engine. Experiments demonstrate that incorporating PageRank scores yields significant improvements in terms of standard ranked-retrieval metrics. CONCLUSION: The link structure of content-similarity networks can be exploited to improve the effectiveness of information retrieval systems. These results generalize the applicability of graph analysis algorithms to text retrieval in the biomedical domain.",
+      "venue": "BMC Bioinformatics",
+      "publishedAt": "2008-06-06",
+      "url": "https://doi.org/10.1186/1471-2105-9-270",
+      "pdfUrl": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-9-270",
+      "citations": 33,
+      "score": 0.1281,
+      "titleHits": [
+        "retrieval",
+        "without"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412377226",
+      "title": "Retrieval Augmented Generation for Dynamic Graph Modeling",
+      "authors": [
+        "Yuxia Wu",
+        "Lizi Liao",
+        "Yuan Fang"
+      ],
+      "abstract": "Modeling dynamic graphs, such as those found in social networks, recommendation systems, and e-commerce platforms, is crucial for capturing evolving relationships and delivering relevant insights over time. Traditional approaches primarily rely on graph neural networks with temporal components or sequence generation models, which often focus narrowly on the historical context of target nodes. This limitation restricts the ability to adapt to new and emerging patterns in dynamic graphs. To address this challenge, we propose a novel framework, Retrieval-Augmented Generation for Dy namic Graph modeling (RAG4DyG ), which enhances dynamic graph predictions by incorporating contextually and temporally relevant examples from broader graph structures. Our approach includes a time- and context-aware contrastive learning module to identify high-quality demonstrations and a graph fusion strategy to effectively integrate these examples with historical contexts. The proposed framework is designed to be effective in both transductive and inductive scenarios, ensuring adaptability to previously unseen nodes and evolving graph structures. Extensive experiments across multiple real-world datasets demonstrate the effectiveness of RAG4DyG in improving predictive accuracy and adaptability for dynamic graph modeling. The code and datasets are publicly available at https://github.com/YuxiaWu/RAG4DyG.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2025-07-13",
+      "url": "https://doi.org/10.1145/3726302.3729958",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729958",
+      "citations": 3,
+      "score": 0.1223,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2095063309",
+      "title": "Multimedia information seeking through search and hyperlinking",
+      "authors": [
+        "Maria Eskevich",
+        "Gareth J. F. Jones",
+        "Robin Aly",
+        "Roeland Ordelman",
+        "Shu Chen",
+        "Danish Nadeem",
+        "Camille Guinaudeau",
+        "Guillaume Gravier",
+        "Pascale Sébillot",
+        "Tom De Nies",
+        "Pedro Debevere",
+        "Rik Van De Walle B",
+        "Petra Galuščáková",
+        "Pavel Pecina",
+        "Martha Larson"
+      ],
+      "abstract": "Searching for relevant webpages and following hyperlinks to related content is a widely accepted and effective approach to information seeking on the textual web. Existing work on multimedia information retrieval has focused on search for individual relevant items or on content linking without specific attention to search results. We describe our research exploring integrated multimodal search and hyperlinking for multimedia data. Our investigation is based on the MediaEval 2012 Search and Hyperlinking task. This includes a known-item search task using the Blip10000 internet video collection, where automatically created hyperlinks link each relevant item to related items within the collection. The search test queries and link assessment for this task was generated using the Amazon Mechanical Turk crowdsourcing platform. Our investigation examines a range of alternative methods which seek to address the challenges of search and hyperlinking using multimodal approaches. The results of our experiments are used to propose a research agenda for developing effective techniques for search and hyperlinking of multimedia content.",
+      "venue": "International Conference on Multimedia Retrieval",
+      "publishedAt": "2013-04-16",
+      "url": "https://doi.org/10.1145/2461466.2461511",
+      "pdfUrl": "",
+      "citations": 48,
+      "score": 0.1203,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160836531",
+      "title": "LARAG: Link-Aware Retrieval Strategy for RAG Systems in Hyperlinked Technical Documentation",
+      "authors": [
+        "Giorgia Bolognesi",
+        "Claudio Estatico",
+        "Ulderico Fugacci",
+        "Isabella Mastroianni",
+        "Claudio Muselli",
+        "Luca Oneto"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) enhances the factual grounding of Large Language Models by conditioning their outputs on external documents. However, standard embedding-based retrievers treat naturally structured corpora, such as technical manuals, as flat collections of passages, thereby overlooking the hyperlink topology that users rely on when navigating such content. We introduce LARAG (Link-Aware RAG): a lightweight, link-aware retrieval strategy that leverages the author-defined hyperlink structure already present in HTML documentation, encoding hyperlink relations as metadata in the chunk representations and exploiting them to perform a form of graph-like retrieval of locally relevant content. In a benchmark of twenty expert-designed queries over Rulex Platform technical documentation and four prompting strategies, LARAG consistently improves answer quality, achieving the highest BERTScore F1, while retrieving fewer chunks and generating fewer tokens than a baseline RAG architecture used for comparison. These results show that directly leveraging the existing hyperlink topology of technical documentation, even without explicit graph construction or inference, enables an implicit form of graph-like retrieval that yields a more faithful and efficient RAG pipeline, providing better grounding at lower cost.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-08",
+      "url": "https://doi.org/10.48550/arxiv.2605.07517",
+      "pdfUrl": "https://arxiv.org/pdf/2605.07517",
+      "citations": 0,
+      "score": 0.1169,
+      "titleHits": [
+        "link",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4387261808",
+      "title": "Link Analysis in Web Information Retrieval: a Survey",
+      "authors": [
+        "Matheel Emaduldeen Abdulmunem",
+        "Esraa Qasim"
+      ],
+      "abstract": "The analysis of the hyperlink structure of the web has led to significant improvements in web information retrieval. This survey study evaluates and analyzes relevant research publications on link analysis in web information retrieval utilizing diverse methods. These factors include the research year, the aims of the research article, the algorithms utilized to complete their study, and the findings received after using the algorithms. The findings revealed that Page Rank, Weighted Page Rank, and Weighted Page Content Rank are extensively employed by academics to properly analyze hyperlinks in web information retrieval. Finally, this paper analyzes the previous studies.",
+      "venue": "Iraqi Journal of Science",
+      "publishedAt": "2023-09-30",
+      "url": "https://doi.org/10.24996/ijs.2023.64.9.36",
+      "pdfUrl": "https://ijs.uobaghdad.edu.iq/index.php/eijs/article/download/7330/4096",
+      "citations": 0,
+      "score": 0.1163,
+      "titleHits": [
+        "link",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1551709509",
+      "title": "Graph-Theoretic Techniques for Web Content Mining",
+      "authors": [
+        "Adam Schenker",
+        "Abraham Kandel",
+        "Horst Bunke A",
+        "Mark Last"
+      ],
+      "abstract": "In this dissertation we introduce several novel techniques for performing data mining on web documents which utilize graph representations of document content. Graphs are more robust than typical vector representations as they can model structural information that is usually lost when converting the original web document content to a vector representation. For example, we can capture information such as the location, order and proximity of term occurrence, which is discarded under the standard document vector representation models. Many machine learning methods rely on distance computations, centroid calculations, and other numerical techniques. Thus many of these methods have not been applied to data represented by graphs since no suitable graph-theoretical concepts were previously available.\\nWe introduce the novel Graph Hierarchy Construction Algorithm (GHCA), which performs topic-oriented hierarchical clustering of web search results modeled using graphs. The system we created around this new algorithm and its prior version is compared with similar web search clustering systems to gauge its usefulness. An important advantage of this approach over conventional web search systems is that the results are better organized and more easily browsed by users.\\nNext we present extensions to classical machine learning algorithms, such as the k-means clustering algorithm and the k-Nearest Neighbors classification algorithm, which allows the use of graphs as fundamental data items instead of vectors. We perform experiments comparing the performance of the new graph-based methods to the traditional vector-based methods for three web document collections. Our experimental results show an improvement for the graph approaches over the vector approaches for both clustering and classification of web documents. An important advantage of the graph representations we propose is that they allow the computation of graph similarity in polynomial time; usually the determination of graph similarity with the techniques we use is an NP-Complete problem. In fact, there are some cases where the execution time of the graph-oriented approach was faster than the vector approaches.",
+      "venue": "Series in machine perception and artificial intelligence",
+      "publishedAt": "2005-05-01",
+      "url": "https://doi.org/10.1142/5832",
+      "pdfUrl": "",
+      "citations": 152,
+      "score": 0.1022,
+      "titleHits": [
+        "content",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414938563",
+      "title": "Exploring Relations and Graphs for Information Retrieval",
+      "authors": [
+        "Chris Kamphuis"
+      ],
+      "abstract": "Finding relevant information in a large collection of documents can be challenging, especially when only text is considered when determining relevancy. This research leverages graph data to express information needs that consider more information than just text data. In some cases, instead of using inverted indexes for the data representation in our work, we use database management systems to store data. First, we show that relational database systems are suited for retrieval experiments. A prototype system we built implements many proposed improvements to the BM25 ranking algorithm. In a large-scale reproduction study, we compare these improvements and find that the differences in effectiveness are smaller than we would expect, given the literature. We can easily change between versions of BM25 by rewriting the SQL query slightly, validating the usefulness of relational databases for reproducible IR research. Then, we extend the data model to a graph data model. Using a graph data model; we can include more diverse data than just text. We show that we can more easily express complex information needs with a corresponding graph query language than when a relational language is used. This model is built on top of an embedded database system, allowing fast materialization of output data and using it for further steps. One of the aspects we capture in the graph is information about entities. We use the Radboud Entity Linking (REL) system to connect entity information with documents. In order to efficiently annotate a large document collection with REL, we improved its efficiency. After these improvements, we used REL to create annotations for the MS MARCO document and passage collections. We can significantly improve recall for harder MS MARCO queries using these annotations. These entities are also used for an interactive demonstration where the geographical data of entities is used.",
+      "venue": "Radboud University Press eBooks",
+      "publishedAt": "2025-10-08",
+      "url": "https://doi.org/10.54195/9789465151298",
+      "pdfUrl": "https://books.radbouduniversitypress.nl/index.php/rup/catalog/download/275/603/376",
+      "citations": 0,
+      "score": 0.0907,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4297833822",
+      "title": "Pre-training for Information Retrieval: Are Hyperlinks Fully Explored?",
+      "authors": [
+        "Jiawen Wu",
+        "Xinyu Zhang",
+        "Yutao Zhu",
+        "Zheng Liu",
+        "Zikai Guo",
+        "Zhaoye Fei",
+        "Ruofei Lai",
+        "Yongkang Wu",
+        "Zhao Cao",
+        "Zhicheng Dou"
+      ],
+      "abstract": "Recent years have witnessed great progress on applying pre-trained language models, e.g., BERT, to information retrieval (IR) tasks. Hyperlinks, which are commonly used in Web pages, have been leveraged for designing pre-training objectives. For example, anchor texts of the hyperlinks have been used for simulating queries, thus constructing tremendous query-document pairs for pre-training. However, as a bridge across two web pages, the potential of hyperlinks has not been fully explored. In this work, we focus on modeling the relationship between two documents that are connected by hyperlinks and designing a new pre-training objective for ad-hoc retrieval. Specifically, we categorize the relationships between documents into four groups: no link, unidirectional link, symmetric link, and the most relevant symmetric link. By comparing two documents sampled from adjacent groups, the model can gradually improve its capability of capturing matching signals. We propose a progressive hyperlink predication ({PHP}) framework to explore the utilization of hyperlinks in pre-training. Experimental results on two large-scale ad-hoc retrieval datasets and six question-answering datasets demonstrate its superiority over existing pre-training methods.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2022-09-14",
+      "url": "https://doi.org/10.48550/arxiv.2209.06583",
+      "pdfUrl": "https://arxiv.org/pdf/2209.06583",
+      "citations": 2,
+      "score": 0.0893,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2076008912",
+      "title": "Enhanced hypertext categorization using hyperlinks",
+      "authors": [
+        "Soumen Chakrabarti",
+        "Byron Dom",
+        "Piotr Indyk"
+      ],
+      "abstract": "A major challenge in indexing unstructured hypertext databases is to automatically extract meta-data that enables structured search using topic taxonomies, circumvents keyword ambiguity, and improves the quality of search and profile-based routing and filtering. Therefore, an accurate classifier is an essential component of a hypertext database. Hyperlinks pose new problems not addressed in the extensive text classification literature. Links clearly contain high-quality semantic clues that are lost upon a purely term-based classifier, but exploiting link information is non-trivial because it is noisy. Naive use of terms in the link neighborhood of a document can even degrade accuracy. Our contribution is to propose robust statistical models and a relaxation labeling technique for better classification by exploiting link information in a small neighborhood around documents. Our technique also adapts gracefully to the fraction of neighboring documents having known topics. We experimented with pre-classified samples from Yahoo!1 and the US Patent Database2. In previous work, we developed a text classifier that misclassified only 13% of the documents in the well-known Reuters benchmark; this was comparable to the best results ever obtained. This classifier misclassified 36% of the patents, indicating that classifying hypertext can be more difficult than classifying text. Naively using terms in neighboring documents increased error to 38%; our hypertext classifier reduced it to 21%. Results with the Yahoo! sample were more dramatic: the text classifier showed 68% error, whereas our hypertext classifier reduced this to only 21%.",
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "publishedAt": "1998-06-01",
+      "url": "https://doi.org/10.1145/276304.276332",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/276304.276332",
+      "citations": 769,
+      "score": 0.0828,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2153166546",
+      "title": "Content-based image retrieval systems: A survey",
+      "authors": [
+        "Remco C. Veltkamp",
+        "Mirela Tănase"
+      ],
+      "abstract": "In many areas of commerce, government, academia, and hospitals, large collections of digital im- \\nages are being created. Many of these collections are the product of digitizing existing collections of \\nanalogue photographs, diagrams, drawings, paintings, and prints. Usually, the only way of search- \\ning these collections was by keyword indexing, or simply by browsing. Digital images databases \\nhowever, open the way to content-based searching. In this paper we survey some technical aspects \\nof current content-based image retrieval systems.",
+      "venue": "Utrecht University Repository (Utrecht University)",
+      "publishedAt": "2000-01-01",
+      "url": "https://dspace.library.uu.nl/handle/1874/1971",
+      "pdfUrl": "https://dspace.library.uu.nl/handle/1874/1971",
+      "citations": 481,
+      "score": 0.0648,
+      "titleHits": [
+        "retrieval",
+        "content"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1979963107",
+      "title": "Graph-based term weighting for information retrieval",
+      "authors": [
+        "Roi Blanco",
+        "Christina Lioma"
+      ],
+      "abstract": "",
+      "venue": "Information Retrieval",
+      "publishedAt": "2011-06-28",
+      "url": "https://doi.org/10.1007/s10791-011-9172-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10791-011-9172-x.pdf",
+      "citations": 187,
+      "score": 0.0626,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133555633",
+      "title": "Why They Link: An Intent Taxonomy for Including Hyperlinks in Social Posts",
+      "authors": [
+        "Fangping Lan",
+        "Abdullah M. Aljebreen",
+        "Eduard Constantin Dragut"
+      ],
+      "abstract": "URLs serve as bridges between social media platforms and the broader web, linking user-generated content to external information resources. On Twitter (X), approximately one in five tweets contains at least one URL, underscoring their central role in information dissemination. While prior studies have examined the motivations of authors who share URLs, such author-centered intentions are difficult to observe in practice. To enable broader downstream use, this work investigates reader-centered interpretations—how users perceive the intentions behind hyperlinks included in posts. We develop an intent taxonomy for including hyperlinks in social posts through a hybrid approach that begins with a bottom-up, data-driven process using large-scale crowdsourced annotations, and is then refined using large language model (LLM) assistance to generate descriptive category names and precise definitions. The final taxonomy comprises 6 top-level categories and 26 fine-grained intention classes, capturing diverse communicative purposes. Applying this taxonomy, we annotate and analyze 1,000 user posts, revealing that advertising, arguing, and sharing are the most prevalent intentions. We further compare our taxonomy with existing taxonomies and demonstrate its utility in a microblog retrieval task by incorporating intent as an additional feature. Overall, our taxonomy provides a foundation for intent-aware information retrieval and NLP applications, enabling more accurate retrieval, recommendation, and interpretation of social media content.",
+      "venue": "ACM Web Science Conference (WebSci)",
+      "publishedAt": "2026-05-20",
+      "url": "https://doi.org/10.1145/3795766.3799753",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.06,
+      "titleHits": [
+        "link"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2762100964",
+      "title": "ON THE EVOLUTION OF HYPERLINKING",
+      "authors": [
+        "Artur Sancho Marques"
+      ],
+      "abstract": "ABSTRACTAcross time, the hyperlink object has supported different applications and studies. This is one perspective on the evolution of the hyperlinking concept, its context and related behaviors. Through a spectrum of hyperlinking applications and practices, the article contrasts the status quo with its related, broader, conceptual roots; it also bridges to some theorized and prototyped hyperlink variations, namely \"stigmergic hyperlinks\", to make the case that the ubiquitousness of some objects and certain usage patterns can obfuscate opportunities to (re)think them. In trying to contribute an answer to \"what has the common hyperlink (such an apparently simple object) done to society, and what has society done to it?\", the article identifies situations that have become so embedded in the daily routine, that it is now hard to think of hyperlinking alternatives.",
+      "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "publishedAt": "2017-09-25",
+      "url": "https://doi.org/10.25746/ruiips.v5.i2.14510",
+      "pdfUrl": "https://revistas.rcaap.pt/uiips/article/view/14510",
+      "citations": 1,
+      "score": 0.0455,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1481239657",
+      "title": "Web document clustering using hyperlink structures",
+      "authors": [
+        "Xiaofeng He",
+        "Hongyuan Zha B",
+        "Chris H. Q. Ding",
+        "Horst D. Simon"
+      ],
+      "abstract": "With the exponential growth of information on the World Wide Web, there is great demand for developing efficient methods for effectively organizing the large amount of retrieved information. Document clustering plays an important role in information retrieval and taxonomy management for the Web. In this paper we examine three clustering methods: K-means, multi-level METIS, and the recently developed normalized-cut method using a new approach of combining textual information, hyperlink structure and co-citation relations into a single similarity metric. We found the normalized-cut method with the new similarity metric is particularly effective, as demonstrated on three datasets of web query results. We also explore some theoretical connections between the normalized-cut method and the K-means method.",
+      "venue": "Computational Statistics & Data Analysis",
+      "publishedAt": "2001-05-07",
+      "url": "https://doi.org/10.1016/s0167-9473(02)00070-1",
+      "pdfUrl": "",
+      "citations": 116,
+      "score": 0.0452,
+      "titleHits": [
+        "hyperlink"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1555717048",
+      "title": "Analyzing hyperlinks networks: The meaning of hyperlink based indicators of knowledge production",
+      "authors": [
+        "Gaston J. Heimeriks",
+        "Peter van den Besselaar"
+      ],
+      "abstract": "Hyperlinks are the most commonly used attributes to study web sites and \\nstructures on the web. In this paper, we analyze and compare hyperlink \\nnetworks using a variety of linking units on different levels of aggregation and \\nspecificity. Focusing on the scientific web, we selected the following linking \\nunits: countries, universities, departments and individuals. This paper \\ndiscusses whether and how the heterogeneous linking patterns might provide \\ninformation about knowledge production and its context",
+      "venue": "DIGITAL.CSIC (Spanish National Research Council (CSIC))",
+      "publishedAt": "2006-01-01",
+      "url": "http://hdl.handle.net/10261/174412",
+      "pdfUrl": "http://hdl.handle.net/10261/174412",
+      "citations": 41,
+      "score": 0.0429,
+      "titleHits": [
+        "hyperlink"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2168547024",
+      "title": "The North/South Divide in NGO Hyperlink Networks",
+      "authors": [
+        "Michelle Shumate",
+        "Lori A. DeWitt"
+      ],
+      "abstract": "Globalization and communication scholars have argued that technology is transforming the “third sector”, the set of organizations that are not-for-profit and non-governmental (NGOs). This research examines the local and global linkages among a hyperlink network of 248 HIV/AIDS NGOs. This research examines the north/south NGO divide in the context of these new technology-based associations. Results suggest that the north/south divide is as great a concern in the virtual world as it is in the physical one. This research implies that globalization theorists’ argument that communication technologies break down economic and geographic barriers may be overstating the empirical reality.",
+      "venue": "Journal of Computer-Mediated Communication",
+      "publishedAt": "2008-01-01",
+      "url": "https://doi.org/10.1111/j.1083-6101.2008.00402.x",
+      "pdfUrl": "https://academic.oup.com/jcmc/article-pdf/13/2/405/22232432/jjcmcom0405.pdf",
+      "citations": 134,
+      "score": 0.0319,
+      "titleHits": [
+        "hyperlink"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2808116464",
+      "title": "From Hyperlinks to Hypercues",
+      "authors": [
+        "Khalil Klouche",
+        "Tuukka Ruotsalo",
+        "Giulio Jacucci"
+      ],
+      "abstract": "We introduce the concept of hypercue, a complement to the hyperlink in the form of an interactive representation of real-world entities, e.g. persons, places, concepts, providing personalized access points to information. As a pendant to the hyperlink, hypercues create opportunities to flexibly discover, store and share information, organize one's thoughts and gain insights of the data. We explore the design space of interaction techniques supporting entity-based information exploration by reviewing recent examples of such work. We reflect on these through the lens of eight essential features of exploratory search systems, to devise generalizable design principles. Our main contribution is a design template describing the hypercue. It consists of a minimal set of affordances that ensure all important features for supporting exploratory search can be addressed, while leaving enough design space to facilitate integration within a variety of systems. We finally describe the rationale behind the design template and discuss its implications.",
+      "venue": "Designing Interactive Systems Conference",
+      "publishedAt": "2018-06-08",
+      "url": "https://doi.org/10.1145/3196709.3196775",
+      "pdfUrl": "",
+      "citations": 6,
+      "score": 0.0294,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406031095",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+      "authors": [
+        "Haoyu Han",
+        "Yu Wang",
+        "Harry Shomer",
+        "Kai Guo",
+        "Jiayuan Ding",
+        "Lei, Yongjia",
+        "Mahantesh M. Halappanavar",
+        "Ryan A. Rossi",
+        "Subhabrata Mukherjee",
+        "Xianfeng Tang",
+        "Qi He",
+        "Zhigang Hua",
+        "Bo Long",
+        "Zhao, Tong",
+        "Neil Shah",
+        "Amin Javari",
+        "Yinglong Xia",
+        "Jiliang Tang"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is a powerful technique that enhances downstream task execution by retrieving additional information, such as knowledge, skills, and tools from external sources. Graph, by its intrinsic \"nodes connected by edges\" nature, encodes massive heterogeneous and relational information, making it a golden resource for RAG in tremendous real-world applications. As a result, we have recently witnessed increasing attention on equipping RAG with Graph, i.e., GraphRAG. However, unlike conventional RAG, where the retriever, generator, and external data sources can be uniformly designed in the neural-embedding space, the uniqueness of graph-structured data, such as diverse-formatted and domain-specific relational knowledge, poses unique and significant challenges when designing GraphRAG for different domains. Given the broad applicability, the associated design challenges, and the recent surge in GraphRAG, a systematic and up-to-date survey of its key concepts and techniques is urgently desired. Following this motivation, we present a comprehensive and up-to-date survey on GraphRAG. Our survey first proposes a holistic GraphRAG framework by defining its key components, including query processor, retriever, organizer, generator, and data source. Furthermore, recognizing that graphs in different domains exhibit distinct relational patterns and require dedicated designs, we review GraphRAG techniques uniquely tailored to each domain. Finally, we discuss research challenges and brainstorm directions to inspire cross-disciplinary opportunities. Our survey repository is publicly maintained at https://github.com/Graph-RAG/GraphRAG/.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-12-31",
+      "url": "https://doi.org/10.48550/arxiv.2501.00309",
+      "pdfUrl": "https://arxiv.org/pdf/2501.00309",
+      "citations": 34,
+      "score": 0.0257,
+      "titleHits": [
+        "retrieval"
+      ]
+    }
+  ]
+}

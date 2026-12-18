@@ -1,0 +1,128 @@
+{
+ "chunk_id": 16,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p9_t22",
+   "type": "paragraph",
+   "text": "earlier. We show that such a “threshold” detection setting effectively",
+   "zh": "更早。我们证明这种「阈值」检测场景可有效"
+  },
+  {
+   "id": "p9_t23",
+   "type": "paragraph",
+   "text": "reduces to the two-choice model. As a concrete instantiation, for a fixed 𝛿,𝜙, suppose that for Δ ≤",
+   "zh": "可归约为二选一模型。作为一个具体实例，给定固定的 𝛿、𝜙，假设对于 Δ ≤"
+  },
+  {
+   "id": "p9_t24",
+   "type": "paragraph",
+   "text": "𝛿, the protocol always thinks that the leader acted honestly—that is,𝜒Δ = 0 or “early”. On the other hand, when Δ > 𝛿+ 𝜙, the protocol always detects dishonest behavior—that is, 𝜒Δ = 𝛿+𝜙= 𝐿, or “late”.",
+   "zh": "𝛿，协议总是认为领导者诚实行事——即 𝜒Δ = 0 或「早」。另一方面，当 Δ > 𝛿 + 𝜙 时，协议总能检测出不诚实行为——即 𝜒Δ = 𝛿 + 𝜙 = 𝐿，或「晚」。"
+  },
+  {
+   "id": "p9_t25",
+   "type": "paragraph",
+   "text": "In the intermediate range, if the leader chooses 𝛿< Δ ≤𝛿+ 𝜙, the",
+   "zh": "在中间区间，若领导者选择 𝛿 < Δ ≤ 𝛿 + 𝜙，"
+  },
+  {
+   "id": "p9_t26",
+   "type": "paragraph",
+   "text": "protocol provides partial detection—one example is a linear decay represented by Pr𝜒Δ [𝑑= 0] = 1 −Δ−𝛿 and Pr𝜒Δ [𝑑= 𝐿] = Δ−𝛿",
+   "zh": "协议提供部分检测——一个例子是由 Pr𝜒Δ[𝑑 = 0] = 1 − Δ − 𝛿 与 Pr𝜒Δ[𝑑 = 𝐿] = Δ − 𝛿 表示的线性衰减"
+  },
+  {
+   "id": "p9_t27",
+   "type": "paragraph",
+   "text": "𝜙.",
+   "zh": "𝜙。"
+  },
+  {
+   "id": "p9_t28",
+   "type": "note",
+   "text": "𝜙",
+   "zh": "𝜙（公式碎片，保留原文）"
+  },
+  {
+   "id": "p9_t29",
+   "type": "paragraph",
+   "text": "Our first goal is to incentivize the leader to choose a small delayΔ ≤𝛿, since this corresponds to the best possible detection in our",
+   "zh": "我们的第一个目标是激励领导者选择较小的延迟 Δ ≤ 𝛿，因为这对应于我们"
+  },
+  {
+   "id": "p9_t30",
+   "type": "paragraph",
+   "text": "threshold setting. The intuition for achieving this is exactly like our",
+   "zh": "阈值设定中尽可能最佳的检测。实现这一点的直觉与我们的"
+  },
+  {
+   "id": "p9_t31",
+   "type": "paragraph",
+   "text": "two-choice model—heavily penalize the leader when it is detected",
+   "zh": "二选一模型完全一致——当领导者被检测出"
+  },
+  {
+   "id": "p9_t32",
+   "type": "paragraph",
+   "text": "as “late.” Concretely, for given fixed 𝛿and 𝜙, let",
+   "zh": "为「晚」时对其施加重罚。具体而言，给定固定的 𝛿 和 𝜙，令"
+  },
+  {
+   "id": "p9_t33",
+   "type": "paragraph",
+   "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(𝛿)",
+   "zh": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(𝛿)"
+  },
+  {
+   "id": "p9_t34",
+   "type": "paragraph",
+   "text": "𝐵= sup sup",
+   "zh": "𝐵 = sup sup（公式碎片，保留原文）"
+  },
+  {
+   "id": "p9_t35",
+   "type": "paragraph",
+   "text": "Pr𝑑∼𝜒Δ [𝑑= 𝐿]",
+   "zh": "Pr_{𝑑∼𝜒Δ}[𝑑 = 𝐿]（公式碎片，保留原文）"
+  },
+  {
+   "id": "p9_t36",
+   "type": "note",
+   "text": "𝑤∈Γ Δ>𝛿",
+   "zh": "𝑤∈Γ, Δ>𝛿（公式碎片，保留原文）"
+  },
+  {
+   "id": "p9_t37",
+   "type": "paragraph",
+   "text": "Intuitively, this denotes the maximum utility a leader can make by delaying by Δ > 𝛿compared to Δ ≤𝛿. In other words, by designing R to penalize the leader by 𝐵when its proposal is detected as “late”, we can incentivize 𝛿-responsiveness. The full proof is",
+   "zh": "直观上，这表示领导者将延迟从 Δ ≤ 𝛿 提高到 Δ > 𝛿 所能获得的最大效用。换言之，通过设计 R 在领导者的提案被检测为「晚」时对其施加 𝐵 的惩罚，我们可以激励 𝛿 响应性。完整证明"
+  },
+  {
+   "id": "p9_t38",
+   "type": "paragraph",
+   "text": "deferred to Theorem A.3 (Appendix A.2).",
+   "zh": "留待定理 A.3（附录 A.2）。"
+  },
+  {
+   "id": "p9_t39",
+   "type": "paragraph",
+   "text": "Undetectable setting. An undetectable setting is one where there are no additional constraints on Γ. Consequently, a mechanism",
+   "zh": "不可检测设定。不可检测设定是指对 Γ 没有额外约束的设定。因此，一个机制"
+  },
+  {
+   "id": "p9_t40",
+   "type": "paragraph",
+   "text": "that hopes to incentivize responsiveness must also work when 𝜒Δprovides no information about Δ—that is 𝜒Δ1 = 𝜒Δ2 for all Δ1, Δ2.",
+   "zh": "若希望激励响应性，也必须在 𝜒Δ 不提供关于 Δ 的任何信息时有效——即对所有 Δ1、Δ2 都有 𝜒Δ1 = 𝜒Δ2。"
+  },
+  {
+   "id": "p9_t41",
+   "type": "paragraph",
+   "text": "As expected based on our results in the two-choice model, with",
+   "zh": "正如基于我们在二选一模型中的结果所预期的，"
+  }
+ ]
+}

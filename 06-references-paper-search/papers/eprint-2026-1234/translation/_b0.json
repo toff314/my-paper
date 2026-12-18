@@ -1,0 +1,26 @@
+[
+ {
+  "id": "p1_t0",
+  "text": "Designing Incentives for Responsive Consensus Protocols"
+ },
+ {
+  "id": "p1_t19",
+  "text": "The intuition is simple: instead of designing a mechanism to detect and penalize a single leader’s delayed proposal, we make multiple leaders compete with each other for rewards. Then, if one leader delays its proposal to capture more MEV, it may lose out to another who does not delay and therefore has its proposal confirmed."
+ },
+ {
+  "id": "p2_t9",
+  "text": "We model M(a) for action a as arising from an unknown distribution (but restricted to a specific class), but state it here as a concrete function for clarity. Leveraging multiple leaders (Section 3.4). We show how a multi-leader design allows us to not only circumvent the previous impossibility, but also do so with zero budget! The core idea is to make leaders race with each other—only the earliest leader’s proposal receives any utility from the block. In practice, this will be the leader whose proposal gets e.g., enough attestations earliest and is confirmed by the consensus protocol. Within our simple two-choice model, suppose that a leader who plays early will always have its proposal chosen ahead of another leader who plays late. Then, under a suitable MEV bound, we show that for all leaders, proposing early is the strictly dominant strategy—i.e., the strongest-possible justification for choosing a given strategy. Notably, our mechanism needs no budget for rewarding or penalizing leaders, and makes no assumptions on being able to detect leader actions. We take advantage of a prisoner’s dilemma structure in our favor—while leaders would prefer to coordinate to the “all late” state where they would receive higher MEV, the incentives encourage each leader to deviate and propose early. Concretely, we show that our mechanism works as long as the ratio M(late)/M(early) is bounded by the number of leaders 𝐾."
+ },
+ {
+  "id": "p2_t14",
+  "text": "Multi-leader designs (Section 5). We design a responsive multileader mechanism as follows: first, each leader 𝑖proposes its block with a chosen delay Δ𝑖≥0. Only the leader whose proposal is confirmed by consensus the earliest (e.g., after some network latency 𝜓𝑖∼Ψ) obtains any utility. We find that, under appropriate MEV bounds similar to the two-choice model, this simple approach incentivizes all leaders to play the honest strategy of Δ𝑖= 0. While there is no strictly dominant strategy in this game, we show that all leaders choosing Δ𝑖= 0 is the unique pure Nash equilibrium."
+ },
+ {
+  "id": "p3_t4",
+  "text": "Our core design of using multiple competing leaders is fundamentally different and offers substantial advantages over the single-leader design in [2]. By making leaders compete with each other, we forgo any requirement for detection through timeliness, as well as the need to dynamically set block rewards. This not only makes our mechanism simpler but also means that we require no additional budget to reward or penalize leaders. In contrast, we show that for any single-leader design such as [2], it is necessary for the mechanism’s budget to be larger than the MEV. Further, even within a single-leader setting, we provide new analysis with more general results. Some examples of this are: (i) we model MEV as coming from an unknown distribution (within a given class) instead of a fixed known function; (ii) we do not restrict the leader’s delay to a known Δmax, allowing us to cleanly capture partially synchronous and asynchronous consensus; (iii) we provide a generic lower-bound on the budget required to incentivize responsiveness; (iv) we do not require complete knowledge of the network latency distribution, and instead construct responsive mechanisms as a function of the available distributional information (e.g., only bounds on the mean and variance)."
+ },
+ {
+  "id": "p3_t15",
+  "text": "Here, the leader will only have two choices for its action: (1) It can propose the block early (the honest action); or (2) It can propose the block late to potentially obtain additional utility. Concretely, the leader takes an action a ∈{early, late}. Broadly, our goal (as the mechanism designer) is to incentivize early proposal."
+ }
+]

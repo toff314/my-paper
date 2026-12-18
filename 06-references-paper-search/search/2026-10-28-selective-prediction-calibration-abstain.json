@@ -1,0 +1,685 @@
+{
+  "query": "selective prediction calibration abstain large language models",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 30,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7133522649",
+      "title": "An Empirical Analysis of Calibration and Selective Prediction in Multimodal Clinical Condition Classification",
+      "authors": [
+        "L. Julián Lechuga López",
+        "Farah E. Shamout",
+        "Tim G. J. Rudner"
+      ],
+      "abstract": "As artificial intelligence systems move toward clinical deployment, ensuring reliable prediction behavior is fundamental for safety-critical decision-making tasks. One proposed safeguard is selective prediction, where models can defer uncertain predictions to human experts for review. In this work, we empirically evaluate the reliability of uncertainty-based selective prediction in multilabel clinical condition classification using multimodal ICU data. Across a range of state-of-the-art unimodal and multimodal models, we find that selective prediction can substantially degrade performance despite strong standard evaluation metrics. This failure is driven by severe class-dependent miscalibration, whereby models assign high uncertainty to correct predictions and low uncertainty to incorrect ones, particularly for underrepresented clinical conditions. Our results show that commonly used aggregate metrics can obscure these effects, limiting their ability to assess selective prediction behavior in this setting. Taken together, our findings characterize a task-specific failure mode of selective prediction in multimodal clinical condition classification and highlight the need for calibration-aware evaluation to provide strong guarantees of safety and robustness in clinical AI.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-03",
+      "url": "https://doi.org/10.48550/arxiv.2603.02719",
+      "pdfUrl": "https://arxiv.org/pdf/2603.02719",
+      "citations": 1,
+      "score": 0.1837,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "calibration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389519963",
+      "title": "Adaptation with Self-Evaluation to Improve Selective Prediction in LLMs",
+      "authors": [
+        "Jiefeng Chen",
+        "Jinsung Yoon",
+        "Sayna Ebrahimi",
+        "Sercan Ö. Arık",
+        "Tomas Pfister",
+        "Somesh Jha"
+      ],
+      "abstract": "Large language models (LLMs) have recently shown great advances in a variety of tasks, including natural language understanding and generation.However, their use in high-stakes decision-making scenarios is still limited due to the potential for errors.Selective prediction is a technique that can be used to improve the reliability of the LLMs by allowing them to abstain from making predictions when they are unsure of the answer.In this work, we propose a novel framework for adaptation with self-evaluation to improve the selective prediction performance of LLMs.Our framework is based on the idea of using parameter-efficient tuning to adapt the LLM to the specific task at hand while improving its ability to perform self-evaluation.We evaluate our method on a variety of question-answering (QA) datasets and show that it outperforms state-of-the-art selective prediction methods.For example, on the CoQA benchmark, our method improves the AUACC from 91.23% to 92.63% and improves the AUROC from 74.61% to 80.25%.",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.345",
+      "pdfUrl": "https://aclanthology.org/2023.findings-emnlp.345.pdf",
+      "citations": 13,
+      "score": 0.1815,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402684006",
+      "title": "Selective “Selective Prediction”: Reducing Unnecessary Abstention in Vision-Language Reasoning",
+      "authors": [
+        "Tejas Srinivasan",
+        "Jack Hessel",
+        "Tanmay Gupta",
+        "Bill Yuchen Lin",
+        "Yejin Choi",
+        "Jesse Thomason",
+        "Khyathi Raghavi Chandu"
+      ],
+      "abstract": "Selective prediction minimizes incorrect predictions from vision-language models (VLMs) by allowing them to abstain from answering when uncertain.However, when deploying a vision-language system with low tolerance for inaccurate predictions, selective prediction may be over-cautious and abstain too frequently, even on many correct predictions.We introduce ReCoVERR, an inference-time algorithm to reduce the over-abstention of a selective vision-language system without increasing the error rate of the system's predictions.When the VLM makes a low-confidence prediction, instead of abstaining ReCoVERR tries to find relevant clues in the image that provide additional evidence for the prediction.ReCoVERR uses an LLM to pose related questions to the VLM, collects high-confidence evidences, and if enough evidence confirms the prediction the system makes a prediction instead of abstaining.ReCoVERR enables three VLMs (BLIP2, InstructBLIP and LLaVA-1.5) to answer up to 20% more questions on the VQAv2 and A-OKVQA tasks without decreasing system accuracy, thus improving overall system reliability.Our code is available at https://github. com/tejas1995/ReCoVERR.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.767",
+      "pdfUrl": "https://aclanthology.org/2024.findings-acl.767.pdf",
+      "citations": 6,
+      "score": 0.1785,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154571449",
+      "title": "Adaptive Conformal Prediction for Improving Factuality of Generations by Large Language Models",
+      "authors": [
+        "Aleksandr Rubashevskii",
+        "Dzianis Piatrashyn",
+        "Preslav Nakov",
+        "Maxim Panov"
+      ],
+      "abstract": "Large language models (LLMs) are prone to generating factually incorrect outputs. Recent work has applied conformal prediction to provide uncertainty estimates and statistical guarantees for the factuality of LLM generations. However, existing approaches are typically not prompt-adaptive, limiting their ability to capture input-dependent variability. As a result, they may filter out too few items (leading to over-coverage) or too many (under-coverage) for a given task or prompt. We propose an adaptive conformal prediction approach that extends conformal score transformation methods to LLMs, with applications to long-form generation and multiple-choice question answering. This enables prompt-dependent calibration, retaining marginal coverage guarantees while improving conditional coverage. In addition, the approach naturally supports selective prediction, allowing unreliable claims or answer choices to be filtered out in downstream applications. We evaluate our approach on multiple white-box models across diverse domains and show that it significantly outperforms existing baselines in terms of conditional coverage.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-04-15",
+      "url": "https://doi.org/10.48550/arxiv.2604.13991",
+      "pdfUrl": "https://arxiv.org/pdf/2604.13991",
+      "citations": 0,
+      "score": 0.1499,
+      "titleHits": [
+        "prediction",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4389911350",
+      "title": "Self-Evaluation Improves Selective Generation in Large Language Models",
+      "authors": [
+        "Jie Ren",
+        "Yao Zhao",
+        "Tu Vu",
+        "Peter J. Liu",
+        "Balaji Lakshminarayanan"
+      ],
+      "abstract": "Safe deployment of large language models (LLMs) may benefit from a reliable method for assessing their generated content to determine when to abstain or to selectively generate. While likelihood-based metrics such as perplexity are widely employed, recent research has demonstrated the limitations of using sequence-level probability estimates given by LLMs as reliable indicators of generation quality. Conversely, LLMs have demonstrated strong calibration at the token level, particularly when it comes to choosing correct answers in multiple-choice questions or evaluating true/false statements. In this work, we reformulate open-ended generation tasks into token-level prediction tasks, and leverage LLMs' superior calibration at the token level. We instruct an LLM to self-evaluate its answers, employing either a multi-way comparison or a point-wise evaluation approach, with the option to include a ``None of the above'' option to express the model's uncertainty explicitly. We benchmark a range of scoring methods based on self-evaluation and evaluate their performance in selective generation using TruthfulQA and TL;DR. Through experiments with PaLM-2 and GPT-3, we demonstrate that self-evaluation based scores not only improve accuracy, but also correlate better with the overall quality of generated content.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-12-14",
+      "url": "https://doi.org/10.48550/arxiv.2312.09300",
+      "pdfUrl": "https://arxiv.org/pdf/2312.09300",
+      "citations": 5,
+      "score": 0.1394,
+      "titleHits": [
+        "selective",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7129460596",
+      "title": "On Calibration of Large Language Models: From Response To Capability",
+      "authors": [
+        "Sin-Han Yang",
+        "Cheng-Kuang Wu",
+        "Chieh-Yen Lin",
+        "Yun-Nung Chen",
+        "Hung-yi Lee",
+        "Shao-Hua Sun"
+      ],
+      "abstract": "Accurate confidence estimation is critical for reliable use of large language models (LLMs). Prior work on LLM calibration largely focuses on response-level confidence, which estimates the correctness of a single generated output. However, this formulation is misaligned with many practical settings where the central question is how likely a model is to solve a query overall. We show that this mismatch results from the stochastic nature of modern LLM decoding, under which single-response correctness fails to reflect underlying model capability. To address this issue, we introduce capability calibration, a new evaluation framework for measuring how well query-level confidence aligns with a model's expected accuracy on individual queries. We formally distinguish capability calibration (CC) from response calibration (RC) and show that the two differ both theoretically and empirically. We further show that CC is better suited than RC to applications like pass@k prediction and inference budget allocation. Finally, we evaluate common confidence estimation methods to understand the practical feasibility of CC.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-02-14",
+      "url": "https://doi.org/10.48550/arxiv.2602.13540",
+      "pdfUrl": "https://arxiv.org/pdf/2602.13540",
+      "citations": 0,
+      "score": 0.1328,
+      "titleHits": [
+        "calibration",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7152375473",
+      "title": "Calibrated Abstention in Clinical LLMs: Fusing QLoRA Selective Gating with Conformal Prediction Sets",
+      "authors": [
+        "Narendra Bayutama Wibisono"
+      ],
+      "abstract": "Abstract The deployment of large language models (LLMs) in clinical decision support systems necessitates mechanisms that ensure patient safety when model confidence is insufficient. This paper presents a proof-of-concept framework that endows a generative clinical LLM with the capacity to selectively abstain from predictions it is likely to get wrong, backed by formal statistical guarantees. We fine-tune BioMistral-7B—a domain-specific 7-billion-parameter language model—using Quantized Low-Rank Adaptation (QLoRA; r=16, α=32) with a novel dual-head architecture comprising a Classification Head for medical specialty prediction across 10 categories and a Gating Head that outputs a learned confidence score g_θ ∈ [0, 1]. The system is trained end-to-end with a selective classification loss (Geifman & El-Yaniv, 2017; Xin et al., 2021) incorporating mandatory coverage regularization to prevent trivial all-abstain collapse. Post-training, we apply split Conformal Prediction (Fontana et al., 2023) to calibrate the gating scores into distribution-free abstention decisions with finite-sample coverage guarantees of (1 − α).Operating under extreme data scarcity (N=200 clinical cases; 280 training, 60 calibration, 60 test samples), we evaluate two calibration regimes. At α=0.3 (≥70% coverage guarantee), the system achieves a selective accuracy of 36.2%—a 3.1× improvement over the 11.7% baseline accuracy—while abstaining on only 2 of 60 test samples (3.3%), both exclusively on noisy patient self-report inputs. This demonstrates that the Gating Head successfully learned to discriminate between structured clinical notes (100% commit rate) and degraded inputs (6.7% abstention rate on noisy data). At a more aggressive α=0.5 (≥50% coverage), selective accuracy reaches 36.6% but at the cost of rejecting 19 samples (31.7%), including 7 clean inputs. These results establish that conformal prediction provides a principled, non-heuristic mechanism to navigate the safety–efficiency trade-off in clinical AI, even under the severe finite-sample limitations inherent to rare medical data regimes. Keywords: Selective Classification, Conformal Prediction, QLoRA, BioMistral-7B, Clinical NLP, Uncertainty Quantification, Medical AI Safety, Abstention",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publishedAt": "2026-04-09",
+      "url": "https://doi.org/10.5281/zenodo.19482768",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1258,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7140166157",
+      "title": "Entropy Alone is Insufficient for Safe Selective Prediction in LLMs",
+      "authors": [
+        "Edward Phillips",
+        "Fredrik Gustafsson",
+        "Sean Wu",
+        "Anshul Thakur",
+        "David Andrew Clifton"
+      ],
+      "abstract": "Selective prediction systems can mitigate harms resulting from language model hallucinations by abstaining from answering in high-risk cases. Uncertainty quantification techniques are often employed to identify such cases, but are rarely evaluated in the context of the wider selective prediction policy and its ability to operate at low target error rates. We identify a model-dependent failure mode of entropy-based uncertainty methods that leads to unreliable abstention behaviour, and address it by combining entropy scores with a correctness probe signal. We find that across three QA benchmarks (TriviaQA, BioASQ, MedicalQA) and four model families, the combined score generally improves both the risk--coverage trade-off and calibration performance relative to entropy-only baselines. Our results highlight the importance of deployment-facing evaluation of uncertainty methods, using metrics that directly reflect whether a system can be trusted to operate at a stated risk level.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-03-22",
+      "url": "https://doi.org/10.48550/arxiv.2603.21172",
+      "pdfUrl": "https://arxiv.org/pdf/2603.21172",
+      "citations": 0,
+      "score": 0.1239,
+      "titleHits": [
+        "selective",
+        "prediction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4415328012",
+      "title": "Know When to Abstain: Optimal Selective Classification with Likelihood Ratios",
+      "authors": [
+        "Alvin J. R. Heng",
+        "Harold Soh"
+      ],
+      "abstract": "Selective classification enhances the reliability of predictive models by allowing them to abstain from making uncertain predictions. In this work, we revisit the design of optimal selection functions through the lens of the Neyman--Pearson lemma, a classical result in statistics that characterizes the optimal rejection rule as a likelihood ratio test. We show that this perspective not only unifies the behavior of several post-hoc selection baselines, but also motivates new approaches to selective classification which we propose here. A central focus of our work is the setting of covariate shift, where the input distribution at test time differs from that at training. This realistic and challenging scenario remains relatively underexplored in the context of selective classification. We evaluate our proposed methods across a range of vision and language tasks, including both supervised learning and vision-language models. Our experiments demonstrate that our Neyman--Pearson-informed methods consistently outperform existing baselines, indicating that likelihood ratio-based selection offers a robust mechanism for improving selective classification under covariate shifts. Our code is publicly available at https://github.com/clear-nus/sc-likelihood-ratios.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-21",
+      "url": "https://doi.org/10.48550/arxiv.2505.15008",
+      "pdfUrl": "https://arxiv.org/pdf/2505.15008",
+      "citations": 0,
+      "score": 0.1202,
+      "titleHits": [
+        "selective",
+        "abstain"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404355734",
+      "title": "Graph-based Confidence Calibration for Large Language Models",
+      "authors": [
+        "Yukun Li",
+        "Sijia Wang",
+        "Lifu Huang",
+        "Liping Liu"
+      ],
+      "abstract": "Reliable confidence estimation is essential for enhancing the trustworthiness of large language models (LLMs), especially in high-stakes scenarios. Despite its importance, accurately estimating confidence in LLM responses remains a significant challenge. In this work, we propose using an auxiliary learning model to assess response correctness based on the self-consistency of multiple outputs generated by the LLM. Our method builds a consistency graph to represent the agreement among multiple responses and uses a graph neural network (GNN) to estimate the likelihood that each response is correct. Experiments demonstrate that this method has strong calibration performance on various benchmark datasets and generalizes well to out-of-domain cases.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-03",
+      "url": "https://doi.org/10.48550/arxiv.2411.02454",
+      "pdfUrl": "https://arxiv.org/pdf/2411.02454",
+      "citations": 0,
+      "score": 0.1145,
+      "titleHits": [
+        "calibration",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2402.13213",
+      "title": "Probabilities of Chat LLMs Are Miscalibrated but Still Predict Correctness on Multiple-Choice Q&A",
+      "authors": [
+        "Benjamin Plaut",
+        "Nguyen X. Khanh",
+        "Tu Trinh"
+      ],
+      "abstract": "We study 15 large language models (LLMs) fine-tuned for chat and find that their maximum softmax probabilities (MSPs) are consistently miscalibrated on multiple-choice Q&A. However, those MSPs might still encode useful uncertainty information. Specifically, we hypothesized that wrong answers would be associated with smaller MSPs compared to correct answers. Via rigorous statistical testing, we show that this hypothesis holds for models which perform well on the underlying Q&A task. We also find a strong direction correlation between Q&A accuracy and MSP correctness prediction, while finding no correlation between Q&A accuracy and calibration error. This suggests that within the current fine-tuning paradigm, we can expect correctness prediction but not calibration to improve as LLM capabilities progress. To demonstrate the utility of correctness prediction, we show that when models have the option to abstain, performance can be improved by selectively abstaining based on the MSP of the initial model response, using only a small amount of labeled data to choose the MSP threshold.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2024-02-20",
+      "url": "http://arxiv.org/abs/2402.13213v4",
+      "pdfUrl": "https://arxiv.org/pdf/2402.13213",
+      "citations": 0,
+      "score": 0.1127,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2607.24562",
+      "title": "Hierarchical Group-Conditional Conformal Risk Control for Selective Prediction in Language Models",
+      "authors": [
+        "Murilo Salem",
+        "Luísa Böhm",
+        "Daniel Pontes",
+        "Anderson Ferrugem"
+      ],
+      "abstract": "Large language models serve heterogeneous populations structured by domain, topic difficulty, and linguistic style. Conformal risk control (CRC) gives rigorous marginal risk guarantees for selective prediction with abstention, but marginal guarantees do not imply per-group ones: a model can meet the population budget while systematically over-exposing subgroups to errors. Under mild shift in group composition, standard CRC violates the budget in up to 47% of trials. We propose HG-CRC (Hierarchical Group-Conditional CRC), a post-hoc calibration framework enforcing simultaneous risk guarantees across all nodes of a user-defined group hierarchy. It applies a Bonferroni correction over nodes and a leaf-first policy that uses the most specific applicable threshold, falling back to coarser nodes when a finer one is uncertified or rejects the example. It needs only a held-out calibration set, with no retraining. We evaluate on three models (Qwen3-4B, Llama-3.1-8B-Instruct, Gemma-3-4B) and two benchmarks (ARC Challenge, MMLU-Pro) across eight configurations probing IID generalization, heterogeneity, mixture/domain/prompt/difficulty shift, label noise, and quantization. Main result: HG-CRC reaches an empirical 0% violation rate and WGER=0 on ARC Challenge for high-accuracy models (Qwen3-4B, Llama-3.1-8B). At 500 bootstrap trials these zeros are empirical upper bounds (true rate up to 0.6%), not certified. Results are benchmark-specific: on MMLU-Pro these models abstain entirely or (Llama) retain WGER=0.014. Gemma-3-4B, poorly calibrated here, degrades gracefully by abstaining. Participation cost vs. global CRC is 22 to 37 points. Ablations show hierarchical depth clears the budget: removing difficulty level returns violations to about 11%. Bonferroni is needed for the theoretical guarantee, though its empirical effect matters only with many nodes.",
+      "venue": "cs.AI",
+      "publishedAt": "2026-07-27",
+      "url": "http://arxiv.org/abs/2607.24562v1",
+      "pdfUrl": "https://arxiv.org/pdf/2607.24562",
+      "citations": 0,
+      "score": 0.1087,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2510.22931",
+      "title": "Robust Uncertainty Quantification for Self-Evolving Large Language Models via Continual Domain Pretraining",
+      "authors": [
+        "Xiaofan Zhou",
+        "Lu Cheng"
+      ],
+      "abstract": "Continual Learning (CL) is essential for enabling self-evolving large language models (LLMs) to adapt and remain effective amid rapid knowledge growth. Yet, despite its importance, little attention has been given to establishing statistical reliability guarantees for LLMs under CL, particularly in the setting of continual domain pretraining (CDP). Conformal Prediction (CP) has shown promise in offering correctness guarantees for LLMs, but it faces major challenges in CDP: testing data often stems from unknown or shifting domain distributions, under which CP may no longer provide valid guarantees. Moreover, when high coverage is required, CP can yield excessively large prediction sets for unanswerable queries, reducing informativeness. To address these challenges, we introduce an adaptive rejection and non-exchangeable CP framework. Our method first estimates the distribution of questions across domains in the test set using transformer-based clustering, then reweights or resamples the calibration data accordingly. Building on this, adaptive rejection CP allows the LLM to selectively abstain from answering when its confidence or competence shifts significantly. Extensive experiments demonstrate that our framework enhances both the effectiveness and reliability of CP under CDP scenarios. Our code is available at: https://anonymous.4open.science/r/CPCL-8C12/",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2025-10-27",
+      "url": "http://arxiv.org/abs/2510.22931v2",
+      "pdfUrl": "https://arxiv.org/pdf/2510.22931",
+      "citations": 0,
+      "score": 0.096,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2510.10193",
+      "title": "SAFER: Risk-Constrained Sample-then-Filter in Large Language Models",
+      "authors": [
+        "Qingni Wang",
+        "Yue Fan",
+        "Xin Eric Wang"
+      ],
+      "abstract": "As large language models (LLMs) are increasingly deployed in risk-sensitive applications such as real-world open-ended question answering (QA), ensuring the trustworthiness of their outputs has become critical. Existing selective conformal prediction (SCP) methods provide statistical guarantees by constructing prediction sets with a constrained miscoverage rate for correct answers. However, prior works unrealistically assume that admissible answers for all instances can be obtained via finite sampling, even for open-ended QA scenarios that lack a fixed and finite solution space. To address this, we introduce a two-stage risk control framework comprising abstention-aware sampling and conformalized filtering (SAFER). Firstly, on a held-out calibration set, SAFER calibrates a sampling budget within the maximum sampling cap, using the Clopper-Pearson exact method at a user-desired risk level (i.e., the maximum allowable miscoverage rate of the sampling sets). If the risk level cannot be satisfied within the cap, we abstain; otherwise, the calibrated sampling budget becomes the minimum requirements at test time. Then, we employ calibration instances where correct answers are attainable under the calibrated budget and apply the conformal risk control method to determine a statistically valid uncertainty threshold, which filters unreliable distractors from the candidate set for each test data point. In this stage, SAFER introduces an additional risk level to guide the calculation of the threshold, thereby controlling the risk of correct answers being excluded. Furthermore, we show that SAFER is compatible with various task-specific admission criteria and calibration-test split ratios, highlighting its robustness and high data efficiency.",
+      "venue": "cs.AI",
+      "publishedAt": "2025-10-11",
+      "url": "http://arxiv.org/abs/2510.10193v3",
+      "pdfUrl": "https://arxiv.org/pdf/2510.10193",
+      "citations": 0,
+      "score": 0.0958,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2607.24875",
+      "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+      "authors": [
+        "Dorothy Torres",
+        "Wei Cheng",
+        "Henan Huang"
+      ],
+      "abstract": "Large language models (LLMs) can synthesize financial narratives but may express high confidence when evidence is sparse, stale, or contradictory. This failure is especially consequential in forecasting, where filings, news, prices, volume, and technical signals can disagree. We present FinAbstain, a research framework for uncertainty-calibrated multimodal retrieval-augmented generation (RAG) with selective prediction. A point-in-time retriever admits only information public at the forecast timestamp and supplies modality-specific evidence to fundamental, news, technical, risk, and verification agents. Their probabilistic assessments are aggregated with retrieval relevance, evidence contradiction, repeated-sample consistency, and historical calibration statistics. Temperature scaling, isotonic regression, conformal prediction, and a proposed hybrid uncertainty score are evaluated under a common chronological protocol. A controller predicts bullish, bearish, or neutral outcomes only when uncertainty is below a validated threshold; otherwise it abstains, requests evidence, reduces exposure, or routes the case to human review. The evaluation covers one- and five-day abnormal-return direction, twenty-day volatility intervals, and abstention decisions, using accuracy, calibration, risk--coverage, citation, trading, latency, and cost metrics. To make the design auditable before a full data collection is complete, we report explicitly labeled simulated results rather than empirical claims. These results illustrate the intended hypothesis: calibrated abstention may trade coverage for lower selective error and drawdown. The contribution is a time-safe architecture, a composite uncertainty formulation, and a reproducible evaluation blueprint for evidence-grounded selective financial forecasting.",
+      "venue": "cs.LG",
+      "publishedAt": "2026-07-27",
+      "url": "http://arxiv.org/abs/2607.24875v1",
+      "pdfUrl": "https://arxiv.org/pdf/2607.24875",
+      "citations": 0,
+      "score": 0.0953,
+      "titleHits": [
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167597707",
+      "title": "Aligning Language Models with Selective Prediction",
+      "authors": [
+        "Gaoxiang Luo",
+        "Yifan Wu",
+        "Sinian Zhang",
+        "Aryan Deshwal",
+        "Ju Sun"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly deployed as critical decision-making components in high-stakes real-world AI systems, rendering LLM reliability a foremost practical concern. In this paper, we focus on enhancing LLM reliability through selective prediction (SP), a strategy that allows an LLM to only predict for inputs where it is likely to be correct (i.e., coverage) and hence reduce the error rate (i.e., risk) on that portion of inputs -- flagging the remaining inputs for future human discretion. In other words, SP improves LLM reliability by balancing the risk-coverage trade-off and enabling seamless human-AI collaboration. To integrate SP into LLMs, we focus on the LLM post-training alignment stage and propose to align LLMs with SP performance metrics, in contrast with existing LLM alignment methods that focus primarily on correctness or calibration metrics. Specifically, we propose a novel alignment framework, Reinforcement Learning for Selection Reward (RLSR), which targets the area under the risk-coverage curve (AURC) -- a popular SP performance metric -- as its alignment objective. RLSR achieves substantially better risk-coverage trade-off compared to multiple alignment baselines on both in-domain and out-of-domain tasks.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-03",
+      "url": "https://doi.org/10.48550/arxiv.2607.03528",
+      "pdfUrl": "https://arxiv.org/pdf/2607.03528",
+      "citations": 0,
+      "score": 0.0935,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401042444",
+      "title": "A Survey of Confidence Estimation and Calibration in Large Language Models",
+      "authors": [
+        "Jiahui Geng",
+        "Fengyu Cai",
+        "Yuxia Wang",
+        "Heinz Koeppl",
+        "Preslav Nakov",
+        "Iryna Gurevych"
+      ],
+      "abstract": "Jiahui Geng, Fengyu Cai, Yuxia Wang, Heinz Koeppl, Preslav Nakov, Iryna Gurevych. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2024.",
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.366",
+      "pdfUrl": "https://aclanthology.org/2024.naacl-long.366.pdf",
+      "citations": 87,
+      "score": 0.0932,
+      "titleHits": [
+        "calibration",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.10198",
+      "title": "Density Ridge Selective Prediction for LLM and VLM Hallucination Detection under Calibration Label Scarcity",
+      "authors": [
+        "Nina I. Shamsi"
+      ],
+      "abstract": "Hallucination detection in large language and vision-language models is increasingly framed as selective prediction, where a detector assigns a confidence score and abstains when confidence is low. Unsupervised sampling detectors (Semantic Entropy) avoid labels but plateau in quality, while supervised probes attain stronger in-distribution scores yet degrade sharply when calibration labels are scarce. We recover the response manifold of an LLM as the density ridge of a kernel density estimate built on a six-dimensional kinematic feature map of hidden state generation trajectories. A test generation is scored by the negated Euclidean distance from its projected feature point to the nearest ridge vertex, yielding a low-dimensional geometric skeleton of the stochastic output distribution. We evaluate against Semantic Entropy, topological methods, and log-probability on six QA benchmarks (HaluEval-QA, TriviaQA, GSM8K, POPE, ScienceQA, A-OKVQA) using eight text and vision LLMs in a deliberately label-scarce protocol ($n_{\\text{cal}}{=}200$ queries, $N{=}5$ generations). Our ridge-based score beats on AUROC with 5-20 points gain, while demonstrating tempered degradation under calibration-label scarcity.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2026-06-08",
+      "url": "http://arxiv.org/abs/2606.10198v2",
+      "pdfUrl": "https://arxiv.org/pdf/2606.10198",
+      "citations": 0,
+      "score": 0.093,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "calibration"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.12046",
+      "title": "Think Through Uncertainty: Improving Long-Form Generation Factuality via Reasoning Calibration",
+      "authors": [
+        "Xin Liu",
+        "Lu Wang"
+      ],
+      "abstract": "Large language models (LLMs) often hallucinate in long-form generation. Existing approaches mainly improve factuality through post-hoc revision or reinforcement learning (RL) with correctness-based rewards, but they do not teach the model to estimate which parts of its generation are reliable. As a result, models may still state incorrect claims confidently in their responses. Recent advances in reasoning have significantly improved LLM performance, and have been leveraged to estimate confidence by incorporating calibration into RL objectives. However, existing approaches remain limited to a single scalar confidence for the entire response, which is insufficient for long-form generation where uncertainty varies across individual claims. To mitigate this problem, we propose CURE, a framework that improves long-form factuality by teaching LLMs to reason about uncertainty at the claim level. We first introduce a Claim-Aware Reasoning Protocol, which structures outputs into atomic claims paired with explicit confidence estimates. We then develop a multi-stage training pipeline that aligns model confidence with claims' correctness and then optimizes on factuality. The resulting calibrated confidence further enables selective prediction, allowing the model to abstain from uncertain claims at inference time. Experiments on four long-form factuality benchmarks show that CURE consistently improves factual accuracy over competitive supervised and RL baselines, while maintaining factual recall. In particular, it improves claim-level accuracy by up to 39.9% on Biography generation. These gains are accompanied by improved calibration, as reflected by a 16.0% increase in AUROC on FactBench.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-04-13",
+      "url": "http://arxiv.org/abs/2604.12046v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.12046",
+      "citations": 0,
+      "score": 0.0903,
+      "titleHits": [
+        "calibration"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.15782",
+      "title": "Mitigating Visual Hallucinations in Multimodal Systems through Retrieval-Augmented Reliability-Aware Inference",
+      "authors": [
+        "Pratheswaran Hariharan",
+        "Haiping Xu",
+        "Donghui Yan"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) have demonstrated strong capabilities in vision-language understanding and natural-language response generation. However, these systems can still produce overconfident predictions and hallucination-like outputs, particularly when the visual evidence is weak, ambiguous, or semantically inconsistent. Most existing approaches focus on improving multimodal representation alignment or retrieval-augmented generation, while providing limited mechanisms to quantify instance-level prediction reliability or identify incorrect visual outputs. This work proposes a retrieval-augmented reliability-aware inference framework for trustworthy multimodal visual understanding. The proposed framework constructs an external visual evidence database using pretrained visual embeddings and nearest-neighbor retrieval over normalized feature representations. Retrieved evidence is used to estimate prediction trustworthiness through multiple reliability indicators, including similarity strength, class-support agreement, evidence margin, entropy-based uncertainty, and an aggregate reliability score. Based on these signals, a decision gate determines whether the system should accept the prediction, answer with caution, or abstain/fallback when evidence is insufficient. A multimodal response-generation layer then produces a final user-facing response conditioned on the reliability decision. Experiments on ImageNet-100 demonstrate that the proposed reliability-aware framework improves accepted prediction accuracy from 85.84\\% to 88.88\\% at 89.04\\% coverage. The hallucination-like accepted wrong-answer rate is reduced from 14.16\\% to 11.12\\%. These results show that integrating retrieval evidence, reliability estimation, and selective decision gating can improve calibration and reduce overconfident visual errors without retraining large multimodal models.",
+      "venue": "cs.AI cs.CV",
+      "publishedAt": "2026-06-14",
+      "url": "http://arxiv.org/abs/2606.15782v2",
+      "pdfUrl": "https://arxiv.org/pdf/2606.15782",
+      "citations": 0,
+      "score": 0.0902,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160704959",
+      "title": "Calibrated Act–Ask–Abstain Gating for Agentic Language Models in Resource-Constrained Interactive Tasks",
+      "authors": [
+        "Balram Dutta Balram Dutta"
+      ],
+      "abstract": "Agentic AI systems increasingly operate in interac- tive, multi-step environments where correct behavior demands not merely generating responses, but disciplining how and when to act, solicit clarification, or refrain altogether. Frameworks such as ReAct [1], Toolformer [2], and Reflexion [3] have substantially advanced reasoning–action integration and self- refinement, yet they rely on emergent prompt heuristics or uncalibrated confidence signals for behavioral control. This structural weakness produces redundant tool calls, elevated latency, and avoidable error propagation in cost-sensitive, long- horizon tasks. This paper proposes Calibrated Act–Ask–Abstain Gating (CAAG), a behavior-level policy layer that treats agent action selection as a budgeted selective-decision problem under uncertainty. CAAG couples a lightweight calibration head with an expected-utility gating rule and a memory-triggered reflection mechanism, enabling resource-efficient deployment on a frozen backbone model. The policy is formulated under formal action- cost and bounded-risk constraints, allowing graceful degradation on resource-constrained systems without sacrificing task fidelity. Simulated analysis across seven public benchmarks—including WebArena, Mind2Web, SWE-bench, and ALFWorld—indicates that CAAG achieves substantial reductions in tool-call overhead (20–35%), false action rate (15–30%), and end-to-end latency (15–25%) while preserving or slightly improving task success rates. CAAG positions basic behavioral calibration as a first-class optimization target in agentic AI, a missing design principle in contemporary agent architectures. Index Terms—Agentic AI, uncertainty calibration, selective prediction, tool use, resource-efficient agents, act–ask–abstain policy, behavioral gating.",
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.55041/ijcope.v2i5.306",
+      "pdfUrl": "https://ijcope.org/wp-content/uploads/2026/05/Calibrated-Act–Ask–Abstain-Gating-for-Agentic-Language-Models-in-Resource-Constrained-Interactive-Tasks.pdf",
+      "citations": 0,
+      "score": 0.0895,
+      "titleHits": [
+        "abstain",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167585751",
+      "title": "On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models",
+      "authors": [
+        "Chee Heng Tan",
+        "Zhuoyi Lin",
+        "Mehul Motani",
+        "Wee Sun Lee"
+      ],
+      "abstract": "In this paper, we consider the setting where large language models (LLMs) are trained using reinforcement learning (RL) to simultaneously improve reasoning accuracy and verbalize their confidence. Our reward scheme uses two functions for rewarding confidence verbalized by the LLM: one for correct answers and the other for incorrect answers. If poorly designed, such a scheme may incentivize an LLM to answer incorrectly in order for its confidence to be calibrated, a phenomenon we term confidence reward hacking. We introduce the notion of non-hackable confidence reward schemes and provide methods for constructing them. We show that selective confidence reward hacking can arise in practical datasets under hackable reward schemes while non-hackable reward schemes are resistant to hacking. Finally, we place some of these schemes along an overconfidence-underconfidence spectrum for RL-based confidence calibration and demonstrate experimentally that they tend to exhibit the corresponding calibration biases relative to other schemes in the spectrum. The code of our experiments is available in https://anonymous.4open.science/r/rl-confidence-calibration-9ED4/README.md.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-07-05",
+      "url": "https://doi.org/10.48550/arxiv.2607.04332",
+      "pdfUrl": "https://arxiv.org/pdf/2607.04332",
+      "citations": 0,
+      "score": 0.0882,
+      "titleHits": [
+        "calibration",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2607.04430",
+      "title": "Uncertainty-Aware Abstention in Large Language Models with Provable Alignment Guarantees",
+      "authors": [
+        "Sijin Dong",
+        "Hiroyuki Shinnou"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly deployed in question answering (QA) systems, yet they may generate hallucinated or misaligned responses without reliable confidence estimates. Uncertainty quantification (UQ) offers a natural basis for selective answering, where a system answers only when its prediction is deemed reliable and abstains otherwise. However, existing uncertainty scores for LLMs are often heuristic: a threshold chosen on such scores does not, by itself, provide statistical guarantees on the error rate among accepted answers. We propose CIC, a confidence-interval-based calibration framework that converts arbitrary uncertainty scores into risk-controlled selective answering rules. Given a held-out calibration set, CIC evaluates each generated response using an application-specific alignment criterion and associates it with an uncertainty score and a binary error label. For each candidate uncertainty threshold, CIC estimates the acceptance-conditioned error rate and constructs a high-probability upper confidence bound using either Hoeffding-style or Clopper-Pearson confidence intervals. It then selects the largest threshold whose upper bound is below a user-specified risk level $α$, thereby maximizing the answering rate subject to a finite-sample reliability constraint. Under exchangeability, CIC guarantees with probability at least $1-δ$ that the selected threshold, if non-null, controls the error rate among accepted answers at level $α$. We evaluate CIC on both closed-ended and open-ended QA benchmarks across seven LLMs and multiple uncertainty estimators. Experimental results show that CIC consistently achieves valid risk control while retaining strong answering efficiency, providing a practical and statistically grounded mechanism for deploying LLMs in reliability-sensitive QA workflows.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-07-05",
+      "url": "http://arxiv.org/abs/2607.04430v1",
+      "pdfUrl": "https://arxiv.org/pdf/2607.04430",
+      "citations": 0,
+      "score": 0.0876,
+      "titleHits": [
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411120336",
+      "title": "Ambiguity Detection and Uncertainty Calibration for Question Answering with Large Language Models",
+      "authors": [
+        "Zhengyan Shi",
+        "Giuseppe Castellucci",
+        "Simone Filice",
+        "Saar Kuzi",
+        "Elad Kravi",
+        "Eugene Agichtein",
+        "Oleg Rokhlenko",
+        "Shervin Malmasi"
+      ],
+      "abstract": "Large Language Models (LLMs) have demonstrated excellent capabilities in Question Answering (QA) tasks, yet their ability to identify and address ambiguous questions remains underdeveloped.Ambiguities in user queries often lead to inaccurate or misleading answers, undermining user trust in these systems.Despite prior attempts using prompt-based methods, performance has largely been equivalent to random guessing, leaving a significant gap in effective ambiguity detection.To address this, we propose a novel framework for detecting ambiguous questions within LLM-based QA systems.We first prompt an LLM to generate multiple answers to a question, and then analyze them to infer the ambiguity.We propose to use a lightweight Random Forest model, trained on a bootstrapped and shuffled 6-shot examples dataset.Experimental results on ASQA, PA-CIFIC, and ABG-COQA datasets demonstrate the effectiveness of our approach, with accuracy up to 70.8%.Furthermore, our framework enhances the confidence calibration of LLM outputs, leading to more trustworthy QA systems that are able to handle complex questions.",
+      "venue": "Workshop on Trustworthy NLP (TrustNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.trustnlp-main.4",
+      "pdfUrl": "https://aclanthology.org/2025.trustnlp-main.4.pdf",
+      "citations": 7,
+      "score": 0.0846,
+      "titleHits": [
+        "calibration",
+        "large",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3173618889",
+      "title": "The Art of Abstention: Selective Prediction and Error Regularization for Natural Language Processing",
+      "authors": [
+        "Ji Xin",
+        "Raphael Tang",
+        "Yaoliang Yu",
+        "Jimmy Lin"
+      ],
+      "abstract": "Ji Xin, Raphael Tang, Yaoliang Yu, Jimmy Lin. Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2021.",
+      "venue": "Computational linguistics Computer science",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.18653/v1/2021.acl-long.84",
+      "pdfUrl": "https://aclanthology.org/2021.acl-long.84.pdf",
+      "citations": 44,
+      "score": 0.0798,
+      "titleHits": [
+        "selective",
+        "prediction",
+        "language"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2606.26922",
+      "title": "Risk-Aware Selective Multimodal Driver Monitoring with Driver-State World Modeling",
+      "authors": [
+        "Daosheng Qiu",
+        "Haozhuang Chi",
+        "Hao Su",
+        "Shu Long",
+        "Xinyue Miao",
+        "Yongle Dong",
+        "Wei Zhang"
+      ],
+      "abstract": "Continuous driver monitoring in automated vehicles requires low-latency inference while avoiding unsafe decisions under uncertain driver states. Large vision-language models provide broad multimodal priors, but their latency and limited reliability in this setting make them unsuitable as always-on in-cabin monitors. We propose a cost-aware selective inference framework for deployable multimodal driver monitoring. The core system is a lightweight RGB-physiological student that combines in-cabin visual observations with window-level HR/EDA signals, and a learned gate that decides when to accept the fast prediction or abstain for safety intervention. Additional controls show that the learned scores contain sample-level information beyond scenario priors, while exact physiological synchronization remains a limitation. To incorporate predictive evidence, we further study a compact driver-state world modeling module that rolls out latent driver-state features and estimates future fast-model errors and counterfactual system-level action costs. On scenario-induced driver-demand recognition, the RGB-physiological student improves over RGB-only and physiology-only baselines, reaching 0.7440 Macro-F1 and 0.9099 balanced accuracy with 11.39M parameters and 3.08ms inference latency. Cost-aware selective inference reduces unsafe false negatives from 17.37% under always-fast inference to approximately 5% across seeds, while maintaining deployment-level latency. While driver-state world modeling offers valuable predictive signals, worst-group evaluations highlight persistent operating-point calibration drift. Ultimately, reliable edge driver monitoring requires advancing not only perception backbones, but also risk-aware selective control and group-robust calibration.",
+      "venue": "cs.RO cs.AI",
+      "publishedAt": "2026-06-25",
+      "url": "http://arxiv.org/abs/2606.26922v1",
+      "pdfUrl": "https://arxiv.org/pdf/2606.26922",
+      "citations": 0,
+      "score": 0.0778,
+      "titleHits": [
+        "selective"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2410.02173",
+      "title": "Efficiently Deploying LLMs with Controlled Risk",
+      "authors": [
+        "Michael J. Zellinger",
+        "Matt Thomson"
+      ],
+      "abstract": "Deploying large language models in production requires simultaneous attention to efficiency and risk control. Prior work has shown the possibility to cut costs while maintaining similar accuracy, but has neglected to focus on risk control. By contrast, here we present hierarchical chains with multi-level abstention (HCMA), which use model-intrinsic uncertainty to delegate queries along the LLM intelligence hierarchy, enabling training-free model switching based solely on black-box API calls. Our framework presents novel trade-offs between efficiency and risk. For example, deploying HCMA on MMLU cuts the error rate of Llama3 405B by 30% when the model is allowed to abstain on 20% of the queries. To calibrate HCMA for optimal performance, our approach uses data-efficient logistic regressions (based on a simple nonlinear feature transformation), which require only 50 or 100 labeled examples to achieve excellent calibration error (ECE), cutting ECE by 50% compared to naive Platt scaling. On free-form generation tasks, we find that chain-of-thought is ineffectual for selective prediction, whereas zero-shot prompting drives error to 0% on TruthfulQA at high abstention rates. As LLMs are increasingly deployed across computing environments with different capabilities (such as mobile, laptop, and cloud), our framework paves the way towards maintaining deployment efficiency while putting in place sharp risk controls.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2024-10-03",
+      "url": "http://arxiv.org/abs/2410.02173v1",
+      "pdfUrl": "https://arxiv.org/pdf/2410.02173",
+      "citations": 0,
+      "score": 0.0726,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2305.14628",
+      "title": "Getting MoRE out of Mixture of Language Model Reasoning Experts",
+      "authors": [
+        "Chenglei Si",
+        "Weijia Shi",
+        "Chen Zhao",
+        "Luke Zettlemoyer",
+        "Jordan Boyd-Graber"
+      ],
+      "abstract": "While recent large language models (LLMs) improve on various question answering (QA) datasets, it remains difficult for a single model to generalize across question types that require distinct reasoning abilities. We provide empirical evidence that state-of-the-art LLMs suffer from poor generalizability on reasoning types beyond those seen in the prompt. To remedy this, we propose a Mixture-of-Reasoning-Experts (MoRE) framework that ensembles diverse specialized language models. We specialize the backbone language model with prompts optimized for different reasoning categories, including factual, multihop, mathematical, and commonsense reasoning. Our key insight is to leverage agreement among the specialized experts to select the best answer for each question, or to abstain from answering. This gives MoRE higher accuracy than any single specialized model on a collection of 12 QA datasets from four reasoning types. Beyond generalizability, the interpretable design of MoRE improves selective question answering results compared to baselines without incorporating inter-expert agreement. This framework is also more interpretable and useful to human consumers of QA outputs. Our human study confirms that presenting expert predictions and the answer selection process helps annotators more accurately calibrate when to trust the system's output. We release all code and data to facilitate future work.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2023-05-24",
+      "url": "http://arxiv.org/abs/2305.14628v2",
+      "pdfUrl": "https://arxiv.org/pdf/2305.14628",
+      "citations": 0,
+      "score": 0.0725,
+      "titleHits": [
+        "language"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.37493",
+      "title": "Risk-Controlled Selective LLM Answering by Pricing Label-Free Checks",
+      "authors": [
+        "Dongyub Jude Lee",
+        "Jungseob Lee",
+        "Chanjun Park",
+        "Hyeonseok Moon",
+        "Heuiseok Lim"
+      ],
+      "abstract": "Serving an answer from a large language model requires deciding when to abstain, yet a verifier's ranking accuracy alone does not determine the error rate among served answers. We introduce PriceCheck, which builds a compact family of decision rules from label-free checks such as re-solving a problem. Each check has a price: its agreement rates on correct and incorrect answers and its cost per run. Prices fitted on a small, class-enriched labelled set compose into predictions of a schedule's coverage and cost, guiding which checks to run and when to stop. A calibration test then selects a schedule at a stated selective-risk target. In mathematics, the selected schedules serve 76.1% of answers on average and keep held-out selective risk below 1.5% on all 15 splits. Under the shared testing protocol, PriceCheck serves more answers at that target than reward models, a prompted judge, the generator's confidence and a trained correctness classifier. At matched coverage, it keeps the fewest wrong answers among these scorers. Across 118 diagnostic schedules, price-based coverage predictions have a rank correlation of 0.97 with observed coverage. These results show that choosing how checks are combined and stopped matters alongside how well a verifier ranks answers. Code is available at https://github.com/js-lee-AI/PriceCheck.",
+      "venue": "cs.LG cs.AI",
+      "publishedAt": "2026-09-27",
+      "url": "http://arxiv.org/abs/2609.37493v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.37493",
+      "citations": 0,
+      "score": 0.0724,
+      "titleHits": [
+        "selective"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214781332",
+      "title": "The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining",
+      "authors": [
+        "Vy Nguyen",
+        "Ziqi Xu",
+        "Jeffrey Chan",
+        "Estrid He",
+        "Feng Xia",
+        "Renqiang Luo",
+        "Erik Cambria",
+        "Xiuzhen Zhang"
+      ],
+      "abstract": "Language models (LMs) often hallucinate by committing to confident answers rather than abstaining, even when they do not have enough information to answer reliably. A large body of existing work mitigates hallucination through detection or abstention mechanisms, but leaves open how models internally arrive at the decision to commit or abstain in the first place. We study this decision through mechanistic analysis, framing hallucination as unsupported commitment: the model commits despite exhibiting signals of unanswerability. Using causal gating, we identify a Commit-Abstain Circuit (CAC), a sparse, causally localised subset of attention heads and MLP sublayers underlying this decision. Across ten LMs (3B-14B) from five families and three benchmarks, the CAC exhibits a recurring accumulate-yet-undercorrect pattern: commitment-promoting components build up commitment in earlier layers, while abstention-promoting components act later as corrective signals that are often insufficient to overturn the accumulated commitment. Building on this finding, a lightweight policy trained on CAC activations improves decision accuracy by 12.2 points over the model's intrinsic commit-abstain margin, reduces false abstentions by 2.5 times, transfers to unseen benchmarks, and extends to larger models (27B-35B). The CAC is both diagnostic, clarifying how models overcommit, and practical, enabling improved abstention decisions.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-26",
+      "url": "https://doi.org/10.48550/arxiv.2609.32964",
+      "pdfUrl": "https://arxiv.org/pdf/2609.32964",
+      "citations": 0,
+      "score": 0.0721,
+      "titleHits": [
+        "abstain",
+        "language",
+        "models"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "query": "source reliability estimation retrieval augmented generation",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 30,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7215053719",
+      "title": "Counterfactual Evidence Repair for Retrieval-Augmented Generation: Selective Reliability under Source Shift",
+      "authors": [
+        "Abdullah  Wagih Ibrahim"
+      ],
+      "abstract": "",
+      "venue": "SSRN Electronic Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.2139/ssrn.7549418",
+      "pdfUrl": "https://doi.org/10.2139/ssrn.7549418",
+      "citations": 0,
+      "score": 0.2262,
+      "titleHits": [
+        "source",
+        "reliability",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416035209",
+      "title": "Retrieval-Augmented Generation with Estimation of Source Reliability",
+      "authors": [
+        "Jeongyeon Hwang",
+        "Junyoung Park",
+        "Hyejin Park",
+        "Dong‐Woo Kim",
+        "Sangdon Park",
+        "Jungseul Ok"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) is an effective approach to enhance the factual accuracy of large language models (LLMs) by retrieving information from external databases, which are typically composed of diverse sources, to supplement the limited internal knowledge of LLMs.However, the standard RAG often risks retrieving incorrect information, as it relies solely on relevance between a query and a document, overlooking the heterogeneous reliability of these sources.To address this issue, we propose Reliability-Aware RAG (RA-RAG), a new multi-source RAG framework that estimates the reliability of sources and leverages this information to prioritize highly reliable and relevant documents, ensuring more robust and accurate response generation.Specifically, RA-RAG first estimates source reliability by cross-checking information across multiple sources.It then retrieves documents from the top-κ reliable and relevant sources and aggregates their information using weighted majority voting (WMV), where the selective retrieval ensures scalability while not compromising the performance.Comprehensive experiments show that RA-RAG consistently outperforms baselines in scenarios with heterogeneous source reliability while scaling efficiently as the number of sources increases.Furthermore, we demonstrate the ability of RA-RAG to estimate real-world sources' reliability, highlighting its practical applicability.Our code and data are available at RA-RAG.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1738",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.1738.pdf",
+      "citations": 13,
+      "score": 0.2203,
+      "titleHits": [
+        "source",
+        "reliability",
+        "estimation",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7214129140",
+      "title": "Information retrieval reliability in large language models: a study of source verification",
+      "authors": [
+        "Harun Nabiyev"
+      ],
+      "abstract": "Large language models (LLMs) have come into widespread use in recent years across domains ranging from education and journalism to academic research and everyday information seeking. Their ability to produce fluent, coherent-sounding answers in natural language creates the impression that these answers are accurate and trustworthy, yet the literature offers strong evidence that this impression does not always hold: models occasionally produce content that is factually wrong or unsupported by any source, a phenomenon known as hallucination. Drawing on recent academic work, this paper reviews reliability problems in the information retrieval processes of large language models and the source verification approaches developed to mitigate them. The paper examines, in turn, the concept of hallucination; the retrieval-augmented generation (RAG) architecture; methods for estimating source reliability; self-verification techniques such as chain-of-verification; semantic uncertainty estimation; context–memory conflict problems; and benchmark studies aimed at hallucination detection. It also discusses alternative approaches that propose generating information from the model itself rather than retrieving it from outside, considering how retrieval-based and generation-based strategies might complement one another. The findings indicate that while the RAG architecture reduces hallucination substantially, it can introduce new reliability problems tied to the quality, currency, and diversity of the sources used; that explicitly modelling source reliability, multi-step verification mechanisms, and independent benchmark datasets are effective in mitigating these problems. Written from the perspective of a high-school researcher, the paper concludes with criteria that students and general users should attend to when evaluating AI-assisted information sources, with particular attention to the difficulties faced in lower-resource languages and with recommendations for educational settings.",
+      "venue": "Aposta",
+      "publishedAt": "2026-09-23",
+      "url": "https://doi.org/10.23900/ra.v24i120.2067",
+      "pdfUrl": "https://revistaaposta.com/index.php/ra/article/download/2067/1872",
+      "citations": 0,
+      "score": 0.2144,
+      "titleHits": [
+        "source",
+        "reliability",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412875490",
+      "title": "Retrieval And Structuring Augmented Generation with Large Language Models",
+      "authors": [
+        "Pengcheng Jiang",
+        "Siru Ouyang",
+        "Yizhu Jiao",
+        "Ming Zhong",
+        "Runchu Tian",
+        "Jiawei Han"
+      ],
+      "abstract": "Large Language Models (LLMs) have revolutionized natural language processing with their remarkable capabilities in text generation and reasoning. However, these models face critical challenges when deployed in real-world applications, including hallucination generation, outdated knowledge, and limited domain expertise. Retrieval And Structuring (RAS) Augmented Generation addresses these limitations by integrating dynamic information retrieval with structured knowledge representations. This survey (1) examines retrieval mechanisms including sparse, dense, and hybrid approaches for accessing external knowledge; (2) explore text structuring techniques such as taxonomy construction, hierarchical classification, and information extraction that transform unstructured text into organized representations; and (3) investigate how these structured representations integrate with LLMs through prompt-based methods, reasoning frameworks, and knowledge embedding techniques. It also identifies technical challenges in retrieval efficiency, structure quality, and knowledge integration, while highlighting research opportunities in multimodal retrieval, cross-lingual structures, and interactive systems. This comprehensive overview provides researchers and practitioners with insights into RAS methods, applications, and future directions.",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2025-08-03",
+      "url": "https://doi.org/10.1145/3711896.3736557",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3711896.3736557",
+      "citations": 18,
+      "score": 0.1545,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407197060",
+      "title": "Accelerating Retrieval-Augmented Generation",
+      "authors": [
+        "Derrick Quinn",
+        "Mohammad Nouri",
+        "Neel Patel",
+        "John Salihu",
+        "Alireza Salemi",
+        "Sukhan Lee",
+        "Hamed Zamani",
+        "Mohammad Alian"
+      ],
+      "abstract": "An evolving solution to address hallucination and enhance accuracy in large language models (LLMs) is Retrieval-Augmented Generation (RAG), which involves augmenting LLMs with information retrieved from an external knowledge source, such as the web. This paper profiles several RAG execution pipelines and demystifies the complex interplay between their retrieval and generation phases. We demonstrate that while exact retrieval schemes are expensive, they can reduce inference time compared to approximate retrieval variants because an exact retrieval model can send a smaller but more accurate list of documents to the generative model while maintaining the same end-to-end accuracy. This observation motivates the acceleration of the exact nearest neighbor search for RAG.",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+      "publishedAt": "2025-02-06",
+      "url": "https://doi.org/10.1145/3669940.3707264",
+      "pdfUrl": "",
+      "citations": 42,
+      "score": 0.122,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7162894282",
+      "title": "Uncertainty Quantification for Multimodal Retrieval Augmented Generation",
+      "authors": [
+        "Simon Binz",
+        "Heydar Soudani",
+        "Faegheh Hasibi"
+      ],
+      "abstract": "Retrieval Augmented Generation (RAG) improves the question answering capabilities of Large Language Models (LLMs) by incorporating external knowledge and has recently been extended to multimodal settings through Vision-Language Models (VLMs) that integrate visual and textual information. Despite these advances, generated answers can still be incorrect or misleading. Uncertainty Quantification (UQ) methods aim to estimate the reliability of model outputs, but most existing approaches are designed for text-only models and perform poorly in multimodal RAG scenarios. A key challenge is capturing uncertainty arising from multiple stages of the pipeline, including retrieval, visual understanding, and generation. In this work, we show that modeling uncertainty using multimodal and retrieval-aware probability signals improves estimation in multimodal RAG systems. We introduce LeMUQ, a Learnable Multimodal UQ method that analyzes token probabilities under input modifications, such as removing modalities or retrieved context. By encoding these signals as probability tokens and processing them with a finetuned model, our approach captures interactions between modalities and retrieval. Experiments across datasets, retrievers, and VLMs show consistent improvements over baseline and finetuned UQ methods. Our proposed LeMUQ increases the AUROC metric by 3.8% on average. Additionally, our method shows strong generalization performance across different retrieval setups and datasets with mixed results when transferring across different VLMs. Our findings highlight the importance of modeling multimodal uncertainty and provide a step toward more reliable and safer multimodal RAG systems. Code is available on GitHub.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-28",
+      "url": "https://arxiv.org/abs/2605.29956",
+      "pdfUrl": "https://arxiv.org/pdf/2605.29956",
+      "citations": 0,
+      "score": 0.1217,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7223201679",
+      "title": "Retrieval Augmented Generation Compositionality",
+      "authors": [
+        "Ido Levy",
+        "Segev Shlomov",
+        "Leshem Choshen"
+      ],
+      "abstract": "Retrieval Augmented Generation (RAG) grounds large language models in external knowledge. Modern pipelines combine embedding, chunking, retrieval, reranking, query augmentation, context compression, and agentic verification, yet these techniques are typically evaluated one at a time. It remains unclear whether their isolated gains survive composition, whether retrieval quality and answer faithfulness favor the same design choices, and whether conclusions from small corpora hold at large scale. We pre-declare three hypotheses and introduce LASAGNA, an open-source framework for controlled RAG evaluation. We test 450 configurations across eight benchmarks and corpora ranging from 5K to 200K documents. Three findings emerge. First, individually strong techniques from different phases of a RAG pipeline do not necessarily compose: three retrieval techniques predict a +47% combined improvement but deliver only +17% when used together. Second, component gains stack differently for retrieval and faithfulness, and optimizing one can hurt the other. Third, the best composition changes as the corpus grows: the combination that wins on a small corpus may not remain best at large scale. These findings show that gains measured in isolation are not reliable predictors of realistic performance, and that new RAG techniques should be tested with the full surrounding stack. We call on researchers to do so and supply LASAGNA to simplify these experiments.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-10-21",
+      "url": "https://doi.org/10.48550/arxiv.2610.29722",
+      "pdfUrl": "https://arxiv.org/pdf/2610.29722",
+      "citations": 0,
+      "score": 0.1155,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404351611",
+      "title": "HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction",
+      "authors": [
+        "Bhaskarjit Sarmah",
+        "Dhagash B. Mehta",
+        "Benika Hall",
+        "Rohan Rao",
+        "Sunil Patel",
+        "Stefano Pasquali"
+      ],
+      "abstract": "Extraction and interpretation of intricate information from unstructured text data arising in financial applications, such as earnings call transcripts, present substantial challenges to large language models (LLMs) even using the current best practices to use Retrieval Augmented Generation (RAG) (referred to as VectorRAG techniques which utilize vector databases for information retrieval) due to challenges such as domain specific terminology and complex formats of the documents. We introduce a novel approach based on a combination, called HybridRAG, of the Knowledge Graphs (KGs) based RAG techniques (called GraphRAG) and VectorRAG techniques to enhance question-answer (Q&A) systems for information extraction from financial documents that is shown to be capable of generating accurate and contextually relevant answers. Using experiments on a set of financial earning call transcripts documents which come in the form of Q&A format, and hence provide a natural set of pairs of ground-truth Q&As, we show that HybridRAG which retrieves context from both vector database and KG outperforms both traditional VectorRAG and GraphRAG individually when evaluated at both the retrieval and generation stages in terms of retrieval accuracy and answer generation. The proposed technique has applications beyond the financial domain.",
+      "venue": "ACM International Conference on AI in Finance (ICAIF)",
+      "publishedAt": "2024-11-14",
+      "url": "https://doi.org/10.1145/3677052.3698671",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3677052.3698671",
+      "citations": 137,
+      "score": 0.1108,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4403458599",
+      "title": "Dynamic Retrieval Augmented Generation of Ontologies using Artificial Intelligence (DRAGON-AI)",
+      "authors": [
+        "Sabrina Toro",
+        "Anna V. Anagnostopoulos",
+        "Susan M. Bello",
+        "Kai Blumberg",
+        "Rhiannon Cameron",
+        "Leigh Carmody",
+        "Alexander D. Diehl",
+        "Damion Dooley",
+        "William D. Duncan",
+        "Petra Fey",
+        "Pascale Gaudet",
+        "Nomi L. Harris",
+        "Marcin P. Joachimiak",
+        "Leila Kiani",
+        "Tiago Lubiana",
+        "Monica C. Muñoz-Torres",
+        "Shawn T. O’Neil",
+        "David Osumi-Sutherland",
+        "Aleix Puig-Barbe",
+        "Justin Reese",
+        "Leonore Reiser",
+        "Sofia M. C. Robb",
+        "Troy Ruemping",
+        "James W. Seager",
+        "Eric Sid",
+        "Ray Stefancsik",
+        "Magalie Weber",
+        "Valerie Wood",
+        "Melissa Anne Haendel",
+        "Chris Mungall"
+      ],
+      "abstract": "BACKGROUND: Ontologies are fundamental components of informatics infrastructure in domains such as biomedical, environmental, and food sciences, representing consensus knowledge in an accurate and computable form. However, their construction and maintenance demand substantial resources and necessitate substantial collaboration between domain experts, curators, and ontology experts. We present Dynamic Retrieval Augmented Generation of Ontologies using AI (DRAGON-AI), an ontology generation method employing Large Language Models (LLMs) and Retrieval Augmented Generation (RAG). DRAGON-AI can generate textual and logical ontology components, drawing from existing knowledge in multiple ontologies and unstructured text sources. RESULTS: We assessed performance of DRAGON-AI on de novo term construction across ten diverse ontologies, making use of extensive manual evaluation of results. Our method has high precision for relationship generation, but has slightly lower precision than from logic-based reasoning. Our method is also able to generate definitions deemed acceptable by expert evaluators, but these scored worse than human-authored definitions. Notably, evaluators with the highest level of confidence in a domain were better able to discern flaws in AI-generated definitions. We also demonstrated the ability of DRAGON-AI to incorporate natural language instructions in the form of GitHub issues. CONCLUSIONS: These findings suggest DRAGON-AI's potential to substantially aid the manual ontology construction process. However, our results also underscore the importance of having expert curators and ontology editors drive the ontology generation process.",
+      "venue": "Journal of Biomedical Semantics",
+      "publishedAt": "2024-10-16",
+      "url": "https://doi.org/10.1186/s13326-024-00320-3",
+      "pdfUrl": "https://jbiomedsem.biomedcentral.com/counter/pdf/10.1186/s13326-024-00320-3",
+      "citations": 54,
+      "score": 0.1062,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2604.20854",
+      "title": "ERA: Evidence-based Reliability Alignment for Honest Retrieval-Augmented Generation",
+      "authors": [
+        "Sunguk Shin",
+        "Meeyoung Cha",
+        "Byung-Jun Lee",
+        "Sungwon Park"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) grounds language models in factual evidence but introduces critical challenges regarding knowledge conflicts between internalized parameters and retrieved information. However, existing reliability methods, typically relying on scalar confidence, fail to explicitly distinguish between epistemic uncertainty and inherent data ambiguity in such hybrid scenarios. In this paper, we propose a new framework called ERA (Evidence-based Reliability Alignment) to enhance abstention behavior in RAG systems by shifting confidence estimation from scalar probabilities to explicit evidence distributions. Our method consists of two main components: (1) Contextual Evidence Quantification, which models internal and external knowledge as independent belief masses via the Dirichlet distribution, and (2) Quantifying Knowledge Conflict, which leverages Dempster-Shafer Theory (DST) to rigorously measure the geometric discordance between information sources. These components are used to disentangle epistemic uncertainty from aleatoric uncertainty and modulate the optimization objective based on detected conflicts. Experiments on standard benchmarks and a curated generalization dataset demonstrate that our approach significantly outperforms baselines, optimizing the trade-off between answer coverage and abstention with superior calibration.",
+      "venue": "cs.IR cs.AI",
+      "publishedAt": "2026-02-24",
+      "url": "http://arxiv.org/abs/2604.20854v1",
+      "pdfUrl": "https://arxiv.org/pdf/2604.20854",
+      "citations": 0,
+      "score": 0.0907,
+      "titleHits": [
+        "reliability",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161739829",
+      "title": "Predictive Prefetching for Retrieval-Augmented Generation",
+      "authors": [
+        "Wuyang Zhang",
+        "Shichao Pei"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) improves factual grounding in large language models but suffers from substantial latency due to synchronous retrieval. While recent work explores asynchronous retrieval, existing approaches rely on heuristic coordination between retrieval and generation and assume stable information demands during decoding that often break in complex, multi-domain settings. In this paper, we propose an advanced asynchronous retrieval framework that enables predictive prefetching aligned with evolving information needs. The framework explicitly predicts when retrieval should be triggered and what information should be retrieved using three components, a retrieval predictor, a context monitor, and a query generator, by exploiting semantic precursors in generation dynamics that emerge several tokens before uncertainty becomes critical. Experiments on multiple benchmarks demonstrate up to 43.5% end-to-end latency reduction and 62.4% improvement in time-to-first-token, while maintaining answer quality comparable to synchronous RAG baselines.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-18",
+      "url": "https://doi.org/10.48550/arxiv.2605.17989",
+      "pdfUrl": "https://arxiv.org/pdf/2605.17989",
+      "citations": 0,
+      "score": 0.0903,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4400529080",
+      "title": "FeB4RAG: Evaluating Federated Search in the Context of Retrieval Augmented Generation",
+      "authors": [
+        "Shuai Wang",
+        "Ekaterina Khramtsova",
+        "Shengyao Zhuang",
+        "Guido Zuccon"
+      ],
+      "abstract": "Federated search systems aggregate results from multiple search engines, selecting appropriate sources to enhance result quality and align with user intent. With the increasing uptake of Retrieval-Augmented Generation (RAG) pipelines, federated search can play a pivotal role in sourcing relevant information across heterogeneous data sources to generate informed responses. However, existing datasets, such as those developed in the past TREC FedWeb tracks, predate the RAG paradigm shift and lack representation of modern information retrieval challenges.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2024-07-10",
+      "url": "https://doi.org/10.1145/3626772.3657853",
+      "pdfUrl": "",
+      "citations": 28,
+      "score": 0.087,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2601.07333",
+      "title": "OSCAR: Open-Set CAD Retrieval from a Language Prompt and a Single Image",
+      "authors": [
+        "Tessa Pulli",
+        "Jean-Baptiste Weibel",
+        "Peter Hönig",
+        "Matthias Hirschmanner",
+        "Markus Vincze",
+        "Andreas Holzinger"
+      ],
+      "abstract": "6D object pose estimation plays a crucial role in scene understanding for applications such as robotics and augmented reality. To support the needs of ever-changing object sets in such context, modern zero-shot object pose estimators were developed to not require object-specific training but only rely on CAD models. Such models are hard to obtain once deployed, and a continuously changing and growing set of objects makes it harder to reliably identify the instance model of interest. To address this challenge, we introduce an Open-Set CAD Retrieval from a Language Prompt and a Single Image (OSCAR), a novel training-free method that retrieves a matching object model from an unlabeled 3D object database. During onboarding, OSCAR generates multi-view renderings of database models and annotates them with descriptive captions using an image captioning model. At inference, GroundedSAM detects the queried object in the input image, and multi-modal embeddings are computed for both the Region-of-Interest and the database captions. OSCAR employs a two-stage retrieval: text-based filtering using CLIP identifies candidate models, followed by image-based refinement using DINOv2 to select the most visually similar object. In our experiments we demonstrate that OSCAR outperforms all state-of-the-art methods on the cross-domain 3D model retrieval benchmark MI3DOR. Furthermore, we demonstrate OSCAR's direct applicability in automating object model sourcing for 6D object pose estimation. We propose using the most similar object model for pose estimation if the exact instance is not available and show that OSCAR achieves an average precision of 90.48\\% during object retrieval on the YCB-V object dataset. Moreover, we demonstrate that the most similar object model can be utilized for pose estimation using Megapose achieving better results than a reconstruction-based approach.",
+      "venue": "cs.CV cs.RO",
+      "publishedAt": "2026-01-12",
+      "url": "http://arxiv.org/abs/2601.07333v1",
+      "pdfUrl": "https://arxiv.org/pdf/2601.07333",
+      "citations": 0,
+      "score": 0.0827,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2508.09105",
+      "title": "SMA: Who Said That? Auditing Membership Leakage in Semi-Black-box RAG Controlling",
+      "authors": [
+        "Shixuan Sun",
+        "Siyuan Liang",
+        "Jianjie Huang",
+        "Jingzhi Li",
+        "Xiaochun Cao"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) and its Multimodal Retrieval-Augmented Generation (MRAG) significantly improve the knowledge coverage and contextual understanding of Large Language Models (LLMs) by introducing external knowledge sources. However, retrieval and multimodal fusion obscure content provenance, rendering existing membership inference methods unable to reliably attribute generated outputs to pre-training, external retrieval, or user input, thus undermining privacy leakage accountability To address these challenges, we propose the first Source-aware Membership Audit (SMA) that enables fine-grained source attribution of generated content in a semi-black-box setting with retrieval control capabilities. To address the environmental constraints of semi-black-box auditing, we further design an attribution estimation mechanism based on zero-order optimization, which robustly approximates the true influence of input tokens on the output through large-scale perturbation sampling and ridge regression modeling. In addition, SMA introduces a cross-modal attribution technique that projects image inputs into textual descriptions via MLLMs, enabling token-level attribution in the text modality, which for the first time facilitates membership inference on image retrieval traces in MRAG systems. This work shifts the focus of membership inference from 'whether the data has been memorized' to 'where the content is sourced from', offering a novel perspective for auditing data provenance in complex generative systems.",
+      "venue": "cs.AI",
+      "publishedAt": "2025-08-12",
+      "url": "http://arxiv.org/abs/2508.09105v3",
+      "pdfUrl": "https://arxiv.org/pdf/2508.09105",
+      "citations": 0,
+      "score": 0.0826,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416075695",
+      "title": "Retrieval-Augmented Generation",
+      "authors": [
+        "Charles Liu"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) is a hybrid architecture that combines the generative power of large language models (LLMs) with the factual reliability of information retrieval systems. Although the emergence of large language models (LLMs) has significantly improved the performance of natural language understanding and generation tasks. However, these models often suffer from information distortion, outdated information, and lack of transparency. Retrieval-augmented generation (RAG) addresses these limitations by introducing an external retrieval mechanism into the generation process. RAG systems follow the retrieve first, then generate paradigm, which retrieves relevant documents from knowledge sources and uses them as input to the language model. This approach enables the model to generate more accurate, solid, and timely responses. RAG has become an infrastructure for knowledge-intensive natural language processing (NLP) and LLM. In this review, we comprehensively review the basic architecture of RAG systems, analyze key components such as retrievers and generators, compare mainstream implementations, and evaluate their performance on various tasks. We also discuss challenges in the RAG pipeline, including latency, hallucinations, context filtering, and knowledge freshness. Finally, we highlight future research directions in terms of scalability, personalization, and integration with structured knowledge sources.",
+      "venue": "Computer science Natural language generation",
+      "publishedAt": "2025-11-10",
+      "url": "https://doi.org/10.31224/5781",
+      "pdfUrl": "https://engrxiv.org/preprint/download/5781/9636/8058",
+      "citations": 4,
+      "score": 0.0759,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7222482163",
+      "title": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "authors": [
+        "Hasanur Rahman Shishir",
+        "Nazmun Nahar",
+        "Rahat Uddin Azad",
+        "Tanjim Mahmud",
+        "Md Sifat Hossain",
+        "Karl Andersson"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) ranks passages by their relevance to a question and passes the top ones to the generator whether or not they contain the answer. Relevance, however, does not imply sufficiency: a passage c... | Find, read and cite all the research you need on Tech Science Press",
+      "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.32604/cmc.2026.088937",
+      "pdfUrl": "https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_88937/TSP_CMC_88937.pdf",
+      "citations": 0,
+      "score": 0.0683,
+      "titleHits": [
+        "estimation",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412377351",
+      "title": "Boosting Retrieval-Augmented Generation with Generation-Augmented Retrieval: A Co-Training Approach",
+      "authors": [
+        "Yubao Tang",
+        "Ruqing Zhang",
+        "Jiafeng Guo",
+        "Maarten de Rijke",
+        "Yixing Fan",
+        "Xueqi Cheng"
+      ],
+      "abstract": "Large language models (LLMs) have shown success in knowledge-intensive tasks, including closed-book question answering and entity linking. However, their susceptibility to hallucination undermines their reliability. Retrieval-augmented generation (RAG) partially addresses this issue by combining a retriever to locate relevant documents and a generator to produce responses grounded in the retrieved evidence. Despite its advantages, RAG faces challenges: (i) the structural gap between traditional dense retrievers and autoregressive generators, and (ii) limited generation performance due to insufficient contextual guidance returned by the retriever. To tackle these limitations, we propose MINT, a novel framework that enhances RAG by co-training Retrieval-augMented generatIon and geNeration-augmented reTrieval (GAR). MINT (i) bridges the gap between the retriever and generator using a unified encoder-decoder structure (ii) incorporates an iterative co-training strategy between RAG and GAR, enabling mutual enhancement through pseudo-samples generation, and (iii) introduces three heuristic inference strategies to generate relevant document identifiers and answers. We conduct an empirical study on the KILT benchmark, and MINT is found to yield significant improvements in both retrieval and generation tasks compared with prevailing baselines.",
+      "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+      "publishedAt": "2025-07-13",
+      "url": "https://doi.org/10.1145/3726302.3729907",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729907",
+      "citations": 2,
+      "score": 0.0648,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411922903",
+      "title": "Retrieval-Augmented Generation (RAG): Advances and Challenges",
+      "authors": [
+        "Miroslava Dimitrova"
+      ],
+      "abstract": "The growing reliance on Large Language Models (LLMs) in knowledge-intensive tasks has led to the rapid adoption of Retrieval-Augmented Generation (RAG) as a strategy for improving factual grounding and domain adaptability.This review traces the evolution of RAG systems, from their roots in Information Retrieval (IR) and early Natural Language Processing (NLP) to current modular architectures that support dynamic reasoning and real-time knowledge integration.It categorizes key frameworks according to the specific challenges they target -such as retrieval precision, hallucination reduction, domain specialization, and interpretability -and analyzes how each addresses recurring failure modes in real-world applications.Through a comparative lens, the paper highlights both the fragmented nature of current solutions and the need for more unified, self-aware designs.Evaluation frameworks, including RAGAS, RGB, and PaSSER, are discussed in light of these gaps.Based on this analysis, the review outlines core directions for future research, emphasizing the importance of real-time retrieval validation, sentence-level attribution, failure correction mechanisms, and adaptable query rewriting.The findings suggest that RAG research is entering a phase of consolidation, where system reliability, transparency, and domain robustness will define progress more than generative fluency alone.",
+      "venue": "Problems of Engineering Cybernetics and Robotics",
+      "publishedAt": "2025-07-01",
+      "url": "https://doi.org/10.7546/pecr.83.25.03",
+      "pdfUrl": "https://doi.org/10.7546/pecr.83.25.03",
+      "citations": 4,
+      "score": 0.064,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2609.16564",
+      "title": "Query-Aware Source-Risk Triage for Retrieval-Augmented Generation",
+      "authors": [
+        "Kainan Zhou",
+        "Gangzhen Qian",
+        "Chuhong Xu",
+        "Lu Yi"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) pipelines may omit a source's material relationship to the query. We study a pre-generation triage layer that treats this relationship as query dependent. The method routes canonical query families for enhanced review and assigns retrieved pages to pass, contextualize, exclude, or review. It combines a four-dimension page score, rank-discounted family aggregation, intent-preserving query mutations, and a family-held-out router. A single-coded pilot of 200 real URLs supplies provisional calibration anchors; a 20,000-row scenario with synthetic domain identifiers supports controlled workload analysis. An oracle page gate defines a risk-coverage target for a future learned classifier. The evaluation shows why page-level frequency cannot substitute for family-level exposure and quantifies how calibration changes scenario activation. Annotation reliability remains unmeasured, and synthetic rankings omit real retrieval dynamics. The result is an auditable triage method and validation plan, not an estimate of deployed review workload, live-Web prevalence, or downstream answer-quality gains.",
+      "venue": "cs.AI",
+      "publishedAt": "2026-09-15",
+      "url": "http://arxiv.org/abs/2609.16564v1",
+      "pdfUrl": "https://arxiv.org/pdf/2609.16564",
+      "citations": 0,
+      "score": 0.0617,
+      "titleHits": [
+        "source",
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2603.21607",
+      "title": "INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation",
+      "authors": [
+        "Alexandra Kuleshova",
+        "Andrei Volodichev",
+        "Daria Kotova",
+        "Alexey Zaytsev"
+      ],
+      "abstract": "While retrieval-augmented generation (RAG) enhances LLM performance, it does not eliminate hallucinations, making accurate detection essential. Uncertainty-based methods are attractive for this purpose because they can be integrated into real-world pipelines with little overhead. One of the most widely used uncertainty signals is predictive entropy. We show, however, that entropy can be unreliable in RAG settings and trace this limitation to two opposing internal effects. Induction heads, which copy patterns from earlier context, causally support correct responses and lower predictive entropy, but they also appear to co-activate entropy neurons that push it back up. As a result, correct, context-grounded responses can still receive high uncertainty scores. To address this, we propose INTRYGUE (Induction-Aware Entropy Gating for Uncertainty Estimation), a training-free, mechanistically grounded method that gates predictive entropy by an attention-based estimate of induction-head activity. Evaluated across four RAG-style benchmarks and six open-source LLMs (4B to 13B parameters), INTRYGUE performs competitively against a wide range of baselines, matching or exceeding the strongest of them in most settings. Our findings suggest that hallucination detection in RAG benefits from combining predictive uncertainty with interpretable internal signals of context utilization.",
+      "venue": "cs.AI",
+      "publishedAt": "2026-03-23",
+      "url": "http://arxiv.org/abs/2603.21607v3",
+      "pdfUrl": "https://arxiv.org/pdf/2603.21607",
+      "citations": 0,
+      "score": 0.0439,
+      "titleHits": [
+        "estimation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7172123538",
+      "title": "ADAPTIVE MULTI-STAGE VECTOR RETRIEVAL FOR RETRIEVAL-AUGMENTED GENERATION",
+      "authors": [
+        "Samsudeen Alabi Bankole",
+        "Yakub Kayode Saheed"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) is the standard for grounding Large Language Models (LLMs), but its parts' embeddings, lexical scoring, query expansion, reranking, and adaptive sizing do not always compose additively. Under default configurations, adding naïve hybrid retrieval with Reciprocal Rank Fusion degrades NDCG@10 by up to 5.6% on scientific corpora; temperature-sampled query expansion with a small LLM further degrades it by 16.8%. To address this, we propose the Adaptive Multi-Stage Vector Retrieval (AMSVR) framework, prioritising weighted, drift-resistant composition over uniform fusion. Rather than a one-sizefits-all system, AMSVR offers tailored configurations: AMSVR-Scientific (dense + tuned hybrid) peaks at NDCG@10 = 0.7570 on SciFact, while AMSVR-Full (seven stages) targets broader, noisier corpora where Recall@100 matters most. We evaluate on three BEIR benchmarks (SciFact, NFCorpus, FIQA), release an offline configuration-diagnostic tool, and provide a per-corpus recipe for selecting which stages to enable.",
+      "venue": "Computer science Query expansion",
+      "publishedAt": "2026-07-16",
+      "url": "https://doi.org/10.5121/csit.2026.1601307",
+      "pdfUrl": "https://doi.org/10.5121/csit.2026.1601307",
+      "citations": 0,
+      "score": 0.0435,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160045574",
+      "title": "EXPLORING RETRIEVAL-AUGMENTED GENERATION: MECHANISMS AND APPLICATIONS",
+      "authors": [
+        "Danylo Yefimov"
+      ],
+      "abstract": "Modern developments in Retrieval-Augmented Generation (RAG) have transformed how Large Language Models (LLMs) interact with external data, moving beyond static model parameters to provide grounded, factually accurate responses.While LLMs excel at language generation, the persistent challenges of hallucinations and knowledge obsolescence necessitate dynamic data integration.A systematic deconstruction of the RAG pipeline follows, beginning with data acquisition and preprocessing, and highlighting the critical role of semantic chunking and overlapping windows in preserving contextual integrity.The study evaluates the infrastructure of vector databases alongside the trade-offs between dense semantic search and lexical hybrid search (e.g., BM25).Furthermore, an analysis of advanced optimization techniques, such as crossencoder reranking and top-K selection, demonstrates how the precision of context injection is refined.Another important direction in RAG development is the focus on data quality.Retrieval effectiveness depends on the reliability and structure of knowledge sources, making preprocessing techniques such as deduplication and normalization essential for improving accuracy and consistency.Beyond standard implementations, this work explores emerging architectures including Cache-Augmented Generation (CAG) for latency reduction, GraphRAG for structured multi-hop reasoning, and Agentic and Self-Reflective frameworks for autonomous error correction.By transitioning from rigid linear pipelines to Modular RAG configurations, the field moves toward more adaptable and scalable information systems.The final analysis concludes that the future of RAG lies in the seamless interoperability of these modular components to provide grounded, efficient, and verifiable AI responses across diverse domains.Ultimately, the evolution of these systems represents a fundamental shift from creative text generation to reliable knowledge synthesis.By bridging the gap between vast neural networks and verifiable external sources, RAG-based architectures address the industry's most pressing need: trustworthiness.",
+      "venue": "Наука і техніка сьогодні",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.52058/2786-6025-2026-3(57)-1973-1988",
+      "pdfUrl": "https://perspectives.pp.ua/index.php/nts/article/download/40910/40923",
+      "citations": 0,
+      "score": 0.0394,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.18792",
+      "title": "Trust or Abstain? A Self-Aware RAG Approach",
+      "authors": [
+        "Xi Zhu",
+        "Ziqi Wang",
+        "Kai Mei",
+        "Wujiang Xu",
+        "Minghao Guo",
+        "Bangji Yang",
+        "Jiajun Fan",
+        "Dimitris N. Metaxas"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) improves large language models (LLMs) by incorporating external evidence, but it also introduces knowledge conflicts when retrieved contextual knowledge (CK) and parametric knowledge (PK) disagree or are both unreliable. Existing approaches mainly coordinate which source to use, without explicitly asking whether each answer path is correct. We argue that faithful RAG requires LLM self-awareness, namely the ability to recognize the limits of its own knowledge and reasoning. To ground this problem, we construct a model-specific, ground-truth-aligned knowledge-conflict benchmark by evaluating LLM backbones on PK-only and CK-conditioned answer paths over approximately 69K query-context instances per backbone, drawn from five conflict-QA datasets. We then introduce SABER, a Self-Aware Belief Estimator for RAG that requires no LLM fine-tuning. SABER combines a self-prior with PK-side and CK-side conditional reasoning representations from multi-trace inference, then estimates reliability beliefs with two lightweight predictors to drive a 4-cell decision over trust PK, trust CK, trust either, or abstain. Across four LLM backbones, SABER improves end-to-end accuracy and conflict-specific faithfulness over ten inference-time and fine-tuning baselines, with the largest gains on conflict-heavy datasets. Under abstention, SABER's risk-coverage curve Pareto-dominates every prompt-based abstainer, providing a tunable balance between coverage and answer risk. Our code is available at https://github.com/xizhu1022/SABER.",
+      "venue": "cs.IR cs.CL",
+      "publishedAt": "2026-05-11",
+      "url": "http://arxiv.org/abs/2605.18792v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.18792",
+      "citations": 0,
+      "score": 0.0393,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.17435",
+      "title": "BELIEF: Structured Evidence Modeling and Uncertainty-Aware Fusion for Biomedical Question Answering",
+      "authors": [
+        "Chang Zong",
+        "Hao Ning",
+        "Siliang Tang",
+        "Jie Huang",
+        "Jian Wan"
+      ],
+      "abstract": "Biomedical question answering often requires decisions from retrieved literature whose relevance, quality, and support for candidate answers are uneven. Most retrieval-augmented large language model (LLM) methods feed this literature to the model as flat text, leaving evidence reliability and remaining uncertainty largely implicit. We propose BELIEF, a structured evidence modeling and uncertainty-aware fusion framework for closed-set biomedical question answering. Rather than treating retrieved documents as undifferentiated context, BELIEF converts them into evidence objects that record clinical attributes, source quality, question relevance, support strength, and the associated candidate hypothesis. These evidence objects provide a shared basis for two complementary reasoning paths. The symbolic path constructs reliability-weighted basic probability assignments based on Dempster--Shafer (D-S) theory over a finite answer space and performs uncertainty-aware symbolic evidence fusion to estimate belief and residual uncertainty. The neural path uses the same structured evidence for LLM-based semantic inference, while a reliability-aware arbitration module reconciles the symbolic and neural outputs according to belief strength, uncertainty, evidence reliability, and semantic consistency. Experiments on PubMedQA, MedQA, and MedMCQA with five general-purpose LLM backbones show that BELIEF obtains the best result in 25 of 30 backbone--dataset--metric settings. Comparisons with biomedical-domain models indicate that BELIEF is competitive on MedQA and MedMCQA, while specialized biomedical pretraining remains advantageous on PubMedQA. Ablation, complementarity, uncertainty-stratified, and cost analyses further show that BELIEF improves retrieved-evidence utilization by making evidence structure, path disagreement, and decision uncertainty explicit.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-05-17",
+      "url": "http://arxiv.org/abs/2605.17435v1",
+      "pdfUrl": "https://arxiv.org/pdf/2605.17435",
+      "citations": 0,
+      "score": 0.0392,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414128336",
+      "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+      "authors": [
+        "Fnu Neha",
+        "Deepshikha Bhati",
+        "Deepak Kumar Shukla"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) enhances large language models (LLMs) by integrating external knowledge retrieval to improve factual consistency and reduce hallucinations. Despite growing interest, its use in healthcare remains fragmented. This review fills that gap through an analysis of 30 peer-reviewed studies on RAG in clinical domains, focusing on three of its most prevalent and promising applications in diagnostic support, electronic health record (EHR) summarization, and medical question answering. We synthesize existing architectural variants (naïve, advanced, and modular) and examine their deployment across these applications. Persistent challenges are identified, including retrieval noise (irrelevant or low-quality retrieved information), domain shift (performance degradation when models are applied to data distributions different from their training set), generation latency, and limited explainability. Evaluation strategies are compared using both standard metrics and clinical-specific metrics, FactScore, RadGraph-F1, and MED-F1, which are particularly critical for ensuring factual accuracy, medical validity, and clinical relevance. This synthesis offers a domain-focused perspective to guide researchers, healthcare providers, and policymakers in developing reliable, interpretable, and clinically aligned AI systems, laying the groundwork for future innovation in RAG-based healthcare solutions.",
+      "venue": "AI",
+      "publishedAt": "2025-09-11",
+      "url": "https://doi.org/10.3390/ai6090226",
+      "pdfUrl": "https://www.mdpi.com/2673-2688/6/9/226/pdf?version=1757581602",
+      "citations": 115,
+      "score": 0.0385,
+      "titleHits": [
+        "retrieval",
+        "augmented",
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2605.10235",
+      "title": "Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection",
+      "authors": [
+        "Yiwen Chen",
+        "Kuan Li",
+        "Fuzhen Zhuang",
+        "Deqing Wang",
+        "Zhao Zhang",
+        "Liwen Zhang",
+        "Yong Jiang",
+        "Shuai Wang",
+        "Minhao Cheng"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) have expanded the context window to beyond 128K tokens, enabling long-document understanding and multi-source reasoning. A key challenge, however, lies in choosing between retrieval-augmented generation (RAG) and long-context (LC) strategies: RAG is efficient but constrained by retrieval quality, while LC supports global reasoning at higher cost and with position sensitivity. Existing methods such as Self-Route adopt failure-driven fallback from RAG to LC, but remain passive, inefficient, and hard to interpret. We propose Pre-Route, a proactive routing framework that performs structured reasoning before answering. Using lightweight metadata (e.g., document type, length, initial snippet), Pre-Route enables task analysis, coverage estimation, and information-need prediction, producing explainable and cost-efficient routing decisions. Our study shows three key findings: (i) LLMs possess latent routing ability that can be reliably elicited with guidelines, allowing single-sample performance to approach that of multi-sample (Best-of-N) results; (ii) linear probes reveal that structured prompts sharpen the separability of the \"optimal routing dimension\" in representation space; and (iii) distillation transfers this reasoning structure to smaller models for lightweight deployment. Experiments on LaRA (in-domain) and LongBench-v2 (OOD) confirm that Pre-Route outperforms Always-RAG, Always-LC, and Self-Route baselines, achieving superior overall cost-effectiveness.",
+      "venue": "cs.CL",
+      "publishedAt": "2026-05-11",
+      "url": "http://arxiv.org/abs/2605.10235v2",
+      "pdfUrl": "https://arxiv.org/pdf/2605.10235",
+      "citations": 0,
+      "score": 0.0339,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2509.07475",
+      "title": "HALT-RAG: A Task-Adaptable Framework for Hallucination Detection with Calibrated NLI Ensembles and Abstention",
+      "authors": [
+        "Saumya Goswami",
+        "Siddharth Kurra"
+      ],
+      "abstract": "Detecting content that contradicts or is unsupported by a given source text is a critical challenge for the safe deployment of generative language models. We introduce HALT-RAG, a post-hoc verification system designed to identify hallucinations in the outputs of Retrieval-Augmented Generation (RAG) pipelines. Our flexible and task-adaptable framework uses a universal feature set derived from an ensemble of two frozen, off-the-shelf Natural Language Inference (NLI) models and lightweight lexical signals. These features are used to train a simple, calibrated, and task-adapted meta-classifier. Using a rigorous 5-fold out-of-fold (OOF) training protocol to prevent data leakage and produce unbiased estimates, we evaluate our system on the HaluEval benchmark. By pairing our universal feature set with a lightweight, task-adapted classifier and a precision-constrained decision policy, HALT-RAG achieves strong OOF F1-scores of 0.7756, 0.9786, and 0.7391 on the summarization, QA, and dialogue tasks, respectively. The system's well-calibrated probabilities enable a practical abstention mechanism, providing a reliable tool for balancing model performance with safety requirements.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2025-09-09",
+      "url": "http://arxiv.org/abs/2509.07475v1",
+      "pdfUrl": "https://arxiv.org/pdf/2509.07475",
+      "citations": 0,
+      "score": 0.0299,
+      "titleHits": []
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2401.17244",
+      "title": "LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation",
+      "authors": [
+        "Yuan Chiang",
+        "Elvis Hsieh",
+        "Chia-Hong Chou",
+        "Janosh Riebesell"
+      ],
+      "abstract": "Reducing hallucination of Large Language Models (LLMs) is imperative for use in the sciences, where reliability and reproducibility are crucial. However, LLMs inherently lack long-term memory, making it a nontrivial, ad hoc, and inevitably biased task to fine-tune them on domain-specific literature and data. Here we introduce LLaMP, a multimodal retrieval-augmented generation (RAG) framework of hierarchical reasoning-and-acting (ReAct) agents that can dynamically and recursively interact with computational and experimental data on Materials Project (MP) and run atomistic simulations via high-throughput workflow interface. Without fine-tuning, LLaMP demonstrates strong tool usage ability to comprehend and integrate various modalities of materials science concepts, fetch relevant data stores on the fly, process higher-order data (such as crystal structure and elastic tensor), and streamline complex tasks in computational materials and chemistry. We propose a simple metric combining uncertainty and confidence estimates to evaluate the self-consistency of responses by LLaMP and vanilla LLMs. Our benchmark shows that LLaMP effectively mitigates the intrinsic bias in LLMs, counteracting the errors on bulk moduli, electronic bandgaps, and formation energies that seem to derive from mixed data sources. We also demonstrate LLaMP's capability to edit crystal structures and run annealing molecular dynamics simulations using pre-trained machine-learning force fields. The framework offers an intuitive and nearly hallucination-free approach to exploring and scaling materials informatics, and establishes a pathway for knowledge distillation and fine-tuning other language models. Code and live demo are available at https://github.com/chiang-yuan/llamp",
+      "venue": "cs.CL cond-mat.mtrl-sci",
+      "publishedAt": "2024-01-30",
+      "url": "http://arxiv.org/abs/2401.17244v3",
+      "pdfUrl": "https://arxiv.org/pdf/2401.17244",
+      "citations": 0,
+      "score": 0.0252,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2305.14251",
+      "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+      "authors": [
+        "Sewon Min",
+        "Kalpesh Krishna",
+        "Xinxi Lyu",
+        "Mike Lewis",
+        "Wen-tau Yih",
+        "Pang Wei Koh",
+        "Mohit Iyyer",
+        "Luke Zettlemoyer",
+        "Hannaneh Hajishirzi"
+      ],
+      "abstract": "Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs -- InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI -- and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via `pip install factscore`.",
+      "venue": "cs.CL cs.AI",
+      "publishedAt": "2023-05-23",
+      "url": "http://arxiv.org/abs/2305.14251v2",
+      "pdfUrl": "https://arxiv.org/pdf/2305.14251",
+      "citations": 0,
+      "score": 0.0175,
+      "titleHits": [
+        "generation"
+      ]
+    },
+    {
+      "source": "arxiv",
+      "externalId": "2511.22933",
+      "title": "RAG-Empowered LLM-Driven Dynamic Radio Resource Management in Open 6G RAN",
+      "authors": [
+        "Onur Salan",
+        "Burak Çırağ",
+        "Onur Sever",
+        "İbrahim Hökelek",
+        "Ali Görçin",
+        "Hakan Ali Çırpan"
+      ],
+      "abstract": "Implications of the advancements in the area of artificial intelligence to the wireless communications is extremely significant, especially in terms of resource management. In this paper, a Retrieval-Augmented Generation (RAG)-empowered Large Language Model (ReLLM)-driven dynamic radio resource management framework for Open Radio Access Network (O-RAN) inspired 6G networks is proposed. The introduced methodology leverages the ReLLM framework to interpret both historical and real-time network data, enabling adaptive control of network slices. The ReLLM is founded on two specialized agents, one is responsible for proactively detecting service level agreement (SLA) violations by continuously monitoring and estimating slice-specific performance metrics, and the other one is responsible for dynamically reallocating physical resource blocks when the SLA violation probability exceeds a pre-defined threshold. The primary objective of this dual-agent design is to minimize unnecessary LLM inference calls while satisfying the SLA requirements of the slices, thereby improving computational and energy efficiency. The proposed ReLLM framework is implemented and validated on an end-to-end O-RAN testbed built upon open-source OpenAirInterface emulators. The experimental results demonstrate that the LLM approach with its reduced token consumption feature maintains a near-zero drop ratio for the low-priority slice while simultaneously satisfying acceptable latency performance for the high-priority slice. The ReLLM-driven design improves reliability and SLA compliance, confirming its practicality for real-world O-RAN testbeds and its potential applicability to future 6G networks.",
+      "venue": "eess.SP",
+      "publishedAt": "2025-11-28",
+      "url": "http://arxiv.org/abs/2511.22933v1",
+      "pdfUrl": "https://arxiv.org/pdf/2511.22933",
+      "citations": 0,
+      "score": 0.0174,
+      "titleHits": []
+    }
+  ]
+}

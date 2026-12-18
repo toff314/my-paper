@@ -1,0 +1,592 @@
+{
+  "query": "keyword extraction LLM document retrieval graph",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4410600121",
+      "title": "Document GraphRAG: Knowledge Graph Enhanced Retrieval Augmented Generation for Document Question Answering Within the Manufacturing Domain",
+      "authors": [
+        "Simon Knollmeyer",
+        "Oğuz Caymazer",
+        "Daniel Großmann"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) systems have shown significant potential for domain-specific Question Answering (QA) tasks, although persistent challenges in retrieval precision and context selection continue to hinder their effectiveness. This study introduces Document Graph RAG (GraphRAG), a novel framework that bolsters retrieval robustness and enhances answer generation by incorporating Knowledge Graphs (KGs) built upon a document’s intrinsic structure into the RAG pipeline. Through the application of the Design Science Research methodology, we systematically design, implement, and evaluate GraphRAG, leveraging graph-based document structuring and a keyword-based semantic linking mechanism to improve retrieval quality. The evaluation, conducted on well-established datasets including SQuAD, HotpotQA, and a newly developed manufacturing dataset, demonstrates consistent performance gains over a naive RAG baseline across both retrieval and generation metrics. The results indicate that GraphRAG improves Context Relevance metrics, with task-dependent optimizations for chunk size, keyword density, and top-k retrieval further enhancing performance. Notably, multi-hop questions benefit most from GraphRAG’s structured retrieval strategy, highlighting its advantages in complex reasoning tasks.",
+      "venue": "Electronics",
+      "publishedAt": "2025-05-22",
+      "url": "https://doi.org/10.3390/electronics14112102",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/14/11/2102/pdf?version=1747904257",
+      "citations": 58,
+      "score": 0.2268,
+      "titleHits": [
+        "document",
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416911887",
+      "title": "Influence of Knowledge Extraction Methods on the Effectiveness of Graph-Based Rag Systems",
+      "authors": [
+        "Maksym Androshchuk"
+      ],
+      "abstract": "This paper investigates the impact of knowledge extraction methods on the effectiveness of RAG (Retrieval-Augmented Generation) systems that utilize knowledge graphs. It highlights that the quality of the knowledge graph, which is formed using various knowledge extraction methods, is crucial for overcoming limitations of large language models (LLMs), such as “hallucinations”. The paper analyzes the architectures of LightRAG and GraphRAG, emphasizing that the selection of an optimal knowledge extraction strategy depends on specific tasks and the subject area. LLMs have advanced significantly, but they have limitations, including generating factually incorrect information (“hallucinations”) and possessing “outdated knowledge”. RAG systems were proposed to address these issues by combining LLMs with external knowledge bases. This approach reduces hallucinations, ensures factual accuracy, solves the problem of outdated knowledge, and increases transparency. Knowledge graphs are powerful tools for structuring information, consisting of entities (nodes) and relations (edges). They enhance RAG systems by enabling more precise and contextually grounded retrieval compared to keyword-based searches. The quality of a knowledge graph depends on the knowledge extraction methods used, which include named entity recognition (NER), relation extraction (RE), entity linking (EL), and event extraction. Different methods, such as rule-based, classical machine learning, and deep learning approaches, have varying trade-offs in terms of accuracy, completeness, and scalability. Entity linking and knowledge graph completion are also crucial for accuracy and richness. LightRAG and GraphRAG are two main graph-based RAG systems. LightRAG uses the knowledge graph as a quick reference, requiring high precision in knowledge extraction to avoid noise degradation. GraphRAG uses the knowledge graph as a domain model, where completeness of extracted knowledge is more critical, though systematic errors are still harmful. Both systems rely on LLMs for knowledge extraction, which makes them dependent on the LLM’s quality and the size of document fragments processed. The theoretical analysis confirms that the effectiveness of RAG systems is critically dependent on knowledge extraction methods. The quality, completeness, and accuracy of the knowledge graph directly influence the RAG system’s ability to provide relevant, accurate, and truthful answers. Different RAG system architectures like LightRAG and GraphRAG have distinct requirements for knowledge graph characteristics, prioritizing either accuracy or completeness in knowledge extraction.",
+      "venue": "NaUKMA Research Papers Computer Science",
+      "publishedAt": "2025-11-26",
+      "url": "https://doi.org/10.18523/2617-3808.2025.8.84-87",
+      "pdfUrl": "https://nrpcomp.ukma.edu.ua/article/download/344796/332179",
+      "citations": 0,
+      "score": 0.1635,
+      "titleHits": [
+        "extraction",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7212298605",
+      "title": "Lightweight Semantic Embeddings Enable Redundancy-Sensitive Knowledge Graph Construction for LLM-Based Document Processing",
+      "authors": [
+        "Sedar Olmez",
+        "Maxim Smilovitskiy",
+        "Koichi Yokota"
+      ],
+      "abstract": "",
+      "venue": "Research Square",
+      "publishedAt": "2026-09-11",
+      "url": "https://doi.org/10.21203/rs.3.rs-10053420/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-10053420/latest.pdf",
+      "citations": 0,
+      "score": 0.1419,
+      "titleHits": [
+        "llm",
+        "document",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393152682",
+      "title": "Knowledge Graph Prompting for Multi-Document Question Answering",
+      "authors": [
+        "Yu Wang",
+        "Nedim Lipka",
+        "Ryan A. Rossi",
+        "Alexa Fay Siu",
+        "Ruiyi Zhang",
+        "Tyler Derr"
+      ],
+      "abstract": "The `pre-train, prompt, predict' paradigm of large language models (LLMs) has achieved remarkable success in open-domain question answering (OD-QA). However, few works explore this paradigm in multi-document question answering (MD-QA), a task demanding a thorough understanding of the logical associations among the contents and structures of documents. To fill this crucial gap, we propose a Knowledge Graph Prompting (KGP) method to formulate the right context in prompting LLMs for MD-QA, which consists of a graph construction module and a graph traversal module. For graph construction, we create a knowledge graph (KG) over multiple documents with nodes symbolizing passages or document structures (e.g., pages/tables), and edges denoting the semantic/lexical similarity between passages or document structural relations. For graph traversal, we design an LLM-based graph traversal agent that navigates across nodes and gathers supporting passages assisting LLMs in MD-QA. The constructed graph serves as the global ruler that regulates the transitional space among passages and reduces retrieval latency. Concurrently, the graph traversal agent acts as a local navigator that gathers pertinent context to progressively approach the question and guarantee retrieval quality. Extensive experiments underscore the efficacy of KGP for MD-QA, signifying the potential of leveraging graphs in enhancing the prompt design and retrieval augmented generation for LLMs. Our code: https://github.com/YuWVandy/KG-LLM-MDQA.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2024-03-24",
+      "url": "https://doi.org/10.1609/aaai.v38i17.29889",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/29889/31552",
+      "citations": 169,
+      "score": 0.1409,
+      "titleHits": [
+        "document",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161013364",
+      "title": "LLM-S2KG: LLM-Based Semantic–Structural Dual Knowledge Graph",
+      "authors": [
+        "Jiang Jiang",
+        "Xiangtao Jiang"
+      ],
+      "abstract": "In knowledge graph construction tasks, recent research often leverages Large Language Models (LLMs) to enhance the efficiency and accuracy of unstructured data processing. However, current LLMs rely on lexical co-occurrence statistical patterns, making it difficult to capture deep semantic relationships. Furthermore, existing research largely focuses on entity-relation extraction or semantic-level optimization, overlooking the inherent hierarchical logical structures within text paragraphs (e.g., chapter organization, paragraph coherence). This leads to insufficient semantic completeness and damaged structural consistency in the constructed knowledge graphs. To address this dual limitation, we propose LLM-S2KG, a semantic–structural information extraction method that integrates LLMs with semantic correlation analysis. This method achieves synergistic modeling of semantic depth and logical structure by simultaneously performing dual parsing of keywords and structure, discovering and completing semantic associations, and finally integrating these dual graphs for construction. Experiments show that in query tasks, LLM-S2KG improved the F1 score by 0.1183, 0.1412, and 0.0231 compared with KeyBERT, TF-IDF, and LLM-KG, respectively. In fill-in-the-blank QA tasks, it achieved an accuracy of 94.81%; and in open-ended QA tasks, an accuracy of 85.885%, moderately outperforming LLM Triple Extraction (73.308%), LLM Triple Extraction with Source Sentence Augmentation (80.085%), and Chroma Database Import (76.150%). In summary, LLM-S2KG provides a unified modeling paradigm for structured knowledge extraction using LLMs, featuring mutual empowerment and co-evolution of semantics and structure.",
+      "venue": "Applied Sciences",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.3390/app16104720",
+      "pdfUrl": "https://www.mdpi.com/2076-3417/16/10/4720/pdf?version=1778335717",
+      "citations": 0,
+      "score": 0.1187,
+      "titleHits": [
+        "llm",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399597317",
+      "title": "Graph Neural Network Enhanced Retrieval for Question Answering of LLMs",
+      "authors": [
+        "Zijian Li",
+        "Qingyan Guo",
+        "Jiawei Shao",
+        "Lei Song",
+        "Jiang Bian",
+        "Zhang, Jun",
+        "Rui Wang"
+      ],
+      "abstract": "Retrieval augmented generation has revolutionized large language model (LLM) outputs by providing factual supports. Nevertheless, it struggles to capture all the necessary knowledge for complex reasoning questions. Existing retrieval methods typically divide reference documents into passages, treating them in isolation. These passages, however, are often interrelated, such as passages that are contiguous or share the same keywords. Therefore, it is crucial to recognize such relatedness for enhancing the retrieval process. In this paper, we propose a novel retrieval method, called GNN-Ret, which leverages graph neural networks (GNNs) to enhance retrieval by exploiting the relatedness between passages. Specifically, we first construct a graph of passages by connecting passages that are structure-related or keyword-related. A graph neural network (GNN) is then leveraged to exploit the relationships between passages and improve the retrieval of supporting passages. Furthermore, we extend our method to handle multi-hop reasoning questions using a recurrent graph neural network (RGNN), named RGNN-Ret. At each step, RGNN-Ret integrates the graphs of passages from previous steps, thereby enhancing the retrieval of supporting passages. Extensive experiments on benchmark datasets demonstrate that GNN-Ret achieves higher accuracy for question answering with a single query of LLMs than strong baselines that require multiple queries, and RGNN-Ret further improves accuracy and achieves state-of-the-art performance, with up to 10.4% accuracy improvement on the 2WikiMQA dataset.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-03",
+      "url": "https://doi.org/10.48550/arxiv.2406.06572",
+      "pdfUrl": "https://arxiv.org/pdf/2406.06572",
+      "citations": 3,
+      "score": 0.1112,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7125599132",
+      "title": "Enhancing Retrieval-Augmented Generation with Document Link Structure for Multi-Hop Web Question Answering",
+      "authors": [
+        "Sara Mazaheri",
+        "Ali Dadashzadeh",
+        "Arash Niroumand Alankesh",
+        "Renata Dividino"
+      ],
+      "abstract": "The Web is a vast and intricate network of interconnected information sources. While traditional Web search engines have long enabled users to search through billions of linked pages using keyword matching, the emergence of Large Language Models (LLMs) marks a fundamental shift in how we search for and process online information. Organizations are increasingly adopting LLM-based solutions, particularly retrieval-augmented generation (RAG), to automate information extraction from Web documents, going beyond simple keyword matching to understand semantic relationships between content. However, while RAG excels at reasoning within a single context window, it faces significant challenges in multi-hop inference, particularly in Web search scenarios where information must be gathered and processed from different sources. Graph-augmented RAGs address these limitations by leveraging graph-structured data to capture relationships between documents and enable more context-aware responses. This work investigates whether LLMs, enhanced with Web document-level graph-augmented RAG, can better automate the process of navigating and synthesizing information from complex Web documents. Our approach exploits both the textual content of Web documents and their hyperlink structure to create a comprehensive framework for Web-based information navigation and synthesis. We evaluate our approach on benchmark a multi-hop question-answering datasets, and demonstrate measurable improvements in the retrieval performance of information synthesis when compared to baseline approaches. The code and prompt templates are available at https://github.com/mehrshaad/Multi-hop-WebRAG.",
+      "venue": "IEEE International Conference on Collaborative Advances in Software and Computing (CASCON)",
+      "publishedAt": "2025-11-10",
+      "url": "https://doi.org/10.1109/cascon66301.2025.00112",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1089,
+      "titleHits": [
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7105195527",
+      "title": "AGRAG: Advanced Graph-Based Retrieval-Augmented Generation for LLMs",
+      "authors": [
+        "Yubo Wang",
+        "Haoyang Li",
+        "Fei Teng",
+        "Lei Chen"
+      ],
+      "abstract": "Graph-based retrieval-augmented generation (Graph-based RAG) has demonstrated significant potential in enhancing Large Language Models (LLMs) with structured knowledge. However, existing methods face three critical challenges: Inaccurate Graph Construction, caused by LLM hallucination; Poor Reasoning Ability, caused by failing to generate explicit reasons telling LLM why certain chunks were selected; and Inadequate Answering, which only partially answers the query due to the inadequate LLM reasoning, making their performance lag behind NaiveRAG on certain tasks. To address these issues, we propose AGRAG, an advanced graph-based retrieval-augmented generation framework. When constructing the graph, AGRAG substitutes the widely used LLM entity extraction method with a statistics-based method, avoiding hallucination and error propagation. During retrieval, AGRAG formulates the graph reasoning procedure as the Minimum Cost Maximum Influence (MCMI) subgraph generation problem, where we try to include more nodes with high influence score, but with less involving edge cost, to make the generated reasoning paths more comprehensive. We prove this problem to be NP-hard, and propose a greedy algorithm to solve it. The MCMI subgraph generated can serve as explicit reasoning paths to tell LLM why certain chunks were retrieved, thereby making the LLM better focus on the query-related part contents of the chunks, reducing the impact of noise, and improving AGRAG's reasoning ability. Furthermore, compared with the simple tree-structured reasoning paths, our MCMI subgraph can allow more complex graph structures, such as cycles, and improve the comprehensiveness of the generated reasoning paths. The code and prompt of AGRAG are released at: https://github.com/Wyb0627/AGRAG.",
+      "venue": "Proceedings - International Conference on Data Engineering",
+      "publishedAt": "2026-05-01",
+      "url": "https://doi.org/10.1109/icde65706.2026.00110",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1082,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413807719",
+      "title": "Structured Element Extraction from Official Documents Based on BERT-CRF and Knowledge Graph-Enhanced Retrieval",
+      "authors": [
+        "Siyuan Chen",
+        "Liyuan Niu",
+        "Jinning Li",
+        "Xiaomin Zhu",
+        "Xuebin Zhuang",
+        "Yanqing Ye"
+      ],
+      "abstract": "The growth of e-government has rendered automated element extraction from official documents a critical bottleneck for administrative efficiency. The core challenge lies in unifying deep semantic understanding with the structured domain knowledge required to interpret complex formats and specialized terminology. To address the limitations of existing methods, we propose a hybrid framework. Our approach leverages a BERT-CRF model for robust sequence labeling, a knowledge graph (KG)-driven retrieval system to ground the model in verifiable facts, and a large language model (LLM) as a reasoning engine to resolve ambiguities and identify complex relationships. Validated on the DovDoc-CN dataset, our framework achieves a macro-average F1 score of 0.850, outperforming the BiLSTM-CRF baseline by 2.41 percentage points, and demonstrates high consistency, with a weighted F1 score of 0.984. The low standard deviation in the validation set further indicates the model’s stable performance across different subsets. These results confirm that our integrated approach provides an efficient and reliable solution for intelligent document processing, effectively handling the format diversity and specialized knowledge characteristic of government documents.",
+      "venue": "Mathematics",
+      "publishedAt": "2025-08-29",
+      "url": "https://doi.org/10.3390/math13172779",
+      "pdfUrl": "https://www.mdpi.com/2227-7390/13/17/2779/pdf?version=1756457931",
+      "citations": 2,
+      "score": 0.1072,
+      "titleHits": [
+        "extraction",
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416034027",
+      "title": "D2CS - Documents Graph Clustering using LLM supervision",
+      "authors": [
+        "Yoel Ashkenazi",
+        "Etzion Harari",
+        "Regev Yehezkel-Imra",
+        "Naphtali Abudarham",
+        "Dekel Cohen",
+        "Yoram Louzoun"
+      ],
+      "abstract": "Knowledge discovery from large-scale, heterogeneous textual corpora presents a significant challenge.Document clustering offers a practical solution by organizing unstructured texts into coherent groups based on content and thematic similarity.However, clustering does not inherently ensure thematic consistency.Here, we propose a novel framework that constructs a similarity graph over document embeddings and applies iterative graph-based clustering algorithms to partition the corpus into initial clusters.To overcome the limitations of conventional methods in producing semantically consistent clusters, we incorporate iterative feedback from a large language model (LLM) to guide the refinement process.The LLM is used to assess cluster quality and adjust edge weights within the graph, promoting better intra-cluster cohesion and inter-cluster separation.The LLM guidance is based on a set of success Rate metrics that we developed to measure the semantic coherence of clusters.Experimental results on multiple benchmark datasets demonstrate that the iterative process and additional user-supplied a priori edges improve the summaries' consistency and fluency, highlighting the importance of known connections among the documents.The removal of very rare or very frequent sentences has a mixed effect on the quality scores.Our full code is available here",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.1283",
+      "pdfUrl": "https://aclanthology.org/2025.findings-emnlp.1283.pdf",
+      "citations": 1,
+      "score": 0.1056,
+      "titleHits": [
+        "llm",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404652639",
+      "title": "Feedback-Guided Extraction of Knowledge Base from Retrieval-Augmented LLM Applications",
+      "authors": [
+        "Jiang, Changyue",
+        "Pan, Xudong",
+        "Hong, Geng",
+        "Bao, Chenfu",
+        "Chen, Yang",
+        "Yang, Min"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) expands the knowledge boundary of large language models (LLMs) by integrating external knowledge bases, whose construction is often time-consuming and laborious. If an adversary extracts the knowledge base verbatim, it not only severely infringes the owner's intellectual property but also enables the adversary to replicate the application's functionality for unfair competition. Previous works on knowledge base extraction are limited either by low extraction coverage (usually less than 4%) in query-based attacks or by impractical assumptions of white-box access in embedding-based optimization methods. In this work, we propose CopyBreakRAG, an agent-based black-box attack that reasons from feedback and adaptively generates new adversarial queries for progressive extraction. By balancing exploration and exploitation through curiosity-driven queries and feedback-guided query refinement, our method overcomes the limitations of prior approaches and achieves significantly higher extraction coverage in realistic black-box settings. Experimental results show that CopyBreakRAG outperforms the state-of-the-art black-box approach by 45% on average in terms of chunk extraction ratio from applications built with mainstream RAG frameworks, and extracts over 70% of the data from the knowledge base in applications on commercial platforms including OpenAI's GPTs and ByteDance's Coze when essential protection is in place.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-21",
+      "url": "https://doi.org/10.48550/arxiv.2411.14110",
+      "pdfUrl": "https://arxiv.org/pdf/2411.14110",
+      "citations": 5,
+      "score": 0.099,
+      "titleHits": [
+        "extraction",
+        "llm",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399198583",
+      "title": "Learning from Litigation: Graphs and LLMs for Retrieval and Reasoning in eDiscovery",
+      "authors": [
+        "Sounak Lahiri",
+        "Sumit Pai",
+        "Tim Weninger",
+        "Sanmitra Bhattacharya"
+      ],
+      "abstract": "Electronic Discovery (eDiscovery) requires identifying relevant documents from vast collections for legal production requests. While artificial intelligence (AI) and natural language processing (NLP) have improved document review efficiency, current methods still struggle with legal entities, citations, and complex legal artifacts. To address these challenges, we introduce DISCOvery Graph (DISCOG), an emerging system that integrates knowledge graphs for enhanced document ranking and classification, augmented by LLM-driven reasoning. DISCOG outperforms strong baselines in F1-score, precision, and recall across both balanced and imbalanced datasets. In real-world deployments, it has reduced litigation-related document review costs by approximately 98\\%, demonstrating significant business impact.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-05-29",
+      "url": "https://doi.org/10.48550/arxiv.2405.19164",
+      "pdfUrl": "https://arxiv.org/pdf/2405.19164",
+      "citations": 1,
+      "score": 0.0978,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4410637100",
+      "title": "Retrieval and Structuring Augmented Generation with LLMs for Web Applications",
+      "authors": [
+        "Yizhu Jiao",
+        "Siru Ouyang",
+        "Ming Zhong",
+        "Yunyi Zhang",
+        "Linyi Ding",
+        "Sizhe Zhou",
+        "Jiawei Han"
+      ],
+      "abstract": "Although Large Language Models (LLMs) have revolutionized natural language processing, they face significant challenges in web applications, including hallucinations, outdated knowledge, and limited specialization in niche domains. To address these issues, this tutorial explores how integrating retrieval mechanisms and structured knowledge can enhance LLM performance for web use. By leveraging Retrieval-Augmented Generation (RAG), we can ground LLM outputs with relevant external data, mitigating limitations in applications like search engines, chatbots, and recommendation systems. We delve into text structuring techniques-such as taxonomy construction, multi-level text classification, and taxonomy-guided information retrieval-that improve the effectiveness of information retrieval processes. Furthermore, we examine how structure-guided augmented generation through information extraction and knowledge graph construction can reduce hallucinations and enhance factual accuracy. By bridging the gap between unstructured language models and structured knowledge, we aim to unlock new potentials for dynamic web content generation and personalized user experiences. Finally, we highlight future directions for seamlessly integrating retrieval and generation, enhancing personalization, and incorporating multimodal data to expand the capabilities of LLMs in web applications.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2025-05-08",
+      "url": "https://doi.org/10.1145/3701716.3715870",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3701716.3715870",
+      "citations": 2,
+      "score": 0.0944,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4394984866",
+      "title": "AlpaPICO: Extraction of PICO frames from clinical trial documents using LLMs",
+      "authors": [
+        "Madhusudan Ghosh",
+        "Shrimon Mukherjee",
+        "Asmit Ganguly",
+        "Partha Basuchowdhuri",
+        "Sudip Kumar Naskar",
+        "Debasis Ganguly"
+      ],
+      "abstract": "",
+      "venue": "Methods",
+      "publishedAt": "2024-04-21",
+      "url": "https://doi.org/10.1016/j.ymeth.2024.04.005",
+      "pdfUrl": "",
+      "citations": 27,
+      "score": 0.0881,
+      "titleHits": [
+        "extraction"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4413796516",
+      "title": "Enhancing Security and Applicability of Local LLM-Based Document Retrieval Systems in Smart Grid Isolated Environments",
+      "authors": [
+        "Ki-Ho Lee",
+        "Sumi Yang",
+        "Jaeyeong Jeong",
+        "Yong-Joon Lee",
+        "Dongkyoo Shin"
+      ],
+      "abstract": "The deployment of large language models (LLMs) in closed-network industrial environments remains constrained by privacy and connectivity limitations. This study presents a retrieval-augmented question-answering system designed to operate entirely offline, integrating local vector embeddings, ontology-based semantic enrichment, and quantized LLMs, while ensuring compliance with industrial security standards like IEC 62351. The system was implemented using OpenChat-3.5 models with two quantization variants (Q5 and Q8), and evaluated through comparative experiments focused on response accuracy, generation speed, and secure document handling. Empirical results show that both quantized models delivered comparable answer quality, with the Q5 variant achieving approximately 1.5 times faster token generation under limited hardware. The ontology-enhanced retriever further improved semantic relevance by incorporating structured domain knowledge into the retrieval stage. Throughout the experiments, the system demonstrated effective performance across speed, accuracy, and information containment—core requirements for AI deployment in security-sensitive domains. These findings underscore the practical viability of offline LLM systems for privacy-compliant document search, while also highlighting architectural considerations essential for extending their utility to environments such as smart grids or defense-critical infrastructures.",
+      "venue": "Electronics",
+      "publishedAt": "2025-08-27",
+      "url": "https://doi.org/10.3390/electronics14173407",
+      "pdfUrl": "https://www.mdpi.com/2079-9292/14/17/3407/pdf?version=1756290504",
+      "citations": 2,
+      "score": 0.0832,
+      "titleHits": [
+        "llm",
+        "document",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7154650227",
+      "title": "LLM-based domain-specific knowledge graph construction and hybrid retrieval-augmented generation",
+      "authors": [
+        "Xingwei Zhou",
+        "Shijiang Li",
+        "Ying Liu",
+        "Wanran Yang",
+        "Chengyue Xiong",
+        "Liang Hou"
+      ],
+      "abstract": "",
+      "venue": "Journal of Manufacturing Systems",
+      "publishedAt": "2026-04-16",
+      "url": "https://doi.org/10.1016/j.jmsy.2026.04.023",
+      "pdfUrl": "",
+      "citations": 5,
+      "score": 0.0704,
+      "titleHits": [
+        "llm",
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4406596702",
+      "title": "Clinical entity augmented retrieval for clinical information extraction",
+      "authors": [
+        "Iván López",
+        "Akshay Swaminathan",
+        "Karthik S. Vedula",
+        "Sanjana Narayanan",
+        "Fateme Nateghi Haredasht",
+        "Stephen P. Ma",
+        "April S. Liang",
+        "Steven Tate",
+        "Manoj V. Maddali",
+        "Robert J. Gallo",
+        "Nigam Haresh Shah",
+        "Jonathan H. Chen"
+      ],
+      "abstract": "Large language models (LLMs) with retrieval-augmented generation (RAG) have improved information extraction over previous methods, yet their reliance on embeddings often leads to inefficient retrieval. We introduce CLinical Entity Augmented Retrieval (CLEAR), a RAG pipeline that retrieves information using entities. We compared CLEAR to embedding RAG and full-note approaches for extracting 18 variables using six LLMs across 20,000 clinical notes. Average F1 scores were 0.90, 0.86, and 0.79; inference times were 4.95, 17.41, and 20.08 s per note; average model queries were 1.68, 4.94, and 4.18 per note; and average input tokens were 1.1k, 3.8k, and 6.1k per note for CLEAR, embedding RAG, and full-note approaches, respectively. In conclusion, CLEAR utilizes clinical entities for information retrieval and achieves >70% reduction in token usage and inference time with improved performance compared to modern methods.",
+      "venue": "npj Digital Medicine",
+      "publishedAt": "2025-01-19",
+      "url": "https://doi.org/10.1038/s41746-024-01377-1",
+      "pdfUrl": "https://www.nature.com/articles/s41746-024-01377-1.pdf",
+      "citations": 75,
+      "score": 0.0594,
+      "titleHits": [
+        "extraction",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7211989832",
+      "title": "Graph-Based Personalized Memory for LLM Agents: Representation, Evolution, Retrieval, and Evaluation",
+      "authors": [
+        "Dac Duy Anh Nguyen",
+        "Zhangchi Qiu",
+        "Shigeng Chen",
+        "Alan Wee‐Chung Liew"
+      ],
+      "abstract": "Large Language Model (LLM) agents are evolving from single-session tools toward long-term personal assistants that must adapt to individual users across tasks, contexts, and interactions. This shift makes memory a core requirement for personalization, since user preferences, goals, constraints, relationships, and past experiences are accumulated gradually and often change over time. Graph-based personalized memory provides a structured way to model such user information through explicit relations, temporal context, and evidence links. Such representations can model not only what an agent remembers about a user but also how memories are connected, revised, and retrieved to support personalized decisions. However, existing work remains fragmented across personalized agents and generic graph memory frameworks, making it difficult to understand the design space as a whole. This survey develops a lifecycle-oriented view of graph-based personalized memory for LLM agents. We organize existing studies around memory representation, memory evolution, memory retrieval, and memory evaluation. We further compare key design choices, discuss current evaluation practices, and open challenges in building reliable long-term personalized agents. This survey aims to clarify how graph-based memory can support adaptive, controllable, and user-centric LLM agents.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-08",
+      "url": "https://doi.org/10.48550/arxiv.2609.08599",
+      "pdfUrl": "https://arxiv.org/pdf/2609.08599",
+      "citations": 0,
+      "score": 0.0582,
+      "titleHits": [
+        "llm",
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411342711",
+      "title": "Weaving Knowledge Graphs and Large Language Models (LLMs): Leveraging Semantics for Contextualized Design Knowledge Retrieval",
+      "authors": [
+        "Katharina Theuner",
+        "Tomas Mikael Elmgren",
+        "Axel Götling",
+        "Marvin Carl May",
+        "Haluk Akay"
+      ],
+      "abstract": "Demographic change in Europe challenges companies as retiring employees take valuable expertise with them. To address this, knowledge graphs (KGs) are emerging as tools for structured knowledge representation. Simultaneously, large language models (LLMs) are increasingly being used as innovative solutions for information retrieval. However, LLMs generally process only public knowledge, and recent approaches integrating Retrieval Augmented Generation (RAG) for private knowledge retrieval often lack contextual relevance. To enhance trustworthiness and overcome these limitations, a method is proposed for embedding latent problem-solving structures within design processes into LLM-driven information retrieval systems. Using a case study in energy infrastructure, a KG of design problems was constructed by extracting functional requirements from semi-structured documentation via LLMs. This KG is further utilized by an LLM to answer queries, with results visualized through an interactive interface. Validation through field studies with engineers underscores the approach’s effectiveness in enhancing contextual and trustworthy knowledge dissemination.",
+      "venue": "Procedia CIRP",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.1016/j.procir.2025.03.073",
+      "pdfUrl": "",
+      "citations": 5,
+      "score": 0.0582,
+      "titleHits": [
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213573983",
+      "title": "LLM-driven Retrieval Framework for Consumer Healthcare",
+      "authors": [
+        "Suleman Khan"
+      ],
+      "abstract": "Consumers seeking healthcare services often require comprehensive and up-to-date healthcare information within a specific geographic region. Existing retrieval frameworks are effective at retrieving evidence for answer generation, but their application is limited in comprehensively discovering healthcare entities and aggregating their associated information across large geographic regions. To address these challenges, this thesis proposes two frameworks. First, NeurSym, a pre-retrieval optimization framework that improves entity recall through knowledge graph-guided query reformulation within the RAG framework. However, NeurSym remains limited in retrieval performance and cannot adapt search strategies during long-horizon tasks involving multiple regions and information sources. To overcome these limitations, this thesis further introduces HEX, an agentic retrieval framework that performs autonomous planning and state tracking for complex and multi-step healthcare resource retrieval. Experimental results demonstrate that both frameworks consistently outperform baseline retrieval methods across multiple consumer healthcare retrieval tasks.",
+      "venue": "The Atrium (University of Guelph)",
+      "publishedAt": "2026-09-01",
+      "url": "https://hdl.handle.net/10214/30118",
+      "pdfUrl": "https://atrium.lib.uoguelph.ca/bitstreams/3944f18b-341f-4b02-870b-e97661a63b38/download",
+      "citations": 0,
+      "score": 0.0523,
+      "titleHits": [
+        "llm",
+        "retrieval"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416379250",
+      "title": "Graph Retrieval-Augmented Generation: A Survey",
+      "authors": [
+        "Boci Peng",
+        "Yun Zhu",
+        "Yongchao Liu",
+        "Xiaohe Bo",
+        "Haizhou Shi",
+        "Chuntao Hong",
+        "Yan Zhang",
+        "Siliang Tang"
+      ],
+      "abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as “hallucination,” lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This article provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress, we set up a repository at https://github.com/pengboci/GraphRAG-Survey .",
+      "venue": "ACM Transactions on Information Systems",
+      "publishedAt": "2025-11-19",
+      "url": "https://doi.org/10.1145/3777378",
+      "pdfUrl": "",
+      "citations": 203,
+      "score": 0.0455,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404408134",
+      "title": "QCG-Rerank: Chunks Graph Rerank with Query Expansion in Retrieval-Augmented LLMs for Tourism Domain",
+      "authors": [
+        "Qikai Wei",
+        "Mingzhi Yang",
+        "Han, Chunlong",
+        "Jingfu Wei",
+        "Minghao Zhang",
+        "Feifei Shi",
+        "Huansheng Ning"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) mitigates the issue of hallucination in Large Language Models (LLMs) by integrating information retrieval techniques. However, in the tourism domain, since the query is usually brief and the content in the database is diverse, existing RAG may contain a significant amount of irrelevant or contradictory information contents after retrieval. To address this challenge, we propose the QCG-Rerank model. This model first performs an initial retrieval to obtain candidate chunks and then enhances semantics by extracting critical information to expand the original query. Next, we utilize the expanded query and candidate chunks to calculate similarity scores as the initial transition probability and construct the chunks graph. Subsequently, We iteratively compute the transition probabilities based on an initial estimate until convergence. The chunks with the highest score are selected and input into the LLMs to generate responses. We evaluate the model on Cultour, IIRC, StrategyQA, HotpotQA, SQuAD, and MuSiQue datasets. The experimental results demonstrate the effectiveness and superiority of the QCG-Rerank method.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-11-04",
+      "url": "https://doi.org/10.48550/arxiv.2411.08724",
+      "pdfUrl": "https://arxiv.org/pdf/2411.08724",
+      "citations": 0,
+      "score": 0.0286,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411119292",
+      "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+      "authors": [
+        "Xiangrong Zhu",
+        "Yuexiang Xie",
+        "Yi Liu",
+        "Yuanman Li",
+        "Wei Ping Hu"
+      ],
+      "abstract": "Xiangrong Zhu, Yuexiang Xie, Yi Liu, Yaliang Li, Wei Hu. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.",
+      "venue": "Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.naacl-long.449",
+      "pdfUrl": "https://aclanthology.org/2025.naacl-long.449.pdf",
+      "citations": 89,
+      "score": 0.0193,
+      "titleHits": [
+        "retrieval",
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417166767",
+      "title": "An LLM-based QA system for Chinese Painting and Calligraphy with Knowledge Graphs and external documents",
+      "authors": [
+        "Jing Wan",
+        "Xinrong Li",
+        "Hao Zhang",
+        "Ao Zou",
+        "Rumei Wang"
+      ],
+      "abstract": "Abstract Chinese Painting and Calligraphy (ChP&C), key elements of Chinese cultural heritage, hold rich historical and artistic value. Although Large Language Models (LLMs) excel in open-domain question answering (QA), they often suffer from hallucinations in domain-specific contexts. To address this, we propose a ChP&C QA method integrating LLMs with a retrieval-augmented approach using a Knowledge Graph (KG) and external documents. The method decomposes complex questions into sub-questions and entities, retrieves relevant knowledge from KG and documents, and integrates answers via a dedicated module. We constructed a QA dataset focused on ChP&C to validate the proposed method. Additionally, a QA system was developed to systematically evaluate its performance in real-world applications. Experimental results demonstrate improved semantic understanding and answer accuracy by effectively combining structured and unstructured information. This system offers a reliable tool for accessing ChP&C knowledge and serves as a reference for intelligent QA in other cultural heritage domains.",
+      "venue": "npj Heritage Science",
+      "publishedAt": "2025-12-09",
+      "url": "https://doi.org/10.1038/s40494-025-02219-3",
+      "pdfUrl": "https://www.nature.com/articles/s40494-025-02219-3.pdf",
+      "citations": 1,
+      "score": 0.0097,
+      "titleHits": [
+        "llm"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401857375",
+      "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+      "authors": [
+        "Wenqi Fan",
+        "Yujuan Ding",
+        "Liangbo Ning",
+        "Shijie Wang",
+        "Hengyun Li",
+        "Dawei Yin",
+        "Tat‐Seng Chua",
+        "Qing Li"
+      ],
+      "abstract": "As one of the most advanced techniques in AI, Retrieval-Augmented Generation (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience for numerous tasks. Particularly in the era of AI-Generated Content (AIGC), the powerful capacity of retrieval in providing additional knowledge enables RAG to assist existing generative AI in producing high-quality outputs. Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge. Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs. In this survey, we comprehensively review existing research studies in RA-LLMs, covering three primary technical perspectives: Furthermore, to deliver deeper insights, we discuss current limitations and several promising directions for future research. Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+      "publishedAt": "2024-08-24",
+      "url": "https://doi.org/10.1145/3637528.3671470",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671470",
+      "citations": 826,
+      "score": 0.009,
+      "titleHits": [
+        "retrieval"
+      ]
+    }
+  ]
+}

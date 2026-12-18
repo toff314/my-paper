@@ -1,0 +1,157 @@
+URL: https://help.aliyun.com/zh/ram/user-guide/create-an-accesskey-pair
+
+创建阿里云AccessKey-访问控制(RAM)-阿里云帮助中心
+大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云
+查看 "" 全部搜索结果
+AI 助理
+文档 备案 控制台
+官方文档
+开始使用
+配置身份
+配置权限
+配置单点登录
+配置开放授权OAuth
+身份权限治理
+访问分析
+实践教程
+开发参考
+服务支持
+首页
+访问控制
+配置身份
+访问密钥管理（AccessKey）
+创建AccessKey
+创建AccessKey
+更新时间：
+复制 MD 格式
+产品详情
+我的收藏
+本文为您介绍什么是 AccessKey，以及如何创建 RAM 用户和阿里云账号（主账号）的访问密钥 AccessKey（简称 AK）。
+什么是 AccessKey
+访问密钥 AccessKey（简称 AK）是阿里云提供给用户的长期访问凭证，由 AccessKey ID 和 AccessKey Secret 组成的一组密钥对。
+AccessKey ID ：访问密钥的唯一公开标识符。
+AccessKey Secret ：访问密钥的密文部分。用于对 API 请求进行签名，以验证请求的真实性和完整性。 AccessKey Secret 必须严格保密。
+重要
+为降低 AccessKey 泄露的风险， AccessKey Secret 只在创建时显示一次，后续无法查看。请务必妥善保管。
+如何使用 AccessKey
+AccessKey 不能用于控制台登录，而是用于以程序性的方式（如使用 CLI、SDK、Terraform 等）调用阿里云 API。
+根据阿里云的最佳实践，程序或服务应尽可能避免直接使用 AccessKey 来访问阿里云资源。阿里云提供了多种无 AK 方案，帮助您使用安全性更高的临时身份凭证（STS Token）访问阿里云资源。具体使用案例请参考： 应用开发场景 。
+如确有需要创建和使用 AccessKey，请参考使用 AccessKey 的最佳实践： 正确保管和使用不可避免的 AccessKey 。
+AccessKey 的工作原理
+AccessKey ID 和 AccessKey Secret 由访问控制（RAM）根据算法生成，阿里云对其存储及传输均进行加密。
+当程序使用 AK 发起请求时，请求会携带 AccessKey ID 以及使用 AccessKey Secret 加密请求内容生成的签名。阿里云收到请求后，会对其进行身份验证及请求合法性校验。关于阿里云所采用的具体签名机制，请参见 V3 版本请求体&签名机制 。
+AccessKey 分类
+AccessKey 归属于阿里云账号或 RAM 用户。依据所属主体类型，可以将 AccessKey 分为以下两类：
+阿里云账号（主账号）AccessKey（不推荐）
+由阿里云账号（主账号）直接创建， 默认拥有当前账号下的全部操作权限，可对所有资源执行管理。一旦主账号 AccessKey 泄露，风险极高。强烈建议不创建和使用主账号 AccessKey。
+RAM 用户 AccessKey（推荐）
+属于 RAM 用户的程序访问凭证。需要先创建 RAM 用户，然后才能为其创建 AccessKey。RAM 用户 AccessKey 继承 RAM 用户的权限，可以进行最小化权限管理。 建议针对每一个独立业务应用分配一个独立的 RAM 用户和 AccessKey，防止因混用造成权限过大或泄露风险扩大 。
+权限需求
+由于主账号权限过大，实际环境中应尽量避免使用主账号创建 AccessKey，转而使用被授予相应权限的 RAM 用户来创建和管理 AccessKey（主账号 AccessKey 除外）。
+您可以为管理人员授予 AliyunRAMFullAccess （RAM 管理员）系统策略，以允许其创建和管理 RAM 用户的 AccessKey。
+您也可以打开 RAM 全局安全设置中的 允许用户管理 AccessKey 选项（详情请参见 管理 RAM 用户安全设置 ），允许用户管理自己的 AccessKey。
+说明
+打开该设置意味着 所有 RAM 用户 均可自主管理自己的 AccessKey（包括创建、禁用、删除等所有 AccessKey 相关操作），除非管理员为其分配显式拒绝 AccessKey 操作的权限策略。
+在生产环境中不建议打开该设置。如需允许特定用户自主管理 AccessKey，建议使用自定义策略，并将 Resource 限定在用户本人。参考策略如下：
+允许自主创建 AccessKey
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": [
+"ram:CreateAccessKey",
+"ram:ListAccessKeys"
+],
+"Resource": "acs:ram:*:ACCOUNT_ID:user/USER_NAME"
+}
+]
+}
+允许用户自主管理 AccessKey
+{
+"Version": "1",
+"Statement": [
+{
+"Effect": "Allow",
+"Action": [
+"ram:CreateAccessKey",
+"ram:ListAccessKeys",
+"ram:UpdateAccessKey",
+"ram:DeleteAccessKey",
+"ram:GetAccessKeyLastUsed",
+"ram:ListAccessKeysInRecycleBin"
+],
+"Resource": "acs:ram:*:ACCOUNT_ID:user/USER_NAME"
+}
+]
+}
+创建 RAM 用户的 AccessKey
+请使用 RAM 管理员（ AliyunRAMFullAccess ）完成以下操作。如果您的账号中还没有任何 RAM 用户，请参考 创建 RAM 用户 。
+说明
+RAM 用户自主创建 AccessKey 的操作步骤同 创建阿里云账号（主账号）的 AccessKey 。RAM 用户自主创建 AccessKey 前，主账号须在 允许用户管理 AccessKey 中开启该权限，否则 RAM 用户无法看到创建入口。详情请参见 管理 RAM 用户安全设置 。
+控制台
+登录 RAM 控制台 。在左侧导航栏选择 身份管理 > 用户 。
+在用户列表中，找到目标 RAM 用户 ，单击其名称。
+在 凭证管理 标签页的 AccessKey 区域，单击 创建 AccessKey 。
+说明
+每个 RAM 用户最多允许创建 2 个 AccessKey 。一个正常使用，另一个在需要轮转时创建，用于替换旧的 AccessKey。
+若 创建 AccessKey 按钮置灰不可点击，说明该 RAM 用户已有 2 个 AccessKey，已达上限。需先删除一个现有 AccessKey，按钮才可恢复可点击。删除 AccessKey 需先禁用，再删除并移入回收站。
+在弹出的对话框中，阅读 AccessKey 使用场景及使用建议，建议您遵从使用建议选择更合适的凭据方案。如必须创建 AccessKey，请选择对应使用场景，勾选 我确认必须创建 AccessKey ，然后单击 继续创建 。创建的 AccessKey 不受使用场景的影响。
+根据界面提示完成安全验证。
+在 创建 AccessKey 对话框，保存 AccessKey ID 和 AccessKey Secret，然后单击 确定 。
+配置 AccessKey 网络访问限制策略（可选） ：您可以限制使用永久 AccessKey 的 API 请求来源 IP 地址，将 AccessKey 调用来源控制在可信的网络环境内，提升 AccessKey 的安全性。建议您明确 AccessKey 使用的网络环境，然后单击 配置网络访问策略 。具体操作请参见 配置 RAM 用户的 AccessKey 级网络访问限制策略 。
+在安全建议中，您还可以设置 AccessKey 最大闲置时间（建议 90 天未使用自动禁用），单击 前往设置 进行配置。
+重要
+为降低 AccessKey 泄露的风险， AccessKey Secret 只在创建时显示一次，后续无法查看。请务必妥善保管。
+OpenAPI
+调用 CreateAccessKey 接口创建 AccessKey，并传入以下参数：
+UserPrincipalName ：AccessKey 绑定用户的登录名称，格式为 test@example.onaliyun.com。用户的登录名称可在 RAM 控制台查看。
+重要
+为降低 AccessKey 泄露的风险， AccessKey Secret 只在调用 CreateAccessKey 接口时显示，后续无法查看。请务必妥善保管。
+创建阿里云账号（主账号）的 AccessKey（不推荐）
+警告
+如非必要， 强烈不建议创建和使用主账号 AccessKey 。在创建和使用主账号 AccessKey 之前，请先评估是否可以使用 RAM 用户 AccessKey 替代。
+使用阿里云账号（主账号）登录 阿里云控制台 。
+将鼠标悬浮在右上方的账号图标上，单击 AccessKey 。
+在 不建议使用云账号 AccessKey 对话框，阅读创建主账号 AccessKey 的风险，如果必须创建主账号 AccessKey，勾选 我确认知晓云账号 AccessKey 安全风险 ，然后单击 继续使用云账号 AccessKey 。
+在 AccessKey 页面，单击 创建 AccessKey 。
+说明
+阿里云账号最多允许创建 2 个 AccessKey 。一个正常使用，另一个在需要轮转时创建，用于替换旧的 AccessKey。
+在 创建云账号 AccessKey 对话框，再次阅读创建主账号 AccessKey 的风险及使用限制，如果确定要创建主账号 AccessKey，勾选 我确认知晓云账号 AccessKey 安全风险 ，然后单击 继续使用云账号 AccessKey 。
+根据界面提示完成安全验证。
+在 创建 AccessKey 对话框，保存 AccessKey ID 和 AccessKey Secret，然后勾选 我已保存好 AccessKey Secret ，最后单击 确定 。
+配置 AccessKey 网络访问限制策略（推荐） ：您可以限制使用永久 AccessKey 的 API 请求来源 IP 地址，将 AccessKey 调用来源控制在可信的网络环境内，提升 AccessKey 的安全性。建议您明确 AccessKey 使用的网络环境，然后单击 配置网络访问策略 。具体操作请参见 配置主账号的 AccessKey 级网络访问限制策略 。
+重要
+为降低 AccessKey 泄露的风险，阿里云账号（主账号）的 AccessKey Secret 只在创建时显示，后续不支持查看，请妥善保管。
+相关文档
+不使用主账号 AccessKey
+定期轮转 RAM 用户 AccessKey
+清理 RAM 用户的闲置 AccessKey
+RAM 用户不能同时启用两个 AccessKey
+访问密钥（AccessKey）常见问题
+使用访问凭据访问阿里云 OpenAPI 最佳实践
+AccessKey 泄露处理方案
+AccessKey 网络访问限制策略
+上一篇：访问密钥管理（AccessKey） 下一篇：查看RAM用户的AccessKey信息
+该文章对您有帮助吗？
+反馈
+为什么选择阿里云
+什么是云计算 全球基础设施 技术领先 稳定可靠 安全合规 分析师报告
+大模型
+大模型服务平台 千问大模型 模型市场
+产品和定价
+全部产品 免费试用 产品动态 产品定价 配置报价器 云上成本管理
+技术内容
+技术解决方案 帮助文档 开发者社区 天池大赛 阿里云认证
+权益
+免费试用 解决方案免费试用 高校计划 推荐返现计划
+服务
+基础服务 企业增值服务 迁云服务 官网公告 健康看板 信任中心
+关注阿里云
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+联系我们：4008013260
+法律声明 Cookies 政策 廉正举报 安全举报 联系我们 加入我们
+友情链接
+阿里巴巴集团 淘宝网 千问AI平台 千问办公 天猫 全球速卖通 阿里巴巴国际交易市场 1688 阿里妈妈 飞猪 阿里云计算 万网 高德 UC 友盟 优酷 钉钉 支付宝 达摩院 淘宝海外 阿里云盘
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： 浙B2-20080101 域名注册服务机构许可： 浙D3-20210002
+浙公网安备 33010602009975号

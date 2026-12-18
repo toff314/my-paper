@@ -1,0 +1,178 @@
+{
+  "query": "Kuncheva Whitaker measures of diversity classifier ensembles",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 8,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W2122892819",
+      "title": "An analysis of diversity measures",
+      "authors": [
+        "E. K. Tang",
+        "Ponnuthurai Nagaratnam Suganthan",
+        "Xin Yao"
+      ],
+      "abstract": "",
+      "venue": "Machine Learning",
+      "publishedAt": "2006-07-14",
+      "url": "https://doi.org/10.1007/s10994-006-9449-2",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10994-006-9449-2.pdf",
+      "citations": 404,
+      "score": 0.2876,
+      "titleHits": [
+        "measures",
+        "diversity"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1969754734",
+      "title": "Accuracy–diversity based pruning of classifier ensembles",
+      "authors": [
+        "Vasudha Bhatnagar",
+        "Manju Bhardwaj",
+        "Shivam Kumar Sharma",
+        "Sufyan Haroon"
+      ],
+      "abstract": "",
+      "venue": "Progress in Artificial Intelligence",
+      "publishedAt": "2014-02-26",
+      "url": "https://doi.org/10.1007/s13748-014-0042-9",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007%2Fs13748-014-0042-9.pdf",
+      "citations": 32,
+      "score": 0.2277,
+      "titleHits": [
+        "diversity",
+        "classifier",
+        "ensembles"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2063875787",
+      "title": "The impact of diversity on the accuracy of evidential classifier ensembles",
+      "authors": [
+        "Yaxin Bi"
+      ],
+      "abstract": "",
+      "venue": "International Journal of Approximate Reasoning",
+      "publishedAt": "2012-01-09",
+      "url": "https://doi.org/10.1016/j.ijar.2011.12.011",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0888613X11001885/pdf",
+      "citations": 99,
+      "score": 0.1857,
+      "titleHits": [
+        "diversity",
+        "classifier",
+        "ensembles"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4221038105",
+      "title": "Optimising Diversity in Classifier Ensembles",
+      "authors": [
+        "Carina Ivaşcu",
+        "Richard Everson",
+        "Jonathan Edward Fieldsend"
+      ],
+      "abstract": "Abstract Ensembles of predictors have been generally found to have better performance than single predictors. Although diversity is widely thought to be an important factor in building successful ensembles, there have been contradictory results in the literature regarding the influence of diversity on the generalisation error. Fundamental to this may be the way diversity itself is defined. We present two new diversity measures, based on the idea of ambiguity, obtained from the bias-variance decomposition using the cross-entropy error or the hinge-loss. If random sampling is used to select patterns on which ensemble members are trained, we find that the generalisation error is negatively correlated with diversity at high sampling rates; conversely generalisation error is positively correlated with diversity when the sampling rate is low and the diversity high. We use evolutionary optimisers for small ensembles to select the subsets of patterns for predictor training by maximising these diversity measures on training data. Evaluation of their generalisation performance on a range of classification datasets from the literature shows that the ensembles obtained by maximising the cross-entropy diversity measure generalise well, enhancing the performance of small ensembles. Regarding big ensembles, we define tree selection methods that favour ambiguous ensembles over unambiguous ensembles. Our results show that the approach that prefers ambiguous ensembles reduces the generalisation error the most and considerably reduces the number of trees needed to obtain good generalisation performance.",
+      "venue": "SN Computer Science",
+      "publishedAt": "2022-03-16",
+      "url": "https://doi.org/10.1007/s42979-022-01063-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s42979-022-01063-7.pdf",
+      "citations": 2,
+      "score": 0.156,
+      "titleHits": [
+        "diversity",
+        "classifier",
+        "ensembles"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2794555887",
+      "title": "The Role of Diversity in the Design of Multiple Classifier Systems",
+      "authors": [
+        "Muhammad Ahmed"
+      ],
+      "abstract": "Multiple Classifiers Systems (MCS) perform information fusion of classification decisions at different levels overcoming limitations of traditional approaches based on single classifiers. We address one of the main open issues about the use of Diversity in Multiple Classifier Systems: the effectiveness of the explicit use of diversity measures for creation of classifier ensembles. So far, diversity measures have been mostly used for ensemble pruning, namely, for selecting a subset of classifiers out of an original, larger ensemble. Here we focus on pruning techniques based on forward selection, since they allow a direct comparison with the simple estimation of accuracy of classifier ensemble. We empirically carry out this comparison for several diversity measures and benchmark data sets, using bagging as the ensemble construction technique, and majority voting as the fusion rule. Our results provide further and more direct evidence to previous observations against the effectiveness of the use of diversity measures for ensemble pruning, but also show that, combined with ensemble accuracy estimated on a validation set, diversity can have a regularization effect when the validation set size is small. Whereas several existing pruning methods use some combination of individual classifiers accuracy and diversity, it is still unclear whether such an evaluation function is better than the bare estimate of ensemble accuracy. We empirically investigate this issue by comparing two evaluation functions in the context of ensemble pruning: the estimate of ensemble accuracy, and its linear combination with several well-known diversity measures. This can also be viewed as using diversity as a regularizer, as suggested by some authors. To this aim we use a pruning method based on forward selection, since it allows a direct comparison between different evaluation functions. Experiments on thirty-seven benchmark data sets, four diversity measures and three base classifiers provide evidence that using diversity measures for ensemble pruning can be advantageous over using only ensemble accuracy, and that diversity measures can act as regularizers in this context. Focusing on ensemble creation technique well-known as Bagging, the computational power and demand of Neural Networks (NNs) approved in both researches or in applications. The weight connections of the NNs holds the real ability for the NNs model to efficient performance. We aim to analyze the weight connections of the trained ensemble of NNs, as well as investigating their statistical parametric distributions, we present a framework to estimate the best-fit statistical distribution from a list of well-known statistical parametric distributions. This work is the first attempt in the state-of-art to explore and analyze the weights of a trained ensemble of 1000 neural networks. Consequently we aim in our future work to employ the outcomes to withdraw the weight connections value from approximated best-fit distribution instead of training the ensemble of NN classifiers from scratch.",
+      "venue": "UNICA IRIS Institutional Research Information System (University of Cagliari)",
+      "publishedAt": "2018-01-01",
+      "url": "https://doi.org/10.13140/rg.2.2.10053.55520",
+      "pdfUrl": "http://hdl.handle.net/11584/255950",
+      "citations": 0,
+      "score": 0.1252,
+      "titleHits": [
+        "diversity",
+        "classifier"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2023420570",
+      "title": "Constructing Better Classifier Ensemble Based on Weighted Accuracy and Diversity Measure",
+      "authors": [
+        "Xiaodong Zeng",
+        "Derek F. Wong",
+        "Lidia Sam Chao"
+      ],
+      "abstract": "A weighted accuracy and diversity (WAD) method is presented, a novel measure used to evaluate the quality of the classifier ensemble, assisting in the ensemble selection task. The proposed measure is motivated by a commonly accepted hypothesis; that is, a robust classifier ensemble should not only be accurate but also different from every other member. In fact, accuracy and diversity are mutual restraint factors; that is, an ensemble with high accuracy may have low diversity, and an overly diverse ensemble may negatively affect accuracy. This study proposes a method to find the balance between accuracy and diversity that enhances the predictive ability of an ensemble for unknown data. The quality assessment for an ensemble is performed such that the final score is achieved by computing the harmonic mean of accuracy and diversity, where two weight parameters are used to balance them. The measure is compared to two representative measures, Kappa-Error and GenDiv, and two threshold measures that consider only accuracy or diversity, with two heuristic search algorithms, genetic algorithm, and forward hill-climbing algorithm, in ensemble selection tasks performed on 15 UCI benchmark datasets. The empirical results demonstrate that the WAD measure is superior to others in most cases.",
+      "venue": "The Scientific World JOURNAL",
+      "publishedAt": "2014-01-01",
+      "url": "https://doi.org/10.1155/2014/961747",
+      "pdfUrl": "https://downloads.hindawi.com/journals/tswj/2014/961747.pdf",
+      "citations": 23,
+      "score": 0.0962,
+      "titleHits": [
+        "diversity",
+        "classifier"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1488364163",
+      "title": "Diversity in Ensemble Feature Selection",
+      "authors": [
+        "Alexey Tsymbal",
+        "Pádraig Cunningham"
+      ],
+      "abstract": "Ensembles of learnt models constitute one of the main current directions in machine learning and data mining. Ensembles allow us to achieve higher accuracy, which is often not achievable with single models. It was shown theoretically and experimentally that in order for an ensemble to be effective, it should consist of high-accuracy base classifiers that should have high diversity in their predictions. One technique, which proved to be effective for constructing an ensemble of accurate and diverse base classifiers, is to use different feature subsets, or so-called ensemble feature selection. Many ensemble feature selection strategies incorporate diversity as a component of the fitness function in the search for the best collection of feature subsets. There are known a number of ways to quantify diversity in ensembles of classifiers, and little research has been done about their appropriateness to ensemble feature selection. In this paper, we compare seven measures of diversity with regard to their possible use in ensemble feature selection. We conduct experiments on 21 data sets from the UCI machine learning repository, comparing the ensemble accuracy and other characteristics for the ensembles built with ensemble feature selection based on the considered measures of diversity. We consider five search strategies for ensemble feature selection: simple random subsampling, genetic search, hill-climbing, ensemble forward and backward sequential selection. In the experiments, we show that, in some cases, the ensemble feature selection process can be sensitive to the choice of the diversity measure, and that the question of the superiority of a particular measure depends on the context of the use of diversity and on the data being processed.",
+      "venue": "Arrow@dit (Dublin Institute of Technology)",
+      "publishedAt": "2003-01-01",
+      "url": "http://hdl.handle.net/2262/12600",
+      "pdfUrl": "http://hdl.handle.net/2262/12600",
+      "citations": 28,
+      "score": 0.0911,
+      "titleHits": [
+        "diversity"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3173602162",
+      "title": "Using novelty search to explicitly create diversity in ensembles of classifiers",
+      "authors": [
+        "Rui P. Cardoso",
+        "Emma Hart",
+        "David Burth Kurka",
+        "Jeremy V. Pitt"
+      ],
+      "abstract": "The diversity between individual learners in an ensemble is known to influence its performance. However, there is no standard agreement on how diversity should be defined, and thus how to exploit it to construct a high-performing classifier. We propose two new behavioural diversity metrics based on the divergence of errors between models. Following a neuroevolution approach, these metrics are then used to guide a novelty search algorithm to search a space of neural architectures and discover behaviourally diverse classifiers, iteratively adding the models with high diversity score to an ensemble. The parameters of each ANN are tuned individually with a standard gradient descent procedure. We test our approach on three benchmark datasets from Computer Vision --- CIFAR-10, CIFAR-100, and SVHN --- and find that the ensembles generated significantly outperform ensembles created without explicitly searching for diversity and that the error diversity metrics we propose lead to better results than others in the literature. We conclude that our empirical results signpost an improved approach to promoting diversity in ensemble learning, identifying what sort of diversity is most relevant and proposing an algorithm that explicitly searches for it without selecting for accuracy.",
+      "venue": "Genetic and Evolutionary Computation Conference (GECCO)",
+      "publishedAt": "2021-06-21",
+      "url": "https://doi.org/10.1145/3449639.3459308",
+      "pdfUrl": "",
+      "citations": 5,
+      "score": 0.0855,
+      "titleHits": [
+        "diversity",
+        "ensembles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "chunk_id": 28,
+  "chunk_total": 36,
+  "target_lang": "zh-CN",
+  "glossary": {},
+  "items": [
+    {
+      "id": "p14_t12",
+      "type": "paragraph",
+      "text": "Proof of Theorem 4.2. Consider the following R:",
+      "zh": "定理 4.2 的证明。考虑如下的 R："
+    },
+    {
+      "id": "p14_t13",
+      "type": "paragraph",
+      "text": "( −𝑡+ 𝜖 if 𝑑≤𝛿",
+      "zh": "( −𝑡 + 𝜖，若 𝑑 ≤ 𝛿（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t14",
+      "type": "paragraph",
+      "text": "R(𝑡,𝑑) =",
+      "zh": "R(𝑡, 𝑑) =（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t15",
+      "type": "paragraph",
+      "text": "−𝑡−𝑏𝛿 if 𝑑> 𝛿",
+      "zh": "−𝑡 − 𝑏𝛿，若 𝑑 > 𝛿（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t16",
+      "type": "paragraph",
+      "text": "where 𝜖> 0 is arbitrarily small. To see that this is 𝛿-responsive, observe that by construction, for any Δ1 ≤𝛿and Δ2 > 𝛿, we have",
+      "zh": "其中 𝜖 > 0 任意小。为说明该奖励是 𝛿-响应的，注意按构造，对任意 Δ1 ≤ 𝛿 与 Δ2 > 𝛿，都有"
+    },
+    {
+      "id": "p14_t17",
+      "type": "paragraph",
+      "text": "EUleader(Δ2) < 0 < EUleader(Δ1)",
+      "zh": "EUleader(Δ2) < 0 < EUleader(Δ1)（公式保留原文）"
+    },
+    {
+      "id": "p14_t18",
+      "type": "paragraph",
+      "text": "which directly gives 𝛿-responsiveness. Further, it is easy to see that",
+      "zh": "这直接给出 𝛿-响应性。此外，容易看出"
+    },
+    {
+      "id": "p14_t19",
+      "type": "paragraph",
+      "text": "the budget is at most 𝑏𝛿since this is the maximum penalty imposed",
+      "zh": "预算至多为 𝑏𝛿，因为这是所施加的最大惩罚"
+    },
+    {
+      "id": "p14_t20",
+      "type": "paragraph",
+      "text": "on the leader. □",
+      "zh": "于领导者。□"
+    },
+    {
+      "id": "p14_t21",
+      "type": "paragraph",
+      "text": "A.2.3 Setting with threshold detection.",
+      "zh": "A.2.3 带阈值检测的设定。"
+    },
+    {
+      "id": "p14_t22",
+      "type": "paragraph",
+      "text": "Theorem A.3. Consider the threshold detection setting (see Section 4.2). There exists a 𝛿-responsive reward R with budget 𝐵where",
+      "zh": "定理 A.3。考虑阈值检测设定（见第 4.2 节）。存在一个预算为 𝐵 的 𝛿-响应奖励 R，其中"
+    },
+    {
+      "id": "p14_t23",
+      "type": "paragraph",
+      "text": "𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(𝛿)",
+      "zh": "𝑚∗ 𝑤(Δ) − 𝑚∗ 𝑤(𝛿)（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t24",
+      "type": "paragraph",
+      "text": "𝐵= sup sup",
+      "zh": "𝐵 = sup sup（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t25",
+      "type": "paragraph",
+      "text": "Pr𝑑∼𝜒Δ [𝑑= 𝐿]",
+      "zh": "Pr_{𝑑∼𝜒Δ}[𝑑 = 𝐿]（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t26",
+      "type": "paragraph",
+      "text": "( −𝑡+ 𝜖 if 𝑑= 0 (early)",
+      "zh": "( −𝑡 + 𝜖，若 𝑑 = 0（提前）"
+    },
+    {
+      "id": "p14_t27",
+      "type": "paragraph",
+      "text": "R(𝑡,𝑑) =",
+      "zh": "R(𝑡, 𝑑) =（公式碎片，保留原文）"
+    },
+    {
+      "id": "p14_t28",
+      "type": "paragraph",
+      "text": "−𝑡−𝐵 if 𝑑= 𝐷(late)",
+      "zh": "−𝑡 − 𝐵，若 𝑑 = 𝐷（延迟）"
+    },
+    {
+      "id": "p14_t29",
+      "type": "paragraph",
+      "text": "where 𝜖> 0 is arbitrarily small. First, observe that the leader receives positive utility for Δ ≤𝛿(since it is always detected as early). Now, for any world 𝑤and Δ > 𝛿, the leader is detected as late with probability 𝑝late = Pr𝑑∼𝜒Δ [𝑑= 𝐿] and penalized 𝐵. Therefore,",
+      "zh": "其中 𝜖 > 0 任意小。首先注意，对 Δ ≤ 𝛿，领导者获得正效用（因为它总被检测为提前）。现在，对任意世界 𝑤 与 Δ > 𝛿，领导者以概率 𝑝late = Pr_{𝑑∼𝜒Δ}[𝑑 = 𝐿] 被检测为延迟并受罚 𝐵。因此，"
+    },
+    {
+      "id": "p14_t30",
+      "type": "paragraph",
+      "text": "it’s expected utility is:",
+      "zh": "其期望效用为："
+    },
+    {
+      "id": "p14_t31",
+      "type": "paragraph",
+      "text": "EUleader(Δ) ≤𝑚∗ 𝑤(Δ) −𝑝late · 𝐵",
+      "zh": "EUleader(Δ) ≤ 𝑚∗ 𝑤(Δ) − 𝑝late · 𝐵（公式保留原文）"
+    }
+  ]
+}

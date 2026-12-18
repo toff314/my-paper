@@ -1,0 +1,511 @@
+{
+  "query": "document URL graph crawling site structure knowledge base",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 25,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W3198514653",
+      "title": "Engineering Knowledge Graph From Patent Database",
+      "authors": [
+        "L. Siddharth",
+        "Lucienne T. M. Blessing",
+        "Kristin Lee Wood",
+        "Jianxi Luo"
+      ],
+      "abstract": "Abstract We propose a large, scalable engineering knowledge graph, comprising sets of real-world engineering “facts” as < entity, relationship, entity > triples that are found in the patent database. We apply a set of rules based on the syntactic and lexical properties of claims in a patent document to extract facts. We aggregate these facts within each patent document and integrate the aggregated sets of facts across the patent database to obtain an engineering knowledge graph. Such a knowledge graph is expected to support inference, reasoning, and recalling in various engineering tasks. The knowledge graph has a greater size and coverage in comparison with the previously used knowledge graphs and semantic networks in the engineering literature.",
+      "venue": "Journal of Computing and Information Science in Engineering",
+      "publishedAt": "2021-09-02",
+      "url": "https://doi.org/10.1115/1.4052293",
+      "pdfUrl": "",
+      "citations": 85,
+      "score": 0.1918,
+      "titleHits": [
+        "graph",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2322666579",
+      "title": "Towards a biodiversity knowledge graph",
+      "authors": [
+        "Roderic Page"
+      ],
+      "abstract": "BackgroundOne way to think about \"core\" biodiversity data is as a network of connected entities, such as taxa, taxonomic names, publications, people, species, sequences, images, and collections that form the \"biodiversity knowledge graph\".Many questions in biodiversity informatics can be framed as paths in this graph.This article explores this futher, and sketches a set of services and tools we would need in order to construct the graph. New informationIn order to build a usable biodiversity knowledge graph we should adopt JSON-LD for biodiversity data, develop reconciliation services to match entities to identifiers, and a use a mixture of document and graph databases to store and query the data.To bootstrap this project we can create wrappers around each major biodiversity data provider, and a central cache that is both a document store and a simple graph database.This power of this approach should be showcased by applications that use the central cache to tackle specific problems, such as augmenting existing data.",
+      "venue": "Research Ideas and Outcomes",
+      "publishedAt": "2016-04-07",
+      "url": "https://doi.org/10.3897/rio.2.e8767",
+      "pdfUrl": "https://riojournal.com/article/8767/download/pdf/",
+      "citations": 58,
+      "score": 0.1481,
+      "titleHits": [
+        "graph",
+        "knowledge"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1983416950",
+      "title": "On near-uniform URL sampling",
+      "authors": [
+        "Monika Rauch Henzinger",
+        "Allan Heydon",
+        "Michael Mitzenmacher",
+        "Marc Najork"
+      ],
+      "abstract": "",
+      "venue": "Computer Networks",
+      "publishedAt": "2000-06-01",
+      "url": "https://doi.org/10.1016/s1389-1286(00)00055-4",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S1389128600000554",
+      "citations": 269,
+      "score": 0.1346,
+      "titleHits": [
+        "url"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2807965280",
+      "title": "A Focused Crawling Method Based on Detecting Communities in Complex Networks",
+      "authors": [
+        "Shen Gui-lan",
+        "Sun Jie",
+        "Xiaoping Yang"
+      ],
+      "abstract": "The rapid growth of the large-scale World-Wide Web poses great challenge to existing focused crawling methods.Whetheranalyzing text content or link structure, traditional focused crawler were mainly based on the page granularity.Random walking in the network composed of a large number of pages, the focused crawler is easy to get lost.Obviously, narrowing the focused crawling range from the entireWeb can improve the precision and efficiency.A focused crawling method based on the twogranularitiesis put forward.Firstly, using detectingcommunity algorithm to analyze the link structure of the network composed of websites, a given topic web sites group is built up.It contributes to narrow the crawling range.Secondly, all topic relevant analysis for web pages and link prediction are performed inside this generated group.Topic relevant analysis is implemented through calculating the topic similarity for title and content separately.The similarity of father pages, anchor texts and the string text for URL all are considered to predict the topic relevance for unknown links.The experimental results suggest that this method is very effective for given topic, and it can improve the precision.",
+      "venue": "International Journal of Smart Home",
+      "publishedAt": "2015-08-31",
+      "url": "https://doi.org/10.14257/ijsh.2015.9.8.20",
+      "pdfUrl": "https://doi.org/10.14257/ijsh.2015.9.8.20",
+      "citations": 0,
+      "score": 0.0999,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2049987781",
+      "title": "An Agent-Based Focused Crawling Framework for Topic- and Genre-Related Web Document Discovery",
+      "authors": [
+        "Nikolaos Pappas",
+        "Georgios Katsimpras",
+        "Efstathios Stamatatos"
+      ],
+      "abstract": "The discovery of web documents about certain topics is an important task for web-based applications including web document retrieval, opinion mining and knowledge extraction. In this paper, we propose an agent-based focused crawling framework able to retrieve topic- and genre-related web documents. Starting from a simple topic query, a set of focused crawler agents explore in parallel topic-specific web paths using dynamic seed URLs that belong to certain web genres and are collected from web search engines. The agents make use of an internal mechanism that weighs topic and genre relevance scores of unvisited web pages. They are able to adapt to the properties of a given topic by modifying their internal knowledge during search, handle ambiguous queries, ignore irrelevant pages with respect to the topic and retrieve collaboratively topic-relevant web pages. We performed an experimental study to evaluate the behavior of the agents for a variety of topic queries demonstrating the benefits and the capabilities of our framework.",
+      "venue": "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)",
+      "publishedAt": "2012-11-01",
+      "url": "https://doi.org/10.1109/ictai.2012.75",
+      "pdfUrl": "",
+      "citations": 8,
+      "score": 0.0889,
+      "titleHits": [
+        "document",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3211994119",
+      "title": "Crawl-shing: A focused crawler for fetching phishing contents based on graph isomorphism",
+      "authors": [
+        "Franklin Tchakounté",
+        "Jim Carlson Teukeng Ngnintedem",
+        "Irépran Damakoa",
+        "Faissal Ahmadou",
+        "Franck Arnaud Fotso Kuate"
+      ],
+      "abstract": "The Web is fed with experiences about phishing, which aim at sharing phisher techniques and behaviours. We argue that this textual information can be turned into knowledge, exploitable to prevent such attacks. Unlike anti-phishing works that aim at detecting phishing traces, this work is the first attempt to design a tool to retrieve web pages which have phishing contents. The expected crawler is dedicated to extract phishing feeds. Existing crawlers mainly rely on building vector space models (VSM) from pages while exploiting Term frequency inverse - document frequency (Tf-idf) and cosine similarity to compute Web page similarities related to a given query. Considering the fact that vector modelling ignores the order of appearance of terms in the document as well as proximity and the connections between terms, we introduce Crawl-shing, an improved search model based on isomorphic graphs, which given two documents evaluate their similarity degree by seeking the largest common subgraph. Experimental results with phishing Web pages show that Crawl-shing presents a harvest rate better than the Breadth First Search (BFS) approach. Crawl-shing has been found more precise during exploration compared to the approaches based on vector modelling.",
+      "venue": "Journal of King Saud University - Computer and Information Sciences",
+      "publishedAt": "2021-11-12",
+      "url": "https://doi.org/10.1016/j.jksuci.2021.11.003",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S1319157821003037/pdf",
+      "citations": 11,
+      "score": 0.0662,
+      "titleHits": [
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2947357505",
+      "title": "AdGraph: A Graph-Based Approach to Ad and Tracker Blocking",
+      "authors": [
+        "Umar Iqbal",
+        "Peter Snyder",
+        "Shitong Zhu",
+        "Benjamin Livshits",
+        "Zhiyun Qian",
+        "Zubair Shafiq"
+      ],
+      "abstract": "User demand for blocking advertising and tracking online is large and growing. Existing tools, both deployed and described in research, have proven useful, but lack either the completeness or robustness needed for a general solution. Existing detection approaches generally focus on only one aspect of advertising or tracking (e.g. URL patterns, code structure), making existing approaches susceptible to evasion.In this work we present AdGraph, a novel graph-based machine learning approach for detecting advertising and tracking resources on the web. AdGraph differs from existing approaches by building a graph representation of the HTML structure, network requests, and JavaScript behavior of a webpage, and using this unique representation to train a classifier for identifying advertising and tracking resources. Because AdGraph considers many aspects of the context a network request takes place in, it is less susceptible to the single-factor evasion techniques that flummox existing approaches.We evaluate AdGraph on the Alexa top-10K websites, and find that it is highly accurate, able to replicate the labels of human-generated filter lists with 95.33% accuracy, and can even identify many mistakes in filter lists. We implement AdGraph as a modification to Chromium. AdGraph adds only minor overhead to page loading and execution, and is actually faster than stock Chromium on 42% of websites and AdBlock Plus on 78% of websites. Overall, we conclude that AdGraph is both accurate enough and performant enough for online use, breaking comparable or fewer websites than popular filter list based approaches.",
+      "venue": "Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy",
+      "publishedAt": "2020-05-01",
+      "url": "https://doi.org/10.1109/sp40000.2020.00005",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/9144328/9152199/09152669.pdf",
+      "citations": 106,
+      "score": 0.0571,
+      "titleHits": [
+        "graph"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4246330260",
+      "title": "Web Focused Crawling based on Ontology",
+      "authors": [
+        "Snehal Mane",
+        "Poonam Gholap",
+        "Rakhee Kundu"
+      ],
+      "abstract": "To retrieve information from web we use Google, Yahoo and MSN which are more famous search engines.Search engine is one tool to locate into on the www. It search for and identifies items in database with reference to keywords entered by user (where we get relevant data also which is not exact what we which is time consuming).For web crawling we use focused crawler which based on ontology architecture.Focused crawler search for web pages having more page rank for user requirement.Where ontology is a specification about domain.It is a part of artificial intelligence.Also web pages on site are liked with ontology structure.In pepper we use Focused Crawler and Ontology for exact service related site.",
+      "venue": "IARJSET",
+      "publishedAt": "2015-12-20",
+      "url": "https://doi.org/10.17148/iarjset.2015.21228",
+      "pdfUrl": "https://doi.org/10.17148/iarjset.2015.21228",
+      "citations": 1,
+      "score": 0.0564,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412673544",
+      "title": "Neural Prioritisation for Web Crawling",
+      "authors": [
+        "Francesca Pezzuti",
+        "Sean MacAvaney",
+        "Nicola Tonellotto"
+      ],
+      "abstract": "Given the vast scale of the Web, crawling prioritisation techniques based on link graph traversal, popularity, link analysis, and textual content are frequently applied to surface documents that are most likely to be valuable. While existing techniques are effective for keyword-based search, both retrieval methods and user search behaviours are shifting from keyword-based matching to natural language semantic matching. The remarkable success of applying semantic matching and quality signals during ranking leads us to hypothesize that crawling could be improved by prioritizing Web pages with high semantic quality. To investigate this, we propose a semantic quality-driven prioritisation technique to enhance the effectiveness of crawling and align the crawler behaviour with recent shift towards natural language search. We embed semantic understanding directly into the crawling process -- leveraging recent neural semantic quality estimators to prioritise the crawling frontier -- with the goal of surfacing content that is semantically rich and valuable for modern search needs. Our experiments on the English subset of ClueWeb22-B and the Researchy Questions query set show that, compared to existing crawling techniques, neural crawling policies significantly improve harvest rate, maxNDCG, and search effectiveness during the early stages of crawling. Meanwhile, crawlers based on our proposed neural policies maintain comparable search performance on keyword queries from the MS MARCO Web Search query set. While this work does not propose a definitive and complete solution, it presents a forward-looking perspective on Web crawling and opens the door to a new line of research on leveraging semantic analysis to effectively align crawlers with the ongoing shift toward natural language search.",
+      "venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+      "publishedAt": "2025-07-18",
+      "url": "https://doi.org/10.1145/3731120.3744597",
+      "pdfUrl": "",
+      "citations": 3,
+      "score": 0.0551,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4205321379",
+      "title": "FOCUSED CRAWLING TECHNIQUES",
+      "authors": [
+        "Pankaj Mishra"
+      ],
+      "abstract": "The need for more and more specific reply to a web search query has prompted researchers to work on focused web crawling techniques for web spiders. Variety of lexical and link based approaches of focused web crawling are introduced in the paper highlighting important aspects of each.",
+      "venue": "INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY",
+      "publishedAt": "2012-04-30",
+      "url": "https://doi.org/10.24297/ijct.v2i1.2620",
+      "pdfUrl": "https://rajpub.com/index.php/ijct/article/download/2620/2546",
+      "citations": 0,
+      "score": 0.0461,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2135397824",
+      "title": "Intelligent and Adaptive Crawling of Web Applications for Web Archiving",
+      "authors": [
+        "Muhammad Faheem",
+        "Pierre P. Senellart"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2013-01-01",
+      "url": "https://doi.org/10.1007/978-3-642-39200-9_26",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/978-3-642-39200-9_26.pdf",
+      "citations": 15,
+      "score": 0.0393,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W939959114",
+      "title": "Indexing Rich Internet Applications Using Components-Based Crawling",
+      "authors": [
+        "Ali Moosavi",
+        "Salman Hooshmand",
+        "Sara Baghbanzadeh",
+        "Guy-Vincent Jourdan",
+        "Gregor von Bochmann",
+        "Iosif-Viorel Onut"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2014-01-01",
+      "url": "https://doi.org/10.1007/978-3-319-08245-5_12",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/978-3-319-08245-5_12.pdf",
+      "citations": 6,
+      "score": 0.0392,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3044367042",
+      "title": "Crawling the German Health Web: Exploratory Study and Graph Analysis",
+      "authors": [
+        "Richard Zowalla",
+        "Thomas Christian Wetter",
+        "Daniel Pfeifer"
+      ],
+      "abstract": "BACKGROUND: The internet has become an increasingly important resource for health information. However, with a growing amount of web pages, it is nearly impossible for humans to manually keep track of evolving and continuously changing content in the health domain. To better understand the nature of all web-based health information as given in a specific language, it is important to identify (1) information hubs for the health domain, (2) content providers of high prestige, and (3) important topics and trends in the health-related web. In this context, an automatic web crawling approach can provide the necessary data for a computational and statistical analysis to answer (1) to (3). OBJECTIVE: This study demonstrates the suitability of a focused crawler for the acquisition of the German Health Web (GHW) which includes all health-related web content of the three mostly German speaking countries Germany, Austria and Switzerland. Based on the gathered data, we provide a preliminary analysis of the GHW's graph structure covering its size, most important content providers and a ratio of public to private stakeholders. In addition, we provide our experiences in building and operating such a highly scalable crawler. METHODS: A support vector machine classifier was trained on a large data set acquired from various German content providers to distinguish between health-related and non-health-related web pages. The classifier was evaluated using accuracy, recall and precision on an 80/20 training/test split (TD1) and against a crowd-validated data set (TD2). To implement the crawler, we extended the open-source framework StormCrawler. The actual crawl was conducted for 227 days. The crawler was evaluated by using harvest rate and its recall was estimated using a seed-target approach. RESULTS: In total, n=22,405 seed URLs with country-code top level domains .de: 85.36% (19,126/22,405), .at: 6.83% (1530/22,405), .ch: 7.81% (1749/22,405), were collected from Curlie and a previous crawl. The text classifier achieved an accuracy on TD1 of 0.937 (TD2=0.966), a precision on TD1 of 0.934 (TD2=0.954) and a recall on TD1 of 0.944 (TD2=0.989). The crawl yields 13.5 million presumably relevant and 119.5 million nonrelevant web pages. The average harvest rate was 19.76%; recall was 0.821 (4105/5000 targets found). The resulting host-aggregated graph contains 215,372 nodes and 403,175 edges (network diameter=25; average path length=6.466; average degree=1.872; average in-degree=1.892; average out-degree=1.845; modularity=0.723). Among the 25 top-ranked pages for each country (according to PageRank), 40% (30/75) were web sites published by public institutions. 25% (19/75) were published by nonprofit organizations and 35% (26/75) by private organizations or individuals. CONCLUSIONS: The results indicate, that the presented crawler is a suitable method for acquiring a large fraction of the GHW. As desired, the computed statistical data allows for determining major information hubs and important content providers on the GHW. In the future, the acquired data may be used to assess important topics and trends but also to build health-specific search engines.",
+      "venue": "Journal of Medical Internet Research",
+      "publishedAt": "2020-07-24",
+      "url": "https://doi.org/10.2196/17853",
+      "pdfUrl": "https://www.jmir.org/2020/7/e17853/PDF",
+      "citations": 14,
+      "score": 0.0382,
+      "titleHits": [
+        "graph",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2099003287",
+      "title": "Unvisited URL Relevancy Calculation in Focused Crawling Based on Naïve Bayesian Classification",
+      "authors": [
+        "Debashis Hati",
+        "Amritesh Kumar",
+        "Lizashree Mishra"
+      ],
+      "abstract": "Vertical search engines use focused crawler as their key component and develop some specific algorithms to select web pages relevant to some pre-defined set of topics.Crawlers are software which can traverse the internet and retrieve web pages by hyperlinks.The focused crawler of a special-purpose search engine aims to selectively seek out pages that are relevant to a pre-defined set of topics, rather than to exploit all regions of the Web.Maintaining currency of search engine indices by exhaustive crawling is rapidly becoming impossible due to the increasing size of the web.Focused crawler aims to search only the subset of the web related to a specific topic, and offer a potential solution to the problem.A focused crawler is an agent that targets a particular topic and visits and gathers only a relevant, narrow web segment while trying not to waste resources on irrelevant material.As the crawler is only a computer program, it cannot determine how relevant a web page is.The major problem is how to retrieve the maximal set of relevant and quality page.In our proposed approach, we classify the unvisited URL based on visited URLs attribute score, i.e., unvisited URLs are relevant to topics or not, and then decide based on seed page attribute score.Based on score, we put \"Yes\" or \"No\" values in the table.URLs attributes are: it\"s Anchor text relevancy, its description in Google search engine and calculates the similarity score of description with topic keywords, cohesive text similarity with topic keywords and Relevancy score of its parent pages.Relevancy score is calculated based on vector space model.Classification is done by Naïve Bayesian classification methods.",
+      "venue": "International Journal of Computer Applications",
+      "publishedAt": "2010-07-10",
+      "url": "https://doi.org/10.5120/767-1074",
+      "pdfUrl": "https://doi.org/10.5120/767-1074",
+      "citations": 9,
+      "score": 0.0369,
+      "titleHits": [
+        "url",
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2054381383",
+      "title": "Analysis of A Statistical Hypothesis Based Learning Mechanism for Faster Crawling",
+      "authors": [
+        "Sudarshan Nandy"
+      ],
+      "abstract": "The growth of world-wide-web (WWW) spreads its wings from an intangible quantities of web-pages to a gigantic hub of web information which gradually increases the complexity of crawling process in a search engine.A search engine handles a lot of queries from various parts of this world, and the answers of it solely depend on the knowledge that it gathers by means of crawling.The information sharing becomes a most common habit of the society, and it is done by means of publishing structured, semi-structured and unstructured resources on the web.This social practice leads to an exponential growth of web-resource, and hence it became essential to crawl for continuous updating of web-knowledge and modification of several existing resources in any situation.In this paper one statistical hypothesis based learning mechanism is incorporated for learning the behaviour of crawling speed in different environment of network, and for intelligently control of the speed of crawler.The scaling technique is used to compare the performance proposed method with the standard crawler.The high speed performance is observed after scaling, and the retrieval of relevant web-resource in such a high speed is analysed.",
+      "venue": "International Journal of Artificial Intelligence & Applications",
+      "publishedAt": "2012-07-31",
+      "url": "https://doi.org/10.5121/ijaia.2012.3409",
+      "pdfUrl": "https://doi.org/10.5121/ijaia.2012.3409",
+      "citations": 2,
+      "score": 0.0359,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4323065767",
+      "title": "Phishing Detection System Through Hybrid Machine Learning Based on URL",
+      "authors": [
+        "Abdul Karim",
+        "Mobeen Shahroz",
+        "Khabib Mustofa",
+        "Samir Brahim Belhouari",
+        "S Ramana Kumar Joga"
+      ],
+      "abstract": "Currently, numerous types of cybercrime are organized through the internet. Hence, this study mainly focuses on phishing attacks. Although phishing was first used in 1996, it has become the most severe and dangerous cybercrime on the internet. Phishing utilizes email distortion as its underlying mechanism for tricky correspondences, followed by mock sites, to obtain the required data from people in question. Different studies have presented their work on the precaution, identification, and knowledge of phishing attacks; however, there is currently no complete and proper solution for frustrating them. Therefore, machine learning plays a vital role in defending against cybercrimes involving phishing attacks. The proposed study is based on the phishing URL-based dataset extracted from the famous dataset repository, which consists of phishing and legitimate URL attributes collected from 11000+ website datasets in vector form. After preprocessing, many machine learning algorithms have been applied and designed to prevent phishing URLs and provide protection to the user. This study uses machine learning models such as decision tree (DT), linear regression (LR), random forest (RF), naive Bayes (NB), gradient boosting classifier (GBM), K-neighbors classifier (KNN), support vector classifier (SVC), and proposed hybrid LSD model, which is a combination of logistic regression, support vector machine, and decision tree (LR+SVC+DT) with soft and hard voting, to defend against phishing attacks with high accuracy and efficiency. The canopy feature selection technique with cross fold valoidation and Grid Search Hyperparameter Optimization techniques are used with proposed LSD model. Furthermore, to evaluate the proposed approach, different evaluation parameters were adopted, such as the precision, accuracy, recall, F1-score, and specificity, to illustrate the effects and efficiency of the models. The results of the comparative analyses demonstrate that the proposed approach outperforms the other models and achieves the best results.",
+      "venue": "IEEE Access",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.1109/access.2023.3252366",
+      "pdfUrl": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10058201.pdf",
+      "citations": 256,
+      "score": 0.0338,
+      "titleHits": [
+        "url"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W1523846875",
+      "title": "Crawling AJAX by Inferring User Interface State Changes",
+      "authors": [
+        "Ali Mesbah",
+        "Engin Bozdag",
+        "Arie Van Deursen A"
+      ],
+      "abstract": "Ajax is a very promising approach for improving rich interactivity and responsiveness of web applications. At the same time, Ajax techniques shatter the metaphor of a web \"page\" upon which general search crawlers are based. This paper describes a novel technique for crawling Ajax applications through dynamic analysis and reconstruction of user interface state changes. Our method dynamically infers a state-flow graph modeling the various navigation paths and states within an Ajax application. This reconstructed model can be used to generate linked static pages. These pages could be used to expose Ajax sites to general search engines. Moreover, we believe that the crawling techniques that are part of our solution have other applications, such as within general search engines, accessibility improvements, or in automatically exercising all user interface elements and conducting state-based testing of Ajax applications. We present our open source tool called Crawljax which implements the concepts discussed in this paper. Additionally, we report a case study in which we apply our approach to a number of representative Ajax applications and elaborate on the obtained results.",
+      "venue": "International Conference on Web Engineering",
+      "publishedAt": "2008-07-01",
+      "url": "https://doi.org/10.1109/icwe.2008.24",
+      "pdfUrl": "",
+      "citations": 191,
+      "score": 0.0293,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2519472518",
+      "title": "Component-Based Crawling of Complex Rich Internet Applications",
+      "authors": [
+        "Moosavi Byooki"
+      ],
+      "abstract": "During the past decade, web applications have evolved substantially. Taking advantage of new technologies, Rich Internet Applications (RIAs) make heavy use of client side code to present content. Web crawlers, however, face new challenges in crawling RIAs, such as how to explore and identify different client states. The problem of crawling RIAs has been a focus for researchers during recent years, and solutions have been proposed based on constructing a state-transition model with DOMs as states and JavaScript events as transitions. When faced with real-life RIAs, however, a major problem prevalent in current solutions is state space explosion caused by the complexity of the RIAs. This problem prevents the automated crawlers from being usable on complex RIAs as they fail to produce useful results in a timely fashion. This research addresses the challenge of efficiently crawling complex RIAs with two main ideas: component-based crawling and similarity detection. Our experimental results show that these ideas lead to a drastic reduction of the time required to produce results, enabling the crawler to explore RIAs previously too complex for automated crawl.",
+      "venue": "uO Research (University of Ottawa)",
+      "publishedAt": "2014-01-01",
+      "url": "https://doi.org/10.20381/ruor-3546",
+      "pdfUrl": "https://ruor.uottawa.ca/bitstreams/4ffe1959-e8c8-4528-8f1d-e114e2fae8d9/download",
+      "citations": 6,
+      "score": 0.0277,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2110780226",
+      "title": "Probabilistic models for focused web crawling",
+      "authors": [
+        "Hongyu Liu",
+        "Evangelos Milios",
+        "Jeannette Janssen"
+      ],
+      "abstract": "A Focused crawler must use information gleaned from previously crawled page sequences to estimate the relevance of a newly seen URL. Therefore, good performance depends on powerful modelling of context as well as the current observations. Probabilistic models, such as Hidden Markov Models(HMMs) and Conditional Random Fields(CRFs), can potentially capture both formatting and context. In this paper, we present the use of HMM for focused web crawling, and compare it with Best-First strategy. Furthermore, we discuss the concept of using CRFs to overcome the difficulties with HMMs and support the use of many, arbitrary and overlapping features. Finally, we describe a design of a system applying CRFs for focused web crawling, that is currently being implemented.",
+      "venue": "ACM International Workshop on Web Information and Data Management (WIDM)",
+      "publishedAt": "2004-11-12",
+      "url": "https://doi.org/10.1145/1031453.1031458",
+      "pdfUrl": "",
+      "citations": 37,
+      "score": 0.0251,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7138877686",
+      "title": "Improving theWeb Crawling Accuracy with Machine Learning Based on Parsers Using Linguistic Structures",
+      "authors": [
+        "Nguyen Minh Tuan",
+        "Phayung Meesad"
+      ],
+      "abstract": "Web crawling is a fundamental process in many applications such as search engines, data mining, and content integration. Traditional web parsers often collect directly to the websites or struggle with modern web content’s dynamic and heterogeneous nature, leading to inaccuracies and inefficiencies. This paper examines the implementation and evaluation of machine learning-based parsers aimed at enhancing the accuracy and adaptability of web crawling systems. By combining Google search and machine learning models, we aim to enhance the ability of parsers to understand and extract relevant information from diverse web pages. We integrate state-of-the-art natural language processing techniques and semantic analysis to develop parsers capable of handling complex and varied content structures. Our model demonstrates the superiority of machine learning-based parsers over conventional methods through extensive experiments and evaluations of real-world web data. The results show significant improvements in parsing accuracy and efficiency, improving the potential of machine learning to transform web crawling practices. In the applications, we perform the scrawling of trending majors that high school students are interested in joining at universities in Vietnam. The suggested websites are related to university training to make decisions, and students can understand and select appropriately to continue their higher education.",
+      "venue": "WSEAS Transactions on Information Science and Applications archive",
+      "publishedAt": "2026-03-17",
+      "url": "https://doi.org/10.37394/23209.2026.23.16",
+      "pdfUrl": "https://wseas.com/journals/isa/2026/a325109-1241.pdf",
+      "citations": 0,
+      "score": 0.0228,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2550488455",
+      "title": "Intelligent Event Focused Crawling",
+      "authors": [
+        "Mohamed Farag"
+      ],
+      "abstract": "There is need for an integrated event focused crawling system to collect Web data about key events. When an event occurs, many users try to locate the most up-to-date information about that event. Yet, there is little systematic collecting and archiving anywhere of information about events. We propose intelligent event focused crawling for automatic event tracking and archiving, as well as effective access. We extend the traditional focused (topical) crawling techniques in two directions, modeling and representing: events and webpage source importance. We developed an event model that can capture key event information (topical, spatial, and temporal). We incorporated that model into the focused crawler algorithm. For the focused crawler to leverage the event model in predicting a webpage's relevance, we developed a function that measures the similarity between two event representations, based on textual content. Although the textual content provides a rich set of features, we proposed an additional source of evidence that allows the focused crawler to better estimate the importance of a webpage by considering its website. We estimated webpage source importance by the ratio of number of relevant webpages to non-relevant webpages found during crawling a website. We combined the textual content information and source importance into a single relevance score. For the focused crawler to work well, it needs a diverse set of high quality seed URLs (URLs of relevant webpages that link to other relevant webpages). Although manual curation of seed URLs guarantees quality, it requires exhaustive manual labor. We proposed an automated approach for curating seed URLs using social media content. We leveraged the richness of social media content about events to extract URLs that can be used as seed URLs for further focused crawling. We evaluated our system through four series of experiments, using recent events: Orlando shooting, Ecuador earthquake, Panama papers, California shooting, Brussels attack, Paris attack, and Oregon shooting. In the first experiment series our proposed event model representation, used to predict webpage relevance, outperformed the topic-only approach, showing better results in precision, recall, and F1-score. In the second series, using harvest ratio to measure ability to collect relevant webpages, our event model-based focused crawler outperformed the state-of-the-art focused crawler (best-first search). The third series evaluated the effectiveness of our proposed webpage source importance for collecting more relevant webpages. The focused crawler with webpage source importance managed to collect roughly the same number of relevant webpages as the focused crawler without webpage source importance, but from a smaller set of sources. The fourth series provides guidance to archivists regarding the effectiveness of curating seed URLs from social media content (tweets) using different methods of selection.",
+      "venue": "VTechWorks (Virginia Tech)",
+      "publishedAt": "2016-09-23",
+      "url": "http://hdl.handle.net/10919/73035",
+      "pdfUrl": "https://vtechworks.lib.vt.edu/bitstreams/6c31b37c-7922-4782-8e19-22c5db320a4c/download",
+      "citations": 4,
+      "score": 0.0142,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W2158418010",
+      "title": "Exploiting Interclass Rules for Focused Crawling",
+      "authors": [
+        "İsmail Sengör Altıngövde",
+        "Özgür Ulusoy"
+      ],
+      "abstract": "Crawling the Web quickly and entirely is an expensive, unrealistic goal because of the required hardware and network resources. We started with a focused-crawling approach designed by Soumen Chakrabarti, Martin van den Berg, and Byron Dom, and we implemented the underlying philosophy of their approach to derive our baseline crawler. This crawler employs a canonical topic taxonomy to train a naive-Bayesian classifier, which then helps determine the relevancy of crawled pages. The crawler also relies on the assumption of topical locality to decide which URLs to visit next. Building on this crawler, we developed a rule-based crawler, which uses simple rules derived from interclass (topic) linkage patterns to decide its next move. This rule-based crawler also enhances the baseline crawler by supporting tunneling. A focused crawler gathers relevant Web pages on a particular topic. This rule-based Web-crawling approach uses linkage statistics among topics to improve a baseline focused crawler's harvest rate and coverage.",
+      "venue": "IEEE Intelligent Systems",
+      "publishedAt": "2004-11-01",
+      "url": "https://doi.org/10.1109/mis.2004.62",
+      "pdfUrl": "",
+      "citations": 58,
+      "score": 0.0133,
+      "titleHits": [
+        "crawling"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3204096139",
+      "title": "Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus",
+      "authors": [
+        "Jesse Dodge",
+        "Maarten Sap",
+        "Ana Marasović",
+        "William S. Agnew",
+        "Gabriel Ilharco",
+        "Dirk Groeneveld",
+        "Margaret Mitchell",
+        "Matt Gardner"
+      ],
+      "abstract": "Jesse Dodge, Maarten Sap, Ana Marasović, William Agnew, Gabriel Ilharco, Dirk Groeneveld, Margaret Mitchell, Matt Gardner. Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing. 2021.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2021-01-01",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.98",
+      "pdfUrl": "https://aclanthology.org/2021.emnlp-main.98.pdf",
+      "citations": 305,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W413907436",
+      "title": "Crawl-based analysis of web applications: Prospects and challenges",
+      "authors": [
+        "Arie Van Deursen A",
+        "Ali Mesbah",
+        "Alex Nederlof"
+      ],
+      "abstract": "",
+      "venue": "Science of Computer Programming",
+      "publishedAt": "2014-09-28",
+      "url": "https://doi.org/10.1016/j.scico.2014.09.005",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0167642314003815/pdf",
+      "citations": 34,
+      "score": 0.0,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W757864652",
+      "title": "A Domain Based Approach to Crawl the Hidden Web",
+      "authors": [
+        "Milan Pandya"
+      ],
+      "abstract": "There is a lot of research work being performed on indexing the Web. More and more sophisticated Web crawlers are been designed to search and index the Web faster. But all these traditional crawlers crawl only the part of Web we call ?Surface Web?. They are unable to crawl the hidden portion of the Web. These traditional crawlers retrieve contents only from surface Web pages which are just a set of Web pages linked by some hyperlinks and ignoring the hidden information. Hence, they ignore tremendous amount of information hidden behind these search forms in Web pages. Most of the published research has been done to detect such searchable forms and make a systematic search over these forms. Our approach here will be based on a Web crawler that analyzes search forms and fills tem with appropriate content to retrieve maximum relevant information from the database.",
+      "venue": "Digital Archive @ GSU",
+      "publishedAt": "2022-05-11",
+      "url": "https://doi.org/10.57709/1059377",
+      "pdfUrl": "https://scholarworks.gsu.edu/cs_theses/32",
+      "citations": 1,
+      "score": 0.0,
+      "titleHits": []
+    }
+  ]
+}

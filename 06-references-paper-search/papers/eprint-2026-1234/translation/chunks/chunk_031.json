@@ -1,0 +1,132 @@
+{
+ "chunk_id": 31,
+ "chunk_total": 36,
+ "target_lang": "zh-CN",
+ "glossary": {},
+ "items": [
+  {
+   "id": "p15_t17",
+   "type": "paragraph",
+   "text": "is finite. As a consequence, this is the event that 𝜓𝑖> Δ +𝜓1 for all 𝑖≠1. It is easy to see that",
+   "zh": "是有限的。EUleader(0) = 𝑚∗_𝑤(0) − E𝜀[𝑃(𝜖)] + 𝜈（公式保留原文）"
+  },
+  {
+   "id": "p15_t18",
+   "type": "paragraph",
+   "text": "EUleader(0) = 𝑚∗ 𝑤(0) −E𝜀[𝑃(𝜖)] + 𝜈 ∫∞",
+   "zh": "∫∞（积分碎片，保留原文）"
+  },
+  {
+   "id": "p15_t20",
+   "type": "paragraph",
+   "text": "> 𝑚∗ 𝑤(Δ) −E𝜀[𝑃(Δ + 𝜀)] + 𝜈",
+   "zh": "> 𝑚∗_𝑤(Δ) − E𝜀[𝑃(Δ + 𝜀)] + 𝜈（公式保留原文）"
+  },
+  {
+   "id": "p15_t21",
+   "type": "paragraph",
+   "text": "= EUleader(Δ) and 𝑃(0) = 1/𝐾.",
+   "zh": "= EUleader(Δ) 且 𝑃(0) = 1/𝐾。（公式保留原文）"
+  },
+  {
+   "id": "p15_t22",
+   "type": "list",
+   "items": [
+    "Let 𝑄(Δ) denote the probability that player 1 with delay 0"
+   ],
+   "zh_items": [
+    "令 𝑄(Δ) 表示玩家 1 以延迟 0 行动时，战胜其他 𝐾 − 1 个都以 Δ 行动的玩家（的概率）。换言之，"
+   ]
+  },
+  {
+   "id": "p15_t23",
+   "type": "paragraph",
+   "text": "i.e., R is 0-responsive for the case of Δ ∈(0, 2𝜎). beats 𝐾−1 others who play Δ. In other words, this is the event that Case 2: Δ > 2𝜎. For any Δ > 2𝜎, again since 𝑃(𝑑) is non-decreasing, 𝜓1 < Δ +𝜓𝑖for all 𝑖≠1. It is easy to see that",
+   "zh": "即对该情形 Δ ∈ (0, 2𝜎)，R 是 0-响应式的。这就是事件 𝜓1 < Δ + 𝜓𝑖 对所有 𝑖 ≠ 1 成立。容易看出情形 2：Δ > 2𝜎。对任何 Δ > 2𝜎，同样由于 𝑃(𝑑) 非递减，"
+  },
+  {
+   "id": "p15_t24",
+   "type": "paragraph",
+   "text": "we get ∫∞",
+   "zh": "我们得到 ∫∞（积分碎片，保留原文）"
+  },
+  {
+   "id": "p15_t26",
+   "type": "paragraph",
+   "text": "E[𝑃(Δ + 𝜀)] −𝑃(𝜀)] ≥E[𝑃(2𝜎+ 𝜀) −𝑃(𝜀)]",
+   "zh": "E[𝑃(Δ + 𝜀) − 𝑃(𝜀)] ≥ E[𝑃(2𝜎 + 𝜀) − 𝑃(𝜀)]（公式保留原文）"
+  },
+  {
+   "id": "p15_t27",
+   "type": "paragraph",
+   "text": "which is ≥𝛼_2·2𝜎 = 𝛼𝜎from the analysis in case (1). and 𝑄(0) = 1/𝐾.",
+   "zh": "由情形 (1) 的分析，其值 ≥ (𝛼/2) · 2𝜎 = 𝛼𝜎。且 𝑄(0) = 1/𝐾。（公式保留原文）"
+  },
+  {
+   "id": "p15_t28",
+   "type": "paragraph",
+   "text": "For 0-responsiveness in the region Δ > 2𝜎, observe that we need Next, our goal is to bound 𝑃(Δ) and 𝑄(Δ) using the hazard rate. to have 𝛼𝜎be larger than 𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0). Since 𝑚∗ 𝑤(Δ) −𝑚∗ 𝑤(0) ≤ First, observe that for all 𝑥, Δ ≥0:𝑀∗ Γ, it is sufficient to have 𝛼𝜎≥𝑀∗ Γ, which holds by construction. \u0012 ∫𝑥+Δ \u0013",
+   "zh": "对区域 Δ > 2𝜎 中的 0-响应性，注意我们需要 𝛼𝜎 大于 𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0)。由于 𝑚∗_𝑤(Δ) − 𝑚∗_𝑤(0) ≤ 𝑀∗_Γ，只需 𝛼𝜎 ≥ 𝑀∗_Γ，这由构造成立。接下来，我们的目标是用危险率来界定 𝑃(Δ) 与 𝑄(Δ)。首先注意，对所有 𝑥、Δ ≥ 0："
+  },
+  {
+   "id": "p15_t29",
+   "type": "paragraph",
+   "text": "𝐹(𝑥+ Δ) = 𝐹(𝑥) · exp − ℎ(𝑦) 𝑑𝑦",
+   "zh": "𝐹(𝑥 + Δ) = 𝐹(𝑥) · exp(−∫_{𝑥}^{𝑥+Δ} ℎ(𝑦) d𝑦)（公式保留原文）"
+  },
+  {
+   "id": "p15_t30",
+   "type": "paragraph",
+   "text": "Putting the two cases together completes the proof. Notice that",
+   "zh": "把两种情形合起来，证明完成。注意"
+  },
+  {
+   "id": "p15_t31",
+   "type": "note",
+   "text": "𝑥",
+   "zh": "𝑥（公式碎片，保留原文）"
+  },
+  {
+   "id": "p15_t32",
+   "type": "paragraph",
+   "text": "the budget is exactly 8𝜎𝛼= max{16𝜎𝛾, 8𝑀∗ Γ}. □",
+   "zh": "预算恰好是 8𝜎𝛼 = max{16𝜎𝛾, 8𝑀∗_Γ}。□"
+  },
+  {
+   "id": "p15_t33",
+   "type": "paragraph",
+   "text": "≤𝐹(𝑥) · 𝑒−𝑐ΨΔ",
+   "zh": "≤ 𝐹(𝑥) · 𝑒^{−𝑐ΨΔ}（公式保留原文）"
+  },
+  {
+   "id": "p15_t34",
+   "type": "paragraph",
+   "text": "A.2.6 Matching upper bound with known network distribution. since ℎ(𝑦) ≥𝑐Ψ for all 𝑦.",
+   "zh": "A.2.6 已知网络分布下的匹配上界。因为对所有 𝑦 都有 ℎ(𝑦) ≥ 𝑐Ψ。"
+  },
+  {
+   "id": "p15_t35",
+   "type": "paragraph",
+   "text": "Theorem A.4. Consider Γ with a single world where 𝜒Δ = Δ+(𝜓∼ Now, we can bound 𝑃(Δ) using this asΨ) and the pdf 𝑓Ψ of Ψ is known. Define 𝐵∗that is any arbitrarily ∫∞",
+   "zh": "定理 A.4。考虑具有单一世界的 Γ，其中 𝜒Δ = Δ + (𝜓 ∼ Ψ)，且 Ψ 的密度 𝑓Ψ 已知。定义 𝐵* 为任意一个小到刚好高于定理 4.3 下界的值。现在，我们可以用它来界定 𝑃(Δ)，"
+  },
+  {
+   "id": "p15_t36",
+   "type": "paragraph",
+   "text": "𝑃(Δ) ≤𝑒−(𝐾−1)𝑐ΨΔ 𝑓(𝑥) · 𝐹(𝑥)𝐾−1 𝑑𝑥",
+   "zh": "𝑃(Δ) ≤ 𝑒^{−(𝐾−1)𝑐ΨΔ} ∫ 𝑓(𝑥) · 𝐹(𝑥)^{𝐾−1} d𝑥（公式保留原文）"
+  },
+  {
+   "id": "p15_t37",
+   "type": "paragraph",
+   "text": "small value above the lower-bound from Theorem 4.3 and suppose",
+   "zh": "（下界的）小量，并假设"
+  },
+  {
+   "id": "p15_t38",
+   "type": "paragraph",
+   "text": "that it is achieved uniquely at Δ∗. Let I𝑑denote the indicator variable = 𝑒−(𝐾−1)𝑐ΨΔ · 𝑃(0) = 𝑒−(𝐾−1)𝑐ΨΔtha^0t 𝑓Ψ(𝑑−Δ∗) > 𝑓Ψ(𝑑). Define . (2)",
+   "zh": "它唯一地在 Δ* 处取得。令 I𝑑 表示指示变量 = 𝑒^{−(𝐾−1)𝑐ΨΔ} · 𝑃(0) = 𝑒^{−(𝐾−1)𝑐ΨΔ}，使得 𝑓Ψ(𝑑 − Δ*) > 𝑓Ψ(𝑑)。定义（式 2）。（公式碎片，保留原文）"
+  }
+ ]
+}

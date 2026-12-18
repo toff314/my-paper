@@ -1,0 +1,362 @@
+{
+  "query": "mixture of agents large language model collaboration",
+  "sources": [
+    "arxiv",
+    "openalex"
+  ],
+  "searchedAt": "2026-11-03",
+  "total": 12,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W4405695223",
+      "title": "A comprehensive survey of large language models and multimodal large language models in medicine",
+      "authors": [
+        "Hanguang Xiao",
+        "Feizhong Zhou",
+        "Xingyue Liu",
+        "Tianqi Liu",
+        "Жипенг Ли",
+        "Xin Liu",
+        "Xiaoxuan Huang"
+      ],
+      "abstract": "",
+      "venue": "Information Fusion",
+      "publishedAt": "2024-12-23",
+      "url": "https://doi.org/10.1016/j.inffus.2024.102888",
+      "pdfUrl": "",
+      "citations": 116,
+      "score": 0.1104,
+      "titleHits": [
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4399511904",
+      "title": "Mixture-of-Agents Enhances Large Language Model Capabilities",
+      "authors": [
+        "Junlin Wang",
+        "Jue Wang",
+        "Ben Athiwaratkun",
+        "Ce Zhang",
+        "James Zou"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) demonstrate substantial capabilities in natural language understanding and generation tasks. With the growing number of LLMs, how to harness the collective expertise of multiple LLMs is an exciting open direction. Toward this goal, we propose a new approach that leverages the collective strengths of multiple LLMs through a Mixture-of-Agents (MoA) methodology. In our approach, we construct a layered MoA architecture wherein each layer comprises multiple LLM agents. Each agent takes all the outputs from agents in the previous layer as auxiliary information in generating its response. MoA models achieves state-of-art performance on AlpacaEval 2.0, MT-Bench and FLASK, surpassing GPT-4 Omni. For example, our MoA using only open-source LLMs is the leader of AlpacaEval 2.0 by a substantial gap, achieving a score of 65.1% compared to 57.5% by GPT-4 Omni.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-06-07",
+      "url": "https://doi.org/10.48550/arxiv.2406.04692",
+      "pdfUrl": "https://arxiv.org/pdf/2406.04692",
+      "citations": 28,
+      "score": 0.1001,
+      "titleHits": [
+        "mixture",
+        "agents",
+        "large",
+        "language",
+        "model"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4409657397",
+      "title": "ColaCare: Enhancing Electronic Health Record Modeling through Large Language Model-Driven Multi-Agent Collaboration",
+      "authors": [
+        "Zixiang Wang",
+        "Yinghao Zhu",
+        "Hang Zhao",
+        "Xiaochen Zheng",
+        "Dehao Sui",
+        "Tianlong Wang",
+        "Wen Tang",
+        "Yasha Wang",
+        "Ewen Munro Harrison",
+        "Chengwei Pan",
+        "Junyi Gao",
+        "Liantao Ma"
+      ],
+      "abstract": "We introduce ColaCare, a framework that enhances Electronic Health Record (EHR) modeling through multi-agent collaboration driven by Large Language Models (LLMs). Our approach seamlessly integrates domain-specific expert models with LLMs to bridge the gap between structured EHR data and text-based reasoning. Inspired by the Multidisciplinary Team (MDT) approach used in clinical settings, ColaCare employs two types of agents: DoctorAgents and a MetaAgent, which collaboratively analyze patient data. Expert models process and generate predictions from numerical EHR data, while LLM agents produce reasoning references and decision-making reports within the MDT-driven collaborative consultation framework. The MetaAgent orchestrates the discussion, facilitating consultations and evidence-based debates among DoctorAgents, simulating diverse expertise in clinical decision-making. We additionally incorporate the Merck Manual of Diagnosis and Therapy (MSD) medical guideline within a retrieval-augmented generation (RAG) module for medical evidence support, addressing the challenge of knowledge currency. Extensive experiments conducted on three EHR datasets demonstrate ColaCare's superior performance in clinical mortality outcome and readmission prediction tasks, underscoring its potential to revolutionize clinical decision support systems and advance personalized precision medicine. All code, case studies and a questionnaire are available at the project website: https://colacare.netlify.app.",
+      "venue": "International World Wide Web Conference (WWW)",
+      "publishedAt": "2025-04-22",
+      "url": "https://doi.org/10.1145/3696410.3714877",
+      "pdfUrl": "",
+      "citations": 28,
+      "score": 0.0993,
+      "titleHits": [
+        "large",
+        "language",
+        "model",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4362515116",
+      "title": "A Survey of Large Language Models",
+      "authors": [
+        "Wayne Xin Zhao",
+        "Kun Zhou",
+        "Junyi Li",
+        "Tianyi Tang",
+        "Zican Dong",
+        "Yupeng Hou",
+        "Beichen Zhang",
+        "Yingqian Min",
+        "Junjie Zhang",
+        "Peiyu Liu",
+        "Xiaolei Wang",
+        "Yifan Du",
+        "Yushuo Chen",
+        "Yushuo Chen",
+        "Zhipeng Chen",
+        "Jinhao Jiang",
+        "Ruiyang Ren",
+        "Yifan Li",
+        "Xinyu Tang",
+        "Peiyu Liu",
+        "Yiwen Hu",
+        "Jian‐Yun Nie",
+        "Ji-Rong Wen"
+      ],
+      "abstract": "Abstract The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies, which establish core model capabilities through large-scale self-supervised training, architectural innovations, and data curation strategies; (2) post-training techniques, including supervised fine-tuning and reinforcement learning, which adapt foundational models to downstream tasks and enhance their alignment and safety; (3) utilization strategies, such as in-context learning, prompt engineering, and agentic reasoning, that optimize real-world deployment and enable effective interaction with external environments; and (4) evaluation methods, encompassing benchmarks for key ability dimensions such as core language capabilities, reasoning, and safety, which support comprehensive and reliable assessment of model performance. Additionally, we identify critical research issues, including those concerning theoretical foundations, efficient scaling, alignment, and agentic capability, and highlight the open challenges they present. By synthesizing state-of-the-art insights and emerging trends, this survey aims to provide a systematic and comprehensive framework for understanding the trajectory, current limitations, and future directions of LLM progress.",
+      "venue": "Frontiers of Computer Science",
+      "publishedAt": "2026-05-09",
+      "url": "https://doi.org/10.1007/s11704-026-60308-3",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+      "citations": 2093,
+      "score": 0.0915,
+      "titleHits": [
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4401834466",
+      "title": "A survey on large language models for recommendation",
+      "authors": [
+        "Likang Wu",
+        "Zhi Zheng",
+        "Zhaopeng Qiu",
+        "Hao Wang",
+        "Hongchao Gu",
+        "Tingjia Shen",
+        "Chuan Qin",
+        "Chen Zhu",
+        "Hengshu Zhu",
+        "Qi Liu",
+        "Hui Xiong",
+        "Enhong Chen"
+      ],
+      "abstract": "",
+      "venue": "World Wide Web",
+      "publishedAt": "2024-08-22",
+      "url": "https://doi.org/10.1007/s11280-024-01291-2",
+      "pdfUrl": "",
+      "citations": 514,
+      "score": 0.0825,
+      "titleHits": [
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7160388285",
+      "title": "Agentic AI-Based Joint Computing and Networking via Mixture of Experts and Large Language Models",
+      "authors": [
+        "Robert-Jeron Reifert",
+        "Alaa Alameer Ahmad",
+        "Hayssam Dahrouj",
+        "Aydin Sezgin"
+      ],
+      "abstract": "Future sixth-generation (6G) mobile networks are envisioned to be equipped with a diverse set of powerful, yet highly specialized, optimization experts. Such a promising vision is concurrently expected to give rise to the need for scalable mechanisms that can select, combine, and orchestrate such experts based on high-level intent and uncertainty descriptions. In this paper, we propose an agentic artificial intelligence (AI)-based network optimization framework that integrates mixture of experts (MoE) architectures with large language models (LLMs). Under the proposed framework, the employed LLM acts as a semantic gate to reason over operator objectives and dynamically compose suitable optimization agents. The proposed framework is formulated in a model-agnostic manner and bridges human-readable network intents with low-level resource allocation decisions, enabling flexible optimization across heterogeneous objectives and operating conditions. As a representative instantiation, we apply the framework to a joint communication and computing network and design a library of specialized optimization experts covering throughput, fairness, and delay-driven objectives under both regular and robust conditions. Numerical simulations demonstrate that the proposed agentic MoE framework consistently achieves near-optimal performance compared to exhaustive expert combinations while outperforming individual experts across diverse objectives, including delay minimization and throughput maximization.",
+      "venue": "IEEE Internet of Things Journal",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1109/jiot.2026.3744211",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.0818,
+      "titleHits": [
+        "mixture",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7161598555",
+      "title": "Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models",
+      "authors": [
+        "Xingjian Wu",
+        "Junkai Lu",
+        "Siyu Yan",
+        "Xiangfei Qiu",
+        "Jilin Hu",
+        "Chenjuan Guo",
+        "Bin Yang"
+      ],
+      "abstract": "Recent advances in Large Language Models (LLMs) have catalyzed the development of multi-agent systems (MAS) for complex reasoning tasks. However, existing MAS typically rely on pre-defined or pre-compiled communication topologies, which limits their flexibility and adaptability to dynamic task requirements. In this work, we propose Differentiable Mixture-of-Agents (DMoA), a self-evolving multi-agent framework that enables elastic and adaptive agent collaboration during inference. Instead of statically constructing workflows, DMoA dynamically routes and activates agents at each reasoning step, allowing the system to implicitly simulate diverse communication topologies and adapt to evolving demands. To achieve this, we design a differentiable, context-aware routing mechanism that leverages recurrent structures to incorporate historical and contextual information, producing sparse agent activations in a step-wise manner. Furthermore, we introduce predictive entropy as self-supervised signals to optimize the routing process, enabling efficient test-time adaptation without external annotations. Extensive experiments across 9 benchmarks demonstrate that DMoA achieves state-of-the-art performance while exhibiting strong efficiency, robustness, and ensembling capabilities.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-05-15",
+      "url": "https://doi.org/10.48550/arxiv.2605.15706",
+      "pdfUrl": "https://arxiv.org/pdf/2605.15706",
+      "citations": 0,
+      "score": 0.0699,
+      "titleHits": [
+        "mixture",
+        "agents",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411452954",
+      "title": "SMoA: Improving Multi-agent Large Language Models with Sparse Mixture-of-Agents",
+      "authors": [
+        "Dawei Li",
+        "Zhen Tan",
+        "Peijia Qian",
+        "Yifan Li",
+        "Kumar Chaudhary",
+        "Lijie Hu",
+        "Jiayi Shen"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in computer science",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.1007/978-981-96-8180-8_5",
+      "pdfUrl": "",
+      "citations": 7,
+      "score": 0.0514,
+      "titleHits": [
+        "mixture",
+        "agents",
+        "large",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4411120325",
+      "title": "Large Language Models and Causal Inference in Collaboration: A Comprehensive Survey",
+      "authors": [
+        "Xiaoyu Liu",
+        "Paiheng Xu",
+        "Junda Wu",
+        "Jiaxin Yuan",
+        "Yifan Yang",
+        "Yuhang Zhou",
+        "Fuxiao Liu",
+        "Tianrui Guan",
+        "Haoliang Wang",
+        "Tong Yu",
+        "Julian McAuley",
+        "Wei Ai",
+        "Furong Huang"
+      ],
+      "abstract": "Xiaoyu Liu, Paiheng Xu, Junda Wu, Jiaxin Yuan, Yifan Yang, Yuhang Zhou, Fuxiao Liu, Tianrui Guan, Haoliang Wang, Tong Yu, Julian McAuley, Wei Ai, Furong Huang. Findings of the Association for Computational Linguistics: NAACL 2025. 2025.",
+      "venue": "Findings of the Association for Computational Linguistics: NAACL",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.427",
+      "pdfUrl": "https://aclanthology.org/2025.findings-naacl.427.pdf",
+      "citations": 30,
+      "score": 0.0512,
+      "titleHits": [
+        "large",
+        "language",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4392873995",
+      "title": "Large Language Models and Causal Inference in Collaboration: A Survey",
+      "authors": [
+        "Xiaoyu Liu",
+        "Paiheng Xu",
+        "Junda Wu",
+        "Jiaxin Yuan",
+        "Yifan Yang",
+        "Yuhang Zhou",
+        "Fuxiao Liu",
+        "Tianrui Guan",
+        "Haoliang Wang",
+        "Tong Yu",
+        "Julian McAuley",
+        "Wei Ai",
+        "Furong Huang"
+      ],
+      "abstract": "Causal inference has shown potential in enhancing the predictive accuracy, fairness, robustness, and explainability of Natural Language Processing (NLP) models by capturing causal relationships among variables. The emergence of generative Large Language Models (LLMs) has significantly impacted various NLP domains, particularly through their advanced reasoning capabilities. This survey focuses on evaluating and improving LLMs from a causal view in the following areas: understanding and improving the LLMs' reasoning capacity, addressing fairness and safety issues in LLMs, complementing LLMs with explanations, and handling multimodality. Meanwhile, LLMs' strong reasoning capacities can in turn contribute to the field of causal inference by aiding causal relationship discovery and causal effect estimations. This review explores the interplay between causal inference frameworks and LLMs from both perspectives, emphasizing their collective potential to further the development of more advanced and equitable artificial intelligence systems.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-03-14",
+      "url": "https://doi.org/10.48550/arxiv.2403.09606",
+      "pdfUrl": "https://arxiv.org/pdf/2403.09606",
+      "citations": 14,
+      "score": 0.0401,
+      "titleHits": [
+        "large",
+        "language",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414320956",
+      "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+      "authors": [
+        "Fali Wang",
+        "Zhiwei Zhang",
+        "Xianren Zhang",
+        "Zongyu Wu",
+        "Tzuhao Mo",
+        "Qiuhao Lu",
+        "Wanjing Wang",
+        "Rui Li",
+        "Junjie Xu",
+        "Xianfeng Tang",
+        "Qi He",
+        "Yao Ma",
+        "Ming S. Huang",
+        "Suhang Wang"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs. Additionally, LLMs often underperform in specialized domains such as healthcare and law due to insufficient domain-specific knowledge, necessitating specialized models. Therefore, Small Language Models (SLMs) are increasingly favored for their low inference latency, cost-effectiveness, efficient development, and easy customization and adaptability. These models are particularly well-suited for resource-limited environments and domain knowledge acquisition, addressing LLMs’ challenges and proving ideal for applications that require localized data handling for privacy, minimal inference latency for efficiency, and domain knowledge acquisition through lightweight fine-tuning. The rising demand for SLMs has spurred extensive research and development. However, a comprehensive survey investigating issues related to the definition, acquisition, application, enhancement, and reliability of SLM remains lacking, prompting us to conduct a detailed survey on these topics. The definition of SLMs varies widely; thus, to standardize, we propose defining SLMs by their capability to perform specialized tasks and suitability for resource-constrained settings, setting boundaries based on the minimal size for emergent abilities and the maximum size sustainable under resource constraints. For other aspects, we provide a taxonomy of relevant models/methods and develop general frameworks for each category to enhance and utilize SLMs effectively. We have compiled the collected SLM models and related methods on GitHub: https://github.com/FairyFali/SLMs-Survey .",
+      "venue": "ACM Transactions on Intelligent Systems and Technology",
+      "publishedAt": "2025-09-18",
+      "url": "https://doi.org/10.1145/3768165",
+      "pdfUrl": "",
+      "citations": 105,
+      "score": 0.0368,
+      "titleHits": [
+        "large",
+        "language",
+        "collaboration"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151100596",
+      "title": "Self-Healing Memory Architectures for Large Language Model-Based Multi-Agent Collaboration",
+      "authors": [
+        "Toby Walsh",
+        "Anton van den Hengel",
+        "Stephen J. Roberts"
+      ],
+      "abstract": "Multi-agent systems built on large language models (LLMs) frequently exchange contextual memory, creating potential vectors for poisoning through malicious prompts or corrupted state propagation. This study proposes a self-healing memory architecture combining semantic anomaly detection and consensus-based repair. Memory embeddings are continuously monitored using cosine similarity drift detection relative to historical stable clusters. When abnormal divergence exceeds a threshold (δ = 0.35), a cross-agent consensus mechanism reconstructs corrupted segments through majority voting and redundancy checks. Evaluation was conducted on 18 collaborative reasoning tasks involving 10–20 LLM agents. Under simulated adversarial prompt injection, task accuracy declined by 29.5% in baseline settings but only 8.3% under the proposed repair framework. Memory corruption persistence time decreased from 14.2 interaction rounds to 4.7 rounds. The architecture enhances resilience against semantic memory poisoning in collaborative LLM ecosystems.",
+      "venue": "American Journal of Artificial Intelligence and Neural Networks",
+      "publishedAt": "2026-04-01",
+      "url": "https://doi.org/10.71465/ajainn3659",
+      "pdfUrl": "https://www.australiansciencejournals.com/ajainn/article/download/3659/4574",
+      "citations": 0,
+      "score": 0.0361,
+      "titleHits": [
+        "large",
+        "language",
+        "model",
+        "collaboration"
+      ]
+    }
+  ]
+}

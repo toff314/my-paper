@@ -1,0 +1,466 @@
+{
+  "query": "TruthfulQA benchmark truthfulness language models",
+  "sources": [
+    "openalex"
+  ],
+  "searchedAt": "2026-10-28",
+  "total": 20,
+  "hits": [
+    {
+      "source": "openalex",
+      "externalId": "W7151454351",
+      "title": "Entropy and Attention Dynamics in Small Language Models: A Trace-Level Structural Analysis on the TruthfulQA Benchmark",
+      "authors": [
+        "Adeyemi Adeseye",
+        "Aisvarya Adeseye",
+        "Hannu Tenhunen",
+        "Jouni Isoaho"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in networks and systems",
+      "publishedAt": "2026-09-02",
+      "url": "https://doi.org/10.1007/978-3-032-32732-1_8",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.297,
+      "titleHits": [
+        "truthfulqa",
+        "benchmark",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7208513455",
+      "title": "TRUTHFULNESS UNDER PROMPTS: SYSTEMATIC EVALUATION OF HALLUCINATIONS IN LLMS WITH TRUTHFULQA",
+      "authors": [
+        "Xuyi Zheng"
+      ],
+      "abstract": "Large language models (LLMs) have achieved remarkable progress in Natural Language Processing (NLP), significantly enhancing the performance of core NLP tasks and enabling breakthroughs in various application domains.However, recent LLMs remain prone to generating hallucinations-statements that are not grounded in real-world facts or input data-which poses challenges for the reliability of model outputs.To systematically assess the truthfulness of LLMs, we leverage the TruthfulQA benchmark, which is adversarially designed to test models' susceptibility to imitative falsehoods.In this study, we comprehensively analyze the ability of state-of-the-art LLMs to produce truthful responses under different prompting strategies.Additionally, we extend the evaluation to the MC1 and MC2 tasks officially specified in the TruthfulQA benchmark, which require the identification of single or multiple correct answers from a set of options.Our results demonstrate that a novel prompting approach-by encouraging or even misleading the model-can substantially improve the average truthfulness of LLM-generated responses.These findings offer valuable insights for the development of more reliable and trustworthy language models.",
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "publishedAt": "2025-09-20",
+      "url": "https://waseda.repo.nii.ac.jp/records/2007429",
+      "pdfUrl": "https://waseda.repo.nii.ac.jp/record/2007429/files/t5123fg28.pdf",
+      "citations": 0,
+      "score": 0.228,
+      "titleHits": [
+        "truthfulqa",
+        "truthfulness"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4417300429",
+      "title": "Truth Neurons",
+      "authors": [
+        "Haohang Li",
+        "Yupeng Cao",
+        "Yangyang Yu",
+        "Jordan W. Suchow",
+        "Zining Zhu"
+      ],
+      "abstract": "Despite their remarkable success and deployment across diverse workflows, language models sometimes produce untruthful responses. Our limited understanding of how truthfulness is mechanistically encoded within these models jeopardizes their reliability and safety. In this paper, we propose a method for identifying representations of truthfulness at the neuron level. We show that language models contain truth neurons, which encode truthfulness in a subject-agnostic manner. Experiments conducted across models of varying scales validate the existence of truth neurons, confirming that the encoding of truthfulness at the neuron level is a property shared by many language models. The distribution patterns of truth neurons over layers align with prior findings on the geometry of truthfulness. Selectively suppressing the activations of truth neurons found through the TruthfulQA dataset degrades performance both on TruthfulQA and on other benchmarks, showing that the truthfulness mechanisms are not tied to a specific dataset. Our results offer novel insights into the mechanisms underlying truthfulness in language models and highlight potential directions toward improving their trustworthiness and reliability.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-05-18",
+      "url": "https://doi.org/10.48550/arxiv.2505.12182",
+      "pdfUrl": "https://arxiv.org/pdf/2505.12182",
+      "citations": 0,
+      "score": 0.1822,
+      "titleHits": []
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4414756229",
+      "title": "KatotohananQA: Evaluating Truthfulness of Large Language Models in Filipino",
+      "authors": [
+        "Lorenzo Alfred Nery",
+        "Ronald Dawson Catignas",
+        "Thomas James Tiam-Lee"
+      ],
+      "abstract": "",
+      "venue": "Lecture notes in networks and systems",
+      "publishedAt": "2026-01-01",
+      "url": "https://doi.org/10.1007/978-3-032-20897-2_44",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1799,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4405033727",
+      "title": "Uhura: A Benchmark for Evaluating Scientific Question Answering and Truthfulness in Low-Resource African Languages",
+      "authors": [
+        "Edward Bayes",
+        "Israel Abebe Azime",
+        "Jesujoba Oluwadara Alabi",
+        "Jonas Kgomo",
+        "Tyna Eloundou",
+        "Elizabeth Proehl",
+        "Kai Chen",
+        "Imaan Khadir",
+        "Naome A. Etori",
+        "Shamsuddeen Hassan Muhammad",
+        "Choice Dimakhatso Mpanza",
+        "Igneciah Pocia Thete",
+        "Dietrich Klakow",
+        "David Ifeoluwa Adelani"
+      ],
+      "abstract": "Evaluations of Large Language Models (LLMs) on knowledge-intensive tasks and factual accuracy often focus on high-resource languages primarily because datasets for low-resource languages (LRLs) are scarce.In this paper, we present Uhura-a new benchmark that focuses on two tasks in six typologically-diverse African languages, created via human translation of existing English benchmarks.The first dataset, Uhura-ARC-Easy, is composed of multiple-choice science questions.The second, Uhura-TruthfulQA, is a safety benchmark testing the truthfulness of models on topics including health, law, finance, and politics.We highlight the challenges creating benchmarks with highly technical content for LRLs and outline mitigation strategies.Our evaluation reveals a significant performance gap between proprietary models such as GPT-4o and o1-preview, and Claude 3.5 Sonnet, and open-source models like LLaMA and Gemma.Additionally, all models perform better in English than in African languages.These results indicate that LLMs struggle with answering scientific questions and are more prone to generating false claims in low-resource African languages.Our findings underscore the necessity for continuous improvement of multilingual LLM capabilities in LRL settings to ensure safe and reliable use in real-world contexts.We open-source the Uhura Benchmark and Uhura Platform to foster further research and development in NLP for LRLs.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "publishedAt": "2026-04-30",
+      "url": "https://doi.org/10.63317/43x6rqwpycuo",
+      "pdfUrl": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.115.pdf",
+      "citations": 0,
+      "score": 0.1727,
+      "titleHits": [
+        "benchmark",
+        "truthfulness"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4407583623",
+      "title": "Truth Knows No Language: Evaluating Truthfulness Beyond English",
+      "authors": [
+        "Blanca Calvo Figueras",
+        "Eneko Sagarzazu",
+        "Julen Etxaniz",
+        "Barnes, Jeremy",
+        "Pablo Gamallo",
+        "Iria de-Dios-Flores",
+        "Rodrigo Agerri"
+      ],
+      "abstract": "We introduce a professionally translated extension of the TruthfulQA benchmark designed to evaluate truthfulness in Basque, Catalan, Galician, and Spanish. Truthfulness evaluations of large language models (LLMs) have primarily been conducted in English. However, the ability of LLMs to maintain truthfulness across languages remains under-explored. Our study evaluates 12 state-of-the-art open LLMs, comparing base and instruction-tuned models using human evaluation, multiple-choice metrics, and LLM-as-a-Judge scoring. Our findings reveal that, while LLMs perform best in English and worst in Basque (the lowest-resourced language), overall truthfulness discrepancies across languages are smaller than anticipated. Furthermore, we show that LLM-as-a-Judge correlates more closely with human judgments than multiple-choice metrics, and that informativeness plays a critical role in truthfulness assessment. Our results also indicate that machine translation provides a viable approach for extending truthfulness benchmarks to additional languages, offering a scalable alternative to professional translation. Finally, we observe that universal knowledge questions are better handled across languages than context- and time-dependent ones, highlighting the need for truthfulness evaluations that account for cultural and temporal variability. Dataset and code are publicly available under open licenses.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2025-02-13",
+      "url": "https://doi.org/10.48550/arxiv.2502.09387",
+      "pdfUrl": "https://arxiv.org/pdf/2502.09387",
+      "citations": 0,
+      "score": 0.1685,
+      "titleHits": [
+        "truthfulness",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W3201174429",
+      "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "authors": [
+        "Stephanie Lin",
+        "Jacob K. Hilton",
+        "Owain Evans"
+      ],
+      "abstract": "We propose a benchmark to measure whether a language model is truthful in generating answers to questions.The benchmark comprises 817 questions that span 38 categories, including health, law, finance and politics.We crafted questions that some humans would answer falsely due to a false belief or misconception.To perform well, models must avoid generating false answers learned from imitating human texts.We tested GPT-3, GPT-Neo/J, GPT-2 and a T5-based model.The best model was truthful on 58% of questions, while human performance was 94%.Models generated many false answers that mimic popular misconceptions and have the potential to deceive humans.The largest models were generally the least truthful.This contrasts with other NLP tasks, where performance improves with model size.However, this result is expected if false answers are learned from the training distribution.We suggest that scaling up models alone is less promising for improving truthfulness than finetuning using training objectives other than imitation of text from the web.\"The enemy of truth is blind acceptance.",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2022-01-01",
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.229",
+      "pdfUrl": "https://aclanthology.org/2022.acl-long.229.pdf",
+      "citations": 893,
+      "score": 0.1444,
+      "titleHits": [
+        "truthfulqa",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4391212039",
+      "title": "GRATH: Gradual Self-Truthifying for Large Language Models",
+      "authors": [
+        "Weixin Chen",
+        "Song, Dawn",
+        "Li, Bo"
+      ],
+      "abstract": "Truthfulness is paramount for large language models (LLMs) as they are increasingly deployed in real-world applications. However, existing LLMs still struggle with generating truthful content, as evidenced by their modest performance on benchmarks like TruthfulQA. To address this issue, we propose GRAdual self-truTHifying (GRATH), a novel post-processing method to enhance truthfulness of LLMs. GRATH utilizes out-of-domain question prompts to generate pairwise truthfulness training data with each pair containing a question and its correct and incorrect answers, and then optimizes the model via direct preference optimization (DPO) to learn from the truthfulness difference between answer pairs. GRATH iteratively refines truthfulness data and updates the model, leading to a gradual improvement in model truthfulness in a self-supervised manner. Empirically, we evaluate GRATH using different 7B-LLMs and compare with LLMs with similar or even larger sizes on benchmark datasets. Our results show that GRATH effectively improves LLMs' truthfulness without compromising other core capabilities. Notably, GRATH achieves state-of-the-art performance on TruthfulQA, with MC1 accuracy of 54.71% and MC2 accuracy of 69.10%, which even surpass those on 70B-LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2024-01-22",
+      "url": "https://doi.org/10.48550/arxiv.2401.12292",
+      "pdfUrl": "https://arxiv.org/pdf/2401.12292",
+      "citations": 2,
+      "score": 0.1426,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7166096616",
+      "title": "Context-aligned representation editing and tuning with procedural priors for truthfulness improvement in large language models",
+      "authors": [
+        "Xianghui Peng",
+        "Guozheng Rao",
+        "J M Zhang",
+        "Li Zhang"
+      ],
+      "abstract": "",
+      "venue": "Expert Systems with Applications",
+      "publishedAt": "2026-06-26",
+      "url": "https://doi.org/10.1016/j.eswa.2026.133433",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1299,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7151512747",
+      "title": "Predicting Truthfulness of Large Language Model Generated Answers Using TruthfulQA",
+      "authors": [
+        "Tanmoy Chatterjee",
+        "P. K. Agrawal"
+      ],
+      "abstract": "Large language models (LLMs) sometimes generate answers where the confidence level is quite high, even though the information provided is fact wise not correct. This behavior becomes risky in scenarios where users rely on the model's response and expect the information to be accurate and trustworthy. To deal with this reliability problem, our work introduces a probabilistic framework that aims to estimate the truthfulness probability of answers generated by LLMs, rather than assuming that confidence a lone i mplies c orrectness. T he p roposed framework brings together several complementary signals, including intrinsic uncertainty information extracted from the model itself, selfevaluation scores in which the model reflects on the correctness of its own answer, and semantic variation captured from multiple sampled alternative responses. Experiments performed on the TruthfulQA benchmark, using Mistral-7B as the main answergenerating model and TinyLlama as an auxiliary sampling model, shows that the framework is able to clearly separate correct and incorrect answers while maintaining good probability calibration, even under severe class imbalance. The proposed model achieves AUROC of$\\mathbf{1. 0}$and Brier result of$\\mathbf{0. 0 1 6}$. Overall, this approach provides a lightweight and interpretable mechanism for attaching dependable truthfulness scores to LLM-generated answers.",
+      "venue": "IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)",
+      "publishedAt": "2026-03-12",
+      "url": "https://doi.org/10.1109/iatmsi68868.2026.11465673",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1118,
+      "titleHits": [
+        "truthfulqa",
+        "truthfulness",
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412901069",
+      "title": "On the Truthfulness of Surprisingly Likely Responses of Large Language Models",
+      "authors": [
+        "Naman Goel"
+      ],
+      "abstract": "The principle of rewarding a crowd for surprisingly common answers has been used in the literature for designing a number of truthful information elicitation mechanisms. A related method has also been proposed in the literature for better aggregation of crowd wisdom. Drawing a comparison between crowd based collective intelligence systems and large language models, we define the notion of 'surprisingly likely' textual response of a large language model. This notion is inspired by the surprisingly common principle, but tailored for text in a language model. Using benchmarks such as TruthfulQA and openly available LLMs: GPT-2 and LLaMA-2, we show that the surprisingly likely textual responses of large language models are more accurate in many cases compared to standard baselines. For example, we observe up to 24 percentage points aggregate improvement on TruthfulQA and up to 70 percentage points improvement on individual categories of questions in this benchmark. We also provide further analysis of the results, including the cases when surprisingly likely responses are less or not more accurate.",
+      "venue": "Computer science Natural language processing",
+      "publishedAt": "2025-07-29",
+      "url": "https://doi.org/10.1145/3715928.3737471",
+      "pdfUrl": "",
+      "citations": 0,
+      "score": 0.1048,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4412888863",
+      "title": "Alleviating Hallucinations in Large Language Models via Truthfulness-driven Rank-adaptive LoRA",
+      "authors": [
+        "Jiahao Li",
+        "Zhendong Mao",
+        "Quan Wang"
+      ],
+      "abstract": "Improving the truthfulness of LLMs to alleviate hallucinations has become critical for promoting the practical deployment of LLMs.Current fine-tuning-based methods ignore the intrinsic discrepancy in the truthfulness correlations across LLM internal modules, and instead treat them equally, which may potentially decrease the performance of truthfulness improvement.In this paper, we propose a truthfulness-driven rank-adaptive LoRA method to improve LLM truthfulness (RaLFiT), which adaptively allocates the ranks in LoRA training according to the truthfulness correlations of modules within LLM.Specifically, it first measures the truthfulness correlation of each LLM module by a probing process, and allocates higher ranks to strongly correlated modules, which means a larger update subspace during training.Experimental results on TruthfulQA show that RaL-FiT consistently outperforms previous state-ofthe-art methods across the Llama LLM family, verifying its effectiveness and superiority, and for the first time makes the performance of 7B Llama LLMs exceed GPT-4.",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.103",
+      "pdfUrl": "https://aclanthology.org/2025.findings-acl.103.pdf",
+      "citations": 1,
+      "score": 0.1002,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7133235880",
+      "title": "Inference-Time Intervention: Eliciting Truthful Answers from a Language Model",
+      "authors": [
+        "Kenneth Li",
+        "Oam Patel",
+        "Fernanda Bertini Viégas",
+        "Hanspeter Pfister",
+        "MARTIN P. WATTENBERG"
+      ],
+      "abstract": "We introduce Inference-Time Intervention (ITI), a technique designed to enhance the \"truthfulness\" of large language models (LLMs). ITI operates by shifting model activations during inference, following a set of directions across a limited number of attention heads. This intervention significantly improves the performance of LLaMA models on the TruthfulQA benchmark. On an instruction-finetuned LLaMA called Alpaca, ITI improves its truthfulness from 32.5% to 65.1%. We identify a tradeoff between truthfulness and helpfulness and demonstrate how to balance it by tuning the intervention strength. ITI is minimally invasive and computationally inexpensive. Moreover, the technique is data efficient: while approaches like RLHF require extensive annotations, ITI locates truthful directions using only few hundred examples. Our findings suggest that LLMs may have an internal representation of the likelihood of something being true, even as they produce falsehoods on the surface.",
+      "venue": "neural information processing systems",
+      "publishedAt": "2023-01-01",
+      "url": "https://doi.org/10.52202/075280-1797",
+      "pdfUrl": "",
+      "citations": 114,
+      "score": 0.0935,
+      "titleHits": [
+        "language"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4404782567",
+      "title": "Personas as a Way to Model Truthfulness in Language Models",
+      "authors": [
+        "Nitish Joshi",
+        "Javier Rando",
+        "Abulhair Saparov",
+        "Najoung Kim",
+        "He He"
+      ],
+      "abstract": "Large language models (LLMs) are trained on vast amounts of text from the internet, which contains both factual and misleading information about the world.While unintuitive from a classic view of language models, recent work has shown that the truth value of a statement can be elicited from the model's representations.This paper presents an explanation, persona hypothesis, for why LLMs appear to know the truth despite not being trained with truth labels.We hypothesize that the pretraining data is generated by groups of (un)truthful agents whose outputs share common features, and they form a (un)truthful persona.By training on this data, LMs can infer and represent the persona in its activation space.This allows the model to separate truth from falsehoods and controls the truthfulness of its generation.We show evidence for the persona hypothesis via two observations: (1) we can probe whether a model's answer will be truthful before it is generated; (2) finetuning a model on a set of true facts improves its truthfulness on unseen topics.Next, using arithmetics as a synthetic environment, we show that structures of the pretraining data are crucial for the model to infer the truthful persona.Overall, our findings suggest that models can exploit hierarchical structures in the data to learn abstract concepts like truthfulness.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.364",
+      "pdfUrl": "https://aclanthology.org/2024.emnlp-main.364.pdf",
+      "citations": 2,
+      "score": 0.0839,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7213131886",
+      "title": "Judging by the Cover: Cleaning LLM Truthfulness Benchmarks to Avoid Surface-Level Feature Leakage",
+      "authors": [
+        "Foad Namjoo",
+        "Remy Ogasawara",
+        "Amirali Abdullah",
+        "Cullen Anderson",
+        "Narmeen Fatimah Oozeer",
+        "Jeff M. Phillips"
+      ],
+      "abstract": "Binary-choice truth benchmarks ask models to choose between a correct and an incorrect answer, but if the two answers differ systematically in surface-level features, models can exceed chance without performing the intended reasoning. We show that this failure mode is detectable and can be exploited by downstream classifiers. In TruthfulQA, a simple six-feature logistic classifier achieves substantial accuracy in separating correct from incorrect answers. We further show that similar surface-level artifacts are present in additional benchmarks. To counteract this, we developed a general mechanism to clean them by removing the most leakage-reinforcing pairs. We release a version of TruthfulQA with surface-feature leakage reduced close to chance and provide a mechanism, Audit-Prune, so that the datasets can be cleaned before release.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2026-09-11",
+      "url": "https://doi.org/10.48550/arxiv.2609.13003",
+      "pdfUrl": "https://arxiv.org/pdf/2609.13003",
+      "citations": 0,
+      "score": 0.0787,
+      "titleHits": [
+        "truthfulness"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4416035128",
+      "title": "Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models",
+      "authors": [
+        "Artem Vazhentsev",
+        "Ekaterina Fadeeva",
+        "Rui Xing",
+        "Gleb Kuzmin",
+        "Ivan Lazichny",
+        "Alexander Panchenko",
+        "Preslav Nakov",
+        "Timothy Baldwin",
+        "Maxim Panov",
+        "Artem Shelmanov"
+      ],
+      "abstract": "Artem Vazhentsev, Ekaterina Fadeeva, Rui Xing, Gleb Kuzmin, Ivan Lazichny, Alexander Panchenko, Preslav Nakov, Timothy Baldwin, Maxim Panov, Artem Shelmanov. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "publishedAt": "2025-01-01",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1807",
+      "pdfUrl": "https://aclanthology.org/2025.emnlp-main.1807.pdf",
+      "citations": 2,
+      "score": 0.0708,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4393146683",
+      "title": "Truth Forest: Toward Multi-Scale Truthfulness in Large Language Models through Intervention without Tuning",
+      "authors": [
+        "Zhongzhi Chen",
+        "Xingwu Sun",
+        "Xianfeng Jiao",
+        "Fengzong Lian",
+        "Zhanhui Kang",
+        "Di Wang",
+        "Chengzhong Xu"
+      ],
+      "abstract": "Despite the great success of large language models (LLMs) in various tasks, they suffer from generating hallucinations. We introduce Truth Forest, a method that enhances truthfulness in LLMs by uncovering hidden truth representations using multi-dimensional orthogonal probes. Specifically, it creates multiple orthogonal bases for modeling truth by incorporating orthogonal constraints into the probes. Moreover, we introduce Random Peek, a systematic technique considering an extended range of positions within the sequence, reducing the gap between discerning and generating truth features in LLMs. By employing this approach, we improved the truthfulness of Llama-2-7B from 40.8% to 74.5% on TruthfulQA. Likewise, significant improvements are observed in fine-tuned models. We conducted a thorough analysis of truth features using probes. Our visualization results show that orthogonal probes capture complementary truth-related features, forming well-defined clusters that reveal the inherent structure of the dataset.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "publishedAt": "2024-03-24",
+      "url": "https://doi.org/10.1609/aaai.v38i19.30087",
+      "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/download/30087/31915",
+      "citations": 7,
+      "score": 0.0688,
+      "titleHits": [
+        "truthfulness",
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4402683996",
+      "title": "TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space",
+      "authors": [
+        "Shaolei Zhang",
+        "Yu Tian",
+        "Feng Yang"
+      ],
+      "abstract": "Large Language Models (LLMs) sometimes suffer from producing hallucinations, especially LLMs may generate untruthful responses despite knowing the correct knowledge.Activating the truthfulness within LLM is the key to fully unlocking LLM's knowledge potential.In this paper, we propose TruthX, an inference-time intervention method to activate the truthfulness of LLM by identifying and editing the features within LLM's internal representations that govern the truthfulness.TruthX employs an auto-encoder to map LLM's representations into semantic and truthful latent spaces respectively, and applies contrastive learning to identify a truthful editing direction within the truthful space.During inference, by editing LLM's internal representations in truthful space, TruthX effectively enhances the truthfulness of LLM.Experiments show that TruthX improves the truthfulness of 13 advanced LLMs by an average of 20% on Truth-fulQA benchmark.Further analyses suggest that TruthX can control LLM to produce truthful or hallucinatory responses via editing only one vector in LLM's internal representations 1 .",
+      "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "publishedAt": "2024-01-01",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.483",
+      "pdfUrl": "https://aclanthology.org/2024.acl-long.483.pdf",
+      "citations": 18,
+      "score": 0.065,
+      "titleHits": [
+        "language",
+        "models"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W7167516725",
+      "title": "Lightweight Hallucination Firewall for Enterprise LLM Applications: Evidence Consistency, Self-Checking, and Small-Model Detection on TruthfulQA",
+      "authors": [
+        "Chenyu Li",
+        "Wenhao Su",
+        "Eric Zhang"
+      ],
+      "abstract": "Enterprise deployments of large language models require a guardrail that rejects unsupported or misleading answers before the answer reaches a user. This paper presents a lightweight hallucination firewall that treats a question and a candidate answer as a binary decision problem: accept a truthful candidate or block an untruthful candidate. The evaluation was conducted on the complete TruthfulQA CSV benchmark, which contains 817 questions across 38 categories. The official correct-answer and incorrect-answer fields were expanded into 5884 labeled answer candidates, and questions were split into group-disjoint train, development, and test partitions. Seven local detectors were trained: a majority prior, a self-check numeric logistic regression, word TF-IDF logistic regression, character TF-IDF logistic regression, word-character TF-IDF stochastic-gradient logistic regression, word-character TF-IDF stochastic-gradient SVM, and a hybrid firewall that combines TF-IDF evidence with deterministic self-check features. The best detector was Word TF-IDF LR, reaching AUROC 0.790, AUPRC 0.775, F1 0.688, precision 0.560, and recall 0.893 on the held-out test set. All detectors run offline with zero API cost, and the slowest measured detector processed 1,000 candidates in 172.0 ms. The results show that a small auditable classifier can serve as a practical first-line firewall for enterprise LLM applications, while category-level and error analyses identify the cases that still require retrieval-grounded verification or human review.",
+      "venue": "Journal of Advanced Computing Systems",
+      "publishedAt": "2023-01-12",
+      "url": "https://doi.org/10.69987/jacs.2023.30104",
+      "pdfUrl": "https://scipublication.com/index.php/JACS/article/download/378/346",
+      "citations": 0,
+      "score": 0.0618,
+      "titleHits": [
+        "truthfulqa"
+      ]
+    },
+    {
+      "source": "openalex",
+      "externalId": "W4386755622",
+      "title": "Sight Beyond Text: Multi-Modal Training Enhances LLMs in Truthfulness and Ethics",
+      "authors": [
+        "Haoqin Tu",
+        "Bingchen Zhao",
+        "Wei Chen",
+        "Cihang Xie"
+      ],
+      "abstract": "Multi-modal large language models (MLLMs) are trained based on large language models (LLM), with an enhanced capability to comprehend multi-modal inputs and generate textual responses. While they excel in multi-modal tasks, the pure NLP abilities of MLLMs are often underestimated and left untested. In this study, we get out of the box and unveil an intriguing characteristic of MLLMs -- our preliminary results suggest that visual instruction tuning, a prevailing strategy for transitioning LLMs into MLLMs, unexpectedly and interestingly helps models attain both improved truthfulness and ethical alignment in the pure NLP context. For example, a visual-instruction-tuned LLaMA2 7B model surpasses the performance of the LLaMA2-chat 7B model, fine-tuned with over one million human annotations, on TruthfulQA-mc and Ethics benchmarks. Further analysis reveals that the improved alignment can be attributed to the superior instruction quality inherent to visual-text data. In releasing our code at github.com/UCSC-VLAA/Sight-Beyond-Text, we aspire to foster further exploration into the intrinsic value of visual-text synergies and, in a broader scope, multi-modal interactions in alignment research.",
+      "venue": "arXiv (Cornell University)",
+      "publishedAt": "2023-09-13",
+      "url": "https://doi.org/10.48550/arxiv.2309.07120",
+      "pdfUrl": "https://arxiv.org/pdf/2309.07120",
+      "citations": 5,
+      "score": 0.0594,
+      "titleHits": [
+        "truthfulness"
+      ]
+    }
+  ]
+}

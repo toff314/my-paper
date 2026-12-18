@@ -1,0 +1,4 @@
+THIN	R30	28	https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-records.html
+OK	R31	11367	https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html
+OK	R32	2841	https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-cwl.html
+OK	R33	2221	https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-s3.html

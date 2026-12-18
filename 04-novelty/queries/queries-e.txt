@@ -1,0 +1,8 @@
+# 方法论范本检索（第五批）
+# 目的：为改进版报告找「可模仿的写法范式」——benchmark 构建 / 现象发现 / 标注体系 / 校准评测
+llm benchmark construction design principles evaluation
+measurement study deployed llm assistant failure modes
+annotation scheme inter annotator agreement claim verification
+risk coverage selective prediction evaluation protocol
+cloud api documentation question answering benchmark
+taxonomy of llm errors empirical study
