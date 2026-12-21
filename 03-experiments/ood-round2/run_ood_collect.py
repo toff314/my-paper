@@ -82,8 +82,23 @@ def ask(provider: str, question: str, timeout: int) -> dict:
                 error = f"json decode failed: {exc}"
         else:
             error = (stdout or proc.stderr.strip() or "empty output")[:500]
-        return {"answer": parsed.get("answer", ""), "references": parsed.get("references", []),
-                "latency_s": round(latency, 1), "returncode": proc.returncode, "error": error}
+        answer = parsed.get("answer", "")
+        events = parsed.get("events") or []
+        kind = ""
+        if not answer and not error:
+            # 空答案：把事件里的原因记下来（如华为配额超限：rollback 事件里带文案）
+            for ev in events:
+                c = ev.get("content")
+                if isinstance(c, str) and c.strip():
+                    if "超上限" in c or "次数" in c:
+                        error = "quota_exceeded: " + c.strip()[:200]
+                        break
+                    kind = ev.get("event") or ev.get("status") or kind
+            if not kind:
+                kind = ",".join(str(e.get("event") or e.get("status") or "") for e in events)[:200]
+        return {"answer": answer, "references": parsed.get("references", []),
+                "latency_s": round(latency, 1), "returncode": proc.returncode, "error": error,
+                "event_kind": kind}
     except subprocess.TimeoutExpired:
         return {"answer": "", "references": [], "latency_s": timeout, "returncode": -1,
                 "error": "timeout"}

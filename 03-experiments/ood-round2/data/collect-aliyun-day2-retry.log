@@ -1,0 +1,48 @@
+[aliyun] 总 90 题，已完成 45，本次最多 45，输出 /home/yuanwu/cspm/.project/research/vecd-paper/03-experiments/ood-round2/data/teacher-ood-aliyun.jsonl
+[aliyun] N-046 ok=True len=55 refs=0 54.0s
+[aliyun] N-047 ok=True len=55 refs=0 54.1s
+[aliyun] N-048 ok=True len=55 refs=0 54.9s
+[aliyun] N-049 ok=True len=55 refs=0 54.3s
+[aliyun] N-050 ok=True len=55 refs=0 54.0s
+[aliyun] N-051 ok=True len=55 refs=0 54.4s
+[aliyun] N-052 ok=True len=55 refs=0 60.2s
+[aliyun] N-053 ok=True len=55 refs=0 55.5s
+[aliyun] N-054 ok=True len=55 refs=0 54.9s
+[aliyun] N-055 ok=True len=55 refs=0 54.0s
+[aliyun] N-056 ok=False len=0 refs=0 52.6s err=Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/site-packag
+[aliyun] N-057 ok=True len=55 refs=0 59.2s
+[aliyun] N-058 ok=True len=55 refs=0 55.1s
+[aliyun] N-059 ok=True len=55 refs=0 54.6s
+[aliyun] N-060 ok=True len=55 refs=0 55.6s
+[aliyun] N-061 ok=True len=77 refs=0 84.0s
+[aliyun] N-062 ok=True len=635 refs=2 66.2s
+[aliyun] N-063 ok=True len=381 refs=0 64.7s
+[aliyun] N-064 ok=True len=323 refs=1 66.0s
+[aliyun] N-065 ok=True len=432 refs=3 65.5s
+[aliyun] N-066 ok=True len=707 refs=0 65.0s
+[aliyun] N-067 ok=True len=395 refs=0 64.2s
+[aliyun] N-068 ok=True len=459 refs=0 61.0s
+[aliyun] N-069 ok=True len=349 refs=0 59.2s
+[aliyun] N-070 ok=True len=457 refs=0 68.6s
+[aliyun] N-071 ok=True len=519 refs=4 65.9s
+[aliyun] N-072 ok=True len=460 refs=0 62.5s
+[aliyun] N-073 ok=True len=642 refs=0 65.3s
+[aliyun] N-074 ok=True len=428 refs=0 59.4s
+[aliyun] N-075 ok=True len=239 refs=0 60.4s
+[aliyun] N-076 ok=True len=513 refs=0 63.0s
+[aliyun] N-077 ok=True len=467 refs=0 68.8s
+[aliyun] N-078 ok=True len=377 refs=0 59.8s
+[aliyun] N-079 ok=True len=518 refs=3 66.5s
+[aliyun] N-080 ok=True len=466 refs=4 70.1s
+[aliyun] N-081 ok=True len=522 refs=3 71.0s
+[aliyun] N-082 ok=True len=637 refs=6 68.8s
+[aliyun] N-083 ok=True len=445 refs=0 62.0s
+[aliyun] N-084 ok=True len=435 refs=0 63.4s
+[aliyun] N-085 ok=True len=472 refs=6 66.2s
+[aliyun] N-086 ok=True len=476 refs=2 65.2s
+[aliyun] N-087 ok=True len=1115 refs=4 73.3s
+[aliyun] N-088 ok=True len=334 refs=1 63.4s
+[aliyun] N-089 ok=True len=449 refs=5 65.1s
+[aliyun] N-090 ok=True len=164 refs=0 57.6s
+[aliyun] 本次完成 45 题
