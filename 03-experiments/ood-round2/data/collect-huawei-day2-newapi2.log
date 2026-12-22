@@ -1,0 +1,22 @@
+[huawei] 总 90 题，已完成 70，本次最多 20，输出 /home/yuanwu/cspm/.project/research/vecd-paper/03-experiments/ood-round2/data/teacher-ood-huawei.jsonl
+[huawei] N-047 ok=True len=214 refs=0 122.3s
+[huawei] N-048 ok=True len=193 refs=0 35.1s
+[huawei] N-050 ok=True len=185 refs=0 32.4s
+[huawei] N-053 ok=True len=189 refs=0 44.3s
+[huawei] N-054 ok=True len=175 refs=0 122.9s
+[huawei] N-056 ok=True len=197 refs=0 34.3s
+[huawei] N-060 ok=True len=209 refs=0 44.1s
+[huawei] N-042 ok=True len=112 refs=0 44.3s
+[huawei] N-051 ok=True len=132 refs=0 32.1s
+[huawei] N-059 ok=True len=144 refs=0 31.8s
+[huawei] N-078 ok=True len=966 refs=0 86.0s
+[huawei] N-088 ok=True len=143 refs=0 32.8s
+[huawei] N-090 ok=True len=112 refs=0 127.0s
+[huawei] N-049 ok=True len=114 refs=0 32.3s
+[huawei] N-052 ok=True len=139 refs=0 134.3s
+[huawei] N-057 ok=True len=138 refs=0 32.3s
+[huawei] N-041 ok=True len=134 refs=0 43.3s
+[huawei] N-046 ok=True len=124 refs=0 123.4s
+[huawei] N-055 ok=True len=131 refs=0 136.1s
+[huawei] N-080 ok=True len=133 refs=0 122.1s
+[huawei] 本次完成 20 题

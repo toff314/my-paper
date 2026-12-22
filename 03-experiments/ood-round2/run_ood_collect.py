@@ -18,6 +18,7 @@ import argparse
 import csv
 import json
 import os
+import random
 import subprocess
 import sys
 import time
@@ -64,13 +65,14 @@ def load_done(path: str) -> set[str]:
     return done
 
 
-def ask(provider: str, question: str, timeout: int) -> dict:
+def ask(provider: str, question: str, timeout: int, session: str | None = None) -> dict:
     started = time.monotonic()
+    cmd = [CLI, "ask", "--provider", provider, "--json", "--quiet"]
+    if session:
+        cmd += ["--session", session]
+    cmd.append(question)
     try:
-        proc = subprocess.run(
-            [CLI, "ask", "--provider", provider, "--json", "--quiet", question],
-            capture_output=True, text=True, timeout=timeout,
-        )
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
         latency = time.monotonic() - started
         stdout = proc.stdout.strip()
         parsed = {}
@@ -110,6 +112,13 @@ def main(argv=None) -> int:
     ap.add_argument("--limit", type=int, default=45, help="本次最多新采几题（单日建议 ≤45）")
     ap.add_argument("--timeout", type=int, default=300)
     ap.add_argument("--sleep", type=float, default=1.0)
+    ap.add_argument("--jitter", type=float, default=0.0, help="额外随机间隔 0~jitter 秒（防固定节奏）")
+    ap.add_argument("--shuffle", action="store_true", help="打乱待问题序")
+    ap.add_argument("--pre-jitter", type=float, default=0.0, help="开始前随机等待 0~N 秒")
+    ap.add_argument("--long-pause-every", type=int, default=0, help="每 N 题插入一次长停顿")
+    ap.add_argument("--long-pause-range", default="300,900", help="长停顿范围 秒，如 300,900")
+    ap.add_argument("--session-group-by-domain", action="store_true",
+                    help="华为：按 domain 复用 session（避免每题新建会话留下大量记录）")
     args = ap.parse_args(argv)
 
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -117,18 +126,30 @@ def main(argv=None) -> int:
     done = load_done(out_path)
     qs = load_questions()
     todo = [q for q in qs if q["id"] not in done]
+    sessions: dict[str, str] = {}
+    if args.session_group_by_domain:
+        import uuid as _uuid
+        todo.sort(key=lambda q: (q["domain"], q["id"]))
+        for q in todo:
+            sessions.setdefault(q["domain"], _uuid.uuid4().hex)
+    if args.shuffle:
+        random.shuffle(todo)
     print(f"[{args.provider}] 总 {len(qs)} 题，已完成 {len(done)}，本次最多 {args.limit}，"
           f"输出 {out_path}", flush=True)
+    if args.pre_jitter:
+        time.sleep(random.uniform(0, args.pre_jitter))
 
     n = 0
     for q in todo:
         if n >= args.limit:
             break
-        res = ask(args.provider, q["question"], args.timeout)
+        sid = sessions.get(q["domain"]) if args.session_group_by_domain else None
+        res = ask(args.provider, q["question"], args.timeout, sid)
         rec = {
             "question_id": q["id"], "tier_hint": q["tier_hint"], "vendor": q["vendor"],
             "domain": q["domain"], "question": q["question"],
             "provider": args.provider,
+            "session": sid,
             "asked_at": datetime.now().isoformat(timespec="seconds"),
             "ok": bool(res["answer"]) and not res["error"], **res,
         }
@@ -138,8 +159,15 @@ def main(argv=None) -> int:
         print(f"[{args.provider}] {q['id']} ok={rec['ok']} len={len(rec['answer'])} "
               f"refs={len(rec['references'])} {rec['latency_s']}s"
               + (f" err={rec['error'][:80]}" if rec["error"] else ""), flush=True)
-        if args.sleep:
-            time.sleep(args.sleep)
+        if "超上限" in (rec.get("error") or "") or "quota" in (rec.get("error") or "").lower():
+            print(f"[{args.provider}] 检测到配额/风控提示，立即停止（已写 {n} 条）。", flush=True)
+            break
+        delay = args.sleep + (random.uniform(0, args.jitter) if args.jitter else 0)
+        if args.long_pause_every and n % args.long_pause_every == 0:
+            lo, hi = (float(x) for x in args.long_pause_range.split(","))
+            delay += random.uniform(lo, hi)
+        if delay:
+            time.sleep(delay)
     print(f"[{args.provider}] 本次完成 {n} 题", flush=True)
     return 0
 

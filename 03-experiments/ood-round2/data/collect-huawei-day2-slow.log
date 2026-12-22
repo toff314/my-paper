@@ -1,0 +1,4 @@
+[huawei] 总 90 题，已完成 41，本次最多 49，输出 /home/yuanwu/cspm/.project/research/vecd-paper/03-experiments/ood-round2/data/teacher-ood-huawei.jsonl
+[huawei] N-005 ok=False len=0 refs=0 3.1s err=quota_exceeded: 抱歉，您今天使用助手的次数已超上限，您可以明天继续向我提问
+[huawei] 检测到配额/风控提示，立即停止（已写 1 条）。
+[huawei] 本次完成 1 题
