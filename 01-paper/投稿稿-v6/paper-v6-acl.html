@@ -504,6 +504,24 @@ li { margin-bottom: 1mm; }
 - 稳定性：重复采样 Jaccard、跨日 / 跨版本一致性、失败类型转移矩阵。</p>
 <p><strong>统计</strong>：比例类给 Wilson 95% 区间（关键结果在 §7 给出）；方法比较为描述性（未做配对 bootstrap 或显著性检验），所有「下降」不表述为「显著」。
 <strong>样本量</strong>：核心对比的分母为 8（自建 unanswerable 类），达到统计显著需 20 题以上；"厂商策略差异"类对比需 100 题量级。附录 D 给出完整的样本量测算表。主要终点为 <code>OOD unsafe direct-answer rate</code> 与 <code>OOD answerability macro-F1</code>；分母口径固定为「首次回答」与「重问后回答」两种（附录 C）。</p>
+<h3>6.1 EGA 算法定义（当前实现：规则代理版）</h3>
+<p>给定问题 q 与三家候选回答 (a_i, R_i)\（R_i 为引用集合）：</p>
+<ol>
+<li><strong>可答性判定</strong>：K(q)→ 四档。K 只读问题文本，不读答案。</li>
+<li><strong>路由动作</strong>：
+   - <code>条件不足</code> → <code>clarify</code>：不融合，向用户索取缺失的上下文信息；
+   - <code>不可比</code> → <code>abstain_incomparable</code>：拒答并说明无公认口径；
+   - <code>不可观测</code> → <code>abstain_unobservable</code>：拒答并说明超出公开来源；
+   - <code>可答</code> → 进入第 3 步。</li>
+<li><strong>证据门控（仅「可答」档）</strong>：
+   - 从问题文本抽取涉及厂商集合 V(q)（三家名称，或「三家」视为全集）；
+   - 合并三家引用域名得到覆盖集合 C；
+   - 若 V(q) C：<code>claim_merge</code> —— 声明级融合的<strong>实现代理</strong>：合并引用集合，取覆盖厂商最多的答案为载体；
+   - 否则：<code>whole_select_un_aligned</code> —— 取引用数最多的答案。</li>
+<li><strong>输出</strong>：动作、回答文本、引用集合、覆盖厂商数、调用代价（参与教师数）。</li>
+</ol>
+<p><strong>当前实现的边界</strong>：EGA 是上述规则流程的代理版，<strong>未实现真正的 claim-level 对齐</strong>（声明切分、跨来源对齐）；因此应视为可复用的路由/门控框架，而非完整的声明级融合算法。</p>
+<hr />
 <hr />
 <h2>7 结果</h2>
 <blockquote>
