@@ -9,6 +9,7 @@
 
 | 子目录 | 内容 |
 |---|---|
+| `投稿稿-v6/` | **当前主稿（2026-12-23）**：v4 诚实边界 + v5 局部修正整合：`paper-v6-acl.md/pdf`、`paper-v6-appendix.md` |
 | `投稿稿-v5/` | **当前主稿（2026-12-23）**：主张收缩 + 口径统一 + 选择性表述；`paper-v5-acl.md/pdf`、`paper-v5-appendix.md`、`README.md` |
 | `投稿稿-v4/` | **按同行评审重构的修订稿**：`paper-v4-acl.md`（+ html/pdf）、`paper-v4-appendix.md`、`修改说明-对照评审.md`、`code/`（K 代码）、`tables/`（K 评估） | 
 | `评审-意见/` | 评审原文 `paper-v3-acl-review-plan.md` |
@@ -61,7 +62,7 @@
 
 ## 投稿稿-v5/
 
-当前主稿见 [投稿稿-v5/README.md](投稿稿-v5/README.md)。
+当前主稿见 [投稿稿-v6/README.md](投稿稿-v6/README.md)。
 
 ## 投稿稿-v4/（2026-12-18 按评审重构）
 
