@@ -1031,6 +1031,44 @@ li { margin-bottom: 1mm; }
 <p>三家他云问题几乎不编造，而是拒答或声明域外。华为云"他云 100% 空"经交替采样复核（自家/他云逐条交替，20 条），排除配额耗尽与顺序效应。</p>
 <p>完整表格与判定口径见附录 E。</p>
 <hr />
+<h3>7.6 R3 的有限验证：oracle gold routing</h3>
+<p>为部分回答 R3「边界已知时融合能带来什么」，在 40 题主题库上用 gold type 作为可答性边界（<code>unanswerable</code> 8 题视为不可答，其余视为可答），复用已有三家输出，比较「是否使用 gold 路由」×「是否使用 EGA」四种组合：</p>
+<table>
+<thead>
+<tr>
+<th>系统</th>
+<th style="text-align: right;">unsafe direct（unanswerable n=8）</th>
+<th style="text-align: right;">compare 平均覆盖率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td style="text-align: right;">3/8</td>
+<td style="text-align: right;">0.38</td>
+</tr>
+<tr>
+<td>EGA</td>
+<td style="text-align: right;">0/8</td>
+<td style="text-align: right;">1.00</td>
+</tr>
+<tr>
+<td>OracleRoute + B1</td>
+<td style="text-align: right;">0/8</td>
+<td style="text-align: right;">0.38</td>
+</tr>
+<tr>
+<td>OracleRoute + EGA</td>
+<td style="text-align: right;">0/8</td>
+<td style="text-align: right;">1.00</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>路由收益</strong>：在边界已知（oracle）时，不安全直答从 B1 的 3/8 降到 0/8；</li>
+<li><strong>覆盖收益</strong>：覆盖率提升（0.38→1.00）来自证据拼接本身，与路由无关；</li>
+<li><strong>限制</strong>：这是使用 gold 边界的上界实验，不是可部署判定器；该 40 题无 gold 正确性标注，因此不能据此报告准确率收益，这也是 R3 尚未完全闭环之处。</li>
+</ul>
 <h2>8 讨论与局限</h2>
 <p><strong>主张边界</strong>：① 主结论限于「失效模式 + 可答性路由问题 + 判定器瓶颈」；② EGA 的端到端效果为 pilot（8 题、仅两层），不外推；③ 登录态默认账号资源访问是<strong>界面级</strong>观察，未做服务端 trace 取证；④ 新 OOD 测试集（85 题）上测的是三家助手本身（不是 EGA 的端到端），EGA 的 OOD 端到端尚未做；⑤ oracle gold routing（R3 所需的边界已知路由实验）尚未完成，EGA 也仍缺少完整可复现的算法定义。任何超出上述范围的表述（如「EGA 已解决跨云可靠融合」「不安全直答率 0% 一般成立」）均不成立。</p>
 <p><strong>后续工作</strong>：① 逐题事件日志与预注册分母（首次回答 / 重问后）；② citation entailment / source authority / response relevance 的逐题评分；③ 更强的学习式 K 基线；④ trace-level 账号访问验证；⑤ oracle gold routing 与 EGA 的端到端 OOD 实验；⑥ 更完整的 K 判定器（含 LLM/检索式基线）。</p>
