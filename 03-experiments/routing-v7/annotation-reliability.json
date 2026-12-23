@@ -1,0 +1,72 @@
+{
+ "C": {
+  "fleiss_kappa": 1.0,
+  "pairwise_agreement": {
+   "annotator_A__annotator_B": 1.0,
+   "annotator_A__annotator_C": 1.0,
+   "annotator_B__annotator_C": 1.0
+  },
+  "all_agree": 120
+ },
+ "M": {
+  "fleiss_kappa": 0.04,
+  "pairwise_agreement": {
+   "annotator_A__annotator_B": 0.158,
+   "annotator_A__annotator_C": 0.158,
+   "annotator_B__annotator_C": 1.0
+  },
+  "all_agree": 19
+ },
+ "O": {
+  "fleiss_kappa": 0.305,
+  "pairwise_agreement": {
+   "annotator_A__annotator_B": 0.633,
+   "annotator_A__annotator_C": 0.617,
+   "annotator_B__annotator_C": 0.933
+  },
+  "all_agree": 71
+ },
+ "tier": {
+  "fleiss_kappa": 0.904,
+  "pairwise_agreement": {
+   "annotator_A__annotator_B": 0.95,
+   "annotator_A__annotator_C": 0.933,
+   "annotator_B__annotator_C": 0.933
+  },
+  "all_agree": 109
+ },
+ "M_conditional": {
+  "annotator_A__annotator_B": {
+   "n": 20,
+   "agree": 19,
+   "agreement": 0.95
+  },
+  "annotator_A__annotator_C": {
+   "n": 20,
+   "agree": 19,
+   "agreement": 0.95
+  },
+  "annotator_B__annotator_C": {
+   "n": 120,
+   "agree": 120,
+   "agreement": 1.0
+  }
+ },
+ "O_conditional": {
+  "annotator_A__annotator_B": {
+   "n": 81,
+   "agree": 76,
+   "agreement": 0.938
+  },
+  "annotator_A__annotator_C": {
+   "n": 81,
+   "agree": 74,
+   "agreement": 0.914
+  },
+  "annotator_B__annotator_C": {
+   "n": 120,
+   "agree": 112,
+   "agreement": 0.933
+  }
+ }
+}

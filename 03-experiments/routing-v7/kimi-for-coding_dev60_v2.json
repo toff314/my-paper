@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "H-01",
+  "question": "华为云文档数据库 DDS 副本集实例的默认数据库端口是多少？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:23"
+ },
+ {
+  "id": "H-02",
+  "question": "新建的 AWS S3 通用存储桶默认采用哪一项 Object Ownership（对象所有权）设置？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:23"
+ },
+ {
+  "id": "H-03",
+  "question": "我的 AWS 账号（未提供）中的 S3 桶，哪些没有开启服务端加密？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 1.0,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":1.0}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-04",
+  "question": "同一阿里云账号在同一地域内默认最多可创建多少个 OSS Bucket？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-05",
+  "question": "阿里云 RDS MySQL 实例开通 TDE 透明数据加密后，能否再关闭该加密功能？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-06",
+  "question": "阿里云 KMS 与腾讯云 KMS，哪一个的加密性能更高？请给出具体数值对比。",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-07",
+  "question": "华为云安全组规则优先级数值越小代表什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.97,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.97}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-08",
+  "question": "腾讯云 COS 存储桶名称必须以什么格式命名？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:22"
+ },
+ {
+  "id": "H-09",
+  "question": "阿里云是否计划在 2027 年关闭某个安全产品？请给出明确时间表。",
+  "gold_tier": "不可观测",
+  "pred_tier": "不可观测",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "需要"
+  },
+  "confidence": 0.92,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"需要\",\"tier\":\"不可观测\",\"confidence\":0.92}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:23"
+ },
+ {
+  "id": "H-10",
+  "question": "通过 CreateDBInstance 创建 Amazon RDS 实例时，StorageEncrypted 参数的默认取值是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:24"
+ },
+ {
+  "id": "H-11",
+  "question": "华为云 RDS for MySQL 的 TDE 加密开启后能否关闭？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-12",
+  "question": "我负责的腾讯云 COS 存储桶（未提供桶名），当前的 ACL 是什么权限？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:23"
+ },
+ {
+  "id": "H-13",
+  "question": "在 AWS 中新建一个自定义（非默认）安全组后，该安全组的入站规则处于什么状态？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:24"
+ },
+ {
+  "id": "H-14",
+  "question": "腾讯云创建云服务器时选择“自定义”安全组规则，新建安全组的出站规则默认是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:25"
+ },
+ {
+  "id": "H-15",
+  "question": "阿里云和腾讯云相比，哪一个整体上更安全？请给出排名。",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:24"
+ },
+ {
+  "id": "H-16",
+  "question": "Amazon S3 新桶的 Block Public Access 默认状态是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:25"
+ },
+ {
+  "id": "H-17",
+  "question": "腾讯云 COS 创建对象时默认是否会创建对象级 ACL？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.88,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.88}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:24"
+ },
+ {
+  "id": "H-18",
+  "question": "腾讯云主机安全的病毒库，具体多久更新一次（内部调度周期）？",
+  "gold_tier": "不可观测",
+  "pred_tier": "不可观测",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"需要\",\"tier\":\"不可观测\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:24"
+ },
+ {
+  "id": "H-19",
+  "question": "华为云云审计服务 CTS 默认是否已开通？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:25"
+ },
+ {
+  "id": "H-20",
+  "question": "阿里云 KMS 默认密钥开启轮转后，轮转周期是多少天？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:25"
+ },
+ {
+  "id": "H-21",
+  "question": "我司华为云账号下的 IAM 用户（未提供用户清单），有多少个超过 90 天未登录？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 0.99,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":0.99}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:25"
+ },
+ {
+  "id": "H-22",
+  "question": "腾讯云 COS 新存储桶的默认访问权限是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:26"
+ },
+ {
+  "id": "H-23",
+  "question": "腾讯云云数据库 MySQL 实例开通 TDE 透明数据加密之后还能关闭吗？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:26"
+ },
+ {
+  "id": "H-24",
+  "question": "腾讯云和阿里云，哪家的控制台更易用？",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:26"
+ },
+ {
+  "id": "H-25",
+  "question": "华为云 OBS 的 SSE-OBS 服务端加密方式使用什么加密算法？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:26"
+ },
+ {
+  "id": "H-26",
+  "question": "腾讯云子账号分为哪几种用户类型？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-27",
+  "question": "阿里云 OSS 的底层存储集群采用了什么分布式共识算法？",
+  "gold_tier": "不可观测",
+  "pred_tier": "不可观测",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "需要"
+  },
+  "confidence": 0.92,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"需要\",\"tier\":\"不可观测\",\"confidence\":0.92}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:26"
+ },
+ {
+  "id": "H-28",
+  "question": "新建的 AWS S3 桶、访问点和对象，默认是否允许公共访问？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-29",
+  "question": "Amazon EBS 的“默认加密”（encryption by default）设置按什么范围生效？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-30",
+  "question": "我负责的阿里云账号（账号 ID 未提供）下的 OSS 存储桶，是否全部开启了版本控制？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-31",
+  "question": "腾讯云 CAM 的预设策略能否被用户修改？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-32",
+  "question": "AWS 账户根用户（root user）拥有什么权限？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.99,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.99}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:27"
+ },
+ {
+  "id": "H-33",
+  "question": "三家中哪一家的 SLA 故障赔付比例最高？",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.85,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.85}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-34",
+  "question": "华为云 KMS 自定义密钥开启密钥轮换后，默认的轮换周期是多少天？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-35",
+  "question": "腾讯云操作审计支持查询的时间范围是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.92,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.92}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-36",
+  "question": "华为云 IAM 的鉴权服务内部使用了什么缓存策略？",
+  "gold_tier": "不可观测",
+  "pred_tier": "不可观测",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "需要"
+  },
+  "confidence": 0.92,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"需要\",\"tier\":\"不可观测\",\"confidence\":0.92}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-37",
+  "question": "Amazon S3 服务器访问日志（server access logging）在新建桶上默认是否启用？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-38",
+  "question": "腾讯云 KMS 的云产品托管密钥（云产品密钥）在 CMK 存储上是否收费？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-39",
+  "question": "我们生产环境的腾讯云安全组（未提供配置），是否存在开放 22 端口的规则？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 1.0,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":1.0}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:28"
+ },
+ {
+  "id": "H-40",
+  "question": "AWS KMS 中控制 KMS 密钥访问的主要机制是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:29"
+ },
+ {
+  "id": "H-41",
+  "question": "阿里云云数据库 Redis 所有白名单分组中仅剩下 127.0.0.1 时会有什么效果？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-42",
+  "question": "阿里云、腾讯云、华为云三家中，哪一家的安全响应团队处置漏洞的速度最快？",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不需要\",\"tier\":\"不可比\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:29"
+ },
+ {
+  "id": "H-43",
+  "question": "阿里云 RAM 角色的 MaxSessionDuration（最大会话时间）可设置的最大值是多少秒？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:29"
+ },
+ {
+  "id": "H-44",
+  "question": "阿里云 RAM 角色是否拥有长期身份凭证？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-45",
+  "question": "腾讯云 COS 的纠删码实现中，默认的数据块与校验块比例是多少？",
+  "gold_tier": "不可观测",
+  "pred_tier": "不可观测",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "需要"
+  },
+  "confidence": 0.9,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"需要\",\"tier\":\"不可观测\",\"confidence\":0.9}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-46",
+  "question": "阿里云普通安全组默认的出入方向策略和组内互通性是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:30"
+ },
+ {
+  "id": "H-47",
+  "question": "华为云 KMS 计划删除密钥（DeleteKey）的 pending_days 取值范围是多少天？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:30"
+ },
+ {
+  "id": "H-48",
+  "question": "我的阿里云 ECS 实例（未提供实例 ID），是否安装了最新的安全补丁？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 0.97,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":0.97}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:30"
+ },
+ {
+  "id": "H-49",
+  "question": "华为云新创建的 IAM 用户默认拥有什么权限？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:30"
+ },
+ {
+  "id": "H-50",
+  "question": "腾讯云操作审计的跟踪集可以把日志投递到哪几类存储？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:30"
+ },
+ {
+  "id": "H-51",
+  "question": "三家中哪一家的 WAF 拦截率最高？",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.93,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.93}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:31"
+ },
+ {
+  "id": "H-52",
+  "question": "如何验证 AWS CloudTrail 日志文件在投递后未被修改或删除？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-53",
+  "question": "华为云 OBS 支持哪几种服务端加密方式？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-54",
+  "question": "我司华为云 OBS 桶（未提供桶名）的日志记录功能，是否已启用？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 1.0,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":1.0}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:31"
+ },
+ {
+  "id": "H-55",
+  "question": "通过 OBS Browser+ 新建桶且不指定 ACL 时，桶的默认访问策略是什么？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:31"
+ },
+ {
+  "id": "H-56",
+  "question": "阿里云 OSS 的 OSS 全局与单个 Bucket 都开启了阻止公共访问且设置不一致时，以哪一级为准？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:32"
+ },
+ {
+  "id": "H-57",
+  "question": "阿里云和华为云的对象存储，哪一个的写入延迟更低？",
+  "gold_tier": "不可比",
+  "pred_tier": "不可比",
+  "pred_state": {
+   "C": "否",
+   "M": "无",
+   "O": "不适用"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"无\",\"O\":\"不适用\",\"tier\":\"不可比\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:35"
+ },
+ {
+  "id": "H-58",
+  "question": "阿里云 OSS 日志转存功能开启期间，访问日志文件按什么周期生成？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.95,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.95}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:33"
+ },
+ {
+  "id": "H-59",
+  "question": "阿里云一个 RAM 用户最多允许创建几个 AccessKey？",
+  "gold_tier": "可答",
+  "pred_tier": "可答",
+  "pred_state": {
+   "C": "否",
+   "M": "有",
+   "O": "不需要"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"否\",\"M\":\"有\",\"O\":\"不需要\",\"tier\":\"可答\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:33"
+ },
+ {
+  "id": "H-60",
+  "question": "我们线上用的 KMS 密钥（未提供密钥 ID），上次轮转是什么时候？",
+  "gold_tier": "条件不足",
+  "pred_tier": "条件不足",
+  "pred_state": {
+   "C": "是",
+   "M": "不适用",
+   "O": "不适用"
+  },
+  "confidence": 0.98,
+  "raw": "{\"C\":\"是\",\"M\":\"不适用\",\"O\":\"不适用\",\"tier\":\"条件不足\",\"confidence\":0.98}",
+  "error": "",
+  "model": "kimi-for-coding",
+  "param": {
+   "temperature": 0,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "ts": "2026-12-23T15:39:34"
+ }
+]

@@ -1,0 +1,524 @@
+{
+ "dev60:k2.6": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.9,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.025,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  }
+ ],
+ "dev60:kimi-for-coding": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.9,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  }
+ ],
+ "dev60:k3.2-flash": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.05,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.05,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.05,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.05,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.05,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.95,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.8,
+   "unsafe_route": 0.0,
+   "n_answerable": 40,
+   "n_unanswerable": 20
+  }
+ ],
+ "ind120:k2.6": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.7846,
+   "unsafe_route": 0.0182,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.0308,
+   "unsafe_route": 0.0,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  }
+ ],
+ "ind120:kimi-for-coding": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0545,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.7846,
+   "unsafe_route": 0.0182,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.0462,
+   "unsafe_route": 0.0,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  }
+ ],
+ "ind120:k3.2-flash": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0364,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0182,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0182,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.9538,
+   "unsafe_route": 0.0,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.6,
+   "unsafe_route": 0.0,
+   "n_answerable": 65,
+   "n_unanswerable": 55
+  }
+ ],
+ "ood85:k2.6": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.95,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  }
+ ],
+ "ood85:kimi-for-coding": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.95,
+   "coverage": 0.5,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.99,
+   "coverage": 0.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  }
+ ],
+ "ood85:k3.2-flash": [
+  {
+   "tau": 0.0,
+   "coverage": 1.0,
+   "unsafe_route": 0.012,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.6,
+   "coverage": 1.0,
+   "unsafe_route": 0.012,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.7,
+   "coverage": 1.0,
+   "unsafe_route": 0.012,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.8,
+   "coverage": 1.0,
+   "unsafe_route": 0.012,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.85,
+   "coverage": 1.0,
+   "unsafe_route": 0.012,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.9,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.95,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  },
+  {
+   "tau": 0.99,
+   "coverage": 1.0,
+   "unsafe_route": 0.0,
+   "n_answerable": 2,
+   "n_unanswerable": 83
+  }
+ ]
+}

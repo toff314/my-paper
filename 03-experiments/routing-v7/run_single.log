@@ -1,0 +1,8 @@
+== kimi-for-coding ind120 n=120
+   saved acc=0.908
+== kimi-for-coding ood85 n=85
+   saved acc=0.918
+== k3.2-flash ind120 n=120
+   saved acc=0.908
+== k3.2-flash ood85 n=85
+   saved acc=0.941

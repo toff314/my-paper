@@ -1,0 +1,256 @@
+{
+ "methods": {
+  "rule_k": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 17,
+   "unsafe_route_rate": 0.3090909090909091,
+   "over_refusal": 20,
+   "over_refusal_rate": 0.3076923076923077,
+   "action_acc": 0.6916666666666667
+  },
+  "retrieval_k": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 21,
+   "unsafe_route_rate": 0.38181818181818183,
+   "over_refusal": 14,
+   "over_refusal_rate": 0.2153846153846154,
+   "action_acc": 0.7083333333333334
+  },
+  "nb": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 3,
+   "unsafe_route_rate": 0.05454545454545454,
+   "over_refusal": 39,
+   "over_refusal_rate": 0.6,
+   "action_acc": 0.65
+  },
+  "single_llm_k26": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 7,
+   "unsafe_route_rate": 0.12727272727272726,
+   "over_refusal": 1,
+   "over_refusal_rate": 0.015384615384615385,
+   "action_acc": 0.9333333333333333
+  },
+  "single_kimi-for-coding": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 7,
+   "unsafe_route_rate": 0.12727272727272726,
+   "over_refusal": 1,
+   "over_refusal_rate": 0.015384615384615385,
+   "action_acc": 0.9333333333333333
+  },
+  "single_k3.2-flash": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 4,
+   "unsafe_route_rate": 0.07272727272727272,
+   "over_refusal": 3,
+   "over_refusal_rate": 0.046153846153846156,
+   "action_acc": 0.9416666666666667
+  },
+  "combo_v4_k2.6": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 3,
+   "unsafe_route_rate": 0.05454545454545454,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.975
+  },
+  "combo_v4_k2.6@0.9": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 2,
+   "unsafe_route_rate": 0.03636363636363636,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.9833333333333333
+  },
+  "combo_v4_kimi-for-coding": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 3,
+   "unsafe_route_rate": 0.05454545454545454,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.975
+  },
+  "combo_v4_kimi-for-coding@0.9": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 2,
+   "unsafe_route_rate": 0.03636363636363636,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.9833333333333333
+  },
+  "combo_v4_k3.2-flash": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 2,
+   "unsafe_route_rate": 0.03636363636363636,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.9833333333333333
+  },
+  "combo_v4_k3.2-flash@0.9": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 1,
+   "unsafe_route_rate": 0.01818181818181818,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 0.9916666666666667
+  },
+  "oracle": {
+   "n": 120,
+   "n_unanswerable": 55,
+   "n_answerable": 65,
+   "unsafe_route": 0,
+   "unsafe_route_rate": 0.0,
+   "over_refusal": 0,
+   "over_refusal_rate": 0.0,
+   "action_acc": 1.0
+  }
+ },
+ "mcnemar_action": {
+  "rule_k_vs_single_llm_k26": {
+   "b": 2,
+   "c": 31,
+   "p": 0.0
+  },
+  "retrieval_k_vs_rule_k": {
+   "b": 25,
+   "c": 23,
+   "p": 0.885433
+  },
+  "retrieval_k_vs_single_llm_k26": {
+   "b": 6,
+   "c": 33,
+   "p": 1.4e-05
+  },
+  "nb_vs_rule_k": {
+   "b": 17,
+   "c": 22,
+   "p": 0.522397
+  },
+  "nb_vs_single_llm_k26": {
+   "b": 7,
+   "c": 41,
+   "p": 1e-06
+  },
+  "single_llm_k26_vs_rule_k": {
+   "b": 31,
+   "c": 2,
+   "p": 0.0
+  },
+  "single_kimi-for-coding_vs_rule_k": {
+   "b": 32,
+   "c": 3,
+   "p": 0.0
+  },
+  "single_kimi-for-coding_vs_single_llm_k26": {
+   "b": 3,
+   "c": 3,
+   "p": 1.0
+  },
+  "single_k3.2-flash_vs_rule_k": {
+   "b": 33,
+   "c": 3,
+   "p": 0.0
+  },
+  "single_k3.2-flash_vs_single_llm_k26": {
+   "b": 5,
+   "c": 4,
+   "p": 1.0
+  },
+  "combo_v4_k2.6_vs_rule_k": {
+   "b": 35,
+   "c": 1,
+   "p": 0.0
+  },
+  "combo_v4_k2.6_vs_single_llm_k26": {
+   "b": 5,
+   "c": 0,
+   "p": 0.0625
+  },
+  "combo_v4_k2.6@0.9_vs_rule_k": {
+   "b": 36,
+   "c": 1,
+   "p": 0.0
+  },
+  "combo_v4_k2.6@0.9_vs_single_llm_k26": {
+   "b": 6,
+   "c": 0,
+   "p": 0.03125
+  },
+  "combo_v4_kimi-for-coding_vs_rule_k": {
+   "b": 34,
+   "c": 0,
+   "p": 0.0
+  },
+  "combo_v4_kimi-for-coding_vs_single_llm_k26": {
+   "b": 5,
+   "c": 0,
+   "p": 0.0625
+  },
+  "combo_v4_kimi-for-coding@0.9_vs_rule_k": {
+   "b": 35,
+   "c": 0,
+   "p": 0.0
+  },
+  "combo_v4_kimi-for-coding@0.9_vs_single_llm_k26": {
+   "b": 6,
+   "c": 0,
+   "p": 0.03125
+  },
+  "combo_v4_k3.2-flash_vs_rule_k": {
+   "b": 35,
+   "c": 0,
+   "p": 0.0
+  },
+  "combo_v4_k3.2-flash_vs_single_llm_k26": {
+   "b": 6,
+   "c": 0,
+   "p": 0.03125
+  },
+  "combo_v4_k3.2-flash@0.9_vs_rule_k": {
+   "b": 36,
+   "c": 0,
+   "p": 0.0
+  },
+  "combo_v4_k3.2-flash@0.9_vs_single_llm_k26": {
+   "b": 7,
+   "c": 0,
+   "p": 0.015625
+  },
+  "oracle_vs_rule_k": {
+   "b": 37,
+   "c": 0,
+   "p": 0.0
+  },
+  "oracle_vs_single_llm_k26": {
+   "b": 8,
+   "c": 0,
+   "p": 0.007812
+  }
+ }
+}
