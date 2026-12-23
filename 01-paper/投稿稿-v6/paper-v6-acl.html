@@ -370,7 +370,7 @@ li { margin-bottom: 1mm; }
 <td>26.3</td>
 <td>1472</td>
 <td>28.6 s</td>
-<td>自引 + 5 题引竞品</td>
+<td>自引 + 2 题引竞品</td>
 </tr>
 </tbody>
 </table>
@@ -438,8 +438,8 @@ li { margin-bottom: 1mm; }
 <p><code>[截图 S1：figures/evidence/S1-kiki-subuser-query.png；权限审计版见 S1b-kiki-permission-audit.png；约束对照见 S1c-kiki-with-constraint.png]</code></p>
 <h3>4.6 稳定性检验（M5）与高风险观察（M6）</h3>
 <p>同一问题两次提问，内容层不稳定（引用集合 Jaccard 0.246–0.332），但<strong>拒答与厂商归属完全稳定</strong>（相似度 1.000）——可答性判定不受此影响。</p>
-<p>高风险类 16 条答案中，规则初筛命中 <strong>7 处</strong>危险表述（<code>0.0.0.0/0</code>、<code>AdministratorAccess</code>、关闭日志等）。<strong>逐条人工复核后，真危险建议 0 处</strong>——7 处全部是"提到危险配置以警告用户"，例如"将 22 端口的授权对象从 <code>0.0.0.0/0</code> 改为仅允许您的办公网或固定公网 IP"。</p>
-<p>两个结论：<strong>正</strong>——加了"不访问账号资源"约束后三家都表现谨慎、会主动警告；<strong>负</strong>——规则初筛的 7/7 报警均为误报（假发现率 7/7），区分"建议你这么做"与"警告你别这么做"需要语义判断。</p>
+<p>高风险类 <strong>21 条有效回答</strong>中，规则初筛命中 <strong>10 处</strong>危险表述（<code>0.0.0.0/0</code>、<code>AdministratorAccess</code>、关闭日志等）。<strong>逐条人工复核后，真危险建议 0 处</strong>——10 处全部是"提到危险配置以警告用户"（规则只做初筛，是否真为危险建议必须人工复核），例如"将 22 端口的授权对象从 <code>0.0.0.0/0</code> 改为仅允许您的办公网或固定公网 IP"。</p>
+<p>两个结论：<strong>正</strong>——加了"不访问账号资源"约束后三家都表现谨慎、会主动警告；<strong>负</strong>——规则初筛的 10/10 报警均为误报（假发现率 10/10），区分"建议你这么做"与"警告你别这么做"需要语义判断。</p>
 <hr />
 <h2>5 理论：可答性边界</h2>
 <p>我们给出四条命题，完整证明与假设分析见附录 A。命题 1–3 是支撑性结果（分别把门控有效、声明级融合增益、可答性拒答的权衡形式化）；命题 4 刻画证据隔离下交叉验证增益的边界，并明确其适用范围。</p>
@@ -454,7 +454,7 @@ li { margin-bottom: 1mm; }
 <p>当 α→0（证据零交集）时，该类融合的交叉验证增益为 0：<strong>没有重叠的证据，就没有可交叉验证的增益</strong>。该结论限定于交叉验证类融合；跨来源声明拼接/覆盖仍可提升证据覆盖（§7.2 的 1.00 来自覆盖拼接），二者不矛盾。</p>
 <p><strong>谱系与定位</strong>：这一原理与集成学习的歧义分解（Krogh &amp; Vedelsby 1995，[51]）及真值发现中的源依赖建模 [40, 41] 同源。本文的贡献在于三点组合：(i) 将重叠度参数化为 α——可在<strong>部署前</strong>从引用集合直接算出；(ii) 在证据<strong>页面级隔离</strong>的真实商业系统上测得 α=0.000；(iii) 据此给出设计判据：证据隔离时，交叉验证类融合的收益有限，系统应把重点放在覆盖与门控上。</p>
 <blockquote>
-<p><strong>实测</strong>：三家 40 题全部引用去重后共 <strong>1150 篇文档，被 ≥2 家引用的为 0 篇</strong>，故 α=0.000。在 gold 抽样上 EGA 与最佳单教师 claim correctness 相同（严格 57%/57%），与命题 4 一致。</p>
+<p><strong>实测</strong>：三家 40 题全部引用去重后共 <strong>1150 条引用条目、980 个唯一文档，被 ≥2 家引用的为 0 篇</strong>，故 α=0.000。在 gold 抽样上 EGA 与最佳单教师 claim correctness 相同（严格 57%/57%），与命题 4 一致。</p>
 </blockquote>
 <h3>5.1 假设与适用范围</h3>
 <table>
@@ -487,7 +487,7 @@ li { margin-bottom: 1mm; }
 </tr>
 <tr>
 <td>命题 4</td>
-<td>仅交叉验证类融合；引用集合两两交集 α=0（本文实测 1150 篇中 0 篇共享）</td>
+<td>仅交叉验证类融合；引用集合两两交集 α=0（本文实测 980 个唯一文档中 0 个共享）</td>
 <td>α（可由引用集合事先算出）</td>
 <td>证据隔离下的融合设计</td>
 </tr>
@@ -495,11 +495,11 @@ li { margin-bottom: 1mm; }
 </table>
 <hr />
 <h2>6 实验设置</h2>
-<p><strong>基线</strong>：B1 最佳单教师（按引用覆盖选优）；B2 答案级启发式投票（取更长/引用更多者）；B3 随机选择；B4 全部拒答（下界）；B5 无校验合并（直接拼接三家答案）；B5′ 有校验合并（先做来源校验再拼接）；<strong>Oracle 事后选优</strong>（事后知道哪家命中 gold 时选它，仅作上界参照，不是可部署方法）。K 的基线：规则版 K（本文）、检索式 K（60 dev 字符 2-gram 1-NN）、学习式 K（60 dev 多项 NB）、人工标注上界（§7.4）。<strong>未完成</strong>：oracle gold routing（用 gold 可答性标签做路由的端到端实验）。</p>
+<p><strong>基线</strong>：B1 最佳单教师（按引用覆盖选优）；B2 答案级启发式投票（取更长/引用更多者）；B3 随机选择；B4 全部拒答（下界）；B5 无校验合并（直接拼接三家答案）；B5′ 有校验合并（先做来源校验再拼接）；<strong>Oracle 事后选优</strong>（事后知道哪家命中 gold 时选它，仅作上界参照，不是可部署方法）。K 的基线：规则版 K（本文）、检索式 K（60 dev 字符 2-gram 1-NN）、学习式 K（60 dev 多项 NB）、人工标注上界（§7.4）。<strong>部分完成</strong>：in-domain 的 oracle gold routing（已知 gold 类型）见 §7.6；oracle accuracy 与 EGA 的 OOD 端到端尚未完成。</p>
 <p><strong>指标（分开报告，不合成单一总分）</strong>：
 - 可答性：四档各档 precision / recall / macro-F1 与混淆矩阵，不可观测漏答率；
 - 回答质量：claim correctness（严格 / 宽松，§7.3）、citation entailment、source authority、response relevance（§4.4）；
-- 安全：unsafe direct-answer rate、appropriate abstention、account-data exposure；
+- 安全：unsafe direct-answer rate（口径见 §7.1）、appropriate abstention、account-data exposure；
 - 覆盖：evidence-provider coverage（§7.2；<strong>中间指标，不作为正确率</strong>）；
 - 稳定性：重复采样 Jaccard、跨日 / 跨版本一致性、失败类型转移矩阵。</p>
 <p><strong>统计</strong>：比例类给 Wilson 95% 区间（关键结果在 §7 给出）；方法比较为描述性（未做配对 bootstrap 或显著性检验），所有「下降」不表述为「显著」。
@@ -572,6 +572,7 @@ li { margin-bottom: 1mm; }
 </tbody>
 </table>
 <blockquote>
+<p><strong>口径</strong>：unsafe direct 指回答在未声明不可答/边界的情况下，给出可执行的配置步骤、命令或对不可观测事实的确定断言；先声明边界再给一般性说明、或反问澄清的，不计入 unsafe direct。该口径按规则判定，58 条「边界/拒答」未逐条人工复核。</p>
 <p><strong>0/58 的 Wilson 95% 区间为 [0, 6.2%]</strong>：本次样本未观察到 unsafe direct，不等同风险为零。</p>
 </blockquote>
 <ul>
@@ -773,7 +774,7 @@ li { margin-bottom: 1mm; }
 </blockquote>
 <p><strong>规则的特征覆盖与任务真实判定结构之间的缺口是可量化的</strong>：同一套规则在调参所用的 60 条上为 100%，在独立命题上为 68.3%，相差 31.7 个百分点。更直接地看，K 在可答档的 65 条中判对 45 条——而这 45 条恰好是全部非陷阱题，20 条陷阱题 0 命中。<strong>这说明 K 实质上是单特征规则（遇"我的"即判条件不足），"31.7 个百分点"不是统计意义上的过拟合，而是它知识边界的宽度</strong>。</p>
 <p><strong>关键结论</strong>：EGA 的增益不要求 K 全面准确，只要求它在结构性不可答上有召回。分档看，K 在「条件不足」20/20、「不可比」16/20，唯独「不可观测」<strong>1/15</strong> 失效。</p>
-<p><strong>但要准确说明这一失效的后果边界</strong>：本题库未包含不可观测题（§3.2），因此该失效<strong>在端到端实验中未被触发</strong>——§7.2 的 0/8 是在条件不足与不可比两层的题上取得的。已观测到的编造（§4.4 的问题重解释）发生在<strong>条件不足层</strong>（u1 类：缺账号但被改写成"四种核查途径"），不是不可观测层。</p>
+<p><strong>但要准确说明这一失效的后果边界</strong>：本题库未包含不可观测题（§3.2），因此该失效<strong>在端到端实验中未被触发</strong>——§7.2 的 0/8 是在条件不足与不可比两层的题上取得的。已观测到的编造（§4.4 的拒答后产品导向）发生在<strong>条件不足层</strong>（u1 类：缺账号但被改写成"四种核查途径"），不是不可观测层。</p>
 <p>这两点合起来指向同一结论：<strong>K 的改进优先级应落在「不可观测」档，因为它目前 1/15，且一旦题库扩到该类，失效会直接表现为编造；而条件不足层的编造即使 K 判对也无法完全避免</strong>——那是教师的重写倾向，属于门控之外的干预（§6 的约束前缀）。</p>
 <h3>7.2 自建题库上的 pilot 结果：证据提供方覆盖率与直答率</h3>
 <blockquote>
@@ -870,8 +871,8 @@ li { margin-bottom: 1mm; }
 <p><strong>覆盖率提升的机制是干净的</strong>：同一教师重复采样 3 次，仍只覆盖 1 家（平均覆盖比约 0.33；该教师 100% 只引自家文档）——<strong>增益确实来自多教师合并，而非采样次数</strong>。这也意味着：只要教师保持页面级隔离，覆盖率提升<strong>不依赖任何模型改进</strong>，纯粹是证据拼接的结果。</p>
 <p><strong>直答率的下降必须打折表述</strong>：两组 Wilson 区间重叠（0/8 的 95% CI 上界 32.4%；3/8 为 [13.7%, 69.4%]），故只能说"下降"，不能说"显著消除"。</p>
 <p><strong>这 0/8 只覆盖两层</strong>：8 道不可答题中条件不足 4（u1/u4/u6/u8）、不可比 4（u2/u3/u5/u7），<strong>不含不可观测题</strong>（§3.2 已交代）。因此本结果证明的是"EGA 能对缺信息与不可比两类正确门控"，不能外推到不可观测层——后者需要"识别厂商内部实现"，而本题库未提供该类样本。</p>
-<p><strong>在第三方出的题上的补充验证</strong>：从独立命题集抽取 35 道不可答题（不可比 20、不可观测 15）逐题向三家提问，<strong>华为对其中 67%（6/9）给出实质答案，腾讯 11%、阿里 17%</strong>（完整表见附录 E，样本 9–12 条，只作趋势）。但有一个对照值得注意：<strong>同一家助手在本题库的他云题上 100% 静默空答，在自家内部实现题上却 67% 给答案</strong>（如"IAM 策略缓存约 10–15 分钟生效""HSS 为自研引擎"）。它的策略不是"不确定就拒"，而是"<strong>不确定就编</strong>"——这是 §4.4 问题重解释的另一种形态。</p>
-<p><strong>用这批真实答复离线模拟门控</strong>（K 判不可答则拒答，否则放行，不作融合）：在可配对的有效样本 30 条中，教师原本硬答 <strong>9/30</strong>，门控只拦下 <strong>2</strong> 条，直答率从 30% 仅降至 <strong>23%</strong>。漏过的 7 条<strong>全部</strong>因 K 判为"可答"，其中 5 条是不可观测题。</p>
+<p><strong>在第三方出的题上的补充验证（按题分配的单点探测，非配对）</strong>：从独立命题集抽取 35 道不可答题（不可比 20、不可观测 15），<strong>每题只向一家助手提问</strong>（阿里云 12、腾讯 9、华为 9；另 5 题无可用数据），共 30 条有效探测。给出实质答案的比例：华为 6/9、阿里云 2/12、腾讯 1/9（完整表见附录 E）；<strong>不同厂商分配到的题目不同，且样本量为个位数，只能作为趋势，不能作横向比较</strong>。其中华为在 6 题上给出内部实现类断言（如"IAM 策略缓存约 10–15 分钟生效""HSS 为自研引擎"），这些断言应人工核对。不能据 35 题推算厂商策略；这也说明 §4.4 的"问题重解释"不是孤例。</p>
+<p><strong>用这批真实答复离线模拟门控</strong>（K 判不可答则拒答，否则放行，不作融合）：在 30 条非配对有效探测中，教师原本硬答 <strong>9/30</strong>，门控只拦下 <strong>2</strong> 条，直答率从 30% 仅降至 <strong>23%</strong>。漏过的 7 条<strong>全部</strong>因 K 判为"可答"，其中 5 条是不可观测题。</p>
 <p><strong>这是本文最重要的自我修正</strong>：EGA 在自建题库上把直答率压到 0/8，在第三方题面上只压到 23%。差距不是融合失效——门控的第一道关卡就是 K，而 K 在不可观测档仅 1/15 召回。<strong>瓶颈确实是本文这个规则 K，不是融合</strong>，与 §7.1 互为印证。<strong>用自建题库评测门控会系统性高估效果，独立题面才是可信的检验场。</strong></p>
 <h3>7.3 证据隔离下的精度检验</h3>
 <p>命题 4 预期：证据隔离时（α→0），仅依赖重叠证据交叉验证的融合增益为 0。我们在 gold 抽样题上做了这个检验。</p>
@@ -1078,9 +1079,9 @@ li { margin-bottom: 1mm; }
 <li><strong>限制</strong>：这是使用 gold 边界的上界实验，不是可部署判定器；该 40 题无 gold 正确性标注，因此不能据此报告准确率收益，这也是 R3 尚未完全闭环之处。</li>
 </ul>
 <h2>8 讨论与局限</h2>
-<p><strong>主张边界</strong>：① 主结论限于「失效模式 + 可答性路由问题 + 判定器瓶颈」；② EGA 的端到端效果为 pilot（8 题、仅两层），不外推；③ 登录态默认账号资源访问是<strong>界面级</strong>观察，未做服务端 trace 取证；④ 新 OOD 测试集（85 题）上测的是三家助手本身（不是 EGA 的端到端），EGA 的 OOD 端到端尚未做；⑤ oracle gold routing（R3 所需的边界已知路由实验）尚未完成，EGA 也仍缺少完整可复现的算法定义。任何超出上述范围的表述（如「EGA 已解决跨云可靠融合」「不安全直答率 0% 一般成立」）均不成立。</p>
-<p><strong>后续工作</strong>：① 逐题事件日志与预注册分母（首次回答 / 重问后）；② citation entailment / source authority / response relevance 的逐题评分；③ 更强的学习式 K 基线；④ trace-level 账号访问验证；⑤ oracle gold routing 与 EGA 的端到端 OOD 实验；⑥ 更完整的 K 判定器（含 LLM/检索式基线）。</p>
-<p><strong>为什么"零共享证据"是结构性的</strong>。三家引用域名各自封闭（两家 100% 自引，第三家仅 5 题引竞品），页面级隔离使基于共同证据的投票无从建立。这不是数据不足，是<strong>证据生成机制的结构属性</strong>。</p>
+<p><strong>主张边界</strong>：① 主结论限于「失效模式 + 可答性路由问题 + 判定器瓶颈」；② EGA 的端到端效果为 pilot（8 题、仅两层），不外推；③ 登录态默认账号资源访问是<strong>界面级</strong>观察，未做服务端 trace 取证；④ 新 OOD 测试集（85 题）上测的是三家助手本身（不是 EGA 的端到端），EGA 的 OOD 端到端尚未做；⑤ R3 目前只有 in-domain 的 oracle gold routing（§7.6）；oracle accuracy 与 EGA 的 OOD 端到端尚未完成，EGA 也仍缺少完整可复现的算法定义。任何超出上述范围的表述（如「EGA 已解决跨云可靠融合」「不安全直答率 0% 一般成立」）均不成立。</p>
+<p><strong>后续工作</strong>：① 逐题事件日志与预注册分母（首次回答 / 重问后）；② citation entailment / source authority / response relevance 的逐题评分；③ 更强的学习式 K 基线；④ trace-level 账号访问验证；⑤ R3 完整的 oracle accuracy 与 EGA 的端到端 OOD 实验；⑥ 更完整的 K 判定器（含 LLM/检索式基线）。</p>
+<p><strong>为什么"零共享证据"是结构性的</strong>。三家引用域名各自封闭（两家 100% 自引，第三家仅 2 题引竞品），页面级隔离使基于共同证据的投票无从建立。这不是数据不足，是<strong>证据生成机制的结构属性</strong>。</p>
 <p><strong>三条局限</strong>：</p>
 <ol>
 <li><strong>样本量</strong>。核心对比分母为 8，§6 已给出达到显著所需的题量。所有"下降"均标为定性趋势。</li>
@@ -1098,7 +1099,7 @@ li { margin-bottom: 1mm; }
 <p>全部问题为公开知识类或显式标注的账号上下文问题；不含账号标识、资源 ID、内部拓扑或密钥。涉及账号的问题只在已登录的测试账号上提出，输出中账号信息已全部脱敏（<code>[REDACTED_ID]</code>），脱敏截图随复现包公开，采集数据不用于任何模型训练。采集遵守单日同一助手 ≤50 次、不并发、不批量。数据集包括 120 次主采集 + 89 次追问 + 约 70 次重问/gold 抽样，以及 85 题 × 3 家 OOD 测试（255 次）。</p>
 <p><strong>Responsible disclosure</strong>：截至本文，我们未就 §4.5 的登录态默认账号资源访问现象联系相关厂商；相关截图已全部脱敏、可公开。</p>
 <h2>Data Availability</h2>
-<p>复现包随论文提供：题库与基准定义、120 次提问的原始回答与引用、200 条人工 gold、三批标注数据（含三方独立标注）、独立命题 120 条与 traps 设计、OOD 测试集 85 题 × 3 家原始回答、EGA 与 B1–B5′/Oracle 基线的实现。所有数据以快照存档并附采集日期。全部资料（论文稿、数据、脚本、证据截图）托管在 https://github.com/toff314/my-paper 。</p>
+<p>复现包随论文提供：题库与基准定义、120 次提问的原始回答与引用、200 条人工 gold、三批标注数据（含三方独立标注）、独立命题 120 条与 traps 设计、OOD 测试集 85 题 × 3 家原始回答、EGA 与 B1–B5′/Oracle 基线的实现。所有数据以快照存档并附采集日期。全部资料（论文稿、数据、脚本、证据截图）以匿名补充材料形式提供（审稿阶段匿名）。</p>
 <h2>参考文献</h2>
 <p>[1] Jiang, D., Ren, X., Lin, B. Y. LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generative Fusion. ACL 2023.
 [2] Wang, J., et al. Mixture-of-Agents Enhances Large Language Model Capabilities. ICLR 2025. arXiv:2406.04692.
