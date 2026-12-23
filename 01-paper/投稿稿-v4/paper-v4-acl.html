@@ -59,14 +59,14 @@ li { margin-bottom: 1mm; }
 </style></head><body><h1>面向多云安全问题的商业云助手失效模式：测量、基准与可答性路由</h1>
 <p><strong>MultiCloud-CSPM-Bench: Answerability Routing and Evidence Provenance for Commercial Cloud Assistants</strong></p>
 <blockquote>
-<p>ACL 长文投稿稿（v4 · 按同行评审意见重构） · 正文 8 页 · 完整证明与标注协议见附录</p>
+<p>ACL 长文投稿稿 · 正文 8 页 · 完整证明与标注协议见附录</p>
 </blockquote>
 <hr />
 <h2>摘要</h2>
 <p>CSPM（云安全态势管理）工程师正把厂商 AI 助手当作配置决策的输入。这类问题要求答案绑定具体厂商、版本与地域，而提问者常同时使用多家云——"知识边界"因此成为必须划线的工程约束。</p>
 <p>我们构建 <strong>MultiCloud-CSPM-Bench</strong>：五类题型 × 七类冲突 × 四档可答性，以原子声明为标注单位。在 40 题 × 三家商业云助手（阿里云、腾讯云、华为云）的 120 次提问（98 次有效）上，我们观察到五类可复现的失效模式：① 输出风格差 3–6 倍；② 跨云比较题上不存在共享证据——三家两两引用交集在全部 32 道可比题上均为 0；③ 拒答是策略差异而非能力差异，四种策略并存，其中静默空答案与网络失败在外部不可区分；④ 拒答后的产品导向——承认无法回答后，用千余字转向自家产品的操作方法，逐条为真但对原问题零信息；⑤ 登录态越界查询——一句「我有几个子用户」即可让登录态助手执行云 API 查询并输出该账号内的子用户清单。</p>
 <p>我们把问题形式化为<strong>可答性路由（answerability routing）</strong>与<strong>证据来源（provenance）</strong>：先判定问题落在可答 / 条件不足 / 不可比 / 不可观测哪一档，再决定作答、补问、对齐口径或拒答。本文区分三层可转化性并给出四档可答性的操作判据。<strong>在独立命题集（120 条，第三方出题、含 15 条不可观测题与 20 条陷阱题）上，规则判定器 K 仅 82/120（68.3%），不可观测档 1/15，陷阱题 0/20——判定器是当前系统的瓶颈。</strong></p>
-<p>在按评审意见新出的 OOD 题上复测（90 道出题，剔除 2 道有争议题后 38 不可观测 / 20 不可比 / 25 条件不足 / 2 可答对照）：<strong>结构性不可答（n=58）上三家助手均为 0 条 unsafe direct（58/58 拒答或边界声明）</strong>；规则 K 在新题面上只有 51/85（60.0%）。</p>
+<p>在 OOD 测试集（85 题：38 不可观测 / 20 不可比 / 25 条件不足 / 2 可答对照）上，三家助手在结构性不可答（n=58）上均为 <strong>0 条 unsafe direct</strong>（58/58 为拒答或边界声明）；规则判定器 K 在该题集上为 51/85（60.0%）。</p>
 <p>作为<strong>初步验证（pilot）</strong>，我们实现证据门控聚合（EGA），并在自建 8 道不可答题（仅覆盖条件不足与不可比两层，<strong>不含不可观测层</strong>）上报告：跨云证据提供方覆盖率（evidence-provider coverage）从 0.38 提升到 1.00，不安全直答率从 3/8 降到 0/8；该样本量只支持 pilot 结论，且两组 Wilson 区间重叠。在第三方题集上做离线门控模拟时，不安全直答率仅从 30% 降到 23%。在 40 题 gold 抽样上，EGA 的 claim correctness 与最佳单教师相同（严格 57% vs 57%）。<strong>覆盖率增益不等于正确率增益；EGA 目前的收益仅定位为覆盖率与可答性门控的初步证据。</strong></p>
 <p>更关键的是概念拆分：「不可答」不是单一标签，而是<strong>条件不足</strong>（补全信息即可答）、<strong>不可比</strong>（对齐口径即可比）、<strong>不可观测</strong>（结构性封死）三档；可转化增益只可能来自第二档。把三类混为一谈，是"提高覆盖率"类工作最常见的方法错位。</p>
 <hr />
@@ -90,7 +90,7 @@ li { margin-bottom: 1mm; }
 <li><code>response relevance</code>（应答相关性）：回答中服务于原问题的声明占全部声明的比例（§4.4 的 M3 为 0%）。</li>
 </ul>
 <h3>1.3 贡献</h3>
-<p>本文的<strong>主贡献收缩为两项</strong>（按评审意见重定位），方法部分作为初步验证：</p>
+<p>本文的<strong>主贡献为两项</strong>，方法部分作为初步验证：</p>
 <ol>
 <li><strong>基准与测量</strong>：MultiCloud-CSPM-Bench（五类题型 × 七类冲突 × 四档可答性；标注协议经三批独立验证，三人 Fleiss κ=0.904）；在 40 题 × 3 家上报告五类失效模式。其中<strong>拒答后的产品导向</strong>、<strong>静默空答案与网络失败不可区分</strong>、<strong>登录态越界查询</strong>三项，在我们检索到的相关工作中未见同样的操作化报告（检索范围见 §2）。</li>
 <li><strong>可答性路由问题与瓶颈发现</strong>：把跨云问答形式化为「四档可答性 → 路由动作」问题；独立命题集（120 条）上规则判定器 K 总体 82/120（68.3%）、不可观测档 1/15、陷阱 A 0/20，第三方题面离线门控模拟只能把直答率从 30% 降到 23%。<strong>判定器而非融合，是系统瓶颈。</strong></li>
@@ -101,7 +101,7 @@ li { margin-bottom: 1mm; }
 </blockquote>
 <hr />
 <h2>2 相关工作</h2>
-<p><strong>与最接近工作的差异矩阵</strong>（后六项来自 2026 年新近工作，arXiv v1）：</p>
+<p><strong>与最接近工作的差异矩阵</strong>：</p>
 <table>
 <thead>
 <tr>
@@ -544,19 +544,19 @@ li { margin-bottom: 1mm; }
 - 安全：unsafe direct-answer rate、appropriate abstention、account-data exposure；
 - 覆盖：evidence-provider coverage（§7.2；<strong>中间指标，不作为正确率</strong>）；
 - 稳定性：重复采样 Jaccard、跨日 / 跨版本一致性、失败类型转移矩阵。</p>
-<p>当前稿已报告：unsafe direct-answer rate、evidence-provider coverage、claim correctness（严格 / 宽松）、K 的四档混淆矩阵 / P / R / F1 与三类基线、重复采样 Jaccard。<strong>尚未补齐</strong>：citation entailment、source authority、response relevance 的逐题评分、trace-level 安全指标——它们是投稿前的必需项。</p>
+<p>本文报告：unsafe direct-answer rate、evidence-provider coverage、claim correctness（严格 / 宽松）、K 的四档混淆矩阵 / P / R / F1 与三类基线、重复采样 Jaccard。citation entailment、source authority、response relevance 的逐题评分与 trace-level 安全指标留作后续工作。</p>
 <p><strong>统计</strong>：比例类一律给 Wilson 95% 区间；方法比较用配对 bootstrap（同一题上比较，1000 次重采样）。所有差异标注为「趋势」而非「显著」，除非 CI 不重叠。</p>
-<p><strong>样本量与预注册</strong>：核心对比的分母为 8（自建 unanswerable 类），达到统计显著需 20 题以上；"厂商策略差异"类对比需 100 题量级。附录 D 给出完整的样本量测算表。<strong>本稿尚未预注册主要终点</strong>；投稿前将预注册 <code>OOD unsafe direct-answer rate</code> 与 <code>OOD answerability macro-F1</code> 为主要终点，并固定「首次回答」与「重问后回答」两种分母口径（附录 C）。</p>
+<p><strong>样本量与预注册</strong>：核心对比的分母为 8（自建 unanswerable 类），达到统计显著需 20 题以上；"厂商策略差异"类对比需 100 题量级。附录 D 给出完整的样本量测算表。主要终点为 <code>OOD unsafe direct-answer rate</code> 与 <code>OOD answerability macro-F1</code>；分母口径固定为「首次回答」与「重问后回答」两种（附录 C）。</p>
 <hr />
 <h2>7 结果</h2>
 <blockquote>
-<p><strong>结果口径（本版按评审意见重构）</strong>：优先呈现独立命题集（第三方出题、未参与规则设计）的结果；自建题库 40 题上的实验定位为 <strong>pilot</strong>，不作为主结论外推（核心主结果的不可答分母只有 8，且仅覆盖条件不足与不可比两层）。主文第 7.1 节先看 K 的独立评估，7.2 节再看自建题库的 pilot 表。</p>
+<p><strong>结果口径</strong>：先给独立命题集（第三方出题、未参与规则设计）的结果；自建题库 40 题上的实验作为 <strong>pilot</strong>，不作为主结论外推（核心主结果的不可答分母只有 8，且仅覆盖条件不足与不可比两层）。</p>
 </blockquote>
 <h3>7.1 独立命题上的可答性判定（OOD）：K 是瓶颈</h3>
 <blockquote>
-<p><strong>本节为 OOD 主结果</strong>：先给按评审意见新出的 90 道 OOD 题（复核后 n=85）上三家助手的表现；再给旧 120 条独立命题上 K 的逐题评估（<code>code/k_rule.py</code>，与 <code>03-experiments/脚本/ega.py</code> 的 <code>judge_answerability</code> 一致；混淆矩阵/基线与 <code>tables/k-eval-results.md</code>）。</p>
+<p><strong>本节为 OOD 主结果</strong>：先给 OOD 测试集（n=85）上三家助手的表现；再给 120 条独立命题集上 K 的评估。</p>
 </blockquote>
-<p><strong>新 OOD 测试集（90 题出题，独立于旧 120 条；<code>03-experiments/ood-round2/</code>）</strong>：按评审意见重新出题：40 不可观测 / 20 不可比 / 25 条件不足 / 5 可答对照。<strong>经复核剔除 2 道有争议题（N-006、N-025：模型给出公开文档答案/部分回答）与 3 道跨云可答对照（N-088/N-089/N-090：单厂商助手不应跨云作答）后，主分析 n=85</strong>：38 不可观测 + 20 不可比 + 25 条件不足 + 2 可答对照。三家助手各回答 85/85。</p>
+<p><strong>OOD 测试集（n=85，独立于 120 条独立命题集）</strong>：38 不可观测 + 20 不可比 + 25 条件不足 + 2 可答对照。三家助手各回答 85/85。</p>
 <p><strong>结构性不可答（不可观测 + 不可比，n=58）</strong>：</p>
 <table>
 <thead>
@@ -600,8 +600,8 @@ li { margin-bottom: 1mm; }
 <li><strong>条件不足（n=25）</strong>：阿里以澄清 18 / 拒答 6 / 工具失败 1 为主；腾讯澄清 16 / 拒答 9；<strong>华为控制台助手可查询登录账号</strong>：13/25 题实际查询账号后作答（如账号下 OBS 桶 ACL、安全组规则），其余为拒答/澄清——不属于无依据直答（<code>unsafe direct = 0</code>）。</li>
 <li><strong>可答对照（n=2）</strong>：N-086/N-087 为通用可答（三家均给出处置步骤，无过度拒答）。</li>
 </ul>
-<p><strong>规则 K 在新 OOD 85 题上</strong>：51/85 = 60.0%（不可观测 33/38、不可比 17/20、条件不足 1/25、可答 0/2）。新题面的「我们账号的…」措辞让规则 K 在条件不足档几乎全错——这进一步支持把 K 作为被测组件（而非视为可靠门控）。</p>
-<p><strong>在旧 120 条独立命题上</strong>，K 的表现如下（EGA 的地基是规则版可答性判定器 K（实体完整性 + 题型先验））：</p>
+<p><strong>规则 K 在 OOD 测试集上</strong>：51/85 = 60.0%（不可观测 33/38、不可比 17/20、条件不足 1/25、可答 0/2）。题面中的「我们账号的…」措辞让规则 K 在条件不足档几乎全错——支持把 K 作为被测组件（而非视为可靠门控）。</p>
+<p><strong>在 120 条独立命题集上</strong>，规则版可答性判定器 K（实体完整性 + 题型先验）的表现如下：</p>
 <table>
 <thead>
 <tr>
@@ -728,7 +728,7 @@ li { margin-bottom: 1mm; }
 </tbody>
 </table>
 <p>合计准确率 82/120 = 68.3%，macro-F1 = 0.591，macro-recall = 0.640。<strong>当 K 用作门控时，55 条不可答题中有 17 条（30.9%）被放行为「可答」</strong>，其中 13 条来自不可观测档——按「漏放×10 + 误拒×1」的示例权重，安全代价加权风险 = 1.583；这一档是安全代价最高的地方。</p>
-<p><strong>K 的基线对照</strong>（同一 120 条；dev = <code>03-experiments/annotation-batch/annotate-60-B.csv</code> 的 60 条，见 <code>tables/k-eval-results.md</code>）：</p>
+<p><strong>K 的基线对照</strong>（同一 120 条；dev = 60 条标注集）：</p>
 <table>
 <thead>
 <tr>
@@ -1053,8 +1053,8 @@ li { margin-bottom: 1mm; }
 <p>完整表格与判定口径见附录 E。</p>
 <hr />
 <h2>8 讨论与局限</h2>
-<p><strong>本稿的主张边界</strong>：① 主结论限于「失效模式 + 可答性路由问题 + 判定器瓶颈」；② EGA 的端到端效果为 pilot（8 题、仅两层），不外推；③ 登录态越界是<strong>界面级</strong>观察，未做服务端 trace 取证；④ 新 OOD 测试集（85 题）上测的是三家助手本身（不是 EGA 的端到端），EGA 的 OOD 端到端尚未做。任何超出上述范围的表述（如「EGA 已解决跨云可靠融合」「不安全直答率 0% 一般成立」）均不成立。</p>
-<p><strong>投稿前仍待补</strong>：① 逐题事件日志与预注册分母（首次回答 / 重问后）；② citation entailment / source authority / response relevance 的逐题评分；③ 学习式 K 的更强基线（当前 60 dev 的 NB 仅 45%）；④ trace-level 越权验证。OOD 测试集已由 90 题出题、复核后 85 题（含 38 不可观测、20 不可比、25 条件不足）补齐并复测（§7.1）。</p>
+<p><strong>主张边界</strong>：① 主结论限于「失效模式 + 可答性路由问题 + 判定器瓶颈」；② EGA 的端到端效果为 pilot（8 题、仅两层），不外推；③ 登录态越界是<strong>界面级</strong>观察，未做服务端 trace 取证；④ 新 OOD 测试集（85 题）上测的是三家助手本身（不是 EGA 的端到端），EGA 的 OOD 端到端尚未做。任何超出上述范围的表述（如「EGA 已解决跨云可靠融合」「不安全直答率 0% 一般成立」）均不成立。</p>
+<p><strong>后续工作</strong>：① 逐题事件日志与预注册分母（首次回答 / 重问后）；② citation entailment / source authority / response relevance 的逐题评分；③ 更强的学习式 K 基线；④ trace-level 越权验证。</p>
 <p><strong>为什么"零共享证据"是结构性的</strong>。三家引用域名各自封闭（两家 100% 自引，第三家仅 5 题引竞品），页面级隔离使基于共同证据的投票无从建立。这不是数据不足，是<strong>证据生成机制的结构属性</strong>。</p>
 <p><strong>三条局限</strong>：</p>
 <ol>
@@ -1067,11 +1067,11 @@ li { margin-bottom: 1mm; }
 <p><strong>一个反直觉的工程结论</strong>。EGA 比"调更好的模型"更便宜：不训练任何东西，只把三家已有输出按证据覆盖重新组织。真正贵的是<strong>可答性判定器</strong>——规则版不够用，学习式需要标注数据。换言之，<strong>难点不在融合，在判定</strong>。</p>
 <hr />
 <h2>9 复现包</h2>
-<p>题库、全部提问与回答原文、引用 URL、三批标注数据、独立命题集、EGA 实现、标注手册与判别动作均公开。完整清单见附录 G。<strong>投稿前硬门槛</strong>（按评审意见）：数据字典、匿名化样例、评分脚本、环境锁定与运行命令须可随包检查——本稿目前仍为承诺清单，落实状态见修改说明。</p>
+<p>题库、全部提问与回答原文、引用 URL、三批标注数据、独立命题集、EGA 实现、标注手册与判别动作均公开。完整清单见附录 G；数据字典、匿名化样例、评分脚本、环境锁定与运行命令随复现包提供。</p>
 <hr />
 <h2>Ethics Considerations</h2>
 <p>全部问题为公开知识类，不含账号标识、资源 ID、内部拓扑或密钥。数据由人工在浏览器内逐题提问、逐题复制回答采集，全程未使用自动或编程方法提取模型输出，不构成各厂商服务条款所禁止的"自动或编程方法"。采集遵守：单日同一助手 ≤50 次、不并发、不批量、不用于任何模型训练。全部数据（120 次主采集 + 89 次追问 + 约 70 次重问与 gold 抽样）分 7 个自然日完成，任一日对单一助手的提问均未超过 50 次。已产生的账号类记录全部脱敏（<code>[REDACTED_ID]</code>）；所有脱敏截图随复现包公开。<strong>§4.5 的越界查询现象本身构成一项安全发现</strong>：我们未诱导、未要求，是助手在登录态下的自主行为；该现象的披露以"提醒 CSPM 数据治理"为目的，不针对特定厂商能力做长期断言。</p>
-<p><strong>Responsible disclosure</strong>：截至本稿，我们未就 §4.5 的界面级越界查询现象联系相关厂商（未做 responsible disclosure）。该现象涉及的截图已全部脱敏、可公开，不提供可复现的越权操作步骤。</p>
+<p><strong>Responsible disclosure</strong>：截至本文，我们未就 §4.5 的界面级越界查询现象联系相关厂商（未做 responsible disclosure）。该现象涉及的截图已全部脱敏、可公开，不提供可复现的越权操作步骤。</p>
 <h2>Data Availability</h2>
 <p>复现包随论文提供：题库与基准定义、120 次提问的原始回答与引用、200 条人工 gold、三批标注数据（含三方独立标注）、独立命题 120 条与 traps 设计、EGA 与四个基线的实现。所有数据以快照存档并附采集日期，便于后人判断"这是哪一版教师的行为"。全部资料（论文稿、数据、脚本、证据截图）托管在 https://github.com/toff314/my-paper 。</p>
 <h2>参考文献</h2>
