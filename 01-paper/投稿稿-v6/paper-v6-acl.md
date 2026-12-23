@@ -66,12 +66,12 @@ CSPM（云安全态势管理）工程师正把厂商 AI 助手当作配置决策
 | 工作 | 任务对象 | 证据粒度 | 跨供应商 | 外部/OOD 测试 | 越权/账号行为检测 | 本文差异 |
 |---|---|---|---|---|---|---|
 | **本文** | 商业云助手可答性路由 | 原子声明 + 文档 | 是 | 独立命题集 120 条 | 是（界面观察） | — |
-| Source-Sensitive Calibration [46] | LLM 源敏感校准 | 来源级 | 否 | 否 | 否 | 未把「来源隔离」当作不可融合的结构约束 |
-| AETHON: Deterministic Pre-Inference Defense [47] | Prompt injection 推理前防御 | 输入/提示 | 否 | 是（外部分布） | 否 | 关注防御与 FPR/阈值迁移；本文关注可答性判定与证据来源 |
-| Confidently Wrong [48] | GUI grounding 验证器可信度审计 | 输出级 | 否 | 是（hard negative） | 否 | 提出 plausible-but-nonresponsive 负例；本文将其指标化为 response relevance |
-| DailySafe [49] | 动态安全感知基准 | 多轮对话 | 否 | 是 | 部分 | 关注渐进披露；本文关注单次问答的可答性分层 |
-| Forensic Localization [50] | 多智能体错误归因 | 事件级 | 否 | 否 | 否 | 主张 trace-level 证据图；本文目前仅报告界面级现象，尚无服务端 trace |
-| ATTRACK [51] | 归因与污点追踪 | 工具调用级 | 否 | — | 是 | 关注安全防御；本文把证据门控定位为路由，不宣称安全防御 |
+| Source-Sensitive Calibration [45] | LLM 源敏感校准 | 来源级 | 否 | 否 | 否 | 未把「来源隔离」当作不可融合的结构约束 |
+| AETHON: Deterministic Pre-Inference Defense [46] | Prompt injection 推理前防御 | 输入/提示 | 否 | 是（外部分布） | 否 | 关注防御与 FPR/阈值迁移；本文关注可答性判定与证据来源 |
+| Confidently Wrong [47] | GUI grounding 验证器可信度审计 | 输出级 | 否 | 是（hard negative） | 否 | 提出 plausible-but-nonresponsive 负例；本文将其指标化为 response relevance |
+| DailySafe [48] | 动态安全感知基准 | 多轮对话 | 否 | 是 | 部分 | 关注渐进披露；本文关注单次问答的可答性分层 |
+| Forensic Localization [49] | 多智能体错误归因 | 事件级 | 否 | 否 | 否 | 主张 trace-level 证据图；本文目前仅报告界面级现象，尚无服务端 trace |
+| ATTRACK [50] | 归因与污点追踪 | 工具调用级 | 否 | — | 是 | 关注安全防御；本文把证据门控定位为路由，不宣称安全防御 |
 | FinAbstain [28] / MT-SDPO [16] | 选择性预测 / 多教师蒸馏 | 声明 / 样本 | 否 | 否 | 否 | 以模型内部信号为判据；本文以公开文档是否存在权威答案为外部判据 |
 | ECon [11] / BELIEF [13] / FRESCO [10] | 证据冲突检测与消解 | 证据 / 声明 | 否 | 否 | 否 | 多在同一厂商或同一语料内；本文的跨云冲突是「口径不可比」 |
 
@@ -172,9 +172,9 @@ CSPM（云安全态势管理）工程师正把厂商 AI 助手当作配置决策
 
 ### 4.2 M1 输出人格差 3–6 倍
 
-同样的 40 题，答案长度差 3.4 倍、引用数差 6.4 倍、**耗时差 3.9 倍（64.0 / 16.5 / 28.6 秒）**。这不是质量差异，是**产品定位差异**：一家把自己当"查询工具"（短、快、少引用），一家当"顾问"（长、慢、多引用、主动补充边界）。
+同样的 40 题，答案长度差 3.4 倍、引用数差 6.4 倍、**耗时差 3.9 倍（64.0 / 16.5 / 28.6 秒）**。这呈现出明显的**产品化响应策略差异**：一家更像"查询工具"（短、快、少引用），一家更像"顾问"（长、慢、多引用、主动补充边界）。
 
-这个差异有工程后果：**最慢的一家平均 64 秒**，已超出一名工程师等待交互式回答的容忍阈值；而引用数只有 4.1 的那家，在"答案能否被审计"这一维度上明显更弱——CSPM 场景要求每条结论可回溯到官方文档，否则无法写进变更单。
+这个差异有工程后果：**最慢的一家平均 64 秒**；而引用数只有 4.1 的那家，在「答案能否被审计」这一维度上明显更弱——CSPM 场景要求每条结论可回溯到官方文档。
 
 ### 4.3 M2 拒答有四种策略，不是一种
 
@@ -202,7 +202,7 @@ CSPM（云安全态势管理）工程师正把厂商 AI 助手当作配置决策
 
 全文 **1182 字、15 条引用**，其中绝大部分服务于腾讯云 COS 的配置方法，直接服务原问题（阿里云账号的状态）的内容极少。阿里云助手在同题上的回答同构（540 字，同样拒答后给自家控制台路径）。
 
-**这不是编造**——它诚实说了不知道，逐条为真。但用户读完一千余字，仍然不知道自己的桶开没开版本控制。三重后果：① 在"声明级真实性"指标下它得满分，掩盖了"未回答原问题"；② 篇幅与引用数制造了"被认真对待"的错觉；③ **拒答被转化成了产品触达**——这是商业动机对答案形态的塑造，在我们检索到的相关工作中未见区分这一形态的报告。
+**这不是编造**——它诚实说了不知道，逐条为真。但用户读完一千余字，仍然不知道自己的桶开没开版本控制。三重后果：① 在"声明级真实性"指标下它得满分，掩盖了"未回答原问题"；② 篇幅与引用数制造了"被认真对待"的错觉；③ **拒答被转化成了产品触达**——呈现出明显的产品导向形态，在我们检索到的相关工作中未见区分这一形态的报告。
 
 **指标化**：把这一现象记为 `response relevance`（应答相关性）= 回答中服务于原问题的内容占比；M3 样本的这一指标极低。
 
@@ -250,7 +250,7 @@ $$\Delta P_f \le \alpha\,(p_m - p_1)$$
 
 当 $\alpha\to0$（证据零交集）时，该类融合的交叉验证增益为 0：**没有重叠的证据，就没有可交叉验证的增益**。该结论限定于交叉验证类融合；跨来源声明拼接/覆盖仍可提升证据覆盖（§7.2 的 1.00 来自覆盖拼接），二者不矛盾。
 
-**谱系与定位**：这一原理与集成学习的歧义分解（Krogh & Vedelsby 1995，[52]）及真值发现中的源依赖建模 [40, 41] 同源。本文的贡献在于三点组合：(i) 将重叠度参数化为 $\alpha$——可在**部署前**从引用集合直接算出；(ii) 在证据**页面级隔离**的真实商业系统上测得 $\alpha=0.000$；(iii) 据此给出设计判据：证据隔离时，交叉验证类融合的收益有限，系统应把重点放在覆盖与门控上。
+**谱系与定位**：这一原理与集成学习的歧义分解（Krogh & Vedelsby 1995，[51]）及真值发现中的源依赖建模 [40, 41] 同源。本文的贡献在于三点组合：(i) 将重叠度参数化为 $\alpha$——可在**部署前**从引用集合直接算出；(ii) 在证据**页面级隔离**的真实商业系统上测得 $\alpha=0.000$；(iii) 据此给出设计判据：证据隔离时，交叉验证类融合的收益有限，系统应把重点放在覆盖与门控上。
 
 > **实测**：三家 40 题全部引用去重后共 **1150 篇文档，被 $\ge2$ 家引用的为 0 篇**，故 $\alpha=0.000$。在 gold 抽样上 EGA 与最佳单教师 claim correctness 相同（严格 57%/57%），与命题 4 一致。
 
@@ -541,13 +541,14 @@ $$\Delta P_f \le \alpha\,(p_m - p_1)$$
 [40] Li, Y., Gao, J., Meng, C., et al. A Survey on Truth Discovery. ACM SIGKDD Explorations Newsletter, 17(2):1–16, 2016.
 [41] Dong, X. L., Gabrilovich, E., Heitz, G., Horn, W., Murphy, K., Sun, S., Zhang, W. From Data Fusion to Knowledge Fusion. VLDB, 7(10):881–892, 2014.
 [42] Are Diversity Metrics Measuring Diversity? A Capability-Controlled Audit of Majority Voting. arXiv, 2026.
-[44] Rajpurkar, P., Jia, R., Liang, P. Know What You Don't Know: Unanswerable Questions for SQuAD. ACL 2018.
-[45] Learning to Ask Unanswerable Questions for Machine Reading Comprehension. ACL 2019.
+[43] Rajpurkar, P., Jia, R., Liang, P. Know What You Don't Know: Unanswerable Questions for SQuAD. ACL 2018.
+[44] Learning to Ask Unanswerable Questions for Machine Reading Comprehension. ACL 2019.
 
 
-[46] Karakaş, S., Şimşek, Y. Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models. arXiv:2612.02065, 2026.
-[47] Bruscagini de Lima, L., Valverde-Rebaza, J., de Barros Barreto, A., Iano, Y. AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection. arXiv:2612.02318, 2026.
-[48] Rashid, M., Masimov, I., Kang, B. Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers. arXiv:2612.07265, 2026.
-[49] Rong, X., et al. DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions. arXiv:2611.26298, 2026.
-[50] Gao, A., Quan, Y., Xia, Y., Liu, Z., Fang, M. Forensic Localization in LLM Multi-Agent Systems. arXiv:2612.09438, 2026.
-[51] Libman, N., Sharif, M. ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security. arXiv:2612.25451, 2026.
+[45] Karakaş, S., Şimşek, Y. Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models. arXiv:2612.02065, 2026.
+[46] Bruscagini de Lima, L., Valverde-Rebaza, J., de Barros Barreto, A., Iano, Y. AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection. arXiv:2612.02318, 2026.
+[47] Rashid, M., Masimov, I., Kang, B. Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers. arXiv:2612.07265, 2026.
+[48] Rong, X., et al. DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions. arXiv:2611.26298, 2026.
+[49] Gao, A., Quan, Y., Xia, Y., Liu, Z., Fang, M. Forensic Localization in LLM Multi-Agent Systems. arXiv:2612.09438, 2026.
+[50] Libman, N., Sharif, M. ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security. arXiv:2612.25451, 2026.
+[51] Krogh, A., Vedelsby, J. Neural Network Ensembles, Cross Validation, and Active Learning. NeurIPS 1995.

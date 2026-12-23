@@ -24,7 +24,7 @@
 
 ## 阅读路线
 
-1. **论文正文（当前）** → [01-paper/投稿稿-v5/paper-v5-acl.md](01-paper/投稿稿-v5/paper-v5-acl.md)；历史版见 [投稿稿-v3](01-paper/投稿稿-v3/paper-v3-acl.md)
+1. **论文正文（当前）** → [01-paper/投稿稿-v6/paper-v6-acl.md](01-paper/投稿稿-v6/paper-v6-acl.md)；历史版见 [投稿稿-v3](01-paper/投稿稿-v3/paper-v3-acl.md)
    - 要细节 → [paper-v3-full.md](01-paper/投稿稿-v3/paper-v3-full.md) + [paper-v3-appendix.md](01-paper/投稿稿-v3/paper-v3-appendix.md)
    - 要对照旧版 → [01-paper/历史版本-v2/paper-v2.md](01-paper/历史版本-v2/paper-v2.md)
 2. **看数据与结论** → [03-experiments/00-实验总览.md](03-experiments/00-实验总览.md)
