@@ -40,7 +40,7 @@
 
 ### C.1 单标签 LLM 基线
 
-系统提示要求模型只输出 `可答 / 条件不足 / 不可比 / 不可观测` 之一，定义与 §3.1 相同；无示例。模型：k2.6、Kimi-for-coding（K2.8）、K3.2-Flash。关闭 thinking 的模型使用 `temperature=0`、`max_tokens=16`；K3 系列启用 thinking、`temperature=0.6`、`max_tokens=1500`。每次调用保存模型名、参数、原始响应和日期。
+系统提示要求模型只输出 `可答 / 条件不足 / 不可比 / 不可观测` 之一，定义与 §3.1 相同；无示例。模型：k2.6、Kimi-for-coding（K2.8）、K3.2-Flash。关闭 thinking 的模型请求 `temperature=0`、`max_tokens=16`；K3 系列启用 thinking、`temperature=0.6`、`max_tokens=1500`。每次调用保存模型名、请求参数、原始响应和日期。需要说明：部分 Kimi 端点文档在 thinking off 时对 temperature 有固定值约定，若端点实际强制固定温度，应以端点的真实行为为准；本文记录的是请求值，未把单个端点的默认行为外推为模型性质。
 
 ### C.2 组合状态提示（v4，论文主方法）
 

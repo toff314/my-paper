@@ -144,7 +144,7 @@ li { margin-bottom: 1mm; }
 <p>说明：M/O 的低原始 κ 来自标注员对“不适用”的跳步约定不一致；在双方都判定该维适用时一致率超过 0.91。该问题已在 §6 列为限制，后续标注应把跳步规则固定为独立字段。</p>
 <h2>附录 C　提示与参数</h2>
 <h3>C.1 单标签 LLM 基线</h3>
-<p>系统提示要求模型只输出 <code>可答 / 条件不足 / 不可比 / 不可观测</code> 之一，定义与 §3.1 相同；无示例。模型：k2.6、Kimi-for-coding（K2.8）、K3.2-Flash。关闭 thinking 的模型使用 <code>temperature=0</code>、<code>max_tokens=16</code>；K3 系列启用 thinking、<code>temperature=0.6</code>、<code>max_tokens=1500</code>。每次调用保存模型名、参数、原始响应和日期。</p>
+<p>系统提示要求模型只输出 <code>可答 / 条件不足 / 不可比 / 不可观测</code> 之一，定义与 §3.1 相同；无示例。模型：k2.6、Kimi-for-coding（K2.8）、K3.2-Flash。关闭 thinking 的模型请求 <code>temperature=0</code>、<code>max_tokens=16</code>；K3 系列启用 thinking、<code>temperature=0.6</code>、<code>max_tokens=1500</code>。每次调用保存模型名、请求参数、原始响应和日期。需要说明：部分 Kimi 端点文档在 thinking off 时对 temperature 有固定值约定，若端点实际强制固定温度，应以端点的真实行为为准；本文记录的是请求值，未把单个端点的默认行为外推为模型性质。</p>
 <h3>C.2 组合状态提示（v4，论文主方法）</h3>
 <p>要求模型输出一行 JSON：<code>{"C":"是/否","M":"有/无/不适用","O":"需要/不需要/不适用","tier":"...","confidence":0.0}</code>。提示包含 6 条<strong>与测试集不重叠</strong>的边界示例（默认值 vs 账号现状、通用处置 vs 不可比排名、公开机制 vs 内部实现）。示例与全部 260 条数据（dev60+ind120+ood85）的最高字符 bigram Jaccard 为 0.29，无重复题面。</p>
 <p>组合状态提示 v4 的示例经过清洗：v2 版无示例（ind120/OOD-85 k2.6 为 91.7%/87.1%）；v3 版曾包含与测试题同义的示例，已废弃、不进入任何结果。</p>
