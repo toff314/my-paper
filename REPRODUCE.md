@@ -11,6 +11,7 @@
 | §7.1 OOD 85 | 结构性不可答 n=58，三家 unsafe direct 0/58 | `03-experiments/ood-round2/题库-不可答90题-论文可用.csv`、`data/teacher-ood-{aliyun,tencent,huawei}.jsonl`、`python3 eval_ood.py`、`results/master-85.csv` |
 | §7.1 K 120 | 82/120（68.3%）；混淆矩阵 / macro-F1 0.591 | `03-experiments/independent/out-120-3p/independent-gold.jsonl`、`01-paper/投稿稿-v6/code/k_rule.py`、`eval_k.py` |
 | §7.1 K OOD | 51/85（60.0%）；macro-F1 0.474 | 同上 OOD 数据 + `code/k_rule.py` |
+| §7.1 LLM K | 120/85/60: 90.8% / 87.1% / 96.7% | `03-experiments/k-llm-baseline/run_llm_k.py` + `results.md` |
 | §7.2 EGA 覆盖率 / 直答率 | 覆盖率 0.38→1.00；不安全直答 3/8→0/8 | `03-experiments/报告/ega-results.md`、`数据/teacher-v2-*.jsonl`、`脚本/ega.py` |
 | §7.3 gold 精度 | EGA 23/40 严格、35/40 宽松（与 B1 相同）；B5 12 错 | `03-experiments/数据/exp2-results.json` |
 | §7.4 标注一致性 | 119/115/113，Fleiss κ=0.904 | `03-experiments/independent/` 标注表 |
