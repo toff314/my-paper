@@ -9,6 +9,7 @@
 
 | 子目录 | 内容 |
 |---|---|
+| `投稿稿-v5/` | **当前主稿（2026-12-23）**：主张收缩 + 口径统一 + 选择性表述；`paper-v5-acl.md/pdf`、`paper-v5-appendix.md`、`README.md` |
 | `投稿稿-v4/` | **按同行评审重构的修订稿**：`paper-v4-acl.md`（+ html/pdf）、`paper-v4-appendix.md`、`修改说明-对照评审.md`、`code/`（K 代码）、`tables/`（K 评估） | 
 | `评审-意见/` | 评审原文 `paper-v3-acl-review-plan.md` |
 | `投稿稿-v3/` | 评审前的版本：ACL 正文版（8 页 + 附录）、全量版、附录、渲染脚本 |
@@ -57,6 +58,10 @@
 
 > 证据截图（S1/S1b/S1c/S3/S3b/S4-1/4-2/4-3 共 8 张）已移到 [../02-evidence/截图-evidence/](../02-evidence/截图-evidence/)。
 
+
+## 投稿稿-v5/
+
+当前主稿见 [投稿稿-v5/README.md](投稿稿-v5/README.md)。
 
 ## 投稿稿-v4/（2026-12-18 按评审重构）
 
